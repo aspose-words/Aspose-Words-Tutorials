@@ -87,6 +87,10 @@ Jelajahi Aspose.Words untuk Java: Panduan lengkap tentang penggunaan bagian. Tam
 Pelajari cara mengatur ukuran tombol di dokumen Word menggunakan Aspose.Words untuk Java dalam panduan lengkap ini.
 ### [Membuat Diagram Lingkaran dengan Aspose.Words Java – Panduan Lengkap Langkah demi Langkah](./create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
 Pelajari cara membuat diagram lingkaran menggunakan Aspose.Words untuk Java dengan panduan langkah demi langkah yang lengkap.
+### [Membuat diagram pai di Word dengan Java – panduan langkah demi langkah](./create-pie-chart-in-word-with-java-step-by-step-guide/)
+Pelajari cara membuat diagram pai di dokumen Word menggunakan Aspose.Words untuk Java dengan panduan langkah demi langkah.
+### [Cara membuat diagram pai di Word menggunakan Java](./how-to-create-pie-chart-in-word-using-java/)
+Pelajari cara membuat diagram pai di dokumen Word menggunakan Aspose.Words untuk Java dalam tutorial langkah demi langkah.
 ### [Menambahkan Forms2OleControl ke DOCX – Panduan Lengkap Aspose.Words](./add-forms2olecontrol-to-docx-complete-aspose-words-guide/)
 Pelajari cara menambahkan kontrol Forms2OleControl ke file DOCX menggunakan Aspose.Words untuk Java dalam panduan langkah demi langkah ini.
 ### [Menyisipkan Diagram Pai di Word dengan Aspose.Words – Panduan Lengkap](./insert-pie-chart-in-word-with-aspose-words-complete-guide/)
@@ -139,6 +143,8 @@ Pelajari cara menambahkan diagram pai ke dokumen Word menggunakan Aspose.Words u
 Pelajari cara menambahkan tombol makro ke dokumen Word menggunakan Aspose.Words untuk Java.
 ### [Cara membuat tag dokumen terstruktur di Java menggunakan Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Pelajari cara membuat tag dokumen terstruktur di Java dengan Aspose.Words.
+### [Cara menyisipkan tag dokumen terstruktur di Java](./how-to-insert-structured-document-tag-in-java/)
+Pelajari cara menambahkan tag dokumen terstruktur ke file Word menggunakan Aspose.Words untuk Java.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

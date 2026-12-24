@@ -172,10 +172,10 @@
 ### [Πώς να μετατρέψετε docx σε txt χρησιμοποιώντας Aspose.Words για Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 Μάθετε πώς να μετατρέψετε αρχεία docx σε txt χρησιμοποιώντας Aspose.Words για Python.
 ### [Πώς να εξάγετε markdown και να επαναφέρετε ένα κατεστραμμένο DOCX με το Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
-Μάθετε πώς να εξάγετε markdown και να επαναφέρετε κατεστραμένα αρχεία DOCX χρησιμοποιώντας Aspose.Words για Python.
+Μάθετε πώς να εξάγετε markdown και να επαναφέρετε κατεστραμμένα αρχεία DOCX χρησιμοποιώντας Aspose.Words για Python.
 
 ### [Πώς να ανακτήσετε κατεστραμμένα αρχεία docx και να τα μετατρέψετε σε markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
-Ανακτήστε κατεστραμένα αρχεία docx και μετατρέψτε τα σε markdown χρησιμοποιώντας το Aspose.Words για Python. Ακολουθήστε έναν οδηγό βήμα‑βήμα που δείχνει επίσης πώς να αποθηκεύσετε το PDF ενσωματωμένα.
+Ανακτήστε κατεστραμμένα αρχεία docx και μετατρέψτε τα σε markdown χρησιμοποιώντας το Aspose.Words για Python. Ακολουθήστε έναν οδηγό βήμα‑βήμα που δείχνει επίσης πώς να αποθηκεύσετε το PDF ενσωματωμένα.
 
 ### [Πώς να αποθηκεύσετε το έγγραφο ως PDF με προσβασιμότητα χρησιμοποιώντας το Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
 Μάθετε πώς να αποθηκεύετε ένα έγγραφο ως PDF και να δημιουργείτε ένα προσβάσιμο αρχείο PDF/UA σε Python. Περιλαμβάνει κώδικα βήμα‑βήμα, συμβουλές και επαλήθευση.
@@ -184,7 +184,7 @@
 Μάθετε πώς να αποθηκεύσετε το docx ως pdf χρησιμοποιώντας το Aspose.Words, να μετατρέψετε το docx σε pdf και να εξάγετε τα αιωρούμενα σχήματα ως ενσωματωμένες ετικέτες σε ένα μόνο βήμα.
 
 ### [Πώς να αποθηκεύσετε ένα docx ως απλό κείμενο και να εξάγετε εξισώσεις σε LaTeX – οδηγός βήμα‑βήμα](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
-Μάθετε πώς να αποθηκεύετε αρχεία docx ως txt, να μετατρέψετε εξισώσεις Word σε LaTeX και να εξάγετε απλά κείμενα με το Aspose.Words σε λίγα λεπτά.
+Μάθετε πώς να αποθηκεύετε αρχεία docx ως txt, να μετατρέπετε εξισώσεις Word σε LaTeX και να εξάγετε απλά κείμενα με το Aspose.Words σε λίγα λεπτά.
 
 ### [Πώς να αποθηκεύσετε το Word ως Markdown με εξισώσεις LaTeX χρησιμοποιώντας το Aspose.Words για Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Μάθετε πώς να αποθηκεύετε το Word ως Markdown και να εξάγετε τις εξισώσεις του Word σε LaTeX. Αυτός ο οδηγός βήμα‑βήμα καλύπτει τη μετατροπή του docx σε markdown και τη διαχείριση μαθηματικών με LaTeX.
@@ -199,7 +199,7 @@
 Μετατρέψτε docx σε pdf διατηρώντας την προσβασιμότητα. Μάθετε πώς να εξάγετε έγγραφο Word ως pdf με συμμόρφωση PDF/UA σε Python.
 
 ### [Μετατροπή docx σε markdown με Python και Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
-Μάθετε πώς να μετατρέψετε αρχεία docx σε markdown χρησιμοποιώντας Python και Aspose.Words.
+Μετατρέψτε docx σε markdown χρησιμοποιώντας το Aspose.Words για Python. Αυτός ο οδηγός δείχνει πώς να αποθηκεύσετε το Word ως markdown και να εξάγετε εξισώσεις σε LaTeX σε μόλις τρία βήματα.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

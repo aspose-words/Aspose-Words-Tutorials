@@ -103,7 +103,7 @@ Ismerd meg, hogyan lehet SDT (Struktúrált Dokumentum Típus) elemeket hozzáad
 ### [Elválasztó lekérése Word dokumentumokban Java-val](./how-to-get-separator-in-word-docs-with-java/)
 Tanuld meg, hogyan szerezheted meg az elválasztó karaktert a Word dokumentumokban Java segítségével.
 ### [Kördiagram létrehozása Word-ben Java-val – lépésről‑lépésre útmutató](./create-pie-chart-in-word-with-java-step-by-step-guide/)
-Tanuld meg, hogyan hozhatsz létre kördiagramot Word dokumentumban Java segítségével, lépésről lépésre útmutatóval.
+Tanuld meg, hogyan hozhass létre kördiagramot Word dokumentumban Java segítségével, lépésről lépésre útmutatóval.
 ### [Vezetővonalak hozzáadása kördiagramhoz Java-ban a Chart API-val](./how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/)
 Tanuld meg, hogyan jelenítsd meg a vezetővonalakat a kördiagramokban Java Chart API használatával.
 ### [Parancsgomb beszúrása Word dokumentumba Java használatával](./how-to-insert-command-button-in-a-word-document-using-java/)
@@ -125,11 +125,14 @@ Tanuld meg, hogyan szúrj be kördiagramot egy Word dokumentumba Java használat
 ### [Kördiagram beszúrása Word-be Java-val – teljes útmutató](./insert-pie-chart-word-in-java-complete-guide/)
 Tanuld meg, hogyan szúrj be kördiagramot Word-be Java-val – teljes útmutató.
 
+### [Hogyan hozzunk létre kördiagramot Word-ben Java-val](./how-to-create-pie-chart-in-word-using-java/)
+Tanuld meg, hogyan szúrj be kördiagramot egy Word dokumentumba Java segítségével lépésről-lépésre útmutatóval.
+
 ### [Strukturált dokumentumcímke létrehozása Java-ban – Teljes Aspose.Words útmutató](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-Tanuld meg, hogyan hozhatsz létre strukturált dokumentumcímkét Java-ban az Aspose.Words segítségével.
+
+### [Strukturált dokumentumcímke beszúrása Java-ban](./how-to-insert-structured-document-tag-in-java/)
 
 ### [Makró gomb létrehozása Word dokumentumban az Aspose.Words for Java segítségével](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
-Tanuld meg, hogyan hozhatsz létre makró gombot egy Word dokumentumban az Aspose.Words for Java használatával.
 
 ### [Helyőrző szöveg beállítása Word tartalomvezérlőben C#-val](./set-placeholder-text-in-a-word-content-control-with-c/)
 

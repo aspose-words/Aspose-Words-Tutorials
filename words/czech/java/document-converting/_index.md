@@ -141,6 +141,9 @@ Naučte se, jak převést soubory Markdown do formátu DOCX pomocí Aspose.Words
 ### [Jak převést docx na markdown pomocí Aspose.Words pro Java](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Naučte se převést soubory DOCX na Markdown pomocí Aspose.Words pro Java s podrobným návodem.
 
+### [Jak načíst markdown a převést jej do Wordu v Javě](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+Naučte se načíst soubor Markdown a pomocí Aspose.Words jej převést na dokument Word v Javě.
+
 ## Často kladené otázky
 
 **Q:** *Mohu převést Word soubory chráněné heslem do PDF?*  

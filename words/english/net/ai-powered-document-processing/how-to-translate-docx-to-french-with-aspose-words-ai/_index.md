@@ -198,9 +198,9 @@ Ready to automate multilingual reporting? Start by integrating this snippet into
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-{{< relref "how-to-translate-docx-to-french-and-automate-document-transl" >}}
-{{< relref "create-a-blank-word-document-and-translate-it-to-french" >}}
-{{< relref "how-to-translate-docx-to-french-with-ai-in-c" >}}
+[How to translate DOCX to French and automate document translation]({{< relref "how-to-translate-docx-to-french-and-automate-document-transl" >}})
+[Create a blank Word document and translate it to French]({{< relref "create-a-blank-word-document-and-translate-it-to-french" >}})
+[How to translate docx to French with AI in C#]({{< relref "how-to-translate-docx-to-french-with-ai-in-c" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

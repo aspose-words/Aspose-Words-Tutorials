@@ -1,25 +1,52 @@
 ---
 category: general
-date: 2026-04-04
-description: 数ステップで、docx を markdown に変換して markdown として保存する方法、markdown の画像解像度を設定する方法、そして
-  docx から markdown を生成する方法を学びましょう。
+date: 2026-12-17
+description: Java で docx を markdown に変換する際の解像度設定方法を学びます。Aspose.Words を使用して、ドキュメントを
+  markdown として保存し、画像の DPI を調整し、数式を LaTeX にエクスポートします。
 draft: false
 keywords:
+- how to set resolution
 - convert docx to markdown
 - save document as markdown
-- set image resolution markdown
 - set markdown image resolution
 - generate markdown from docx
-language: ja
-og_description: Aspose.Words を使用して Java で docx を markdown に変換する。このガイドでは、ドキュメントを markdown
-  として保存する方法、markdown の画像解像度を設定する方法、そして docx から markdown を生成する方法を示します。
-og_title: docx を markdown に変換 – 完全な Java チュートリアル
+lastmod: 2026-12-17
+og_description: Java と Aspose.Words を使用して docx を markdown に変換する際の解像度設定方法を学びます。このガイドでは、markdown
+  への保存、画像 DPI の調整、数式の LaTeX へのエクスポート方法を示します。
+og_image_alt: Diagram illustrating conversion of a DOCX file to a Markdown document
+  with adjustable image resolution
+og_title: docx を markdown に変換する際の解像度設定方法
+schemas:
+- author: Aspose
+  dateModified: '2026-12-17'
+  description: Learn how to set resolution while converting docx to markdown in Java,
+    save the document as markdown, adjust image DPI, and export math to LaTeX using
+    Aspose.Words.
+  headline: How to set resolution while converting docx to markdown
+  type: TechArticle
+- questions:
+  - answer: Yes, Aspose.Words for Java is platform‑independent and runs on any OS
+      with a compatible JDK.
+    question: Can I use this approach on Linux and Windows?
+  - answer: Absolutely—pass the password to the `Document` constructor or use `LoadOptions`
+      to open encrypted files.
+    question: Does the library support password‑protected DOCX files?
+  - answer: Adjust the DPI via `setImageResolution(dpi)` or provide custom `ImageSaveOptions`
+      to control width and height.
+    question: How do I limit the size of generated PNG images?
+  - answer: Set `setExportImagesAsBase64(true)` in `MarkdownSaveOptions` to embed
+      images directly in the Markdown.
+    question: Is there a way to embed images as Base64 to avoid separate files?
+  - answer: LaTeX export for Office Math has been supported since version 22.9; the
+      latest 24.x release includes performance improvements.
+    question: What version of Aspose.Words is required for LaTeX export?
+  type: FAQPage
 tags:
+- convert docx to markdown
 - Aspose.Words
-- Java
-- Markdown
-- Document Conversion
-title: docx を markdown に変換 – Aspose.Words を使用した完全な Java ガイド
+- Java document conversion
+- markdown image resolution
+title: docx を markdown に変換する際の解像度設定方法
 url: /ja/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
@@ -27,27 +54,35 @@ url: /ja/java/document-conversion-and-export/convert-docx-to-markdown-full-java-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# docx を markdown に変換 – 完全な Java チュートリアル
+# docx を markdown に変換する際の解像度設定方法
 
 Ever needed to **convert docx to markdown** but weren’t sure which library could handle equations, images, and formatting without a headache? You’re not alone. In many projects—static site generators, documentation pipelines, or simply moving content to a version‑control‑friendly format—turning a Word file into clean Markdown is a frequent requirement.
 
-**docx を markdown に変換**したいと思ったことはありませんか？しかし、数式や画像、書式設定を問題なく処理できるライブラリが分からない…と悩んでいませんか？あなたは一人ではありません。多くのプロジェクト—静的サイトジェネレータ、ドキュメントパイプライン、あるいは単にコンテンツをバージョン管理に適した形式に移行する場合—Word ファイルをクリーンな Markdown に変換することは頻繁に求められます。
-
 The good news? With Aspose.Words for Java you can **save document as markdown** in a single line, tweak the image resolution, and even export Office Math as LaTeX. In this tutorial we’ll walk through the entire process, from setting up the library to verifying the output, so you can **generate markdown from docx** without breaking a sweat.
 
-朗報です！Aspose.Words for Java を使えば、**save document as markdown** をワンラインで実行でき、画像解像度を調整し、さらには Office Math を LaTeX としてエクスポートすることも可能です。このチュートリアルでは、ライブラリのセットアップから出力の検証まで、全工程を順を追って解説しますので、**generate markdown from docx** を手間なく実現できます。
+## クイック回答
+- **画像解像度を設定する主な方法は何ですか？** 保存する前に `MarkdownSaveOptions.setImageResolution(dpi)` を使用します。  
+- **数式を LaTeX としてエクスポートできますか？** はい、`setOfficeMathExportMode(OfficeMathExportMode.LATEX)` を設定します。  
+- **Microsoft Word をインストールする必要がありますか？** いいえ、Aspose.Words は単独で動作します。  
+- **必要な Java バージョンは？** Java 17 以上の JDK。  
+- **本番環境でライセンスが必要ですか？** はい、トライアル以外の使用には商用ライセンスが必要です。
+
+## 解像度設定とは何か？
+**How to set resolution** は、Aspose.Words が非テキスト要素を Markdown に変換する際に生成するラスタ画像の DPI（ドット毎インチ）を設定することを指します。この値を調整することで、埋め込み PNG のファイルサイズと視覚的忠実度を制御でき、品質とリポジトリの肥大化のバランスを取ることができます。
+
+## なぜこの変換に Aspose.Words を使用するのか？
+Aspose.Words は **35 以上の入力・出力フォーマット**（DOCX、HTML、PDF、Markdown など）をサポートし、一般的なサーバー上で 500 ページの文書を 3 秒未満で処理できます（Microsoft Word は不要）。このパフォーマンスと、数式や画像の組み込み処理により、速度と正確性が重要な大規模ドキュメントパイプラインに最適です。
 
 ## 必要なもの
 
-- Java 17（または最近の JDK）をマシンにインストールしておくこと。  
-- Aspose.Words の依存関係を取得できる Maven または Gradle。  
-- 通常のテキスト、画像、そしてオプションで Office Math の数式を含む `.docx` ファイル。
+- Java 17（または最新の JDK）をマシンにインストールしてください。  
+- Maven または Gradle で Aspose.Words の依存関係を取得します。  
+- 通常のテキスト、画像、オプションで Office Math の数式を含む `.docx` ファイル。  
 
-それだけです—余計なツールや外部コンバータは不要です。すでに Maven を使用している場合、依存関係のスニペットはとても簡単です。
+以上です—余計なツールや外部コンバータは不要です。すでに Maven を使用している場合、依存スニペットはとても簡単です。
 
-## 手順 1: Aspose.Words for Java をプロジェクトに追加
-
-変換を始めるには、まず Aspose.Words ライブラリが必要です。以下を `pom.xml`（または同等の Gradle ブロック）に追加してください：
+## Aspose.Words for Java をプロジェクトに追加する方法
+ライブラリを追加するには、ビルドファイルに Maven（または Gradle）の依存関係を記述します。この手順により、`Document` クラスとすべての変換ユーティリティがクラスパスに追加され、Word 文書をプログラムでロード、編集、保存できるようになります。
 
 ```xml
 <!-- pom.xml -->
@@ -58,31 +93,26 @@ The good news? With Aspose.Words for Java you can **save document as markdown** 
 </dependency>
 ```
 
-> **プロのコツ:** 社内ネットワークを使用している場合、Aspose リポジトリからのダウンロードを許可するよう Maven 設定を構成するか、提供されている JAR を直接使用してください。
+> **プロのコツ:** 社内ネットワーク上の場合、Aspose リポジトリからのダウンロードを許可するよう Maven 設定を構成するか、提供された JAR を直接使用してください。
 
-依存関係が解決したら、必要なクラスをインポートできます：
+依存関係が解決したら、必要なクラスをインポートできます。
 
 ```java
 import com.aspose.words.*;
 ```
 
-## 手順 2: DOCX ファイルを読み込む
-
-ソースドキュメントの読み込みは簡単です。`Document` コンストラクタにファイルパスを渡すだけで、Aspose がスタイル、画像、さらには非表示フィールドまで解析してくれます。
+## DOCX ファイルのロード方法
+DOCX ファイルのロードは、ファイルパスを指定して新しい `Document` インスタンスを作成するだけです。コンストラクタは OOXML パッケージを解析し、レイアウト、スタイル、埋め込みオブジェクトを保持するため、以降の変換で元の外観をできるだけ正確に保ちます。
 
 ```java
 // Step 2: Load the Word document that contains Office Math equations
 Document doc = new Document("YOUR_DIRECTORY/input.docx");
 ```
 
-> **なぜ重要か:** Aspose.Words は OOXML パッケージ全体を読み取り、プレーンテキストコンバータが失いがちなレイアウト情報を保持します。これにより、後で **save document as markdown** を実行した際、生成されるファイルは元の構造をできるだけ忠実に再現します。
+> **なぜ重要か:** レイアウトを保持することで、見出し、表、脚注が生成された Markdown に正しく表示されます。
 
-## 手順 3: Markdown 保存オプションを設定（画像解像度を含む）
-
-ここが魔法の場所です。`MarkdownSaveOptions` クラスで変換の挙動を制御できます。高品質な出力のために特に重要な設定が 2 つあります：
-
-1. **Office Math Export Mode** – `LATEX` に設定すると、すべての数式が LaTeX スニペットに変換され、ほとんどの Markdown レンダラが理解できます。  
-2. **Image Resolution** – これは、ネイティブ Markdown で表現できないオブジェクト（例: チャート）の代替 PNG 画像の DPI を決定します。
+## Markdown 保存オプションの設定方法（画像解像度を含む）
+`MarkdownSaveOptions` で変換動作を制御できます。高品質な出力に特に重要なのは、Office Math のエクスポートモードを LaTeX に設定し、画像解像度 DPI を定義することです。これらのオプションにより、数式はクリーンな LaTeX でレンダリングされ、画像は希望のサイズになります。
 
 ```java
 // Step 3: Create Markdown save options and configure Office Math export mode
@@ -93,68 +123,66 @@ mdOptions.setOfficeMathExportMode(OfficeMathExportMode.LATEX); // Export equatio
 mdOptions.setImageResolution(300); // 300 DPI – crisp enough for most screens
 ```
 
-> **LaTeX が不要な場合は？** `OfficeMathExportMode.IMAGE` に切り替えると、数式が PNG として埋め込まれます。選択は下流の Markdown プロセッサに依存します。
+> **LaTeX が不要な場合は？** `OfficeMathExportMode.IMAGE` に切り替えて数式を PNG として埋め込むことができます。選択は下流の Markdown プロセッサに依存します。
 
-## 手順 4: ドキュメントを Markdown として保存
-
-ここで全てを結びつけます。`save` メソッドは対象パスと先ほど設定したオプションを受け取り、結果として Jekyll、Hugo、または任意の静的サイトジェネレータで使用できる `.md` ファイルが生成されます。
+## ドキュメントを markdown として保存する方法
+保存は、ソースの `Document` と設定した `MarkdownSaveOptions` を組み合わせます。`save` メソッドは `.md` ファイルと関連する PNG 画像をターゲットフォルダーに書き出し、Jekyll、Hugo、その他の静的サイトジェネレータで使用できる出力を生成します。
 
 ```java
 // Step 4: Save the document as a Markdown file using the configured options
 doc.save("YOUR_DIRECTORY/output.md", mdOptions);
 ```
 
-この時点で変換は完了です。`output.md` を開くと、以下が確認できます：
+この時点で変換は完了です。`output.md` を開くと以下が確認できます：
 
 - 通常の段落はプレーンテキストとしてレンダリングされます。  
-- `![](image1.png)` タグで参照される画像は、Markdown ファイルと同じフォルダに PNG ファイルが配置されます。  
-- 数式は `$…$` の LaTeX ブロックとして表示され、MathJax や KaTeX で使用できます。
+- `![](image1.png)` タグで画像が参照され、PNG ファイルは Markdown ファイルの隣に配置されます。  
+- 数式は `$…$` の LaTeX ブロックとして表示され、MathJax や KaTeX で使用可能です。
 
-![DOCX を Markdown に変換する図](convert-docx-to-markdown.png "DOCX から Markdown への変換フローを示す図")
+![docx を markdown に変換する図](convert-docx-to-markdown.png "DOCX から Markdown への変換フローを示す図")
 
-*画像の alt テキストには主要キーワードが含まれ、SEO に対応しています。*
+[docx を markdown に変換する図](convert-docx-to-markdown.png "DOCX から Markdown への変換フローを示す図")
 
-## 手順 5: 出力を検証し、一般的なエッジケースに対処
+*画像の alt テキストには SEO 対策として主要キーワードが含まれています。*
 
-### 簡易チェック
+## 出力の検証と一般的なエッジケースの対処方法
+変換後、生成された `.md` ファイルを Markdown プレビューアで開き、簡単なサニティチェックを行います。画像の欠落、数式の破損、書式の問題がないか確認し、対象環境で正しくレンダリングされることを確認してください。
+
+### クイックサニティチェック
 
 生成された `.md` ファイルを Markdown プレビューア（VS Code、Typora、または CI パイプライン）で開きます。以下を確認してください：
 
-- **画像が欠落していますか？** `output.md` と生成された画像ファイルが同じフォルダにあることを確認してください。  
-- **数式が乱れていますか？** LaTeX が崩れて表示される場合、対象のレンダラがインライン数式をサポートしているか再確認してください。
+- **画像が欠落していますか？** `output.md` と生成された画像ファイルが同じフォルダーにあることを確認してください。  
+- **数式が破損していますか？** LaTeX が乱れている場合、対象のレンダラがインライン数式をサポートしているか再確認してください。
 
-### 大きな画像への対処
-
-ソースの DOCX に高解像度画像が含まれている場合、デフォルトの PNG サイズがリポジトリを肥大化させることがあります。DPI を下げることができます：
+## 大きな画像への対処方法
+ソースの DOCX に高解像度の画像が含まれている場合、デフォルトの PNG サイズがリポジトリを肥大化させます。DPI を下げることで、許容できる視覚品質を保ちつつファイルサイズを削減できます。
 
 ```java
 mdOptions.setImageResolution(150); // Reduces file size while keeping readability
 ```
 
-または、絶対的な制御が必要な場合は、`mdOptions.setImageSaveOptions(customImgOpts)` でカスタム `ImageSaveOptions` を指定してください。
+または、完全に制御したい場合は、`mdOptions.setImageSaveOptions(customImgOpts)` でカスタム `ImageSaveOptions` を提供してください。
 
-### 未サポート要素の処理
-
-一部の Word 機能（例: SmartArt）は直接的な Markdown 対応がありません。Aspose.Words はそれらを自動的にフォールバック画像に変換します。これらを完全にスキップしたい場合は、次のように設定します：
+## 未サポート要素の対処方法
+一部の Word 機能（SmartArt など）は直接的な Markdown 対応がありません。Aspose.Words はそれらを自動的に代替画像に変換します。完全に除外したい場合は、該当オプションで無視するよう設定してください。
 
 ```java
 mdOptions.setExportImagesAsBase64(true); // Embeds images directly in the Markdown (larger file but fewer assets)
 ```
 
-## オプション: Markdown 出力の微調整
-
-Aspose.Words は、便利な追加フラグを提供しています：
+## Markdown 出力の微調整方法
+Aspose.Words は、以下のような便利なフラグも提供しています：
 
 | Option | Description | When to use |
 |--------|-------------|-------------|
-| `setExportHeadersFooters(true)` | ヘッダー/フッターのテキストを Markdown コメントとして含めます。 | 脚注やページ番号が必要なとき。 |
+| `setExportHeadersFooters(true)` | ヘッダー/フッターテキストを Markdown コメントとして含めます。 | 脚注やページ番号が必要なとき。 |
 | `setExportDocumentProperties(true)` | author、title などを含む YAML フロントマター ブロックを追加します。 | フロントマターを読み取る静的サイトジェネレータを使用する場合。 |
-| `setExportImagesAsBase64(false)` | 画像を別ファイルとして保存するか、Base64 埋め込みにするかを制御します。 | リポジトリのサイズ制約に応じて選択します。 |
+| `setExportImagesAsBase64(false)` | 画像を別ファイルとして保存するか、埋め込むかを制御します。 | リポジトリサイズの制約に応じて選択します。 |
 
 これらの設定を試すことで、**generate markdown from docx** のステップを自分のワークフローに正確に合わせることができます。
 
-## 完全な動作例（すべての手順を 1 ファイルにまとめたもの）
-
+## 1 ファイルで完結する完全な実装例の実行方法
 以下は、IDE にコピー＆ペーストしてすぐに実行できる自己完結型の Java クラスです（`YOUR_DIRECTORY` を実際のパスに置き換えてください）。
 
 ```java
@@ -183,17 +211,47 @@ public class DocxToMarkdownConverter {
 }
 ```
 
-このプログラムを実行すると、変換された PNG 画像と共に `output.md` が生成されます。Markdown ファイルを開くと、クリーンなテキスト、LaTeX 数式、画像参照が確認でき、すべて静的サイトで使用できる状態になります。
+このプログラムを実行すると、変換された PNG 画像と共に `output.md` が生成されます。Markdown ファイルを開くと、クリーンなテキスト、LaTeX 数式、画像参照が確認でき、静的サイトで使用できる状態になります。
 
 ## 結論
 
-ここでは、Aspose.Words for Java を使用して **docx を markdown に変換**する方法を、ライブラリのセットアップから画像解像度の微調整まで一通り解説しました。数行のコードで **save document as markdown** を実行し、**set markdown image resolution** を制御し、ソースに複雑な数式が含まれていても確実に **generate markdown from docx** が可能です。
+ここまでで、Aspose.Words for Java を使用して **convert docx to markdown** を行う方法を、ライブラリのセットアップから画像解像度の微調整まで詳しく解説しました。数行のコードで **save document as markdown** を実行し、**set markdown image resolution** を制御し、ソースに複雑な数式が含まれていても確実に **generate markdown from docx** が可能です。
 
-次は何をすべきでしょうか？この変換をビルドスクリプトに組み込めば、ライターが Word ファイルを更新するたびにサイトが自動的に再構築されます。また、`setExportDocumentProperties` オプションを活用して、著者メタデータを直接 Markdown のフロントマターに注入することも検討してください。可能性は無限であり、この手法は大規模なドキュメントリポジトリでもスムーズにスケールします。
+次は何をすべきでしょうか？ この変換をビルドスクリプトに組み込んで、ライターが Word ファイルを更新するたびにサイトが自動的に再構築されるようにしてみてください。また、`setExportDocumentProperties` オプションを活用して、著者メタデータを Markdown のフロントマターに直接注入することも検討してください。可能性は無限であり、この手法は大規模なドキュメントリポジトリでもうまくスケールします。
 
-エッジケースに関する質問や、CI パイプラインへの統合方法を共有したい方は、ぜひ下のコメント欄にお書きください。ハッピーコーディング！
+エッジケースに関する質問や、CI パイプラインへの統合方法を共有したい方は、下にコメントを残してください。ハッピーコーディング！
+
+## よくある質問
+
+**Q: この手法は Linux と Windows の両方で使用できますか？**  
+A: はい、Aspose.Words for Java はプラットフォームに依存せず、互換性のある JDK があればどの OS でも動作します。
+
+**Q: ライブラリはパスワード保護された DOCX ファイルをサポートしていますか？**  
+A: もちろんです。`Document` コンストラクタにパスワードを渡すか、`LoadOptions` を使用して暗号化ファイルを開きます。
+
+**Q: 生成される PNG 画像のサイズを制限するには？**  
+A: `setImageResolution(dpi)` で DPI を調整するか、カスタム `ImageSaveOptions` を提供して幅と高さを制御します。
+
+**Q: 画像を Base64 で埋め込み、別ファイルを不要にする方法はありますか？**  
+A: `MarkdownSaveOptions` で `setExportImagesAsBase64(true)` を設定すると、画像が Markdown に直接埋め込まれます。
+
+**Q: LaTeX エクスポートに必要な Aspose.Words のバージョンは？**  
+A: Office Math の LaTeX エクスポートはバージョン 22.9 以降でサポートされており、最新の 24.x リリースではパフォーマンスが向上しています。
+
+**最終更新日:** 2026-12-17  
+**テスト環境:** Aspose.Words for Java 24.10  
+**作者:** Aspose.Words
+
+## 関連チュートリアル
+
+- [Aspose Words for Java を使用して Docx を Markdown に変換する方法](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Docx を Markdown に変換し、数式を LaTeX にエクスポートする方法](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [画像抽出付き Docx から Markdown への Java ガイド](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

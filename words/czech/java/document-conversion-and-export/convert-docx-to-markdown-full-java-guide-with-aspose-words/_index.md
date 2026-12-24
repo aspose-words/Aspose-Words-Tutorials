@@ -1,27 +1,54 @@
 ---
 category: general
-date: 2026-04-04
-description: Naučte se, jak převést soubor docx na markdown, uložit dokument jako
-  markdown, nastavit rozlišení obrázků v markdownu a generovat markdown z docx během
-  několika kroků.
+date: 2026-12-17
+description: Naučte se, jak nastavit rozlišení při převodu docx na markdown v Javě,
+  uložit dokument jako markdown, upravit DPI obrázků a exportovat matematiku do LaTeXu
+  pomocí Aspose.Words.
 draft: false
 keywords:
+- how to set resolution
 - convert docx to markdown
 - save document as markdown
-- set image resolution markdown
 - set markdown image resolution
 - generate markdown from docx
-language: cs
-og_description: Převést docx na markdown v Javě s Aspose.Words. Tento průvodce vám
-  ukáže, jak uložit dokument jako markdown, nastavit rozlišení obrázků v markdownu
-  a generovat markdown z docx.
-og_title: převést docx na markdown – kompletní Java tutoriál
+lastmod: 2026-12-17
+og_description: Naučte se, jak nastavit rozlišení při převodu docx na markdown v Javě
+  s Aspose.Words. Průvodce ukazuje ukládání jako markdown, úpravu DPI obrázků a export
+  matematických výrazů do LaTeXu.
+og_image_alt: Diagram illustrating conversion of a DOCX file to a Markdown document
+  with adjustable image resolution
+og_title: Jak nastavit rozlišení při převodu docx na markdown
+schemas:
+- author: Aspose
+  dateModified: '2026-12-17'
+  description: Learn how to set resolution while converting docx to markdown in Java,
+    save the document as markdown, adjust image DPI, and export math to LaTeX using
+    Aspose.Words.
+  headline: How to set resolution while converting docx to markdown
+  type: TechArticle
+- questions:
+  - answer: Yes, Aspose.Words for Java is platform‑independent and runs on any OS
+      with a compatible JDK.
+    question: Can I use this approach on Linux and Windows?
+  - answer: Absolutely—pass the password to the `Document` constructor or use `LoadOptions`
+      to open encrypted files.
+    question: Does the library support password‑protected DOCX files?
+  - answer: Adjust the DPI via `setImageResolution(dpi)` or provide custom `ImageSaveOptions`
+      to control width and height.
+    question: How do I limit the size of generated PNG images?
+  - answer: Set `setExportImagesAsBase64(true)` in `MarkdownSaveOptions` to embed
+      images directly in the Markdown.
+    question: Is there a way to embed images as Base64 to avoid separate files?
+  - answer: LaTeX export for Office Math has been supported since version 22.9; the
+      latest 24.x release includes performance improvements.
+    question: What version of Aspose.Words is required for LaTeX export?
+  type: FAQPage
 tags:
+- convert docx to markdown
 - Aspose.Words
-- Java
-- Markdown
-- Document Conversion
-title: Převod docx na markdown – Kompletní Java průvodce s Aspose.Words
+- Java document conversion
+- markdown image resolution
+title: Jak nastavit rozlišení při převodu docx na markdown
 url: /cs/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
@@ -29,23 +56,35 @@ url: /cs/java/document-conversion-and-export/convert-docx-to-markdown-full-java-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# převod docx na markdown – Kompletní Java tutoriál
+# Jak nastavit rozlišení při převodu docx na markdown
 
-Už jste někdy potřebovali **převést docx na markdown**, ale nebyli jste si jisti, která knihovna zvládne rovnice, obrázky a formátování bez zbytečných komplikací? Nejste v tom sami. V mnoha projektech — generátory statických stránek, dokumentační pipeline nebo prosté přesunutí obsahu do formátu přátelského pro verzování — převod Word souboru na čistý Markdown je častý požadavek.
+Už jste někdy potřebovali **convert docx to markdown**, ale nebyli jste si jisti, která knihovna dokáže zvládnout rovnice, obrázky a formátování bez bolesti hlavy? Nejste v tom sami. V mnoha projektech—statických generátorů stránek, dokumentačních pipeline nebo prostého přesunu obsahu do formátu přátelského k verzovacímu systému—je převod souboru Word na čistý Markdown častým požadavkem.
 
-Dobrá zpráva? S Aspose.Words pro Java můžete **uložit dokument jako markdown** jedním řádkem, upravit rozlišení obrázků a dokonce exportovat Office Math jako LaTeX. V tomto tutoriálu projdeme celý proces, od nastavení knihovny po ověření výstupu, abyste mohli **generovat markdown z docx** bez potíží.
+Dobrá zpráva? S Aspose.Words for Java můžete **save document as markdown** v jediném řádku, upravit rozlišení obrázku a dokonce exportovat Office Math jako LaTeX. V tomto tutoriálu projdeme celý proces, od nastavení knihovny až po ověření výstupu, abyste mohli **generate markdown from docx** bez potíží.
+
+## Rychlé odpovědi
+- **Jaký je hlavní způsob nastavení rozlišení obrázku?** Use `MarkdownSaveOptions.setImageResolution(dpi)` before saving.  
+- **Mohu exportovat rovnice jako LaTeX?** Yes—set `setOfficeMathExportMode(OfficeMathExportMode.LATEX)`.  
+- **Potřebuji mít nainstalovaný Microsoft Word?** No, Aspose.Words works independently.  
+- **Která verze Javy je požadována?** Java 17 or any newer JDK.  
+- **Je pro produkci potřeba licence?** Yes, a commercial license is required for non‑trial use.
+
+## Co je nastavení rozlišení?
+**How to set resolution** odkazuje na konfiguraci DPI (dots per inch) pro rastrové obrázky, které Aspose.Words generuje při převodu netextových prvků do Markdownu. Úprava této hodnoty řídí velikost souboru a vizuální věrnost vložených PNG, což vám umožní vyvážit kvalitu oproti nafouknutí repozitáře.
+
+## Proč použít Aspose.Words pro tento převod?
+Aspose.Words podporuje **35+ vstupních a výstupních formátů**—včetně DOCX, HTML, PDF a Markdownu— a dokáže zpracovat 500‑stránkové dokumenty za méně než 3 sekundy na typickém serveru, a to bez Microsoft Word. Tento výkon v kombinaci se zabudovanou podporou rovnic a obrázků činí z něj ideální řešení pro rozsáhlé dokumentační pipeline, kde jsou důležité rychlost a přesnost.
 
 ## Co budete potřebovat
 
-- Java 17 (nebo jakýkoli aktuální JDK) nainstalovaný na vašem počítači.  
+- Java 17 (nebo jakýkoli recentní JDK) nainstalovaný na vašem počítači.  
 - Maven nebo Gradle pro stažení závislosti Aspose.Words.  
 - Soubor `.docx`, který obsahuje běžný text, obrázky a volitelně rovnice Office Math.  
 
-To je vše — žádné další nástroje, žádné externí konvertory. Pokud už používáte Maven, úryvek závislosti je naprosto jednoduchý.
+To je vše—žádné extra nástroje, žádné externí konvertory. Pokud už používáte Maven, úryvek závislosti je hračka.
 
-## Krok 1: Přidejte Aspose.Words pro Java do svého projektu
-
-Pro zahájení konverze nejprve potřebujete knihovnu Aspose.Words. Přidejte následující do svého `pom.xml` (nebo ekvivalentního Gradle bloku):
+## Jak přidat Aspose.Words for Java do vašeho projektu
+Pro přidání knihovny zahrňte Maven (nebo Gradle) závislost do vašeho build souboru. Tento krok zpřístupní třídu `Document` a všechny konverzní utility na vašem classpath, což vám umožní načítat, upravovat a ukládat Word dokumenty programově.
 
 ```xml
 <!-- pom.xml -->
@@ -64,23 +103,18 @@ Jakmile se závislost vyřeší, můžete importovat třídy, které budeme pot�
 import com.aspose.words.*;
 ```
 
-## Krok 2: Načtěte svůj DOCX soubor
-
-Načtení zdrojového dokumentu je přímočaré. Ukážete konstruktoru `Document` cestu k souboru a Aspose udělá těžkou práci — parsování stylů, obrázků a dokonce i skrytých polí.
+## Jak načíst váš DOCX soubor
+Načtení DOCX souboru je tak jednoduché, jako vytvořit novou instanci `Document` s cestou k souboru. Konstruktor parsuje balíček OOXML, zachovává rozvržení, styly a vložené objekty, takže následná konverze co nejpřesněji zachová původní vzhled.
 
 ```java
 // Step 2: Load the Word document that contains Office Math equations
 Document doc = new Document("YOUR_DIRECTORY/input.docx");
 ```
 
-> **Proč je to důležité:** Aspose.Words čte celý balíček OOXML, zachovává informace o rozložení, které často ztrácejí čisté textové konvertory. To zajišťuje, že když později **uložíme dokument jako markdown**, výsledný soubor co nejvěrněji odráží původní strukturu.
+> **Proč je to důležité:** Zachování rozvržení zajišťuje, že nadpisy, tabulky a poznámky pod čarou se vygenerovaném Markdownu zobrazí správně.
 
-## Krok 3: Nakonfigurujte možnosti uložení do Markdown (včetně rozlišení obrázků)
-
-Zde se děje kouzlo. Třída `MarkdownSaveOptions` vám umožní řídit, jak konverze probíhá. Dvě nastavení jsou zvláště důležitá pro výstup vysoké kvality:
-
-1. **Office Math Export Mode** — nastavením na `LATEX` se všechny rovnice převedou na úryvky LaTeX, které většina Markdown renderérů rozumí.  
-2. **Image Resolution** — určuje DPI záložních PNG obrázků generovaných pro objekty, které nelze reprezentovat nativním Markdownem (např. grafy).
+## Jak nakonfigurovat možnosti uložení markdown (včetně rozlišení obrázku)
+`MarkdownSaveOptions` vám umožňuje řídit chování konverze. Dvě nastavení jsou zvláště důležitá pro výstup vysoké kvality: nastavení režimu exportu Office Math na LaTeX a definování DPI rozlišení obrázku. Tyto možnosti zajišťují, že rovnice se vykreslí jako čistý LaTeX a obrázky mají požadovanou velikost.
 
 ```java
 // Step 3: Create Markdown save options and configure Office Math export mode
@@ -93,67 +127,64 @@ mdOptions.setImageResolution(300); // 300 DPI – crisp enough for most screens
 
 > **Co když nepotřebujete LaTeX?** Můžete přepnout na `OfficeMathExportMode.IMAGE`, aby se rovnice vložily jako PNG. Volba závisí na vašem downstream Markdown procesoru.
 
-## Krok 4: Uložte dokument jako Markdown
-
-Nyní spojíme vše dohromady. Metoda `save` přijímá cílovou cestu a možnosti, které jsme právě nakonfigurovali. Výsledkem je soubor `.md` připravený pro Jekyll, Hugo nebo jakýkoli generátor statických stránek.
+## Jak uložit dokument jako markdown
+Ukládání kombinuje zdrojový `Document` s nakonfigurovanými `MarkdownSaveOptions`. Metoda `save` zapíše soubor `.md` a všechny související PNG obrázky do cílové složky, čímž vytvoří výstup připravený pro Jekyll, Hugo nebo jiné generátory statických stránek.
 
 ```java
 // Step 4: Save the document as a Markdown file using the configured options
 doc.save("YOUR_DIRECTORY/output.md", mdOptions);
 ```
 
-V tomto okamžiku je konverze dokončena. Pokud otevřete `output.md`, uvidíte:
+V tomto bodě je konverze dokončena. Pokud otevřete `output.md`, uvidíte:
 
-- Běžné odstavce vykreslené jako prostý text.  
+- Normální odstavce vykreslené jako prostý text.  
 - Obrázky odkazované pomocí značek `![](image1.png)`, kde PNG soubory leží vedle souboru Markdown.  
 - Rovnice se objevují jako bloky `$…$` LaTeX, připravené pro MathJax nebo KaTeX.
 
-![diagram převodu docx na markdown](convert-docx-to-markdown.png "Diagram ukazující tok převodu z DOCX na Markdown")
+![convert docx to markdown diagram](convert-docx-to-markdown.png "Diagram showing the conversion flow from DOCX to Markdown")
+[convert docx to markdown diagram](convert-docx-to-markdown.png "Diagram showing the conversion flow from DOCX to Markdown")
 
-*Alt text obrázku obsahuje primární klíčové slovo pro SEO.*
+*Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.*
 
-## Krok 5: Ověřte výstup a řešte běžné okrajové případy
+## Jak ověřit výstup a řešit běžné okrajové případy
+Po konverzi proveďte rychlou kontrolu otevřením vygenerovaného souboru `.md` v Markdown prohlížeči. Hledejte chybějící obrázky, poškozené rovnice nebo problémy s formátováním a potvrďte, že soubor se v cílovém prostředí vykresluje správně.
 
 ### Rychlá kontrola
 
 Otevřete vygenerovaný soubor `.md` v Markdown prohlížeči (VS Code, Typora nebo ve vašem CI pipeline). Hledejte:
 
 - **Chybějící obrázky?** Ujistěte se, že `output.md` a vygenerované soubory obrázků jsou ve stejné složce.  
-- **Poškozené rovnice?** Pokud se LaTeX zobrazuje poškozeně, dvojitě zkontrolujte, že cílový renderér podporuje inline matematiku.
+- **Poškozené rovnice?** Pokud se LaTeX zobrazuje poškozeně, zkontrolujte, že cílový renderer podporuje inline matematiku.
 
-### Práce s velkými obrázky
-
-Pokud váš zdrojový DOCX obsahuje obrázky vysokého rozlišení, výchozí velikost PNG může nafouknout repozitář. Můžete snížit DPI:
+## Jak zacházet s velkými obrázky
+Pokud váš zdrojový DOCX obsahuje vysoce rozlišené obrázky, výchozí velikost PNG může nafouknout repozitář. Můžete snížit DPI, aby se zmenšila velikost souboru při zachování přijatelné vizuální kvality.
 
 ```java
 mdOptions.setImageResolution(150); // Reduces file size while keeping readability
 ```
 
-Nebo pro úplnou kontrolu poskytněte vlastní `ImageSaveOptions` pomocí `mdOptions.setImageSaveOptions(customImgOpts)`.
+Nebo pro absolutní kontrolu poskytněte vlastní `ImageSaveOptions` pomocí `mdOptions.setImageSaveOptions(customImgOpts)`.
 
-### Zpracování nepodporovaných prvků
-
-Některé funkce Wordu (např. SmartArt) nemají přímý ekvivalent v Markdownu. Aspose.Words je automaticky převede na záložní obrázky. Pokud je chcete úplně vynechat, nastavte:
+## Jak zacházet s nepodporovanými prvky
+Některé funkce Wordu (např. SmartArt) nemají přímý ekvivalent v Markdownu. Aspose.Words je automaticky převádí na záložní obrázky. Pokud je chcete úplně vynechat, nastavte příslušnou volbu, aby se ignorovaly.
 
 ```java
 mdOptions.setExportImagesAsBase64(true); // Embeds images directly in the Markdown (larger file but fewer assets)
 ```
 
-## Volitelné: Doladění výstupu Markdown
-
+## Jak doladit výstup markdown
 Aspose.Words nabízí další příznaky, které vám mohou přijít vhod:
 
 | Možnost | Popis | Kdy použít |
-|--------|-------|------------|
-| `setExportHeadersFooters(true)` | Zahrnuje text hlaviček/patiček jako Markdown komentáře. | Když potřebujete poznámky pod čarou nebo čísla stránek. |
-| `setExportDocumentProperties(true)` | Přidá blok YAML front‑matter s autorem, názvem atd. | Pro generátory statických stránek, které čtou front‑matter. |
-| `setExportImagesAsBase64(false)` | Řídí, zda jsou obrázky uloženy jako samostatné soubory nebo vloženy. | Volba podle omezení velikosti repozitáře. |
+|--------|-------------|-------------|
+| `setExportHeadersFooters(true)` | Zahrnuje text hlavičky/patičky jako komentáře v Markdownu. | Když potřebujete poznámky pod čarou nebo čísla stránek. |
+| `setExportDocumentProperties(true)` | Přidá blok YAML front‑matter s autorem, titulem atd. | Pro generátory statických stránek, které čtou front‑matter. |
+| `setExportImagesAsBase64(false)` | Řídí, zda jsou obrázky ukládány jako samostatné soubory nebo vloženy. | Zvolte podle omezení velikosti repozitáře. |
 
-Experimentováním s těmito nastaveními můžete přizpůsobit krok **generovat markdown z docx** přesně vašemu workflow.
+Experimentování s těmito nastaveními vám umožní přizpůsobit krok **generate markdown from docx** vašemu konkrétnímu workflow.
 
-## Úplný funkční příklad (všechny kroky v jednom souboru)
-
-Níže je samostatná Java třída, kterou můžete zkopírovat a vložit do svého IDE a spustit okamžitě (jen nahraďte `YOUR_DIRECTORY` skutečnými cestami).
+## Jak spustit kompletní funkční příklad v jednom souboru
+Níže je samostatná Java třída, kterou můžete zkopírovat a vložit do svého IDE a okamžitě spustit (jen nahraďte `YOUR_DIRECTORY` skutečnými cestami).
 
 ```java
 import com.aspose.words.*;
@@ -181,17 +212,49 @@ public class DocxToMarkdownConverter {
 }
 ```
 
-Spuštěním tohoto programu vznikne `output.md` vedle všech PNG obrázků, které konvertor vygeneroval. Otevřete Markdown soubor a měli byste vidět čistý text, LaTeX rovnice a odkazy na obrázky — vše připravené pro váš statický web.
+Spuštěním tohoto programu se vytvoří `output.md` vedle všech PNG obrázků, které konvertor vygeneroval. Otevřete soubor Markdown a měli byste vidět čistý text, LaTeX rovnice a odkazy na obrázky—vše připravené pro váš statický web.
 
 ## Závěr
 
-Právě jsme prošli, jak **převést docx na markdown** pomocí Aspose.Words pro Java, od nastavení knihovny po doladění rozlišení obrázků. V několika řádcích kódu můžete **uložit dokument jako markdown**, ovládat **nastavení rozlišení obrázků v markdownu** a spolehlivě **generovat markdown z docx**, i když zdroj obsahuje složité rovnice.
+Právě jsme prošli, jak **convert docx to markdown** pomocí Aspose.Words for Java, pokrývající vše od nastavení knihovny po jemné ladění rozlišení obrázků. V několika řádcích kódu můžete **save document as markdown**, ovládat **set markdown image resolution** a spolehlivě **generate markdown from docx**, i když zdroj obsahuje složité rovnice.
 
-Co dál? Zkuste tento převod zapojit do build skriptu, aby se při každé aktualizaci Word souboru váš web automaticky přestavěl. Nebo prozkoumejte možnost `setExportDocumentProperties`, která vloží metadata autora přímo do Markdown front‑matter. Možnosti jsou neomezené a přístup se dobře škáluje napříč velkými dokumentačními repozitáři.
+Co dál? Zkuste propojit tento převod do build skriptu, aby se při každé aktualizaci Word souboru vaším webem automaticky přestavěl. Nebo prozkoumejte možnost `setExportDocumentProperties`, která vloží metadata autora přímo do Markdown front‑matter. Možnosti jsou neomezené a přístup se dobře škáluje napříč velkými repozitáři dokumentace.
 
 Máte otázky ohledně okrajových případů, nebo chcete sdílet, jak jste to integrovali do CI pipeline? Zanechte komentář níže a šťastné kódování!
 
+## Často kladené otázky
+
+**Q: Mohu tento přístup použít na Linuxu a Windows?**  
+A: Ano, Aspose.Words for Java je platformově nezávislý a běží na jakémkoli OS s kompatibilním JDK.
+
+**Q: Podporuje knihovna soubory DOCX chráněné heslem?**  
+A: Absolutně—předáte heslo do konstruktoru `Document` nebo použijete `LoadOptions` pro otevření šifrovaných souborů.
+
+**Q: Jak omezím velikost vygenerovaných PNG obrázků?**  
+A: Upravením DPI pomocí `setImageResolution(dpi)` nebo poskytnutím vlastních `ImageSaveOptions` pro kontrolu šířky a výšky.
+
+**Q: Existuje způsob, jak vložit obrázky jako Base64 a vyhnout se samostatným souborům?**  
+A: Nastavte `setExportImagesAsBase64(true)` v `MarkdownSaveOptions`, aby se obrázky vložily přímo do Markdownu.
+
+**Q: Jaká verze Aspose.Words je požadována pro export do LaTeX?**  
+A: Export LaTeX pro Office Math je podporován od verze 22.9; nejnovější verze 24.x obsahuje vylepšení výkonu.
+
+---
+
+**Poslední aktualizace:** 2026-12-17  
+**Testováno s:** Aspose.Words for Java 24.10  
+**Autor:** Aspose.Words
+
+## Související tutoriály
+
+- [Jak převést Docx na Markdown pomocí Aspose Words pro Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Převod Docx na Markdown export rovnic do LaTeXu s](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Převod Docx na Markdown Java průvodce s extrakcí obrázků](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
+
+
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

@@ -40,8 +40,8 @@ Impara a convertire i documenti in Python con Aspose.Words per Python. Converti,
 ### [Come salvare Markdown da Word – Guida completa Python](./how-to-save-markdown-from-word-complete-python-guide/)
 Scopri come esportare documenti Word in Markdown usando Aspose.Words per Python. Guida passo passo per una conversione senza sforzi.
 
-### [Salva Word come Markdown con Aspose.Words per Python – guida passo‑a‑step](./save-word-as-markdown-with-aspose-words-for-python-step-by-s/)
-Scopri come convertire documenti Word in Markdown usando Aspose.Words per Python con una guida dettagliata passo‑step.
+### [Salva Word come Markdown con Aspose.Words per Python – guida passo‑a‑passo](./save-word-as-markdown-with-aspose-words-for-python-step-by-s/)
+Scopri come convertire documenti Word in Markdown usando Aspose.Words per Python con una guida dettagliata passo‑a‑step.
 
 ### [Recupera DOCX corrotti e converti in markdown, testo semplice e PDF con Aspose.Words](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
 Impara a recuperare file DOCX danneggiati e convertirli in markdown, testo semplice e PDF usando Aspose.Words per Python.
@@ -253,7 +253,7 @@ Scopri come trasformare file DOCX in PDF rapidamente con Aspose.Words per Python
 ### [Salva Word come Markdown, esporta equazioni in LaTeX – Guida Python](./save-word-as-markdown-export-equations-to-latex-python/)
 Impara a salvare documenti Word in Markdown e a esportare le equazioni in LaTeX usando Aspose.Words per Python.
 
-### [Esporta le equazioni di Word in LaTeX – Guida passo‑step](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
+### [Esporta le equazioni di Word in LaTeX con Aspose.Words – guida passo‑step](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
 Scopri come esportare le equazioni da documenti Word a LaTeX usando Aspose.Words per Python, con istruzioni dettagliate passo‑step.
 
 ### [Esporta DOCX in PDF – genera PDF accessibile](./export-docx-to-pdf-generate-accessible-pdf/)
@@ -366,17 +366,27 @@ Scopri come riparare file DOCX danneggiati e convertirli sia in Markdown che in 
 ### [Come salvare PDF e convertire DOCX in Markdown](./how-to-save-pdf-and-convert-docx-to-markdown/)
 Scopri come salvare documenti PDF e trasformare file DOCX in Markdown usando Aspose.Words per Python.
 
-### [Converti docx in markdown con Python – Guida completa passo‑step](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Impara a convertire file DOCX in Markdown usando Aspose.Words per Python con una guida dettagliata passo‑step.
+### [Converti docx in markdown con Aspose.Words in Python](./convert-docx-to-markdown-with-aspose-words-in-python/)
+Scopri come convertire file DOCX in Markdown usando Aspose.Words per Python. Guida passo passo per una conversione semplice ed efficace.
 
-### [Come salvare Word come PDF con Aspose Words – guida passo‑passo](./how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/)
-Scopri come esportare documenti Word in PDF usando Aspose.Words per Python con istruzioni dettagliate passo‑step.
+### [Come salvare Word come PDF e convertire DOCX in Markdown](./how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+Scopri come salvare documenti Word come PDF e trasformare file DOCX in Markdown con Aspose.Words per Python.
 
-### [Converti docx in txt ed esporta le equazioni Word in LaTeX](./convert-docx-to-txt-and-export-word-equations-to-latex/)
-Impara a convertire file DOCX in TXT ed esportare le equazioni Word in LaTeX con Aspose.Words per Python.
-### [Come salvare Word come markdown e preservare le equazioni con Aspose.Words per Python](./how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-Scopri come esportare documenti Word in markdown mantenendo intatte le equazioni usando Aspose.Words per Python.
-### [Come recuperare file docx corrotto e convertirlo in markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+### [Come convertire docx in markdown con Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
+Scopri come trasformare file DOCX in Markdown usando Aspose.Words per Python con una guida passo‑a‑step.
+
+### [Come esportare markdown da un DOCX usando Aspose.Words per Python](./how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+
+### [Come convertire docx in txt ed esportare le equazioni in LaTeX](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
+Impara a convertire file DOCX in TXT ed esportare le equazioni in LaTeX con Aspose.Words per Python.
+
+### [Come salvare Markdown da un file DOCX usando Aspose.Words per Python](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
+
+### [Come convertire docx in txt usando Aspose.Words per Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+### [Come convertire docx in txt usando Aspose.Words per Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+### [Come esportare markdown e recuperare un DOCX corrotto con Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+
+### [Come recuperare un file docx corrotto e convertirlo in markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
 Recupera file docx corrotti e convertili in markdown usando Aspose.Words per Python. Segui una guida passo‑passo che mostra anche come salvare PDF inline.
 
 ### [Come salvare un documento come PDF con accessibilità usando Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
@@ -401,7 +411,7 @@ Esporta le equazioni di Word in LaTeX usando Python. Questa guida mostra come sa
 converti docx in pdf mantenendo l'accessibilità. Impara a esportare un documento Word in pdf con conformità PDF/UA in Python.
 
 ### [Converti docx in markdown con Python e Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
-Scopri come convertire file DOCX in Markdown usando Python e Aspose.Words con una guida passo‑a‑step.
+Converti docx in markdown usando Aspose.Words per Python. Questa guida mostra come salvare Word come markdown ed esportare le equazioni in LaTeX in soli tre passaggi.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

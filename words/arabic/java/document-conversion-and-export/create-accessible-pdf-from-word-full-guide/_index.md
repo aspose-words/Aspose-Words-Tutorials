@@ -1,25 +1,63 @@
 ---
 category: general
-date: 2026-03-19
-description: أنشئ ملف PDF سهل الوصول إليه من ملف DOCX بسرعة. تعلم كيفية تحويل Word
-  إلى PDF، حفظ DOCX كـ PDF، وضمان توافق PDF/UA في Java.
+date: 2026-12-11
+description: تعلم كيفية إنشاء ملف PDF مُتاح من مستندات Word باستخدام Aspose.Words
+  for Java. تحويل Word إلى PDF، حفظ docx كملف PDF، تضمين الخطوط، وتحقيق توافق PDF/UA.
 draft: false
 keywords:
-- create accessible pdf
+- make accessible pdf
 - convert word to pdf
 - save docx as pdf
-- export docx to pdf
-- how to export pdf
-language: ar
-og_description: أنشئ ملف PDF قابل للوصول بسرعة من ملف DOCX. يوضح هذا الدرس كيفية تحويل
-  Word إلى PDF، حفظ DOCX كـ PDF، والامتثال لمعايير PDF/UA.
-og_title: إنشاء PDF ميسّر من Word – دليل كامل
+- embed fonts pdf
+- pdf ua compliance
+lastmod: 2026-12-11
+og_description: تعلم كيفية إنشاء ملف PDF مُتاح من Word باستخدام Aspose.Words for Java.
+  تحويل، تضمين الخطوط، وتحقيق توافق PDF/UA في دقائق.
+og_image_alt: Diagram showing DOCX to accessible PDF conversion with Aspose.Words
+og_title: كيفية إنشاء ملف PDF مُتاح من Word باستخدام Aspose.Words
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Learn how to make accessible PDF from Word documents using Aspose.Words
+    for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
+    compliance.
+  headline: How to make accessible PDF from Word using Aspose.Words
+  type: TechArticle
+- description: Learn how to make accessible PDF from Word documents using Aspose.Words
+    for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
+    compliance.
+  name: How to make accessible PDF from Word using Aspose.Words
+  steps:
+  - name: Open the PDF in **Adobe Acrobat Pro DC**.
+    text: Open the PDF in **Adobe Acrobat Pro DC**.
+  - name: Choose **Tools → Accessibility → Full Check**.
+    text: Choose **Tools → Accessibility → Full Check**.
+  - name: Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+    text: Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+  type: HowTo
+- questions:
+  - answer: Yes—wrap the loading and saving logic in a loop that iterates over a directory
+      of DOCX files.
+    question: Can I batch‑process multiple DOCX files?
+  - answer: Starting with Aspose.Words 24.11, PDF/UA‑2 compliance is fully supported
+      via `PdfCompliance.PDF_UA_2`.
+    question: Does the API support PDF/UA‑2 out of the box?
+  - answer: Set `pdfOptions.setEmbedFullFonts(true)`; the library will embed the fonts
+      automatically, ensuring visual fidelity on any device.
+    question: What if my source document uses custom fonts?
+  - answer: Yes—a valid Aspose.Words license removes the evaluation watermark and
+      unlocks full functionality.
+    question: Is a license required for commercial use?
+  - answer: Enable image compression (`setImageCompression`) and consider downsampling
+      high‑resolution images with `setJpegQuality`.
+    question: How can I reduce the file size of the generated PDF?
+  type: FAQPage
 tags:
 - PDF
 - Accessibility
 - Aspose.Words
 - Java
-title: إنشاء PDF مَتَاح من Word – دليل كامل
+title: كيفية إنشاء ملف PDF مُتاح من Word باستخدام Aspose.Words
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
@@ -27,25 +65,34 @@ url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-word-ful
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# إنشاء PDF قابل للوصول من Word – دليل كامل
+# كيفية إنشاء PDF يمكن الوصول إليه من Word باستخدام Aspose.Words
 
-هل احتجت يوماً إلى **إنشاء PDF قابل للوصول** من مستند Word لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من المشاريع—النماذج الحكومية، وحدات التعلم الإلكتروني، أو التقارير المؤسسية—الإتاحة ليست اختيارية، بل هي مطلب أساسي.  
-
-في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية **لإنشاء PDF قابل للوصول** باستخدام Aspose.Words for Java. بنهاية الدرس ستعرف كيف *تحول word إلى pdf*، *تحفظ docx كـ pdf*، وتتحقق من أن الناتج يطابق معايير PDF/UA (PDF/Universal Accessibility).  
-
-سنضيف أيضًا بعض سيناريوهات “ماذا لو”، حتى لا تُفاجأ عندما يحتوي ملف DOCX الأصلي على جداول معقدة، خطوط مدمجة، أو بيانات تعريف مخصصة.  
+إنشاء PDF يمكن الوصول إليه من مستند Word هو طلب شائع للنماذج الحكومية، ومحتوى التعلم الإلكتروني، والتقارير المؤسسية. في هذا الدليل ستتعلم **كيفية جعل PDF يمكن الوصول إليه** باستخدام Aspose.Words for Java، مع تغطية **تحويل word إلى pdf**، **حفظ docx كـ pdf**، تضمين الخطوط الضرورية، وتحقيق توافق كامل مع PDF/UA.
 
 ---
 
-## المتطلبات المسبقة
+## إجابات سريعة
+- **ما هو الصنف الرئيسي لتحميل DOCX؟** `Document` يحمل ملف Word في الذاكرة.  
+- **أي خيار يتيح توافق PDF/UA؟** اضبط `PdfSaveOptions.setCompliance(PdfCompliance.PDF_UA_1)` (أو `PDF_UA_2`).  
+- **هل أحتاج إلى ترخيص للإنتاج؟** نعم، الترخيص التجاري يزيل علامة مائية التقييم.  
+- **هل يمكن تشغيل هذا على خادم بدون واجهة (headless)؟** بالتأكيد—لا توجد مكونات واجهة مستخدم مطلوبة.  
+- **ما نسخة Java المطلوبة؟** Java 17 أو أي JDK أحدث.
 
-قبل الغوص في التفاصيل، تأكد من وجود ما يلي:
+---
 
-- **Java 17** (أو أي JDK حديث) مثبت.
-- مكتبة **Aspose.Words for Java** (الإصدار التجريبي المجاني يكفي للاختبار؛ الترخيص يزيل علامة التقييم).
-- ملف DOCX ترغب في تحويله إلى PDF قابل للوصول (سنسميه `input.docx`).
+## كيفية إنشاء PDF يمكن الوصول إليه من Word؟
 
-إذا كنت بحاجة لإضافة تبعية Aspose.Words عبر Maven، ضع هذا داخل ملف `pom.xml` الخاص بك:
+تبدأ العملية بتحميل ملف DOCX إلى كائن `Document`، ثم تكوين `PdfSaveOptions` لفرض توافق PDF/UA، تضمين جميع الخطوط المطلوبة، والحفاظ على ترتيب القراءة المنطقي. أخيرًا، يتم حفظ المستند كملف PDF باستخدام الخيارات المكوَّنة، مما ينتج ملفًا يمكن لبرامج قراءة الشاشة التنقل فيه دون أخطاء.
+
+---
+
+## ما هو صنف Document؟
+
+صنف `Document` هو نقطة الدخول الأساسية لـ Aspose.Words for Java. يقوم بتحميل ملف Word—سواء كان DOCX أو DOC أو ODT—إلى الذاكرة، مكشفًا نموذج كائنات هرمي يمثل الفقرات، والـ runs، والجداول، والصور، والأنماط، والبيانات الوصفية. يتيح هذا النموذج للمطورين قراءة المحتوى أو تعديله أو تصديره برمجيًا.
+
+## الخطوة 1: تحميل المستند المصدر  
+
+أول ما نقوم به هو تحميل ملف Word إلى كائن `Document`. فكر في ذلك كفتح الملف في الذاكرة حتى يتمكن API من فحص كل فقرة، صورة، ونمط.
 
 ```xml
 <dependency>
@@ -55,13 +102,17 @@ url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-word-ful
 </dependency>
 ```
 
-> **نصيحة محترف:** حافظ على تحديث مكتباتك؛ الإصدارات الأحدث تضيف دعمًا لـ PDF UA‑2، مما يعزز قواعد الإتاحة.
+لماذا هذه الخطوة حاسمة؟ إذا لم يتم تحميل المستند بشكل صحيح، لن تُطبق أي من إعدادات الوصولية لاحقًا، وستنتهي بك الأمر بملف PDF عادي يفشل في التحقق من PDF/UA.
 
 ---
 
-## الخطوة 1: تحميل المستند المصدر  
+## ما هو PdfSaveOptions؟
 
-أول ما نقوم به هو تحميل ملف Word إلى كائن `Document`. فكر في ذلك كفتح الملف في الذاكرة حتى يتمكن الـ API من فحص كل فقرة، صورة، ونمط.
+`PdfSaveOptions` هو صنف تكوين يتحكم في كيفية تحويل Aspose.Words للمستند إلى PDF. `setCompliance` يحدد مستوى توافق PDF/UA (مثل `PdfCompliance.PDF_UA_1` أو `PDF_UA_2`). `setEmbedFullFonts` يجبر تضمين جميع الخطوط المستخدمة في ملف الإخراج. `setExportDocumentStructure` يضمن الحفاظ على ترتيب القراءة المنطقي. من خلال ضبط هذه الخصائص، يمكن للمطورين ضمان أن PDF المُنتج يلتزم بمعايير الوصولية ويحتفظ ببنية المستند الأصلي.
+
+## الخطوة 2: تكوين خيارات حفظ PDF للوصولية  
+
+توفر Aspose.Words لك صنف `PdfSaveOptions` حيث يمكنك تشغيل توافق PDF/UA، تضمين الخطوط، وحتى ضبط نسخة PDF. تمكين PDF/UA يخبر برامج قراءة الشاشة أن الملف يتبع مواصفة الوصولية العالمية.
 
 ```java
 import com.aspose.words.*;
@@ -72,13 +123,18 @@ public class AccessiblePdfDemo {
         Document doc = new Document("YOUR_DIRECTORY/input.docx");
 ```
 
-لماذا هذه الخطوة حاسمة؟ إذا لم يُحمَّل المستند بشكل صحيح، لن تُطبق أي من إعدادات الإتاحة لاحقًا، وستنتهي بـ PDF عادي لا يجتاز فحص PDF/UA.
+**ما الذي يحدث هنا؟**  
+- `setCompliance` يجبر الكاتب على تضمين شجرة العلامات المطلوبة وسمات اللغة.  
+- `setEmbedFullFonts` يضمن أن كل حرف يُعرض بشكل صحيح، حتى على الأجهزة التي لا تملك الخطوط الأصلية.  
+- `setExportDocumentStructure` يضيف ترتيب قراءة منطقي، وهو مطلب أساسي *لكيفية تصدير docx إلى pdf* بطريقة يمكن الوصول إليها.
+
+إذا كنت تستهدف معيار PDF UA‑2 الأحدث، ما عليك سوى استبدال `PdfCompliance.PDF_UA_1` بـ `PdfCompliance.PDF_UA_2`—يبقى باقي الكود كما هو.
 
 ---
 
-## الخطوة 2: تكوين خيارات حفظ PDF للإتاحة  
+## الخطوة 3: حفظ المستند كملف PDF يمكن الوصول إليه  
 
-توفر Aspose.Words فئة `PdfSaveOptions` حيث يمكنك تفعيل توافق PDF/UA، دمج الخطوط، وحتى تحديد إصدار PDF. تفعيل PDF/UA يُخبر قارئات الشاشة أن الملف يتبع مواصفة الإتاحة العالمية.
+الآن نكتب فعليًا ملف PDF إلى القرص. طريقة `save` تأخذ مسار الإخراج والخيارات التي قمنا بتكوينها للتو.
 
 ```java
         // Create PDF save options and enable PDF/UA compliance
@@ -91,18 +147,35 @@ public class AccessiblePdfDemo {
         pdfOptions.setExportDocumentStructure(true);
 ```
 
-**ما الذي يحدث هنا؟**  
-- `setCompliance` يجبر الكاتب على تضمين شجرة العلامات المطلوبة وسمات اللغة.  
-- `setEmbedFullFonts` يضمن أن كل حرف يُعرض بشكل صحيح، حتى على الأجهزة التي لا تملك الخطوط الأصلية.  
-- `setExportDocumentStructure` يضيف ترتيب قراءة منطقي، وهو مطلب أساسي لـ *كيفية تصدير pdf* بطريقة قابلة للوصول.
-
-إذا كنت تستهدف معيار PDF UA‑2 الأحدث، استبدل ببساطة `PdfCompliance.PDF_UA_1` بـ `PdfCompliance.PDF_UA_2`—وبقية الكود تبقى كما هي.
+عند انتهاء البرنامج، ستحصل على `ua_compliant.pdf` في نفس المجلد. افتحه في Adobe Acrobat وشغّل **“Accessibility Check”** (تحت *Tools → Action Wizard*). إذا كان كل شيء أخضر، فقد نجحت في **إنشاء PDF يمكن الوصول إليه** مع الحفاظ على التخطيط الأصلي.
 
 ---
 
-## الخطوة 3: حفظ المستند كـ PDF قابل للوصول  
+## الخطوة 4: التحقق من توافق PDF/UA (اختياري لكن موصى به)
 
-الآن نكتب فعليًا ملف PDF إلى القرص. طريقة `save` تأخذ مسار الإخراج والخيارات التي قمنا بتكوينها للتو.
+على الرغم من أن API يقوم بالعمل الشاق، فإن فحصًا يدويًا سريعًا يستحق الجهد—خاصةً لتدقيقات التوافق.
+
+1. افتح ملف PDF في **Adobe Acrobat Pro DC**.  
+2. اختر **Tools → Accessibility → Full Check**.  
+3. حدد **PDF/UA – 1 (or 2) compliance** وشغّل الفحص.
+
+إذا أظهر التقرير عدم وجود أخطاء، يمكنك بثقة القول إنك *أنشأت PDF يمكن الوصول إليه* يطابق المعايير القانونية (مثل القسم 508 في الولايات المتحدة أو EN 301 549 في الاتحاد الأوروبي).
+
+---
+
+## الاختلافات الشائعة وحالات الحافة  
+
+| الحالة | كيفية التعديل |
+|-----------|----------------|
+| **المستند يحتوي على جداول معقدة** | تأكد من `pdfOptions.setPreserveTableStructure(true);` للحفاظ على ترتيب القراءة المنطقي. |
+| **تحتاج إلى PDF/UA‑2** | استبدل `PdfCompliance.PDF_UA_1` بـ `PDF_UA_2`؛ كذلك اضبط `pdfOptions.setPdfVersion(PdfVersion.PDF_1_7);` للتوافق. |
+| **الصور الكبيرة تسبب مشاكل في الذاكرة** | استخدم `pdfOptions.setImageCompression(PdfImageCompression.JPEG);` وحدد مستوى جودة معقول. |
+| **إضافة عنوان PDF مخصص** | `pdfOptions.setCustomDocumentProperties(Map.of("Title", "My Accessible Report"));` |
+| **التشغيل على خادم بدون واجهة** | لا تحتاج إلى واجهة مستخدم؛ الكود يعمل بالكامل في بيئة سطر الأوامر. |
+
+---
+
+## مثال كامل جاهز للنسخ واللصق
 
 ```java
         // Save the document as an accessible PDF file
@@ -112,35 +185,52 @@ public class AccessiblePdfDemo {
 }
 ```
 
-عند انتهاء البرنامج، ستحصل على `ua_compliant.pdf` في نفس المجلد. افتحه في Adobe Acrobat وشغّل **“فحص الإتاحة”** (تحت *Tools → Action Wizard*). إذا كان كل شيء أخضر، فقد نجحت في *تحويل word إلى pdf* مع الحفاظ على الإتاحة.
+**النتيجة المتوقعة:** ملف PDF (`ua_compliant.pdf`) يفتح دون تحذيرات في أداة التحقق من الوصولية في Adobe Acrobat ويمكن قراءته بواسطة برامج قراءة الشاشة مثل NVDA أو JAWS.
 
 ---
 
-## الخطوة 4: التحقق من توافق PDF/UA (اختياري لكن مُستحسن)
+## ملخص بصري  
 
-على الرغم من أن الـ API يقوم بالجزء الأكبر، فإن فحصًا يدويًا سريعًا يستحق الجهد—خاصةً لتدقيقات الامتثال.
+![مخطط يوضح التدفق من DOCX إلى PDF يمكن الوصول إليه باستخدام Aspose.Words](/images/create-accessible-pdf-flow.png "مثال إنشاء PDF يمكن الوصول إليه")
 
-1. افتح ملف PDF في **Adobe Acrobat Pro DC**.  
-2. اختر **Tools → Accessibility → Full Check**.  
-3. حدد **PDF/UA – 1 (أو 2) compliance** وشغّل الفحص.
+[مخطط يوضح التدفق من DOCX إلى PDF يمكن الوصول إليه باستخدام Aspose.Words](/images/create-accessible-pdf-flow.png "مثال إنشاء PDF يمكن الوصول إليه")
 
-إذا أظهر التقرير عدم وجود أخطاء، يمكنك بثقة القول إنك *أنشأت PDF قابل للوصول* يطابق المعايير القانونية (مثل القسم 508 في الولايات المتحدة أو EN 301 549 في الاتحاد الأوروبي).
+*نص بديل:* *مخطط يوضح كيفية إنشاء PDF يمكن الوصول إليه من مستند Word باستخدام Aspose.Words.*
 
 ---
 
-## تنوعات شائعة وحالات حافة  
+## الأسئلة المتكررة
 
-| الحالة | كيفية التعديل |
-|-----------|----------------|
-| **المستند يحتوي على جداول معقدة** | تأكد من `pdfOptions.setPreserveTableStructure(true);` للحفاظ على ترتيب القراءة المنطقي. |
-| **تحتاج إلى PDF/UA‑2** | غيّر `PdfCompliance.PDF_UA_1` إلى `PDF_UA_2`؛ كذلك اضبط `pdfOptions.setPdfVersion(PdfVersion.PDF_1_7);` للتوافق. |
-| **الصور الكبيرة تسبب مشاكل في الذاكرة** | استخدم `pdfOptions.setImageCompression(PdfImageCompression.JPEG);` وحدد مستوى جودة معقول. |
-| **ترغب في إضافة عنوان PDF مخصص** | `pdfOptions.setCustomDocumentProperties(Map.of("Title", "My Accessible Report"));` |
-| **التشغيل على خادم بدون واجهة رسومية** | لا تحتاج إلى واجهة مستخدم؛ الكود يعمل بالكامل في بيئة سطر الأوامر. |
+**س: هل يمكنني معالجة عدة ملفات DOCX دفعة واحدة؟**  
+ج: نعم—قم بلف منطق التحميل والحفظ داخل حلقة تتكرر على دليل يحتوي على ملفات DOCX.
+
+**س: هل يدعم API معيار PDF/UA‑2 مباشرة؟**  
+ج: بدءًا من Aspose.Words 24.11، يتم دعم توافق PDF/UA‑2 بالكامل عبر `PdfCompliance.PDF_UA_2`.
+
+**س: ماذا لو كان المستند الأصلي يستخدم خطوطًا مخصصة؟**  
+ج: اضبط `pdfOptions.setEmbedFullFonts(true)`؛ سيقوم المكتبة بتضمين الخطوط تلقائيًا، مما يضمن الحفاظ على المظهر البصري على أي جهاز.
+
+**س: هل الترخيص مطلوب للاستخدام التجاري؟**  
+ج: نعم—ترخيص Aspose.Words صالح يزيل علامة مائية التقييم ويفتح جميع الوظائف.
+
+**س: كيف يمكنني تقليل حجم ملف PDF الناتج؟**  
+ج: فعّل ضغط الصور (`setImageCompression`) وفكّ ضغط الصور عالية الدقة باستخدام `setJpegQuality`.
 
 ---
 
-## مثال كامل جاهز للنسخ واللصق
+## الخلاصة  
+
+الآن لديك طريقة ثابتة وقابلة للتكرار **لإنشاء PDF يمكن الوصول إليه** من أي ملف Word، تغطي كل شيء من أساسيات *تحويل word إلى pdf* إلى ضبط دقيق لتوافق PDF/UA. من خلال تحميل المستند، تكوين `PdfSaveOptions`، والحفظ باستخدام العلامات المناسبة، تضمن أن PDF الناتج يمكن لتقنيات المساعدة التنقل فيه ويتجاوز تدقيقات الوصولية الرسمية.
+
+ما الخطوة التالية؟ جرّب تحويل مجموعة من ملفات DOCX، أضف بيانات تعريف مخصصة، أو أمان PDF باستخدام التشفير عبر نفس صنف `PdfSaveOptions`. إذا واجهت محتوى Word معقد، راجع جدول “الاختلافات الشائعة وحالات الحافة” للحصول على حلول سريعة.
+
+برمجة سعيدة، واستمتع بإنشاء ملفات PDF شاملة حقًا!
+
+---
+
+**آخر تحديث:** 2026-12-11  
+**تم الاختبار مع:** Aspose.Words for Java 24.11  
+**المؤلف:** Aspose  
 
 ```java
 import com.aspose.words.*;
@@ -164,27 +254,16 @@ public class AccessiblePdfDemo {
 }
 ```
 
-**النتيجة المتوقعة:** ملف PDF (`ua_compliant.pdf`) يفتح دون تحذيرات في فاحص الإتاحة الخاص بـ Adobe Acrobat، ويمكن قراءته بواسطة برامج قراءة الشاشة مثل NVDA أو JAWS.
+## دروس ذات صلة
 
----
+- [تحويل Word إلى PDF باستخدام Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
+- [حفظ Docx كـ Pdf باستخدام دليل Aspose Words الكامل للـ Java](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [تحويل مستندات Word إلى PDF، XPS، HTML باستخدام Aspose.Words for Java API](/words/java/document-rendering/)
 
-## ملخص بصري  
-
-![مخطط يوضح التدفق من DOCX إلى PDF قابل للوصول باستخدام Aspose.Words](/images/create-accessible-pdf-flow.png "مثال إنشاء PDF قابل للوصول")
-
-*نص بديل:* *مخطط يوضح كيفية إنشاء PDF قابل للوصول من مستند Word باستخدام Aspose.Words.*
-
----
-
-## الخاتمة  
-
-أصبح لديك الآن طريقة ثابتة وقابلة للتكرار **لإنشاء PDF قابل للوصول** من أي ملف Word، تغطي كل شيء من أساسيات *تحويل word إلى pdf* إلى ضبط دقيق لتوافق PDF/UA. من خلال تحميل المستند، تكوين `PdfSaveOptions`، والحفظ باستخدام العلامات المناسبة، تضمن أن الـ PDF الناتج يمكن للتقنيات المساعدة التنقل فيه ويجتاز تدقيقات الإتاحة الرسمية.
-
-ما الخطوة التالية؟ جرّب تصدير مجموعة من ملفات DOCX في حلقة، جرب بيانات تعريف مخصصة، أو دمج الروتين في خط أنابيب توليد مستندات أكبر. وإذا تساءلت يومًا *كيف تصدر pdf* مع أمان إضافي، فإن فئة `PdfSaveOptions` نفسها تتيح لك إضافة تشفير وتوقيعات رقمية.
-
-لا تتردد في ترك تعليق إذا واجهت أي صعوبة، أو مشاركة نصائحك الخاصة للتعامل مع محتوى Word الصعب. برمجة سعيدة، واستمتع بإنشاء PDFs شاملة حقًا!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

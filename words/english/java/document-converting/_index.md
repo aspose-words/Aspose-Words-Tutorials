@@ -129,6 +129,9 @@ Efficiently convert DOCX to EPUB using Aspose.Words for Java. Learn how to custo
 ### [Converting documents to images]({{< relref "converting-documents-images/_index.md" >}})
 Learn how to convert Word documents to images using Aspose.Words for Java. Step-by-step guide, complete with code examples and FAQs.
 
+### [How to load markdown and convert it to Word in Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+
+
 ### [Save docx as markdown with Aspose.Words – Complete Guide](./save-docx-as-markdown-with-aspose-words-complete-guide/)
 Learn how to save DOCX files as Markdown using Aspose.Words for Java. This step‑by‑step guide covers conversion, options, and code examples.
 ### [Convert DOCX to PDF in Java – Step‑by‑Step Guide](./convert-docx-to-pdf-in-java-step-by-step-guide/)

@@ -145,6 +145,14 @@ Aspose.Words for Python kullanarak DOCX dosyalarını LaTeX tabanlı TXT format�
 
 ### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
 ### [Aspose.Words for Python ile docx'i txt'ye dönüştürme](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 
 ### [Bozuk docx dosyasını nasıl kurtarır ve markdown'a dönüştürürsünüz](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
@@ -169,8 +177,10 @@ Aspose.Words kullanarak Python’da docx’i markdown’e dönüştürün ve bas
 Python kullanarak Word denklemlerini LaTeX'e aktarın. Bu kılavuz, Word'ü txt olarak kaydetmeyi ve Word matematik denklemlerini LaTeX'e verimli bir şekilde dönüştürmeyi gösterir.
 
 ### [Python kullanarak erişilebilirlik özellikli docx'i pdf'ye nasıl dönüştürürsünüz](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+erişilebilirliği koruyarak docx'i pdf'ye dönüştür. Python'da PDF/UA uyumluluğu ile Word belgesini pdf olarak dışa aktarmayı öğrenin.
 
 ### [Python ve Aspose.Words ile docx'i markdown'a dönüştür](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

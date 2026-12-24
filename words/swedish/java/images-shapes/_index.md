@@ -28,6 +28,9 @@ Inom dokumentbehandling är integrering av bilder och former avgörande för att
 
 ## Tillgängliga handledningar
 
+### [Insert image into docx and hide shape in Word with Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
+
 ### [Add rectangle shape and group shapes in Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
 

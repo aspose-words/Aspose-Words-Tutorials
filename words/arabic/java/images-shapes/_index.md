@@ -28,6 +28,9 @@
 
 ## البرامج التعليمية المتاحة
 
+### [Create rectangle shape and group shapes in Word with Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
+
 ### [حفظ الصفحات والصور المخصصة في Java باستخدام استدعاءات Aspose.Words](./aspose-words-java-callback-custom-savings/)
 برنامج تعليمي لبرمجة Aspose.Words في Java
 
@@ -166,7 +169,10 @@
 ### [كيفية إضافة شكل إلى مستندات Word باستخدام Aspose.Words للجافا](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ### [كيفية تجميع الأشكال في Word وتعيين أبعادها برمجيًا](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
-دليل برمجي لتجميع الأشكال وتحديد أبعادها في مستندات Word باستخدام Aspose.Words
+
+### [إدراج صورة في ملف docx وإخفاء الشكل في Word باستخدام Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
+دليل خطوة بخطوة لإدراج صورة في مستند docx وإخفاء الشكل باستخدام Aspose.Words لجافا
 
 ## موارد إضافية
 

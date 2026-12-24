@@ -142,6 +142,12 @@ Aprenda a establecer texto de marcador de posición en un control de contenido d
 Aprenda a crear un botón macro en un documento Word usando Aspose.Words para Java paso a paso.
 ### [Cómo crear una etiqueta de documento estructurado en Java usando Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Aprenda a crear etiquetas de documento estructurado (SDT) en Java con Aspose.Words paso a paso.
+### [Cómo insertar una etiqueta de documento estructurado en Java](./how-to-insert-structured-document-tag-in-java/)
+Aprenda a insertar etiquetas de documento estructurado en documentos Word usando Aspose.Words para Java.
+### [Crear gráfico de pastel en Word con Java – guía paso a paso](./create-pie-chart-in-word-with-java-step-by-step-guide/)
+Aprenda a crear un gráfico de pastel en documentos Word usando Aspose.Words para Java con esta guía paso a paso.
+### [Cómo crear un gráfico de pastel en Word usando Java](./how-to-create-pie-chart-in-word-using-java/)
+Aprenda a crear un gráfico de pastel en documentos Word usando Java y Aspose.Words paso a paso.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

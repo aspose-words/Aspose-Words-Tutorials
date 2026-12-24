@@ -32,6 +32,8 @@
 
 ### [Как скрыть фигуру в Word с помощью Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
+### [Вставить изображение в docx и скрыть фигуру в Word с помощью Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 
@@ -173,6 +175,9 @@
 ### [Как создать прямоугольную фигуру и сгруппировать фигуры в Word с использованием C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 Полное руководство по созданию прямоугольной фигуры и группировке фигур в Word с помощью C#.
 
+### [Создать прямоугольную фигуру и сгруппировать фигуры в Word с Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+Узнайте, как создать прямоугольную фигуру и сгруппировать её с другими фигурами в документе Word с помощью Aspose.Words для Java.
+
 ## Дополнительные ресурсы
 
 ### [Создание пустого документа Word со скрытой эллипсой](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -206,8 +211,6 @@
 - [Форум Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-
 
 
 

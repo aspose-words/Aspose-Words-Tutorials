@@ -93,7 +93,7 @@ Aspose.Words สำหรับ Java เป็น API ที่มีประ�
 เรียนรู้วิธีแบ่งเอกสารออกเป็นหน้า HTML ด้วย Aspose.Words สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อการแปลงเอกสารอย่างราบรื่น
 ### [การเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words สำหรับ Java](./adding-content-using-documentbuilder/)
 สร้างเอกสารอย่างมืออาชีพด้วย Aspose.Words สำหรับ Java คำแนะนำทีละขั้นตอนในการเพิ่มข้อความ ตาราง รูปภาพ และอื่นๆ สร้างเอกสาร Word ที่สวยงามได้อย่างง่ายดาย
-### [การบันทึก docx ด้วย DocumentBuilder และเพิ่มข้อความหลังคอนโทรลใน Aspose.Words สำหรับ Java](./how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/)
+### [บันทึก docx ด้วย DocumentBuilder และเพิ่มข้อความหลังคอนโทรลใน Aspose.Words สำหรับ Java](./how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/)
 บันทึกไฟล์ docx ด้วย DocumentBuilder แล้วเพิ่มข้อความหลังคอนโทรล
 ### [การโคลนและการรวมเอกสารใน Aspose.Words สำหรับ Java](./cloning-and-combining-documents/)
 เรียนรู้วิธีโคลนและรวมเอกสารใน Aspose.Words สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ดต้นฉบับ
@@ -115,6 +115,8 @@ Aspose.Words สำหรับ Java เป็น API ที่มีประ�
 เรียนรู้วิธีเพิ่มแท็กการเข้าถึงให้กับ PDF ด้วย Aspose.Wordsสำหรับ Java เพื่อสร้างไฟล์ PDF ที่เป็นมิตรต่อผู้ใช้ที่ต้องการการช่วยเหลือ
 ### [สร้างปุ่ม ActiveX ใน docx ด้วย Java – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](./create-docx-activex-button-in-java-complete-programming-guid/)
 เรียนรู้วิธีสร้างปุ่ม ActiveX ในไฟล์ docx ด้วย Java พร้อมตัวอย่างโค้ดเต็มขั้น
+### [สร้างเอกสาร Word ว่างและเพิ่มปุ่ม ActiveX ใน Java](./create-blank-word-document-and-add-activex-button-in-java/)
+เรียนรู้วิธีสร้างไฟล์ Word ว่างและเพิ่มปุ่ม ActiveX ด้วย Aspose.Words สำหรับ Java อย่างละเอียด
 ### [สร้างเอกสาร Word ว่างและเพิ่มปุ่ม ActiveX ด้วย C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 สร้างเอกสาร Word ว่างและเพิ่มปุ่ม ActiveX ด้วย C# โดยใช้ Aspose.Words
 ### [วิธีสร้างเอกสาร Word ใน Java ด้วย Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)

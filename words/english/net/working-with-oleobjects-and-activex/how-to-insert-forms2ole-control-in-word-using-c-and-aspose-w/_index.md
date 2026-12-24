@@ -205,9 +205,9 @@ Happy coding, and enjoy building richer Word documents with C# and Aspose.Words!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to insert OLE command button in a Word document using C#]({{< relref "../how-to-insert-ole-command-button-in-a-word-document-using-c/" >}})
-- [How to add ActiveX control in Word with Aspose.Words – step‑by‑step guide]({{< relref "../how-to-add-activex-control-in-word-with-aspose-words-step-by/" >}})
-- [Add Command Button to Word Document with Aspose.Words – Complete Guide]({{< relref "../add-command-button-to-word-document-with-aspose-words-comple/" >}})
+- [Insert an ActiveX command button into a Word document using Aspose.Words for .NET (C#)]({{< relref "../how-to-insert-activex-button-in-a-word-document-c/" >}})
+- [How to create ActiveX command button in Word using C#]({{< relref "../how-to-create-activex-command-button-in-word-using-c/" >}})
+- [Create Word Document with ActiveX Button – C# Guide]({{< relref "../create-word-document-with-activex-button-c-guide/" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

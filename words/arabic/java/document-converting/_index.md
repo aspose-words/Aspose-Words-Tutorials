@@ -107,15 +107,19 @@ weight: 14
 ### [حفظ docx كـ markdown باستخدام Aspose.Words – دليل كامل](./save-docx-as-markdown-with-aspose-words-complete-guide/)
 ### [تحويل DOCX إلى PDF في Java – دليل خطوة بخطوة](./convert-docx-to-pdf-in-java-step-by-step-guide/)
 دليل خطوة بخطوة لتحويل ملفات DOCX إلى PDF باستخدام Aspose.Words for Java، مع أمثلة شفرة وإعدادات مخصصة.
+
 ### [تحويل docx إلى txt في Java – دليل برمجة كامل](./convert-docx-to-txt-in-java-complete-programming-guide/)
 ### [تحويل docx إلى markdown باستخدام Aspose.Words Java – دليل كامل](./convert-docx-to-markdown-with-aspose-words-java-full-guide/)
 تعلم كيفية تحويل ملفات DOCX إلى تنسيق Markdown باستخدام Aspose.Words for Java خطوة بخطوة.
+
 ### [تحويل DOCX إلى PDF في Java – دليل منخفض الكود بسيط](./convert-docx-to-pdf-in-java-simple-low-code-guide/)
 ### [حفظ Markdown كملف DOCX باستخدام Aspose.Words – دليل Java](./save-markdown-as-docx-with-aspose-words-java-guide/)
 تعلم كيفية تحويل ملفات Markdown إلى مستندات DOCX باستخدام Aspose.Words for Java خطوة بخطوة.
+
 ### [تحويل docx إلى markdown – دليل كامل لمطوري Java](./convert-docx-to-markdown-complete-guide-for-java-developers/)
 ### [تحويل Markdown إلى Word باستخدام Java – تحويل Markdown إلى DOCX](./java-convert-markdown-to-word-markdown-to-docx-java/)
 تعلم كيفية تحويل ملفات Markdown إلى مستندات Word (DOCX) في Java باستخدام Aspose.Words.
+
 ### [تحويل DOCX إلى PDF في Java – دليل PDF قابل للوصول](./convert-docx-to-pdf-in-java-accessible-pdf-guide/)
 دليل خطوة بخطوة لإنشاء ملفات PDF قابلة للوصول عند تحويل مستندات DOCX إلى PDF باستخدام Aspose.Words for Java.
 
@@ -130,6 +134,9 @@ weight: 14
 
 ### [كيفية تحويل docx إلى markdown باستخدام Aspose.Words للـ Java](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 تعلم كيفية تحويل ملفات DOCX إلى تنسيق Markdown باستخدام Aspose.Words للـ Java خطوة بخطوة.
+
+### [كيفية تحميل markdown وتحويله إلى Word في Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+تعلم كيفية تحميل ملفات markdown وتحويلها إلى مستندات Word باستخدام Aspose.Words للـ Java.
 
 ## الأسئلة المتكررة
 

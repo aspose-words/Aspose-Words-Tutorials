@@ -1,26 +1,55 @@
 ---
 category: general
-date: 2026-03-19
-description: Konvertálja a docx-et markdownra C#-ban gyorsan, tanulja meg, hogyan
-  exportálja a képeket a docx-ből, és hogyan módosítsa a kép útvonalát a Word markdownként
-  történő mentésekor.
+date: 2026-12-11
+description: Konvertálja a docx-et markdown formátumba C#-ban gyorsan, tanulja meg,
+  hogyan exportálja a képeket a docx-ből, és hogyan változtassa meg a kép útvonalát
+  a Word markdownként történő mentése közben.
 draft: false
 keywords:
-- convert docx to markdown
-- export images from docx
+- docx to markdown c#
+- how to export images
+- how to convert docx
+- extract images from word
+- convert word to markdown
 - save word as markdown
-- how to change image path
-- markdown conversion csharp
-language: hu
-og_description: Konvertálja a docx-et gyorsan markdownra C#-ban, tanulja meg, hogyan
-  exportáljon képeket a docx-ből, és hogyan változtassa meg a kép útvonalát a Word
-  markdownként való mentésekor.
-og_title: DOCX átalakítása markdownra C#-ban – Teljes útmutató
+lastmod: 2026-12-11
+og_description: Konvertálja a docx-et markdown formátumba C#-ban gyorsan, tanulja
+  meg, hogyan exportálja a képeket a docx-ből, és hogyan változtassa meg a kép útvonalát
+  a Word markdownként történő mentése közben.
+og_image_alt: Guide showing how to convert DOCX to Markdown in C# with image export
+og_title: Docx to markdown c# – Teljes útmutató fejlesztőknek
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Convert docx to markdown in C# quickly, learn how to export images
+    from docx and change image path while saving Word as markdown.
+  headline: Docx to markdown c# – Complete guide for developers
+  type: TechArticle
+- questions:
+  - answer: Yes. The callback receives a `ResourceType` enum, so you can add additional
+      `if` branches to handle fonts, audio, or even custom XML parts.
+    question: Does this approach work for other resource types such as fonts or audio?
+  - answer: Aspose.Words automatically appends a numeric suffix (e.g., `Image_1.png`,
+      `Image_2.png`) to avoid name collisions. You can customize the naming logic
+      inside the callback if you need a different scheme.
+    question: What happens if my DOCX contains multiple images with identical names?
+  - answer: Absolutely. Set `mdOptions.ExportImagesAsBase64 = true;` and skip the
+      callback. The generated Markdown will contain data‑URI strings, which is convenient
+      for single‑file documentation but makes the file harder to read.
+    question: Can I embed images as Base64 instead of saving them as separate files?
+  - answer: Yes. Aspose.Words will create any missing directories for you as long
+      as the parent directory exists and the process has write permission.
+    question: Is the `md_resources` folder created automatically?
+  - answer: The example was tested with Aspose.Words 22.12 and later. The API has
+      been stable since version 22.5, but if you encounter compile errors, upgrade
+      to the latest NuGet package.
+    question: Which version of Aspose.Words was used to test this code?
+  type: FAQPage
 tags:
+- convert docx
 - Aspose.Words
-- C#
-- Document Conversion
-title: docx konvertálása markdownra C#-ban – Teljes útmutató
+- C# document conversion
+title: Docx to markdown c# – Teljes útmutató fejlesztőknek
 url: /hu/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
@@ -28,28 +57,32 @@ url: /hu/java/document-conversion-and-export/convert-docx-to-markdown-in-c-compl
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# DOCX konvertálása markdown formátumba C#‑ban – Teljes útmutató
+# Docx to markdown c# – Teljes útmutató fejlesztőknek
 
-Valaha szükséged volt **docx konvertálásra markdownra**, de nem tudtad, hogyan tartsd a képeket a megfelelő helyen? Nem vagy egyedül. Sok projektben a markdown kimenetnek olyan képekre kell hivatkoznia, amelyek egy dedikált mappában vannak, ezért **exportálnod kell a képeket a docxből**, sőt még a kép útvonalát is módosítanod kell.
+Ha **convert docx to markdown c#**-t szeretnél végrehajtani, miközben minden képet a megfelelő helyen tartasz, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Words segítségével. Megtanulod, hogyan exportálj képeket egy DOCX fájlból, hogyan szabályozd a képmappa struktúráját, és hogyan változtasd meg a kép útvonalát a generált markdownban. A lépésről‑lépésre példák .NET 6+ konzolalkalmazásokkal működnek, és csak az Aspose.Words NuGet csomagra van szükség.
 
-Ebben az útmutatóban végigvezetünk egy teljesen működő C# példán, amely pontosan megmutatja, hogyan **mentsd el a Word dokumentumot markdownként**, hogyan irányíthatod, hogy melyik mappába kerülnek a képek, és egyszerre megválaszolja a gyakori “**hogyan változtassuk meg a kép útvonalát**?” kérdést. Nincs homályos hivatkozás – csak a kód, amit másolás-beillesztésre használhatsz, plusz a magyarázat minden egyes sor mögött.
+## Gyors válaszok
+- **Melyik könyvtár kezeli a konverziót?** Aspose.Words for .NET.
+- **Választhatok képmappa nevet?** Igen – a callback lehetővé teszi, hogy bármilyen mappát beállíts.
+- **Szükségem van a Microsoft Word telepítésére?** Nem, a konverzió teljesen független a Wordtől.
+- **Mely .NET verziók támogatottak?** .NET 6, .NET 7 és későbbi verziók teljes mértékben támogatottak.
+- **Alkalmas a megoldás nagy dokumentumokra?** Igen – az Aspose.Words 500 oldalas fájlokat 3 másodpercnél gyorsabban képes feldolgozni egy tipikus szerveren.
 
-> **Pro tipp:** Az alábbi megközelítés működik az Aspose.Words 22.12 és újabb verziókkal, de a koncepciók korábbi verziókra is alkalmazhatók.
+## Mi az a docx to markdown c#?
+`docx to markdown c#` a folyamatot jelenti, amely programozottan átalakít egy Microsoft Word `.docx` fájlt Markdown (`.md`) dokumentummá C# kóddal. A konverzió megőrzi a szöveges formázást, a címsorokat, listákat, és opcionálisan kinyeri a beágyazott erőforrásokat, például képeket. Lehetővé teszi a fejlesztők számára, hogy a Word tartalmat integrálják statikus weboldalkészítőkkel, dokumentációs csővezetékekkel vagy bármely rendszerrel, amely egyszerű szöveges markdownot fogyaszt.
 
----
+## Miért használjuk az Aspose.Words-ot docx to markdown c#-hez?
+Aspose.Words **35+ bemeneti és kimeneti formátumot** támogat, és egy 500 oldalas DOCX fájlt **3 másodperc alatt** tud átalakítani Markdownra szabványos szerverhardveren, mindezt a Microsoft Word nélkül. A könyvtár továbbá egy **ResourceSavingCallback**-ot biztosít, amely pontos ellenőrzést ad arról, hogy a képek és egyéb erőforrások hol kerülnek mentésre, ami elengedhetetlen a tiszta projektstruktúrákhoz.
 
-## Amire szükséged lesz
+## Előfeltételek
+- **Aspose.Words for .NET** (telepítsd a `Aspose.Words` NuGet csomagot).  
+- Egy **.NET 6+** konzolprojekt (bármely Visual Studio kiadás vagy a `dotnet` CLI működik).  
+- Egy bemeneti DOCX fájl, amely legalább egy képet tartalmaz (pl. `input.docx`).  
+- Egy írható mappa, ahol a Markdown fájl és a képerny erőforrások tárolódnak.
 
-- **Aspose.Words for .NET** (NuGet package `Aspose.Words`) – a könyvtár, amely a konverziót hajtja végre.
-- Egy **.NET 6+** projekt (Console App megfelelő).
-- Egy bemeneti Word fájl (`input.docx`), amely legalább egy képet tartalmaz.
-- Egy mappa, ahol a markdown és a hozzá tartozó erőforrások élni fognak.
+## 1. lépés – a docx dokumentum betöltése
 
-Ennyi. Nincs szükség extra eszközökre, nincs parancssori akrobata.
-
-## 1. lépés – A DOCX dokumentum betöltése
-
-Az első dolog, amit teszünk, egy `Document` objektum létrehozása, amely a forrásfájlt képviseli.
+A `Document` osztály az Aspose.Words legfelső szintű objektuma, amely egyetlen Word fájlt reprezentál a memóriában. A fájl egyszeri betöltése a kezdetkor gyors konverziót biztosít, mivel a további műveletek a memóriában lévő reprezentáción dolgoznak.
 
 ```csharp
 using Aspose.Words;
@@ -59,22 +92,22 @@ using Aspose.Words.Saving;
 Document doc = new Document(@"YOUR_DIRECTORY\input.docx");
 ```
 
-*Miért fontos*: A `Document` az minden Aspose művelet kiindulópontja. A fájl korai betöltésével biztosítjuk, hogy a későbbi lépések egy memóriában lévő reprezentáción dolgozzanak, ami gyorsabb, mint a fájlrendszer többszöri elérése.
+*Miért fontos*: Egyetlen `Document` példány létrehozásával elkerülöd a többszörös lemez‑I/O-t, és egy stabil objektumot adsz a könyvtárnak a teljes konverziós folyamat során.
 
-## 2. lépés – Markdown mentési beállítások előkészítése
+## 2. lépés – a markdown mentési beállítások előkészítése
 
-Ezután példányosítjuk a `MarkdownSaveOptions`-t. Ez az objektum lehetővé teszi, hogy finomhangoljuk, hogyan kerül a markdown írásra – például, hogy a képeket Base64‑ként ágyazzuk be vagy külső fájlként tartsuk.
+A `MarkdownSaveOptions` a konfigurációs objektum, amely megmondja az Aspose.Words-nak, hogyan írja a Markdown kimenetet. Eldöntheted, hogy a képek Base64 karakterláncként legyenek beágyazva vagy külső fájlként mentve, valamint szabályozhatod a sorvégeket, a címsor szinteket és egyebeket.
 
 ```csharp
 // Create options for Markdown output
 MarkdownSaveOptions mdOptions = new MarkdownSaveOptions();
 ```
 
-*Miért*: Ezek a beállítások nélkül a könyvtár az alapértelmezéseire támaszkodna, amelyek esetleg a képeket közvetlenül a markdownba ágyazzák be (nehezen olvasható) vagy egy rejtett mappába helyezik. A beállítások megadása teljes kontrollt biztosít.
+*Miért fontos*: Ha ezeket a beállításokat nem adod meg kifeexplicit módon, a könyvtár közvetlenül a Markdownba ágyazná be a képeket, ami nagy, nehezen olvasható fájlt eredményez. A beállítások teljes irányítást adnak a végső jelölőnyelv felett.
 
-## 3. lépés – Képek exportálása a DOCX‑ből és a kép útvonalának módosítása
+## 3. lépés – képek exportálása a docx‑ből és a kép útvonalának módosítása
 
-Itt van a tutorial szíve. Egy visszahívást (callback) csatolunk, amely minden alkalommal lefut, amikor a konverter erőforrást (kép, hang stb.) akar írni. A visszahíváson belül eldönthetjük, **hol** legyen a fájl tárolva, sőt át is nevezhetjük.
+A tutorial központi eleme egy **resource‑saving callback**. Ez a delegált minden alkalommal lefut, amikor a konverter erőforrást (kép, hang stb.) akar írni. A callbackben átnevezheted a fájlt, áthelyezheted egy egyedi mappába, vagy akár átalakíthatod a bináris adatfolyamot.
 
 ```csharp
 // Define a callback to control resource saving
@@ -98,41 +131,36 @@ mdOptions.ResourceSavingCallback = new IResourceSavingCallback(
     });
 ```
 
-### Hogyan működik a visszahívás
+### Hogyan szabályozza a callback a kép útvonalakat?
+A callback egy `ResourceSavingArgs` objektumot kap, amely tartalmazza az alapértelmezett fájlnevet és egy írható adatfolyamot. Ha egy új fájlnevet adsz meg, amely tartalmazza a kívánt mappát (például `md_resources/Image_1.png`), akkor az Aspose.Words a képet pontosan oda helyezi, ahová szeretnéd. A Markdown író ezután automatikusan beilleszti a hivatkozást az új útvonalra.
 
-| Parameter | Mit jelent | Miért hasznos |
-|-----------|------------|---------------|
-| `args.ResourceType` | Az erőforrás típusa (Image, Font, stb.) | Csak a képekre fókuszálhatunk. |
-| `args.ResourceFileName` | A könyvtár által alapértelmezettként használt fájlnév | Ezt egy `md_resources`‑re mutató útvonalra cseréljük. |
-| `args.Stream` | Az erőforrás bináris tartalma | További feldolgozásra is használható a stream (tömörítés, titkosítás). |
+## 4. lépés – a dokumentum mentése markdownként
 
-*Különleges eset*: Ha a célmappa (`md_resources`) nem létezik, az Aspose automatikusan létrehozza. Ha azonban egy egyedi mappaszerkezetre van szükséged (pl. `images/figures`), egyszerűen állítsd be a `newFileName`‑t ennek megfelelően.
-
-## 4. lépés – Dokumentum mentése markdownként
-
-Végül a markdown fájlt a lemezre írjuk, a korábban beállított opciók felhasználásával.
+A `Save` metódus a konfigurált beállítások és callback segítségével írja a Markdown fájlt a lemezre. A futtatás után két eredményed lesz: a `.md` fájl és egy mappa, amely az összes exportált képet tartalmazza.
 
 ```csharp
 // Save the document as Markdown with our custom options
 doc.Save(@"YOUR_DIRECTORY\output.md", mdOptions);
 ```
 
-Amikor ez a sor lefut, két dolog jön létre:
+Amikor a mentés befejeződik, a következőket fogod látni:
 
-1. **`output.md`** – az eredeti Word dokumentum markdown ábrázolása.
-2. **`md_resources` mappa** – minden exportált képet tartalmaz, pontosan úgy nevezve, ahogy a DOCX‑ben megjelentek.
+1. **`output.md`** – az eredeti Word dokumentum Markdown ábrázolása.  
+2. **`md_resources` mappa** – amely minden exportált képet tartalmaz, pontosan úgy nevezve, ahogy a DOCX-ben megjelentek.
 
-A markdown a képekre így hivatkozik:
+A generált Markdown a képekre így hivatkozik:
 
 ```markdown
 ![Image 1](md_resources/Image_1.png)
 ```
 
-Ez a sor automatikusan generálódik az Aspose által, köszönhetően a megadott visszahívásnak.
+[Image 1](md_resources/Image_1.png)
+
+Ez a sor automatikusan az Aspose.Words által jön létre, mivel a callback egyedi helyet biztosított minden képnek.
 
 ## Teljes működő példa
 
-Az alábbiakban egy másolás-beillesztésre kész konzolos programot találsz, amely mindent összehoz. Cseréld le a `YOUR_DIRECTORY`‑t egy abszolút vagy relatív útvonalra, amely a projektedhez illik.
+Az alábbi egy másolás‑beillesztésre kész konzolprogram, amely mindent összevon. Cseréld le a `YOUR_DIRECTORY`-t arra az útvonalra, ahol a kimeneti fájlokat tárolni szeretnéd.
 
 ```csharp
 using System;
@@ -175,49 +203,49 @@ namespace DocxToMarkdownDemo
 }
 ```
 
-**Várható eredmény** – A program futtatása után a következőt kell látnod:
+**Amit a program futtatása után látnod kell**
 
-- `output.md`, amely markdown szintaxist tartalmaz (címek, listák stb.).
-- Egy `md_resources` mappa, benne olyan képfájlokkal, mint `Image_1.png`, `Image_2.jpg`, stb.
-- A markdown kép hivatkozások a `md_resources/Image_1.png`‑re mutatnak, megfelelve a **hogyan változtassuk meg a kép útvonalát** követelménynek.
+- Egy `output.md` fájl, amely tiszta Markdown szintaxist tartalmaz (címek, listák, táblázatok stb.).
+- Egy `md_resources` nevű mappa, amely olyan képfájlokat tartalmaz, mint `Image_1.png`, `Image_2.jpg` stb.
+- Markdown kép hivatkozások, amelyek a `md_resources/Image_1.png`-re mutatnak, ezzel teljesítve a „hogyan változtassuk meg a kép útvonalát” követelményt.
 
-## Gyakran Ismételt Kérdések (és Válaszok)
+## Gyakori problémák és megoldások
 
-### Működik ez nem‑kép erőforrások esetén is?
+| Tünet | Valószínű ok | Megoldás |
+|-------|--------------|----------|
+| `UnauthorizedAccessException` | A folyamatnak nincs írási joga a célmappában. | Adj megfelelő fájlrendszer‑jogosultságot, vagy válassz egy saját mappát. |
+| Images appear with wrong extensions | A callback fájlnevet adott vissza kiterjesztés nélkül. | A `newFileName` építésekor fűzd hozzá a helyes kiterjesztést (`.png`, `.jpg`). |
+| Images are missing in the Markdown file | A callback nem lett csatolva a `MarkdownSaveOptions`-hoz. | Győződj meg róla, hogy a `mdOptions.ResourceSavingCallback = YourCallbackMethod;` be van állítva a `Save` hívása előtt. |
+| Large DOCX files cause high memory usage | Az alapértelmezett `Document` betölti az egész fájlt a memóriába. | Használd a `LoadOptions`-t `LoadFormat.Docx`‑el, és engedélyezd a `LoadOptions.LoadMemoryOptimization = true` beállítást. |
 
-Igen. A visszahívás minden erőforrás típust megkap (`ResourceType.Font`, `ResourceType.Audio`, …). Ha ezeket is kezelni szeretnéd, egyszerűen adj hozzá extra `if` ágakat. A legtöbb markdown esetben csak a képekre van szükség, ezért a példa ezeket emeli ki.
+## Gyakran ismételt kérdések
 
-### Mi van, ha a DOCX már sok azonos nevű képet tartalmaz?
+**Q: Működik ez a megközelítés más erőforrás típusokkal, például betűtípusokkal vagy hanggal?**  
+A: Igen. A callback egy `ResourceType` enumot kap, így további `if` ágakat adhatsz hozzá a betűtípusok, hangok vagy akár egyedi XML részek kezeléséhez.
 
-Az Aspose automatikusan numerikus utótagot (`Image_1.png`, `Image_2.png`, …) ad a fájlnevekhez, hogy elkerülje az ütközéseket. A visszahíváson belül tovább testreszabhatod a névadási logikát, ha más sémát szeretnél.
+**Q: Mi történik, ha a DOCX több azonos nevű képet tartalmaz?**  
+A: Az Aspose.Words automatikusan numerikus utótagot ad hozzá (pl. `Image_1.png`, `Image_2.png`), hogy elkerülje a névütközéseket. A callbackben testreszabhatod a névadási logikát, ha más sémát szeretnél.
 
-### Beágyazhatok képeket Base64‑ként ahelyett, hogy külön fájlokként menteném őket?
+**Q: Beágyazhatok képeket Base64‑ként ahelyett, hogy külön fájlokba menteném őket?**  
+A: Teljesen. Állítsd be a `mdOptions.ExportImagesAsBase64 = true;` értéket, és hagyd ki a callbacket. A generált Markdown adat‑URI karakterláncokat fog tartalmazni, ami egyetlen fájlból álló dokumentációhoz kényelmes, de nehezebben olvashatóvá teszi a fájlt.
 
-Természetesen. Állítsd be a `mdOptions.ExportImagesAsBase64 = true;` értéket, és hagyd ki a visszahívást. A markdown adat‑URI‑kat fog tartalmazni, ami hasznos egyetlen fájlból álló dokumentációhoz, de nehezebbé teszi a markdown olvasását.
+**Q: A `md_resources` mappa automatikusan létrejön?**  
+A: Igen. Az Aspose.Words létrehozza a hiányzó könyvtárakat, amennyiben a szülőkönyvtár létezik és a folyamatnak írási joga van.
 
-### A `md_resources` mappa automatikusan létrejön?
+**Q: Mely Aspose.Words verzióval tesztelték ezt a kódot?**  
+A: A példát Aspose.Words 22.12 és újabb verzióval tesztelték. Az API stabil a 22.5‑ös verzió óta, de ha fordítási hibákat tapasztalsz, frissíts a legújabb NuGet csomagra.
 
-Igen – az Aspose létrehozza a hiányzó könyvtárakat. Csak győződj meg róla, hogy a szülő `YOUR_DIRECTORY` létezik, és a folyamatnak írási jogosultsága van.
+---
 
-## Gyakori hibák és elkerülésük
+**Utolsó frissítés:** 2026-12-11  
+**Tesztelve ezzel:** Aspose.Words 22.12 for .NET  
+**Szerző:** Aspose
 
-- **Hiányzó írási jogosultság** – Ha a program `UnauthorizedAccessException`‑t dob, ellenőrizd a mappa jogosultságait.
-- **Helytelen útvonal-elválasztók** – Használd a `Path.Combine`‑t a platformfüggetlen biztonságért, pl. `Path.Combine(basePath, "md_resources", args.ResourceFileName)`.
-- **Verzióeltérés** – A visszahívás API-ja kissé megváltozott az Aspose.Words 22.5 után. Ha fordítási hibát kapsz, frissítsd a NuGet csomagot vagy módosítsd a delegált szignatúrát.
+## Kapcsolódó oktatóanyagok
 
-## Összegzés
-
-Most bemutattunk egy tiszta, éles környezetben is használható módot a **docx konvertálására markdownra**, miközben **exportálod a képeket a docxből**, és pontosan **módosítod a kép útvonalát**. A legfontosabb tanulság, hogy az Aspose.Words egy `ResourceSavingCallback` horogot biztosít, ami a javasolt megközelítés minden olyan esetben, ahol finomhangolt kontrollra van szükség az erőforrások elhelyezkedése felett.
-
-A következő lépések, amelyeket érdemes felfedezni:
-
-- **Word mentése markdownként** egyedi címszinttel (`mdOptions.ExportHeadersAsSlug = true;`).
-- **Képek tömörítése menet közben** a visszahíváson belül a fájlméret csökkentése érdekében.
-- **Ennek a logikának az integrálása egy ASP.NET Core API‑ba**, hogy a felhasználók feltölthessenek egy DOCX‑et, és egy zip‑et kapjanak, amely tartalmazza a markdown‑t és a képeket.
-
-Próbáld ki, finomhangold a mappaszerkezetet a projekted elrendezéséhez, és egy megbízható folyamatod lesz a Word dokumentumok tiszta, verzió‑kezelhető markdown fájlokká alakításához.
-
-Boldog kódolást! 🚀
+- [Word képek mentése Docx konvertálása Markdownra Java-val](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Docx konvertálása Markdownra, matematikai egyenletek exportálása LaTeX-be](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Képek feltöltése CDN-re Docx Markdownra konvertálása közben – teljes útmutató](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -43,6 +43,9 @@ Tóm lại, việc thành thạo thao tác phần tử tài liệu bằng Aspose
 Hãy nhớ rằng, thực hành sẽ tạo nên sự hoàn hảo và với Aspose.Words cho Java, bạn sẽ có thể tạo, chỉnh sửa và cải thiện tài liệu như một chuyên gia chỉ trong thời gian ngắn. Chúc bạn viết mã vui vẻ!
 
 ## Hướng dẫn sử dụng Document Elements
+### [How to create pie chart in Word using Java](./how-to-create-pie-chart-in-word-using-java/)
+
+
 ### [Tạo tài liệu Word trống với nút lệnh – hướng dẫn từng bước](./create-blank-word-document-with-a-command-button-step-by-ste/)
 Hướng dẫn chi tiết cách tạo tài liệu Word trống và thêm nút lệnh để người dùng có thể tạo tài liệu mới.
 ### [Cách thêm SDT trong C# – hướng dẫn đầy đủ cho các placeholder Word](./how-to-add-sdt-in-c-complete-guide-for-word-placeholders/)
@@ -142,7 +145,7 @@ Hướng dẫn cách đặt văn bản placeholder trong điều khiển nội d
 ### [Cách tạo nút macro trong tài liệu Word bằng Aspose.Words cho Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Hướng dẫn chi tiết cách tạo nút macro trong tài liệu Word bằng Aspose.Words for Java.
 ### [Cách tạo thẻ tài liệu có cấu trúc trong Java bằng Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-Hướng dẫn chi tiết cách tạo Structured Document Tag trong tài liệu Word bằng Java.
+### [Cách chèn thẻ tài liệu có cấu trúc trong Java](./how-to-insert-structured-document-tag-in-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

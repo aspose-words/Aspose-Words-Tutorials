@@ -28,6 +28,9 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 
 ## Dostępne samouczki
 
+### [Create rectangle shape and group shapes in Word with Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
+
 ### [How to create a doughnut chart and insert a pie chart](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
 
@@ -174,6 +177,8 @@ Dowiedz się, jak programowo utworzyć dokument Word i dodać do niego kształt 
 ### [Jak grupować kształty w Wordzie i programowo ustawiać ich wymiary](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 Dowiedz się, jak grupować kształty w Wordzie i ustawiać ich wymiary programowo przy użyciu Aspose.Words dla Java.
 
+### [Wstaw obraz do docx i ukryj kształt w Wordzie przy użyciu Javy](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ## Dodatkowe zasoby
 
 ### [Utwórz pusty dokument Word z ukrytym kształtem elipsy](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -200,7 +205,7 @@ Dowiedz się, jak w Javie utworzyć pusty dokument Word oraz grupować kształty
 Dowiedz się, jak w Javie utworzyć dokument Word zawierający ukryty obraz przy użyciu Aspose.Words.
 
 ### [Jak ukryć słowo‑obraz w dokumencie Word przy użyciu Javy](./how-to-hide-image-word-in-a-word-document-using-java/)
-ukryj obraz w dokumencie Word przy użyciu Javy – przewodnik krok po kroku, zawierający kod ukrywania obrazu, jak ukryć obraz, usunąć słowo obraz i uczynić kształt niewidzialnym.
+ukryj obraz w dokumencie Word przy użyciem Javy – przewodnik krok po kroku, zawierający kod ukrywania obrazu, jak ukryć obraz, usunąć słowo obraz i uczynić kształt niewidzialnym.
 
 ### [Jak wstawić kształt przy użyciu DocumentBuilder w C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Wstaw kształt przy użyciu DocumentBuilder w C#, aby utworzyć grupowane kształty w pliku DOCX. Postępuj zgodnie z tym szczegółowym przewodnikiem Aspose.Words z pełnym kodem.

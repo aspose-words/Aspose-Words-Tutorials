@@ -179,6 +179,13 @@ Aprenda a insertar una imagen oculta en un documento Word mediante Aspose.Words 
 ### [Cómo agregar una forma a documentos Word con Aspose.Words para Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 ### [Cómo agrupar formas en Word y establecer sus dimensiones programáticamente](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
+### [Crear forma rectangular y agrupar formas en Word con Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
+### [Cómo ocultar una forma en Word con C# y Aspose.Words](./how-to-hide-shape-in-word-with-c-and-aspose-words/)
+
+### [Insertar imagen en docx y ocultar forma en Word con Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Aprenda a insertar una imagen y ocultar una forma en documentos Word usando Java.
+
 ## Recursos adicionales
 
 ### [Crear un documento Word en blanco con una forma elíptica oculta](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

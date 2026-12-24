@@ -34,9 +34,6 @@ Durch die erfolgreiche Dokumentenkonvertierung mit Aspose.Words für Python kön
 ### [How to convert docx to markdown with Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
 
  zur Python-Dokumentkonvertierung
-
-### [DOCX in Markdown mit Python und Aspose.Words konvertieren](./convert-docx-to-markdown-with-python-and-aspose-words/)
-
 ### [Python-Dokumentkonvertierung – Die vollständige Anleitung](./python-document-conversion/)
 Lernen Sie die Python-Dokumentenkonvertierung mit Aspose.Words für Python. Konvertieren, bearbeiten und passen Sie Dokumente mühelos an. Steigern Sie jetzt Ihre Produktivität!
 
@@ -79,7 +76,7 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python Bilder beim DOCX‑zu‑Markd
 ### [Wie man Bilder in Markdown aus DOCX einbettet – Vollständige Anleitung](./how-to-embed-images-in-markdown-from-docx-full-guide/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python Bilder aus DOCX in Markdown einbetten und optimal darstellen.
 ### [Dokument als TXT speichern – Word-Mathematik nach LaTeX exportieren mit Aspose.Words](./save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
-Erfahren Sie, wie Sie mit Aspose.Words für Python Dokumente als TXT speichern und mathematische Formeln nach LaTeX exportieren.
+Erfahren Sie, wie Sie mit Aspose.Words Dokumente als TXT speichern und mathematische Formeln nach LaTeX exportieren.
 ### [DOCX als PDF speichern mit Aspose.Words – Vollständige Python-Anleitung](./save-docx-as-pdf-with-aspose-words-complete-python-guide/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python DOCX-Dateien problemlos in PDF konvertieren und speichern.
 ### [DOCX wiederherstellen und in Markdown und PDF konvertieren – Vollständige Python-Anleitung](./how-to-recover-docx-and-convert-it-to-markdown-and-pdf-compl/)
@@ -182,6 +179,9 @@ Exportiere Word‑Gleichungen nach LaTeX mit Python. Dieser Leitfaden zeigt, wie
 
 ### [Wie man docx mit Barrierefreiheit mittels Python in PDF konvertiert](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 DOCX in PDF konvertieren und dabei die Barrierefreiheit erhalten. Lernen Sie, ein Word-Dokument in PDF mit PDF/UA‑Konformität in Python zu exportieren.
+
+### [docx nach Markdown mit Python und Aspose.Words konvertieren](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

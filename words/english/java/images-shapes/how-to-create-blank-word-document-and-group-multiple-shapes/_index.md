@@ -158,8 +158,8 @@ Feel free to adapt the code for your own reporting or diagram‑generation needs
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- {{< relref "net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/" >}}
-- {{< relref "net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/" >}}
+- [How to create blank Word document and group shapes in C#]({{< relref "net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/" >}})
+- [How to group shapes in Word and add shapes to Word document]({{< relref "net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/" >}})
 
 {{< blocks/products/products-backtop-button >}}
 {{< /blocks/products/pf/tutorial-page-section >}}

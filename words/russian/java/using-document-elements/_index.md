@@ -136,10 +136,13 @@
 Подробное руководство по вставке круговой диаграммы в документ Word с использованием Aspose.Words для Java.
 ### [Как добавить круговую диаграмму в документ Word с помощью Java](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 
+### [Как создать круговую диаграмму в Word с помощью Java](./how-to-create-pie-chart-in-word-using-java/)
+
 ### [Установить текст‑заполнитель в элемент управления содержимым Word с C#](./set-placeholder-text-in-a-word-content-control-with-c/)
 
 ### [Как создать структурированный тег документа в Java с использованием Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-Научитесь создавать структурированные теги документа в Java с помощью Aspose.Words.
+
+### [Как вставить структурированный тег документа в Java](./how-to-insert-structured-document-tag-in-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

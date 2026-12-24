@@ -31,9 +31,6 @@ De tutorials richten zich op het verbeteren van workflows voor tekstverwerking m
 Door documentconversie onder de knie te krijgen met Aspose.Words voor Python, kunnen ontwikkelaars hun documentbeheerprocessen vereenvoudigen. De tutorials bieden stapsgewijze instructies, codevoorbeelden en praktische voorbeelden, waardoor ontwikkelaars robuuste functionaliteit voor documentconversie kunnen implementeren in hun Python-applicaties. Gebruik deze tutorials om het volledige potentieel van Aspose.Words te benutten voor naadloze documentconversie en -beheer.
 
 ## Zelfstudies voor het converteren van Python-documenten
-### [Convert docx to markdown with Python and Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
-
-
 ### [Python-documentconversie - De complete gids](./python-document-conversion/)
 Leer Python-documentconversie met Aspose.Words voor Python. Converteer, bewerk en personaliseer documenten moeiteloos. Verhoog nu uw productiviteit!
 
@@ -547,6 +544,9 @@ Exporteer Word‑vergelijkingen naar LaTeX met Python. Deze gids laat zien hoe j
 
 ### [Hoe docx naar pdf te converteren met toegankelijkheid met Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 convert docx naar pdf terwijl de toegankelijkheid behouden blijft. Leer een Word‑document exporteren als pdf met PDF/UA‑conformiteit in Python.
+
+### [Converteer docx naar markdown met Python en Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

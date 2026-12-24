@@ -121,6 +121,8 @@ Aprenda a crear PDFs accesibles con etiquetas de accesibilidad usando Aspose.Wor
 Aprenda a crear un botón ActiveX en documentos DOCX usando Java con esta guía completa.
 ### [Crear un documento Word en blanco y agregar un botón ActiveX en C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Aprenda a crear un documento Word vacío y añadir un botón ActiveX usando C# y Aspose.Words.
+### [Crear documento Word en blanco y agregar un botón ActiveX en Java](./create-blank-word-document-and-add-activex-button-in-java/)
+Aprenda a crear un documento Word vacío y añadir un botón ActiveX usando Java y Aspose.Words.
 ### [Cómo crear un documento Word en Java con Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Aprenda a generar documentos Word desde cero en Java usando Aspose.Words con ejemplos de código paso a paso.
 ### [Crear documento en blanco con un botón de comando interactivo en Word usando Java](./create-blank-document-with-an-interactive-command-button-in/)

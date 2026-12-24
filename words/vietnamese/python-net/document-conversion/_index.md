@@ -148,9 +148,6 @@ Hướng dẫn chi tiết cách lưu tài liệu Word (docx) thành tệp txt, b
 ### [Chuyển đổi docx sang markdown với Python – Hướng dẫn đầy đủ từng bước](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
 Hướng dẫn chi tiết cách chuyển đổi tệp DOCX sang Markdown bằng Aspose.Words for Python.
 
-### [Chuyển đổi docx sang markdown với Python và Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
-Hướng dẫn chi tiết cách chuyển đổi tệp docx sang markdown bằng Python và Aspose.Words.
-
 ### [Cách lưu Word thành PDF – Hướng dẫn đầy đủ Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
 Hướng dẫn chi tiết cách lưu tài liệu Word thành PDF bằng Aspose.Words cho Python.
 
@@ -215,6 +212,9 @@ Xuất các phương trình Word sang LaTeX bằng Python. Hướng dẫn này c
 
 ### [Cách chuyển đổi docx sang pdf có khả năng truy cập bằng Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Chuyển đổi docx sang pdf trong khi giữ nguyên khả năng truy cập. Tìm hiểu cách xuất tài liệu Word thành pdf tuân thủ tiêu chuẩn PDF/UA bằng Python.
+
+### [Chuyển đổi docx sang markdown bằng Python và Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Chuyển đổi docx sang markdown bằng Aspose.Words cho Python. Hướng dẫn này cho thấy cách lưu Word dưới dạng markdown và xuất các phương trình sang LaTeX chỉ trong ba bước.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

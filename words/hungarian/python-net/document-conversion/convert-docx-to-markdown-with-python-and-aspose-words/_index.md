@@ -46,7 +46,7 @@ tags:
 - Aspose.Words
 - Python
 - Markdown conversion
-title: Convert docx to markdown with Python and Aspose.Words
+title: DOCX konvertálása markdown formátumba Python és Aspose.Words segítségével
 url: /hu/python/document-conversion/convert-docx-to-markdown-with-python-and-aspose-words/
 ---
 

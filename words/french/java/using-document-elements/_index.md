@@ -87,9 +87,14 @@ Apprenez à définir la taille des boutons dans Word avec Aspose.Words pour Java
 ### [Comment créer un bouton macro dans un document Word avec Aspose.Words pour Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 
 ### [Créer un diagramme circulaire avec Aspose.Words Java – Guide complet étape par étape](./create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+
 Apprenez à créer un diagramme circulaire dans Aspose.Words pour Java grâce à ce guide complet étape par étape.
 ### [Insérer un diagramme circulaire dans Word avec Aspose.Words – Guide complet](./insert-pie-chart-in-word-with-aspose-words-complete-guide/)
+
 Apprenez à insérer et personnaliser un diagramme circulaire dans un document Word à l'aide d'Aspose.Words pour Java.
+### [Comment créer un diagramme circulaire dans Word avec Java](./how-to-create-pie-chart-in-word-using-java/)
+
+Apprenez à créer un diagramme circulaire dans Word avec Java en utilisant Aspose.Words.
 ### [Comment insérer un bouton ActiveX dans Word – définir la légende du bouton](./how-to-insert-activex-button-in-word-set-button-caption/)
 Apprenez à insérer un bouton ActiveX dans un document Word et à définir sa légende via Aspose.Words pour Java.
 ### [Créer un document Word vierge avec un bouton de commande – guide étape par étape](./create-blank-word-document-with-a-command-button-step-by-ste/)
@@ -142,6 +147,10 @@ Apprenez à insérer un diagramme circulaire dans un document Word avec Aspose.W
 
 ### [Définir le texte de l'espace réservé dans un contrôle de contenu Word avec C#](./set-placeholder-text-in-a-word-content-control-with-c/)
 ### [Comment créer une balise de document structuré en Java avec Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+### [Comment insérer une balise de document structuré en Java](./how-to-insert-structured-document-tag-in-java/)
+
+### [Set placeholder text in a Word content control with C#](./set-placeholder-text-in-a-word-content-control-with-c/)
+### [How to create structured document tag in Java using Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

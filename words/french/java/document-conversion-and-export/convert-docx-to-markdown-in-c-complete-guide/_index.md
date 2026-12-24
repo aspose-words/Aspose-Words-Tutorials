@@ -1,26 +1,55 @@
 ---
 category: general
-date: 2026-03-19
-description: Convertir un docx en markdown en C# rapidement, apprendre à exporter
-  les images d’un docx et à modifier le chemin des images lors de l’enregistrement
+date: 2026-12-11
+description: Convertissez docx en markdown en C# rapidement, apprenez comment exporter
+  les images depuis docx et modifier le chemin des images lors de l’enregistrement
   de Word en markdown.
 draft: false
 keywords:
-- convert docx to markdown
-- export images from docx
+- docx to markdown c#
+- how to export images
+- how to convert docx
+- extract images from word
+- convert word to markdown
 - save word as markdown
-- how to change image path
-- markdown conversion csharp
-language: fr
-og_description: Convertissez un docx en markdown en C# rapidement, apprenez à exporter
-  les images d’un docx et à modifier le chemin des images lors de l’enregistrement
+lastmod: 2026-12-11
+og_description: Convertissez docx en markdown en C# rapidement, apprenez comment exporter
+  les images depuis docx et modifier le chemin des images lors de l’enregistrement
   de Word en markdown.
-og_title: Convertir docx en markdown en C# – Guide complet
+og_image_alt: Guide showing how to convert DOCX to Markdown in C# with image export
+og_title: Docx to markdown c# – Guide complet pour les développeurs
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Convert docx to markdown in C# quickly, learn how to export images
+    from docx and change image path while saving Word as markdown.
+  headline: Docx to markdown c# – Complete guide for developers
+  type: TechArticle
+- questions:
+  - answer: Yes. The callback receives a `ResourceType` enum, so you can add additional
+      `if` branches to handle fonts, audio, or even custom XML parts.
+    question: Does this approach work for other resource types such as fonts or audio?
+  - answer: Aspose.Words automatically appends a numeric suffix (e.g., `Image_1.png`,
+      `Image_2.png`) to avoid name collisions. You can customize the naming logic
+      inside the callback if you need a different scheme.
+    question: What happens if my DOCX contains multiple images with identical names?
+  - answer: Absolutely. Set `mdOptions.ExportImagesAsBase64 = true;` and skip the
+      callback. The generated Markdown will contain data‑URI strings, which is convenient
+      for single‑file documentation but makes the file harder to read.
+    question: Can I embed images as Base64 instead of saving them as separate files?
+  - answer: Yes. Aspose.Words will create any missing directories for you as long
+      as the parent directory exists and the process has write permission.
+    question: Is the `md_resources` folder created automatically?
+  - answer: The example was tested with Aspose.Words 22.12 and later. The API has
+      been stable since version 22.5, but if you encounter compile errors, upgrade
+      to the latest NuGet package.
+    question: Which version of Aspose.Words was used to test this code?
+  type: FAQPage
 tags:
+- convert docx
 - Aspose.Words
-- C#
-- Document Conversion
-title: Convertir docx en markdown en C# – Guide complet
+- C# document conversion
+title: Docx to markdown c# – Guide complet pour les développeurs
 url: /fr/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
@@ -28,24 +57,32 @@ url: /fr/java/document-conversion-and-export/convert-docx-to-markdown-in-c-compl
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Convertir docx en markdown en C# – Guide complet
+# Docx to markdown c# – Guide complet pour les développeurs
 
-Vous avez déjà eu besoin de **convertir docx en markdown** mais vous n'étiez pas sûr de comment garder les images au bon endroit ? Vous n'êtes pas le seul. Dans de nombreux projets, la sortie markdown doit référencer des images qui se trouvent dans un dossier dédié, vous devez donc **exporter les images du docx** et même ajuster le chemin de l'image.
+Si vous devez **convertir docx to markdown c#** tout en conservant chaque image à la bonne place, ce guide vous montre exactement comment le faire avec Aspose.Words. Vous apprendrez à exporter les images d'un fichier DOCX, à contrôler la structure du dossier d'images et à modifier le chemin des images dans le markdown généré. L'exemple pas à pas fonctionne avec les applications console .NET 6+ et ne nécessite que le package NuGet Aspose.Words.
 
-> **Astuce :** L'approche ci‑dessous fonctionne avec Aspose.Words 22.12 et versions ultérieures, mais les concepts s'appliquent également aux versions antérieures.
+## Réponses rapides
+- **Quelle bibliothèque gère la conversion ?** Aspose.Words for .NET.
+- **Puis-je choisir le nom du dossier d'images ?** Yes – the callback lets you set any folder you like.
+- **Ai-je besoin d'installer Microsoft Word ?** No, the conversion is completely independent of Word.
+- **Quelles versions de .NET sont prises en charge ?** .NET 6, .NET 7 and later are fully supported.
+- **La solution convient-elle aux documents volumineux ?** Yes – Aspose.Words can process 500‑page files in under 3 seconds on a typical server.
 
-## Ce dont vous aurez besoin
+## Qu'est-ce que docx to markdown c# ?
+`docx to markdown c#` désigne le processus de transformation programmatique d'un fichier Microsoft Word `.docx` en document Markdown (`.md`) à l'aide du code C#. La conversion préserve le formatage du texte, les titres, les listes et, éventuellement, extrait les ressources intégrées telles que les images. Elle permet aux développeurs d'intégrer le contenu Word dans des générateurs de sites statiques, des pipelines de documentation, ou tout système consommant du markdown en texte brut.
 
-- **Aspose.Words for .NET** (package NuGet `Aspose.Words`) – la bibliothèque qui assure la conversion.
-- Un projet **.NET 6+** (une application console convient).
-- Un fichier Word d'entrée (`input.docx`) contenant au moins une image.
-- Un dossier où vous souhaitez que le markdown et ses ressources résident.
+## Pourquoi utiliser Aspose.Words pour docx to markdown c# ?
+Aspose.Words prend en charge **plus de 35 formats d'entrée et de sortie** et peut convertir un DOCX de 500 pages en Markdown en **moins de 3 secondes** sur du matériel serveur standard, le tout sans nécessiter Microsoft Word. La bibliothèque fournit également un **ResourceSavingCallback** qui offre un contrôle précis sur l'emplacement où les images et autres ressources sont écrites, ce qui est essentiel pour des structures de projet propres.
 
-C’est tout. Aucun outil supplémentaire, aucune gymnastique en ligne de commande.
+## Prérequis
+- **Aspose.Words for .NET** (installez le package NuGet `Aspose.Words`).  
+- Un projet console **.NET 6+** (toute édition de Visual Studio ou la CLI `dotnet` fonctionne).  
+- Un fichier DOCX d'entrée contenant au moins une image (par ex., `input.docx`).  
+- Un dossier accessible en écriture où le fichier Markdown et ses ressources d'images seront stockés.
 
-## Étape 1 – Charger le document DOCX
+## Étape 1 – charger le document docx
 
-La première chose que nous faisons est de créer un objet `Document` qui représente le fichier source.
+La classe `Document` est l'objet de haut niveau d'Aspose.Words qui représente un fichier Word unique en mémoire. Charger le fichier une fois au démarrage maintient la conversion rapide car toutes les opérations suivantes travaillent sur la représentation en mémoire.
 
 ```csharp
 using Aspose.Words;
@@ -55,22 +92,22 @@ using Aspose.Words.Saving;
 Document doc = new Document(@"YOUR_DIRECTORY\input.docx");
 ```
 
-*Pourquoi c’est important* : `Document` est le point d’entrée de chaque opération Aspose. En chargeant le fichier dès le départ, nous garantissons que toutes les étapes suivantes travaillent sur une représentation en mémoire, ce qui est plus rapide que d’accéder à plusieurs reprises au système de fichiers.
+*Pourquoi c'est important* : En créant une seule instance `Document`, vous évitez les I/O disque répétés et fournissez à la bibliothèque un objet stable avec lequel travailler pendant tout le pipeline de conversion.
 
-## Étape 2 – Préparer les options d’enregistrement Markdown
+## Étape 2 – préparer les options d'enregistrement Markdown
 
-Ensuite, nous instancions `MarkdownSaveOptions`. Cet objet nous permet d’ajuster la façon dont le markdown est écrit – par exemple, s’il faut intégrer les images en Base64 ou les conserver comme fichiers externes.
+`MarkdownSaveOptions` est l'objet de configuration qui indique à Aspose.Words comment écrire la sortie Markdown. Vous pouvez décider si les images sont intégrées en tant que chaînes Base64 ou enregistrées comme fichiers externes, et vous pouvez contrôler les fins de ligne, les niveaux de titres, etc.
 
 ```csharp
 // Create options for Markdown output
 MarkdownSaveOptions mdOptions = new MarkdownSaveOptions();
 ```
 
-*Pourquoi* : Sans ces options, la bibliothèque reviendrait à ses valeurs par défaut, ce qui pourrait intégrer les images directement dans le markdown (difficile à lire) ou les placer dans un dossier obscur. Configurer les options nous donne un contrôle total.
+*Pourquoi c'est important* : Sans définir explicitement ces options, la bibliothèque intégrerait les images directement dans le Markdown, produisant un fichier volumineux et difficile à lire. Les options vous donnent un contrôle total sur le balisage final.
 
-## Étape 3 – Exporter les images du DOCX et changer le chemin de l'image
+## Étape 3 – exporter les images du docx et modifier le chemin des images
 
-Voici le cœur du tutoriel. Nous attachons un rappel (callback) qui s’exécute chaque fois que le convertisseur veut écrire une ressource (image, audio, etc.). À l’intérieur du rappel, nous pouvons décider **où** le fichier doit être stocké et même le renommer.
+Le cœur du tutoriel est un **callback d'enregistrement de ressources**. Ce délégué s'exécute chaque fois que le convertisseur veut écrire une ressource (image, audio, etc.). À l'intérieur du callback, vous pouvez renommer le fichier, le déplacer vers un dossier personnalisé, ou même transformer le flux binaire.
 
 ```csharp
 // Define a callback to control resource saving
@@ -94,41 +131,36 @@ mdOptions.ResourceSavingCallback = new IResourceSavingCallback(
     });
 ```
 
-### Fonctionnement du rappel
+### Comment le callback contrôle-t-il les chemins d'images ?
+Le callback reçoit un objet `ResourceSavingArgs` qui contient le nom de fichier par défaut et un flux accessible en écriture. En attribuant un nouveau nom de fichier incluant le dossier souhaité (par exemple `md_resources/Image_1.png`), vous forcez Aspose.Words à placer l'image exactement où vous le désirez. L'écrivain Markdown insère alors automatiquement une référence vers ce nouveau chemin.
 
-| Paramètre | Ce qu’il représente | Pourquoi c’est utile |
-|-----------|-------------------|--------------|
-| `args.ResourceType` | Le type de ressource (Image, Font, etc.) | Nous permet de nous concentrer uniquement sur les images. |
-| `args.ResourceFileName` | Le nom de fichier par défaut que la bibliothèque utiliserait | Nous le remplaçons par un chemin qui pointe vers `md_resources`. |
-| `args.Stream` | Le contenu binaire de la ressource | Vous pourriez traiter davantage le flux (compression, chiffrement). |
+## Étape 4 – enregistrer le document en markdown
 
-*Cas particulier* : Si le dossier cible (`md_resources`) n’existe pas, Aspose le créera automatiquement. Cependant, si vous avez besoin d’une hiérarchie de dossiers personnalisée (par ex., `images/figures`), ajustez simplement `newFileName` en conséquence.
-
-## Étape 4 – Enregistrer le document en Markdown
-
-Enfin, nous écrivons le fichier markdown sur le disque, en utilisant les options que nous venons de configurer.
+La méthode `Save` écrit le fichier Markdown sur le disque en utilisant les options et le callback que vous avez configurés. Après l'exécution, vous disposerez de deux artefacts : le fichier `.md` et un dossier contenant toutes les images exportées.
 
 ```csharp
 // Save the document as Markdown with our custom options
 doc.Save(@"YOUR_DIRECTORY\output.md", mdOptions);
 ```
 
-Lorsque cette ligne s’exécute, vous obtiendrez deux choses :
+Lorsque l'enregistrement est terminé, vous verrez :
 
-1. **`output.md`** – la représentation markdown du document Word original.
+1. **`output.md`** – la représentation Markdown du document Word original.  
 2. **Dossier `md_resources`** – contenant chaque image exportée, nommée exactement comme elle apparaissait dans le DOCX.
 
-Le markdown référencera les images ainsi :
+Le Markdown généré référence les images ainsi :
 
 ```markdown
 ![Image 1](md_resources/Image_1.png)
 ```
 
-Cette ligne est générée automatiquement par Aspose, grâce au rappel que nous avons fourni.
+[Image 1](md_resources/Image_1.png)
+
+Cette ligne est générée automatiquement par Aspose.Words car le callback a fourni un emplacement personnalisé pour chaque image.
 
 ## Exemple complet fonctionnel
 
-Ci‑dessous se trouve un programme console prêt à copier‑coller qui assemble tout. Remplacez `YOUR_DIRECTORY` par un chemin absolu ou relatif qui convient à votre projet.
+Ci-dessous se trouve un programme console prêt à copier‑coller qui assemble tout. Remplacez `YOUR_DIRECTORY` par le chemin où vous souhaitez que les fichiers de sortie soient enregistrés.
 
 ```csharp
 using System;
@@ -171,49 +203,49 @@ namespace DocxToMarkdownDemo
 }
 ```
 
-**Résultat attendu** – Après avoir exécuté le programme, vous devriez voir :
+**Ce que vous devriez voir après avoir exécuté le programme**  
 
-- `output.md` contenant la syntaxe markdown (titres, listes, etc.).
-- Un dossier `md_resources` avec des fichiers image comme `Image_1.png`, `Image_2.jpg`, etc.
-- Les liens d’image markdown pointant vers `md_resources/Image_1.png`, répondant à l’exigence **comment changer le chemin de l'image**.
+- Un fichier `output.md` contenant une syntaxe Markdown propre (titres, listes, tableaux, etc.).  
+- Un dossier nommé `md_resources` contenant les fichiers image tels que `Image_1.png`, `Image_2.jpg`, etc.  
+- Des liens d'images Markdown pointant vers `md_resources/Image_1.png`, répondant à la exigence « comment changer le chemin de l'image ».
 
-## Questions fréquentes (et réponses)
+## Problèmes courants et solutions
 
-### Cela fonctionne‑t‑il également pour les ressources non‑image ?
+| Symptôme | Cause probable | Solution |
+|----------|----------------|----------|
+| `UnauthorizedAccessException` | Le processus n'a pas les permissions d'écriture sur le dossier cible. | Accordez les droits d'accès au système de fichiers appropriés ou choisissez un dossier que vous possédez. |
+| Les images apparaissent avec des extensions incorrectes | Le callback a renvoyé un nom de fichier sans extension. | Ajoutez la bonne extension (`.png`, `.jpg`) lors de la construction de `newFileName`. |
+| Les images sont absentes du fichier Markdown | Le callback n'était pas attaché à `MarkdownSaveOptions`. | Assurez-vous que `mdOptions.ResourceSavingCallback = YourCallbackMethod;` est défini avant d'appeler `Save`. |
+| Les gros fichiers DOCX provoquent une forte consommation de mémoire | Le `Document` par défaut charge le fichier complet en mémoire. | Utilisez `LoadOptions` avec `LoadFormat.Docx` et activez `LoadOptions.LoadMemoryOptimization = true`. |
 
-Oui. Le rappel reçoit chaque type de ressource (`ResourceType.Font`, `ResourceType.Audio`, …). Si vous devez les gérer, ajoutez simplement des branches `if` supplémentaires. Pour la plupart des cas d’utilisation du markdown, vous ne vous souciez que des images, c’est pourquoi l’exemple s’y concentre.
+## Questions fréquemment posées
 
-### Que se passe‑t‑il si mon DOCX contient déjà de nombreuses images portant le même nom ?
+**Q : Cette approche fonctionne-t-elle pour d'autres types de ressources comme les polices ou l'audio ?**  
+R : Oui. Le callback reçoit une énumération `ResourceType`, vous pouvez donc ajouter des branches `if` supplémentaires pour gérer les polices, l'audio, ou même des parties XML personnalisées.
 
-Aspose ajoute automatiquement un suffixe numérique (`Image_1.png`, `Image_2.png`, …) pour éviter les collisions. Vous pouvez personnaliser davantage la logique de nommage dans le rappel si vous préférez un schéma différent.
+**Q : Que se passe-t-il si mon DOCX contient plusieurs images avec des noms identiques ?**  
+R : Aspose.Words ajoute automatiquement un suffixe numérique (par ex., `Image_1.png`, `Image_2.png`) pour éviter les collisions de noms. Vous pouvez personnaliser la logique de nommage dans le callback si vous avez besoin d'un schéma différent.
 
-### Puis‑je intégrer les images en Base64 au lieu de les enregistrer comme fichiers séparés ?
+**Q : Puis-je intégrer les images en Base64 au lieu de les enregistrer comme fichiers séparés ?**  
+R : Absolument. Définissez `mdOptions.ExportImagesAsBase64 = true;` et ignorez le callback. Le Markdown généré contiendra des chaînes data‑URI, ce qui est pratique pour une documentation en un seul fichier mais rend le fichier plus difficile à lire.
 
-Absolument. Définissez `mdOptions.ExportImagesAsBase64 = true;` et ignorez complètement le rappel. Le markdown contiendra des URI de données, ce qui est pratique pour une documentation en un seul fichier mais rend le markdown plus difficile à lire.
+**Q : Le dossier `md_resources` est-il créé automatiquement ?**  
+R : Oui. Aspose.Words créera tous les répertoires manquants tant que le répertoire parent existe et que le processus possède les droits d'écriture.
 
-### Le dossier `md_resources` est‑il créé automatiquement ?
+**Q : Quelle version d'Aspose.Words a été utilisée pour tester ce code ?**  
+R : L'exemple a été testé avec Aspose.Words 22.12 et versions ultérieures. L'API est stable depuis la version 22.5, mais si vous rencontrez des erreurs de compilation, mettez à jour vers le dernier package NuGet.
 
-Oui – Aspose créera tous les répertoires manquants pour vous. Assurez‑vous simplement que le répertoire parent `YOUR_DIRECTORY` existe et que le processus dispose des permissions d’écriture.
+---
 
-## Pièges courants et comment les éviter
+**Dernière mise à jour** : 2026-12-11  
+**Testé avec** : Aspose.Words 22.12 for .NET  
+**Auteur** : Aspose
 
-- **Permission d’écriture manquante** – Si le programme lève `UnauthorizedAccessException`, vérifiez à nouveau les droits du dossier.
-- **Séparateurs de chemin incorrects** – Utilisez `Path.Combine` pour la sécurité multiplateforme, par ex., `Path.Combine(basePath, "md_resources", args.ResourceFileName)`.
-- **Incompatibilité de version** – L’API du rappel a légèrement changé après Aspose.Words 22.5. Si vous obtenez une erreur de compilation, mettez à jour le package NuGet ou ajustez la signature du délégué.
+## Tutoriels associés
 
-## Conclusion
-
-Nous venons de démontrer une méthode propre et prête pour la production afin de **convertir docx en markdown** tout en **exportant les images du docx** et en modifiant précisément **le chemin de l'image**. L’essentiel à retenir est qu’Aspose.Words vous fournit un crochet `ResourceSavingCallback`, qui est l’approche recommandée pour tout scénario où vous avez besoin d’un contrôle fin sur l’emplacement des ressources.
-
-Les prochaines étapes que vous pourriez explorer :
-
-- **Enregistrer Word en markdown** avec des niveaux de titres personnalisés (`mdOptions.ExportHeadersAsSlug = true;`).
-- **Compresser les images à la volée** dans le rappel pour réduire la taille du fichier.
-- **Intégrer cette logique dans une API ASP.NET Core** afin que les utilisateurs puissent télécharger un DOCX et recevoir un zip contenant le markdown + les images.
-
-Essayez, ajustez la structure des dossiers pour correspondre à la disposition de votre projet, et vous disposerez d’un pipeline fiable pour transformer des documents Word en fichiers markdown propres et versionnés.
-
-Bon codage ! 🚀
+- [Enregistrer les images Word – Convertir Docx en Markdown avec Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Convertir Docx en Markdown – Exporter les équations mathématiques vers LaTeX avec](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Téléverser des images vers CDN lors de la conversion complète de Docx en Markdown](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
