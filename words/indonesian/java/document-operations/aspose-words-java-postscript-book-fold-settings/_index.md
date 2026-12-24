@@ -176,23 +176,6 @@ Tingkatkan kinerja konversi dokumen Anda dengan:
 | **Lisensi tidak ditemukan** | Path ke file `.lic` salah | Gunakan path absolut atau letakkan file lisensi di classpath dan referensikan sesuai. |
 | **OutOfMemoryError** pada dokumen besar | Seluruh dokumen dimuat ke memori | Beralih ke `Document.save(OutputStream, SaveOptions)` dan aktifkan streaming bila memungkinkan. |
 
-## Pertanyaan yang Sering Diajukan
-
-1. **Apa itu Aspose.Words untuk Java?**  
-   Aspose.Words adalah perpustakaan kuat untuk membuat, mengedit, dan mengonversi dokumen Word dalam aplikasi Java.
-
-2. **Bagaimana cara menangani lisensi?**  
-   Mulai dengan trial gratis, minta lisensi sementara, atau beli lisensi penuh untuk penggunaan produksi.
-
-3. **Apakah saya dapat mengonversi ke format selain PostScript?**  
-   Ya, Aspose.Words mendukung banyak format output, termasuk PDF dan DOCX.
-
-4. **Apa saja prasyarat untuk panduan ini?**  
-   Anda memerlukan JDK yang kompatibel, IDE, dan Aspose.Words versi 25.3 atau lebih baru.
-
-5. **Bagaimana cara memecahkan masalah konversi?**  
-   Lihat dokumentasi Aspose.Words dan forum komunitas untuk tips pemecahan masalah yang detail.
-
 ## FAQ Tambahan
 
 **T: Bisakah saya mengonversi file Word yang dilindungi password?**  
@@ -203,6 +186,21 @@ J: Tentu – lakukan loop pada koleksi path file dan terapkan `PsSaveOptions` ya
 
 **T: Apakah pengaturan book‑fold berfungsi pada bagian dengan satu halaman?**  
 J: Pengaturan diterapkan per bagian; pastikan setiap bagian memiliki pengaturan halaman yang tepat untuk paginasi booklet.
+
+**T: Apa itu Aspose.Words untuk Java?**  
+J: Aspose.Words adalah perpustakaan kuat untuk membuat, mengedit, dan mengonversi dokumen Word dalam aplikasi Java.
+
+**T: Bagaimana cara menangani lisensi?**  
+J: Mulai dengan trial gratis, minta lisensi sementara, atau beli lisensi penuh untuk penggunaan produksi.
+
+**T: Apakah saya dapat mengonversi ke format selain PostScript?**  
+J: Ya, Aspose.Words mendukung banyak format output, termasuk PDF dan DOCX.
+
+**T: Apa saja prasyarat untuk panduan ini?**  
+J: Anda memerlukan JDK yang kompatibel, IDE, dan Aspose.Words versi 25.3 atau lebih baru.
+
+**T: Bagaimana cara memecahkan masalah konversi?**  
+J: Lihat dokumentasi Aspose.Words dan forum komunitas untuk tips pemecahan masalah yang detail.
 
 ## Sumber Daya
 

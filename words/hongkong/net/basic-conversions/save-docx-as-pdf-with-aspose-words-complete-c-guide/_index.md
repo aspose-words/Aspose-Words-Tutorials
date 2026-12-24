@@ -113,7 +113,19 @@ namespace DocxToPdfDemo
 
 執行程式（`dotnet run` 或在 Visual Studio 按 **F5**），你會在來源檔案旁看到 `output.pdf`。在 Adobe Acrobat Reader 中開啟，檢查 **File → Properties → Description → PDF/A and PDF/UA**，應會顯示 “PDF/UA‑1”。
 
-## 如何將 docx 轉換為 pdf – 常見問題處理
+## 常見問題
+
+**Q: 這能在 .NET Core 上運作嗎？**  
+A: 當然可以。只要引用正確的 Aspose.Words NuGet 套件，相同程式碼即可在 .NET 6、.NET 7 或傳統 .NET Framework 上執行。
+
+**Q: 我可以一次批次轉換多個 DOCX 檔案嗎？**  
+A: 可以。將 `Document` 的載入與 `Save` 邏輯包在 `foreach` 迴圈中，遍歷目錄內的檔案。為提升效能，請重複使用同一個 `PdfSaveOptions` 實例。
+
+**Q: 如果需要 PDF/A 而非 PDF/UA 該怎麼辦？**  
+A: 將 `Compliance` 屬性改為 `PdfCompliance.PdfA1b`（較新版本則使用 `PdfA2b`）。其餘程式碼保持不變。
+
+**Q: 有沒有辦法為特定段落加入自訂的 PDF/UA 標籤？**  
+A: 可以在儲存前使用 `Paragraph.ParagraphTag` 為段落指定語意標籤。
 
 ### 缺少字體
 
@@ -214,20 +226,6 @@ namespace DocxToPdfDemo
 ```
 
 > **你應該看到的結果：** 程式執行完成後，`output.pdf` 能在任何 PDF 檢視器中順利開啟，且可存取性工具（如內建的 Acrobat 檢查器）報告零錯誤。
-
-## 常見問題
-
-**Q: 這能在 .NET Core 上運作嗎？**  
-A: 當然可以。只要引用正確的 Aspose.Words NuGet 套件，相同程式碼即可在 .NET 6、.NET 7 或傳統 .NET Framework 上執行。
-
-**Q: 我可以一次批次轉換多個 DOCX 檔案嗎？**  
-A: 可以。將 `Document` 的載入與 `Save` 邏輯包在 `foreach` 迴圈中，遍歷目錄內的檔案。為提升效能，請重複使用同一個 `PdfSaveOptions` 實例。
-
-**Q: 如果需要 PDF/A 而非 PDF/UA 該怎麼辦？**  
-A: 將 `Compliance` 屬性改為 `PdfCompliance.PdfA1b`（較新版本則使用 `PdfA2b`）。其餘程式碼保持不變。
-
-**Q: 有沒有辦法為特定段落加入自訂的 PDF/UA 標籤？**  
-A: 可以在儲存前使用 `Paragraph.ParagraphTag` 為段落指定語意標籤。
 
 ## 結論
 

@@ -102,32 +102,45 @@ Ja, Aspose.Words for Java är lämplig för både personliga och kommersiella pr
 
 Du hittar omfattande dokumentation för Aspose.Words for Java på [Aspose.Words for Java API References](https://reference.aspose.com/words/java/).
 
-## Vanliga frågor
+### How do I convert a DOCX file to HTML using Java?
 
-**Q: How do I convert a DOCX file to HTML using Java?**  
-A: Load the document with `new Document("file.docx")` and call `doc.save("file.html", SaveFormat.HTML);`.  
-**Fråga:** Hur konverterar jag en DOCX‑fil till HTML med Java?  
-**Svar:** Ladda dokumentet med `new Document("file.docx")` och anropa `doc.save("file.html", SaveFormat.HTML);`.
+Load the document with `new Document("file.docx")` and call `doc.save("file.html", SaveFormat.HTML);`.  
 
-**Q: What is the best way to export DOCX as PDF in a batch process?**  
-A: Loop through your file list, load each with `Document`, and call `save` with a `.pdf` extension. Consider reusing a single `FontSettings` instance for performance.  
-**Fråga:** Vad är det bästa sättet att exportera DOCX som PDF i en batch‑process?  
-**Svar:** Loopa igenom din fillista, ladda varje med `Document` och anropa `save` med en `.pdf`‑ändelse. Överväg att återanvända en enda `FontSettings`‑instans för bättre prestanda.
+### Hur konverterar jag en DOCX‑fil till HTML med Java?
 
-**Q: Can I convert password‑protected Word files?**  
-A: Yes—use the overload `new Document("protected.docx", new LoadOptions("password"))` before saving.  
-**Fråga:** Kan jag konvertera lösenordsskyddade Word‑filer?  
-**Svar:** Ja—använd overload‑metoden `new Document("protected.docx", new LoadOptions("password"))` innan du sparar.
+Ladda dokumentet med `new Document("file.docx")` och anropa `doc.save("file.html", SaveFormat.HTML);`.
 
-**Q: How does “java convert document pdf” differ from “export docx as pdf”?**  
-A: Both use the same `save` method; the distinction is only semantic. The API automatically detects the source type and produces a PDF.  
-**Fråga:** Hur skiljer sig “java convert document pdf” från “export docx as pdf”?  
-**Svar:** Båda använder samma `save`‑metod; skillnaden är bara semantisk. API‑et upptäcker automatiskt källtypen och genererar en PDF.
+### What is the best way to export DOCX as PDF in a batch process?
 
-**Q: Is there a way to convert Word to HTML while preserving CSS styling?**  
-A: Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.  
-**Fråga:** Finns det ett sätt att konvertera Word till HTML samtidigt som CSS‑stilar bevaras?  
-**Svar:** Ställ in `HtmlSaveOptions` med `ExportCssClassNames = true` innan du anropar `save`.
+Loop through your file list, load each with `Document`, and call `save` with a `.pdf` extension. Consider reusing a single `FontSettings` instance for performance.  
+
+### Vad är det bästa sättet att exportera DOCX som PDF i en batch‑process?
+
+Loopa igenom din fillista, ladda varje med `Document` och anropa `save` med en `.pdf`‑ändelse. Överväg att återanvända en enda `FontSettings`‑instans för bättre prestanda.
+
+### Can I convert password‑protected Word files?
+
+Yes—use the overload `new Document("protected.docx", new LoadOptions("password"))` before saving.  
+
+### Kan jag konvertera lösenordsskyddade Word‑filer?
+
+Ja—använd overload‑metoden `new Document("protected.docx", new LoadOptions("password"))` innan du sparar.
+
+### How does “java convert document pdf” differ from “export docx as pdf”?
+
+Both use the same `save` method; the distinction is only semantic. The API automatically detects the source type and produces a PDF.  
+
+### Hur skiljer sig “java convert document pdf” från “export docx as pdf”?
+
+Båda använder samma `save`‑metod; skillnaden är bara semantisk. API‑et upptäcker automatiskt källtypen och genererar en PDF.
+
+### Is there a way to convert Word to HTML while preserving CSS styling?
+
+Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.  
+
+### Finns det ett sätt att konvertera Word till HTML samtidigt som CSS‑stilar bevaras?
+
+Ställ in `HtmlSaveOptions` med `ExportCssClassNames = true` innan du anropar `save`.
 
 ---
 

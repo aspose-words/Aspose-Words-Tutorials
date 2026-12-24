@@ -100,22 +100,25 @@ Có, bạn có thể thực hiện nhiều thao tác chỉnh sửa trên tài li
 
 Bạn có thể tham khảo [tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/) để có thông tin chi tiết, tham chiếu API và các ví dụ về cách sử dụng thư viện.
 
-## Các câu hỏi thường gặp
+### Việc bật `RecognizeUtf8Text` có ảnh hưởng tới hiệu năng không?
 
-**H: Việc bật `RecognizeUtf8Text` có ảnh hưởng tới hiệu năng không?**  
-Đ: Ảnh hưởng là tối thiểu; bộ tải chỉ thực hiện một kiểm tra bổ sung cho các mẫu byte UTF‑8.
+Ảnh hưởng là tối thiểu; bộ tải chỉ thực hiện một kiểm tra bổ sung cho các mẫu byte UTF‑8.
 
-**H: Tôi có thể tải tệp RTF từ một luồng thay vì từ đường dẫn tệp không?**  
-Đ: Có – sử dụng constructor `Document(InputStream, loadOptions)`.
+### Tôi có thể tải tệp RTF từ một luồng thay vì từ đường dẫn tệp không?
 
-**H: Có thể lưu tài liệu sang định dạng khác sau khi tải RTF không?**  
-Đ: Chắc chắn. Gọi `doc.save("output.pdf", SaveFormat.PDF);` để chuyển sang PDF, ví dụ.
+Có – sử dụng constructor `Document(InputStream, loadOptions)`.
 
-**H: Phiên bản Aspose.Words nào cần thiết cho các tùy chọn này?**  
-Đ: Thuộc tính `RecognizeUtf8Text` đã có từ Aspose.Words 20.12 cho Java.
+### Có thể lưu tài liệu sang định dạng khác sau khi tải RTF không?
 
-**H: Làm sao áp dụng giấy phép bằng mã?**  
-Đ: Khởi tạo `License` và gọi `setLicense("Aspose.Words.Java.lic")` trước khi sử dụng bất kỳ phương thức API nào.
+Chắc chắn. Gọi `doc.save("output.pdf", SaveFormat.PDF);` để chuyển sang PDF, ví dụ.
+
+### Phiên bản Aspose.Words nào cần thiết cho các tùy chọn này?
+
+Thuộc tính `RecognizeUtf8Text` đã có từ Aspose.Words 20.12 cho Java.
+
+### Làm sao áp dụng giấy phép bằng mã?
+
+Khởi tạo `License` và gọi `setLicense("Aspose.Words.Java.lic")` trước khi sử dụng bất kỳ phương thức API nào.
 
 ## Kết luận
 

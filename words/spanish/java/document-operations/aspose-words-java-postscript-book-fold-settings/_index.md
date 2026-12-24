@@ -176,23 +176,6 @@ Mejore el rendimiento de la conversión de documentos mediante:
 | **Licencia no encontrada** | Ruta incorrecta al archivo `.lic` | Use una ruta absoluta o coloque el archivo de licencia en el classpath y haga referencia a él en consecuencia. |
 | **OutOfMemoryError** en documentos grandes | Documento completo cargado en memoria | Cambie a `Document.save(OutputStream, SaveOptions)` y habilite streaming donde sea posible. |
 
-## Preguntas frecuentes
-
-1. **¿Qué es Aspose.Words para Java?**  
-   Aspose.Words es una biblioteca robusta para crear, editar y convertir documentos Word en aplicaciones Java.
-
-2. **¿Cómo manejo la licencia?**  
-   Comience con una prueba gratuita, solicite una licencia temporal o adquiera una licencia completa para uso en producción.
-
-3. **¿Puedo convertir a formatos distintos de PostScript?**  
-   Sí, Aspose.Words admite múltiples formatos de salida, incluidos PDF y DOCX.
-
-4. **¿Cuáles son los requisitos previos para esta guía?**  
-   Necesita un JDK compatible, un IDE y Aspose.Words versión 25.3 o posterior.
-
-5. **¿Cómo puedo solucionar problemas de conversión?**  
-   Consulte la documentación de Aspose.Words y los foros de la comunidad para obtener consejos detallados de solución de problemas.
-
 ## Preguntas frecuentes adicionales
 
 **P: ¿Puedo convertir un archivo Word protegido con contraseña?**  
@@ -203,6 +186,21 @@ R: Absolutamente – recorra una colección de rutas de archivo y aplique el mis
 
 **P: ¿La configuración de doblado de libro funciona con secciones de una sola página?**  
 R: La configuración se aplica por sección; asegúrese de que cada sección tenga la configuración de página correcta para la paginación tipo folleto.
+
+**P: ¿Qué es Aspose.Words para Java?**  
+R: Aspose.Words es una biblioteca robusta para crear, editar y convertir documentos Word en aplicaciones Java.
+
+**P: ¿Cómo manejo la licencia?**  
+R: Comience con una prueba gratuita, solicite una licencia temporal o adquiera una licencia completa para uso en producción.
+
+**P: ¿Puedo convertir a formatos distintos de PostScript?**  
+R: Sí, Aspose.Words admite múltiples formatos de salida, incluidos PDF y DOCX.
+
+**P: ¿Cuáles son los requisitos previos para esta guía?**  
+R: Necesita un JDK compatible, un IDE y Aspose.Words versión 25.3 o posterior.
+
+**P: ¿Cómo puedo solucionar problemas de conversión?**  
+R: Consulte la documentación de Aspose.Words y los foros de la comunidad para obtener consejos detallados de solución de problemas.
 
 ## Recursos
 

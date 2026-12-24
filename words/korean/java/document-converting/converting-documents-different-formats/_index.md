@@ -102,22 +102,25 @@ Aspose.Words for Java는 DOCX, PDF, HTML 등 다양한 문서 형식을 지원�
 
 자세한 문서는 [Aspose.Words for Java API References](https://reference.aspose.com/words/java/)에서 확인할 수 있습니다.
 
-## 자주 묻는 질문
+### Java로 DOCX 파일을 HTML로 변환하려면 어떻게 해야 하나요?
 
-**Q: Java로 DOCX 파일을 HTML로 변환하려면 어떻게 해야 하나요?**  
-A: `new Document("file.docx")` 로 문서를 로드한 뒤 `doc.save("file.html", SaveFormat.HTML);` 을 호출합니다.
+`new Document("file.docx")` 로 문서를 로드한 뒤 `doc.save("file.html", SaveFormat.HTML);` 을 호출합니다.
 
-**Q: 배치 처리에서 DOCX를 PDF로 내보내는 가장 좋은 방법은?**  
-A: 파일 목록을 순회하면서 각 파일을 `Document` 로 로드하고 `.pdf` 확장자를 지정해 `save` 하면 됩니다. 성능을 위해 `FontSettings` 인스턴스를 재사용하는 것을 고려하세요.
+### 배치 처리에서 DOCX를 PDF로 내보내는 가장 좋은 방법은?
 
-**Q: 비밀번호로 보호된 Word 파일도 변환할 수 있나요?**  
-A: 네—`new Document("protected.docx", new LoadOptions("password"))` 로 로드한 뒤 저장하면 됩니다.
+파일 목록을 순회하면서 각 파일을 `Document` 로 로드하고 `.pdf` 확장자를 지정해 `save` 하면 됩니다. 성능을 위해 `FontSettings` 인스턴스를 재사용하는 것을 고려하세요.
 
-**Q: “java convert document pdf”와 “export docx as pdf”의 차이는?**  
-A: 두 경우 모두 동일한 `save` 메서드를 사용합니다. 차이는 의미상의 구분일 뿐이며, API가 자동으로 소스 유형을 감지해 PDF를 생성합니다.
+### 비밀번호로 보호된 Word 파일도 변환할 수 있나요?
 
-**Q: CSS 스타일을 유지하면서 Word를 HTML로 변환할 수 있나요?**  
-A: `HtmlSaveOptions` 에 `ExportCssClassNames = true` 를 설정한 뒤 `save` 하면 됩니다.
+네—`new Document("protected.docx", new LoadOptions("password"))` 로 로드한 뒤 저장하면 됩니다.
+
+### “java convert document pdf”와 “export docx as pdf”의 차이는?
+
+두 경우 모두 동일한 `save` 메서드를 사용합니다. 차이는 의미상의 구분일 뿐이며, API가 자동으로 소스 유형을 감지해 PDF를 생성합니다.
+
+### CSS 스타일을 유지하면서 Word를 HTML로 변환할 수 있나요?
+
+`HtmlSaveOptions` 에 `ExportCssClassNames = true` 를 설정한 뒤 `save` 하면 됩니다.
 
 ---
 

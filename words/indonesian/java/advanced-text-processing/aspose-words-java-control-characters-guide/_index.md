@@ -202,16 +202,6 @@ Dalam panduan ini, kami telah membahas cara menguasai **nonbreaking space java**
 
 **Ajakan bertindak**: Saya menerapkan solusi ini dalam proyek Java berikutnya menggunakan Aspose.Words untuk mengontrol dokumen yang lebih baik!
 
-## Bagian FAQ
-1. **Apa yang dimaksud dengan karakter kontrol?** 
-Karakter kontrol adalah karakter non‑printable khusus yang digunakan untuk memformat teks, seperti tab dan page break.
-
-2. **Bagaimana cara memulai Aspose.Words untuk Java?** 
-Siapkan proyek Anda dengan dependensi Maven atau Gradle dan ajukan uji coba lisensi gratis bila diperlukan.
-
-3. **Dapatkah karakter kontrol menangani tata letak multikolom?** 
-Ya, Anda dapat menggunakan `ControlChar.COLUMN_BREAK` untuk mengelola teks di beberapa kolom secara efektif.
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Bagaimana cara menyisipkan spasi non-breaking di Java tanpa Aspose?**
@@ -228,6 +218,15 @@ A: Kode berfungsi dengan versi 25.3 dan yang lebih baru.
 
 **T: Di mana saya dapat menemukan lebih banyak contoh penggunaan karakter kontrol?**
 A: Kunjungi dokumentasi Aspose.Words dan referensi API resmi untuk contoh snippet tambahan.
+
+**Apa yang dimaksud dengan karakter kontrol?**  
+A: Karakter kontrol adalah karakter non‑printable khusus yang digunakan untuk memformat teks, seperti tab dan page break.
+
+**Bagaimana cara memulai Aspose.Words untuk Java?**  
+A: Siapkan proyek Anda dengan dependensi Maven atau Gradle dan ajukan uji coba lisensi gratis bila diperlukan.
+
+**Dapatkah karakter kontrol menangani tata letak multikolom?**  
+A: Ya, Anda dapat menggunakan `ControlChar.COLUMN_BREAK` untuk mengelola teks di beberapa kolom secara efektif.
 
 ---
 

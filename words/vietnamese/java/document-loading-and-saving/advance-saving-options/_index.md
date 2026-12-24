@@ -143,8 +143,6 @@ public void doNotSavePictureBullet() throws Exception {
 **H: Có tùy chọn giấy phép tạm thời không?**  
 Đ: Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp bổ sung
-
 **H: Bảo vệ bằng mật khẩu có ảnh hưởng tới kích thước tài liệu không?**  
 Đ: File đã mã hoá sẽ hơi lớn hơn do phần dư thừa của quá trình mã hoá, nhưng tăng kích thước thường là không đáng kể.
 

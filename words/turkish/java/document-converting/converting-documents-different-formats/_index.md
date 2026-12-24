@@ -102,22 +102,25 @@ Evet, Aspose.Words for Java hem kişisel hem de ticari projeler için uygundur. 
 
 Aspose.Words for Java için kapsamlı belgeleri [Aspose.Words for Java API References](https://reference.aspose.com/words/java/) adresinde bulabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### Java kullanarak bir DOCX dosyasını HTML'e nasıl dönüştürürüm?
 
-**S: Java kullanarak bir DOCX dosyasını HTML'e nasıl dönüştürürüm?**  
-C: Belgeyi `new Document("file.docx")` ile yükleyin ve `doc.save("file.html", SaveFormat.HTML);` çağrısını yapın.
+Belgeyi `new Document("file.docx")` ile yükleyin ve `doc.save("file.html", SaveFormat.HTML);` çağrısını yapın.
 
-**S: Toplu işlemde DOCX'i PDF olarak dışa aktarmanın en iyi yolu nedir?**  
-C: Dosya listeniz üzerinde döngü kurun, her birini `Document` ile yükleyin ve `.pdf` uzantısı ile `save` çağrısı yapın. Performans için tek bir `FontSettings` örneğini yeniden kullanmayı düşünün.
+### Toplu işlemde DOCX'i PDF olarak dışa aktarmanın en iyi yolu nedir?
 
-**S: Şifre korumalı Word dosyalarını dönüştürebilir miyim?**  
-C: Evet—kaydetmeden önce `new Document("protected.docx", new LoadOptions("password"))` aşırı yüklemesini kullanın.
+Dosya listeniz üzerinde döngü kurun, her birini `Document` ile yükleyin ve `.pdf` uzantısı ile `save` çağrısı yapın. Performans için tek bir `FontSettings` örneğini yeniden kullanmayı düşünün.
 
-**S: “java convert document pdf” ile “export docx as pdf” arasındaki fark nedir?**  
-C: İkisi de aynı `save` metodunu kullanır; ayrım sadece anlamsaldır. API kaynak türünü otomatik olarak algılar ve PDF üretir.
+### Şifre korumalı Word dosyalarını dönüştürebilir miyim?
 
-**S: Word'ü HTML'e dönüştürürken CSS stilini korumanın bir yolu var mı?**  
-C: `save` çağrısı yapmadan önce `HtmlSaveOptions` içinde `ExportCssClassNames = true` ayarlayın.
+Evet—kaydetmeden önce `new Document("protected.docx", new LoadOptions("password"))` aşırı yüklemesini kullanın.
+
+### “java convert document pdf” ile “export docx as pdf” arasındaki fark nedir?
+
+İkisi de aynı `save` metodunu kullanır; ayrım sadece anlamsaldır. API kaynak türünü otomatik olarak algılar ve PDF üretir.
+
+### Word'ü HTML'e dönüştürürken CSS stilini korumanın bir yolu var mı?
+
+`save` çağrısı yapmadan önce `HtmlSaveOptions` içinde `ExportCssClassNames = true` ayarlayın.
 
 ---
 

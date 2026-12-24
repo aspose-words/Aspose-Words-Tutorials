@@ -101,22 +101,25 @@ Evet, belirtilen seçeneklerle belge yüklendikten sonra çeşitli değişiklikl
 
 Kütüphane hakkında kapsamlı bilgi, API referansı ve örnekler için [Aspose.Words for Java belgelerine](https://reference.aspose.com/words/java/) başvurabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### `RecognizeUtf8Text` etkinleştirilmesi performansı etkiler mi?
 
-**S: `RecognizeUtf8Text` etkinleştirilmesi performansı etkiler mi?**  
-C: Etki minimaldir; yükleyici sadece UTF‑8 bayt desenleri için ekstra bir kontrol yapar.
+Etki minimaldir; yükleyici sadece UTF‑8 bayt desenleri için ekstra bir kontrol yapar.
 
-**S: RTF dosyasını bir dosya yolu yerine akış (stream) üzerinden yükleyebilir miyim?**  
-C: Evet – `Document(InputStream, loadOptions)` yapıcı metodunu kullanın.
+### RTF dosyasını bir dosya yolu yerine akış (stream) üzerinden yükleyebilir miyim?
 
-**S: RTF yüklendikten sonra belgeyi farklı bir formatta kaydetmek mümkün mü?**  
-C: Kesinlikle. Örneğin PDF’ye dönüştürmek için `doc.save("output.pdf", SaveFormat.PDF);` çağırabilirsiniz.
+Evet – `Document(InputStream, loadOptions)` yapıcı metodunu kullanın.
 
-**S: Bu seçenekler için hangi Aspose.Words sürümü gerekir?**  
-C: `RecognizeUtf8Text` özelliği Java için Aspose.Words 20.12 sürümünden itibaren mevcuttur.
+### RTF yüklendikten sonra belgeyi farklı bir formatta kaydetmek mümkün mü?
 
-**S: Lisansı programlı olarak nasıl uygularım?**  
-C: `License` nesnesi oluşturup `setLicense("Aspose.Words.Java.lic")` metodunu, herhangi bir API yöntemi kullanmadan önce çağırın.
+Kesinlikle. Örneğin PDF’ye dönüştürmek için `doc.save("output.pdf", SaveFormat.PDF);` çağırabilirsiniz.
+
+### Bu seçenekler için hangi Aspose.Words sürümü gerekir?
+
+`RecognizeUtf8Text` özelliği Java için Aspose.Words 20.12 sürümünden itibaren mevcuttur.
+
+### Lisansı programlı olarak nasıl uygularım?
+
+`License` nesnesi oluşturup `setLicense("Aspose.Words.Java.lic")` metodunu, herhangi bir API yöntemi kullanmadan önce çağırın.
 
 ## Sonuç
 

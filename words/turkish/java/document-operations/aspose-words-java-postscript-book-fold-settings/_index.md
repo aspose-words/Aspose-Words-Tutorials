@@ -176,23 +176,6 @@ Belge dönüştürme performansınızı şu yollarla artırın:
 | **Lisans bulunamadı** | `.lic` dosyasının yolu hatalı | Mutlak bir yol kullanın veya lisans dosyasını sınıf yoluna (classpath) koyup ona göre referans verin. |
 | **Büyük belgelerde OutOfMemoryError** | Belge bütün olarak belleğe yüklendi | `Document.save(OutputStream, SaveOptions)` kullanın ve mümkün olduğunda akış (streaming) etkinleştirin. |
 
-## Sıkça Sorulan Sorular
-
-1. **Aspose.Words for Java nedir?**  
-   Aspose.Words, Java uygulamalarında Word belgeleri oluşturma, düzenleme ve dönüştürme için güçlü bir kütüphanedir.
-
-2. **Lisanslama nasıl yapılır?**  
-   Ücretsiz deneme ile başlayabilir, geçici bir lisans talep edebilir veya üretim kullanımı için tam bir lisans satın alabilirsiniz.
-
-3. **PostScript dışındaki formatlara da dönüştürebilir miyim?**  
-   Evet, Aspose.Words PDF, DOCX ve daha birçok çıktı formatını destekler.
-
-4. **Bu kılavuz için ön koşullar nelerdir?**  
-   Uyuml bir JDK, bir IDE ve Aspose.Words 25.3 veya daha yeni bir sürüm gereklidir.
-
-5. **Dönüştürme sorunlarını nasıl gideririm?**  
-   Ayrıntılı sorun giderme ipuçları için Aspose.Words belgelerine ve topluluk forumlarına bakın.
-
 ## Ek SSS
 
 **S: Parola korumalı bir Word dosyasını dönüştürebilir miyim?**  
@@ -203,6 +186,21 @@ C: Kesinlikle – dosya yolları koleksiyonunu döngüye alıp her biri için ay
 
 **S: Kitap katlama ayarı tek sayfalı bölümlerle çalışır mı?**  
 C: Ayar bölüm bazında uygulanır; her bölümün kitapçık sayfalama için doğru sayfa ayarına sahip olduğundan emin olun.
+
+**S: Aspose.Words for Java nedir?**  
+C: Aspose.Words, Java uygulamalarında Word belgeleri oluşturma, düzenleme ve dönüştürme için güçlü bir kütüphanedir.
+
+**S: Lisanslama nasıl yapılır?**  
+C: Ücretsiz deneme ile başlayabilir, geçici bir lisans talep edebilir veya üretim kullanımı için tam bir lisans satın alabilirsiniz.
+
+**S: PostScript dışındaki formatlara da dönüştürebilir miyim?**  
+C: Evet, Aspose.Words PDF, DOCX ve daha birçok çıktı formatını destekler.
+
+**S: Bu kılavuz için ön koşullar nelerdir?**  
+C: Uyuml bir JDK, bir IDE ve Aspose.Words 25.3 veya daha yeni bir sürüm gereklidir.
+
+**S: Dönüştürme sorunlarını nasıl gideririm?**  
+C: Ayrıntılı sorun giderme ipuçları için Aspose.Words belgelerine ve topluluk forumlarına bakın.
 
 ## Kaynaklar
 

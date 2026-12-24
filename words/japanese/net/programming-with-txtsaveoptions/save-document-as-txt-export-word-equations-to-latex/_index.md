@@ -210,8 +210,6 @@ The rest of the workflow stays identical—showing how easy it is to **convert w
 
 それ以外のフローは同じで、**convert word to latex** *または* 別のフォーマットへの変更がワンラインで簡単にできることが分かります。
 
-## Frequently Asked Questions
-
 ## よくある質問
 
 **Q: Does this work on .NET Core?**  

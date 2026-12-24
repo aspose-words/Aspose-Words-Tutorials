@@ -101,22 +101,25 @@ Ano, můžete provádět různé úpravy dokumentu po jeho načtení s uvedeným
 
 Můžete se podívat na [dokumentaci Aspose.Words pro Java](https://reference.aspose.com/words/java/) pro komplexní informace, referenci API a příklady použití knihovny.
 
-## Frequently Asked Questions
+### Ovlivňuje povolení `RecognizeUtf8Text` výkon?
 
-**Q: Ovlivňuje povolení `RecognizeUtf8Text` výkon?**  
-A: Dopad je minimální; načítač provádí jen dodatečnou kontrolu vzorů bajtů UTF‑8.
+Dopad je minimální; načítač provádí jen dodatečnou kontrolu vzorů bajtů UTF‑8.
 
-**Q: Mohu načíst RTF soubor ze streamu místo cesty k souboru?**  
-A: Ano – použijte konstruktor `Document(InputStream, loadOptions)`.
+### Mohu načíst RTF soubor ze streamu místo cesty k souboru?
 
-**Q: Je možné uložit dokument do jiného formátu po načtení RTF?**  
-A: Rozhodně. Zavolejte `doc.save("output.pdf", SaveFormat.PDF);` pro konverzi do PDF, například.
+Ano – použijte konstruktor `Document(InputStream, loadOptions)`.
 
-**Q: Jaká verze Aspose.Words je vyžadována pro tyto možnosti?**  
-A: Vlastnost `RecognizeUtf8Text` je k dispozici od Aspose.Words 20.12 pro Java.
+### Je možné uložit dokument do jiného formátu po načtení RTF?
 
-**Q: Jak aplikovat licenci programově?**  
-A: Vytvořte instanci `License` a zavolejte `setLicense("Aspose.Words.Java.lic")` před použitím jakýchkoli metod API.
+Rozhodně. Zavolejte `doc.save("output.pdf", SaveFormat.PDF);` pro konverzi do PDF, například.
+
+### Jaká verze Aspose.Words je vyžadována pro tyto možnosti?
+
+Vlastnost `RecognizeUtf8Text` je k dispozici od Aspose.Words 20.12 pro Java.
+
+### Jak aplikovat licenci programově?
+
+Vytvořte instanci `License` a zavolejte `setLicense("Aspose.Words.Java.lic")` před použitím jakýchkoli metod API.
 
 ## Závěr
 

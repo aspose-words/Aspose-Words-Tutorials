@@ -251,21 +251,6 @@ class Program
 ![belgeden markdown oluşturma örneği](placeholder.png "belgeden markdown oluşturma örneği")
 [belgeden markdown oluşturma örneği](placeholder.png "belgeden markdown oluşturma örneği")
 
-## Sıkça sorulan varyasyonlar
-
-| Senaryo | Kodu nasıl uyarlarsınız |
-|----------|----------------------|
-| **Görsel dışa aktarmayı atla** (Base64 olarak göm) | `ResourceSavingCallback`'i tamamen atlayın veya callback içinde `args.OutputFileName = null;` ayarlayın. |
-| **Görsel formatını değiştir** (ör. tüm PNG) | Callback içinde `args.ResourceFileName`'i değiştirin ve isteğe bağlı olarak yazmadan önce akışı dönüştürün. |
-| **Özel klasör adı** | `"md-resources/"` ifadesini istediğiniz herhangi bir göreli ya da mutlak yol ile değiştirin. |
-| **Toplu halde birden fazla belge** | `Document` nesnelerinin bir koleksiyonu üzerinde döngü yapın, aynı `MarkdownSaveOptions` örneğini yeniden kullanın (yalnızca klasörün temizlendiğinden veya her çalıştırmada benzersiz bir adla adlandırıldığından emin olun). |
-
-## Yaygın sorunlar ve çözümler
-- **Görseller markdown önizlemesinde görünmüyor** – Markdown'taki göreli yolun (`md-resources/image001.png`) `.md` dosyasına göre gerçek klasör konumuyla eşleştiğini doğrulayın.  
-- **Aynı isimli görüntüler üzerine yazmaya neden oluyor** – Callback içinde benzersiz bir tanımlayıcı (GUID veya artan sayaç) ekleyerek dosya adlarının farklı olmasını sağlayın.  
-- **Büyük belgeler bellek baskısına neden oluyor** – Kaydetmeden önce `Document.OptimizeResources()` kullanın; bu kullanılmayan akışları serbest bırakarak bellek tüketimini azaltır.  
-- **Desteklenmeyen görüntü formatları** – Aspose.Words PNG, JPEG, BMP, GIF ve TIFF formatlarını destekler. Desteklenmeyen formatları kaynağa eklemeden önce bu formatlardan birine dönüştürün.
-
 ## Sıkça sorulan sorular
 
 **S: Bu yaklaşımı ZIP dosyası döndüren bir ASP .NET Web API'de kullanabilir miyim?**  
@@ -282,6 +267,19 @@ C: Markdown kaydetme rutinini çağırmadan önce belgeyi `new Document("file.do
 
 **S: Hangi .NET sürümleri resmi olarak destekleniyor?**  
 C: Aspose.Words .NET Framework 4.7+, .NET Core 3.1+, .NET 5, .NET 6 ve sonrası sürümleri destekler.
+
+| Senaryo | Kodu nasıl uyarlarsınız |
+|----------|----------------------|
+| **Görsel dışa aktarmayı atla** (Base64 olarak göm) | `ResourceSavingCallback`'i tamamen atlayın veya callback içinde `args.OutputFileName = null;` ayarlayın. |
+| **Görsel formatını değiştir** (ör. tüm PNG) | Callback içinde `args.ResourceFileName`'i değiştirin ve isteğe bağlı olarak yazmadan önce akışı dönüştürün. |
+| **Özel klasör adı** | `"md-resources/"` ifadesini istediğiniz herhangi bir göreli ya da mutlak yol ile değiştirin. |
+| **Toplu halde birden fazla belge** | `Document` nesnelerinin bir koleksiyonu üzerinde döngü yapın, aynı `MarkdownSaveOptions` örneğini yeniden kullanın (yalnızca klasörün temizlendiğinden veya her çalıştırmada benzersiz bir adla adlandırıldığından emin olun). |
+
+## Yaygın sorunlar ve çözümler
+- **Görseller markdown önizlemesinde görünmüyor** – Markdown'taki göreli yolun (`md-resources/image001.png`) `.md` dosyasına göre gerçek klasör konumuyla eşleştiğini doğrulayın.  
+- **Aynı isimli görüntüler üzerine yazmaya neden oluyor** – Callback içinde benzersiz bir tanımlayıcı (GUID veya artan sayaç) ekleyerek dosya adlarının farklı olmasını sağlayın.  
+- **Büyük belgeler bellek baskısına neden oluyor** – Kaydetmeden önce `Document.OptimizeResources()` kullanın; bu kullanılmayan akışları serbest bırakarak bellek tüketimini azaltır.  
+- **Desteklenmeyen görüntü formatları** – Aspose.Words PNG, JPEG, BMP, GIF ve TIFF formatlarını destekler. Desteklenmeyen formatları kaynağa eklemeden önce bu formatlardan birine dönüştürün.
 
 ## Sonuç
 

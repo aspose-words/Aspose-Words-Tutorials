@@ -206,14 +206,6 @@ I den här guiden har vi utforskat hur man bemästrar **fast mellanslag i Java**
 
 **Uppmaning till handling**: Försök att implementera dessa lösningar i ditt nästa Java-projekt med Aspose.Words för förbättrad dokumentkontroll!
 
-## FAQ-avsnitt
-1. **Vad är ett kontrolltecken?** Kontrolltecken är speciella icke-utskrivbara tecken som används för att formatera text, till exempel tabbar och sidbrytningar.
-
-2. **Hur kommer jag igång med Aspose.Words för Java?** Konfigurera ditt projekt med hjälp av Maven- eller Gradle-beroenden och ansök om en gratis testlicens om det behövs.
-
-3. **Kan kontrolltecken hantera layouter med flera kolumner?**
-Ja, du kan använda `ControlChar.COLUMN_BREAK` för att hantera text över flera kolumner effektivt.
-
 ## Vanliga frågor
 
 **F: Hur infogar jag ett fast mellanslag i Java utan Aspose?**
@@ -236,3 +228,12 @@ S: Besök Aspose.Words-dokumentationen och den officiella API-referensen för yt
 **Senast uppdaterad:** 2026-01-14
 **Testad med:** Aspose.Words 25.3 för Java
 **Författare:** Aspose  
+
+**F: Vad är ett kontrolltecken?**  
+S: Kontrolltecken är speciella icke-utskrivbara tecken som används för att formatera text, till exempel tabbar och sidbrytningar.
+
+**F: Hur kommer jag igång med Aspose.Words för Java?**  
+S: Konfigurera ditt projekt med hjälp av Maven- eller Gradle-beroenden och ansök om en gratis testlicens om det behövs.
+
+**F: Kan kontrolltecken hantera layouter med flera kolumner?**  
+S: Ja, du kan använda `ControlChar.COLUMN_BREAK` för att hantera text över flera kolumner effektivt.

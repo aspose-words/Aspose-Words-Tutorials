@@ -175,23 +175,6 @@ Enhance your document conversion performance by:
 | **License not found** | Incorrect path to `.lic` file | Use an absolute path or place the license file in the classpath and reference it accordingly. |
 | **OutOfMemoryError** on large docs | Whole document loaded in memory | Switch to `Document.save(OutputStream, SaveOptions)` and enable streaming where possible. |
 
-## Frequently Asked Questions
-
-1. **What is Aspose.Words for Java?**  
-   Aspose.Words is a robust library for creating, editing, and converting Word documents in Java applications.
-
-2. **How do I handle licensing?**  
-   Start with a free trial, request a temporary license, or purchase a full license for production use.
-
-3. **Can I convert to formats other than PostScript?**  
-   Yes, Aspose.Words supports multiple output formats, including PDF and DOCX.
-
-4. **What are the prerequisites for this guide?**  
-   You need a compatible JDK, an IDE, and Aspose.Words version 25.3 or later.
-
-5. **How can I troubleshoot conversion issues?**  
-   Refer to the Aspose.Words documentation and community forums for detailed troubleshooting tips.
-
 ## Additional FAQ
 
 **Q: Can I convert a password‑protected Word file?**  
@@ -202,6 +185,21 @@ A: Absolutely – loop through a collection of file paths and apply the same `Ps
 
 **Q: Does the book‑fold setting work with single‑page sections?**  
 A: The setting is applied per section; ensure each section has the correct page setup for booklet pagination.
+
+**Q: What is Aspose.Words for Java?**  
+A: Aspose.Words is a robust library for creating, editing, and converting Word documents in Java applications.
+
+**Q: How do I handle licensing?**  
+A: Start with a free trial, request a temporary license, or purchase a full license for production use.
+
+**Q: Can I convert to formats other than PostScript?**  
+A: Yes, Aspose.Words supports multiple output formats, including PDF and DOCX.
+
+**Q: What are the prerequisites for this guide?**  
+A: You need a compatible JDK, an IDE, and Aspose.Words version 25.3 or later.
+
+**Q: How can I troubleshoot conversion issues?**  
+A: Refer to the Aspose.Words documentation and community forums for detailed troubleshooting tips.
 
 ## Resources
 

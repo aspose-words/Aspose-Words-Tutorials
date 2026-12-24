@@ -176,23 +176,6 @@ Zwiększ wydajność konwersji dokumentów poprzez:
 | **Licencja nie znaleziona** | Nieprawidłowa ścieżka do pliku `.lic` | Użyj ścieżki bezwzględnej lub umieść plik licencji w classpath i odwołuj się do niego odpowiednio. |
 | **OutOfMemoryError przy dużych dokumentach** | Cały dokument ładowany do pamięci | Przejdź na `Document.save(OutputStream, SaveOptions)` i w miarę możliwości włącz strumieniowanie. |
 
-## Najczęściej zadawane pytania
-
-1. **Co to jest Aspose.Words for Java?**  
-   Aspose.Words to potężna biblioteka umożliwiająca tworzenie, edytowanie i konwertowanie dokumentów Word w aplikacjach Java.
-
-2. **Jak obsługiwać licencjonowanie?**  
-   Rozpocznij od wersji próbnej, poproś o tymczasową licencję lub zakup pełną licencję do użytku produkcyjnego.
-
-3. **Czy mogę konwertować do formatów innych niż PostScript?**  
-   Tak, Aspose.Words obsługuje wiele formatów wyjściowych, w tym PDF i DOCX.
-
-4. **Jakie są wymagania wstępne dla tego przewodnika?**  
-   Potrzebujesz kompatybilnego JDK, IDE oraz Aspose.Words w wersji 25.3 lub nowszej.
-
-5. **Jak mogę rozwiązywać problemy z konwersją?**  
-   Skorzystaj z dokumentacji Aspose.Words oraz forów społecznościowych, gdzie znajdziesz szczegółowe wskazówki diagnostyczne.
-
 ## Dodatkowe FAQ
 
 **Q: Czy mogę konwertować plik Word chroniony hasłem?**  
@@ -203,6 +186,21 @@ A: Oczywiście – iteruj po kolekcji ścieżek plików i zastosuj te same `PsSa
 
 **Q: Czy ustawienie book‑fold działa z sekcjami jednostronicowymi?**  
 A: Ustawienie jest stosowane per sekcja; upewnij się, że każda sekcja ma prawidłową konfigurację układu stron dla paginacji broszury.
+
+**Q: Co to jest Aspose.Words for Java?**  
+A: Aspose.Words to potężna biblioteka umożliwiająca tworzenie, edytowanie i konwertowanie dokumentów Word w aplikacjach Java.
+
+**Q: Jak obsługiwać licencjonowanie?**  
+A: Rozpocznij od wersji próbnej, poproś o tymczasową licencję lub zakup pełną licencję do użytku produkcyjnego.
+
+**Q: Czy mogę konwertować do formatów innych niż PostScript?**  
+A: Tak, Aspose.Words obsługuje wiele formatów wyjściowych, w tym PDF i DOCX.
+
+**Q: Jakie są wymagania wstępne dla tego przewodnika?**  
+A: Potrzebujesz kompatybilnego JDK, IDE oraz Aspose.Words w wersji 25.3 lub nowszej.
+
+**Q: Jak mogę rozwiązywać problemy z konwersją?**  
+A: Skorzystaj z dokumentacji Aspose.Words oraz forów społecznościowych, gdzie znajdziesz szczegółowe wskazówki diagnostyczne.
 
 ## Zasoby
 

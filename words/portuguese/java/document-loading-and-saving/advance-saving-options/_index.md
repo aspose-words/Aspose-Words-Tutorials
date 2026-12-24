@@ -144,8 +144,6 @@ A: Sim, Aspose.Words for Java é compatível com várias bibliotecas e framework
 **Q: Existe uma opção de licença temporária disponível?**  
 A: Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes Adicionais
-
 **Q: A proteção por senha afeta o tamanho do documento?**  
 A: O arquivo criptografado é ligeiramente maior devido à sobrecarga da criptografia, mas o aumento costuma ser insignificante.
 

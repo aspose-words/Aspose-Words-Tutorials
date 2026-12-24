@@ -101,22 +101,25 @@ Sí, puede realizar diversas modificaciones al documento después de cargarlo co
 
 Puede consultar la [documentación de Aspose.Words para Java](https://reference.aspose.com/words/java/) para obtener información completa, referencia de API y ejemplos sobre el uso de la biblioteca.
 
-## Preguntas frecuentes (FAQ)
+### ¿Afecta el rendimiento habilitar `RecognizeUtf8Text`?
 
-**P: ¿Afecta el rendimiento habilitar `RecognizeUtf8Text`?**  
-R: El impacto es mínimo; el cargador solo realiza una verificación adicional de patrones de bytes UTF‑8.
+El impacto es mínimo; el cargador solo realiza una verificación adicional de patrones de bytes UTF‑8.
 
-**P: ¿Puedo cargar un archivo RTF desde un flujo en lugar de una ruta de archivo?**  
-R: Sí – use el constructor `Document(InputStream, loadOptions)`.
+### ¿Puedo cargar un archivo RTF desde un flujo en lugar de una ruta de archivo?
 
-**P: ¿Es posible guardar el documento en un formato diferente después de cargar RTF?**  
-R: Absolutamente. Llame a `doc.save("output.pdf", SaveFormat.PDF);` para convertir a PDF, por ejemplo.
+Sí – use el constructor `Document(InputStream, loadOptions)`.
 
-**P: ¿Qué versión de Aspose.Words se requiere para estas opciones?**  
-R: La propiedad `RecognizeUtf8Text` está disponible desde Aspose.Words 20.12 para Java.
+### ¿Es posible guardar el documento en un formato diferente después de cargar RTF?
 
-**P: ¿Cómo aplico una licencia programáticamente?**  
-R: Instancie `License` y llame a `setLicense("Aspose.Words.Java.lic")` antes de usar cualquier método de la API.
+Absolutamente. Llame a `doc.save("output.pdf", SaveFormat.PDF);` para convertir a PDF, por ejemplo.
+
+### ¿Qué versión de Aspose.Words se requiere para estas opciones?
+
+La propiedad `RecognizeUtf8Text` está disponible desde Aspose.Words 20.12 para Java.
+
+### ¿Cómo aplico una licencia programáticamente?
+
+Instancie `License` y llame a `setLicense("Aspose.Words.Java.lic")` antes de usar cualquier método de la API.
 
 ## Conclusión
 

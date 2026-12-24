@@ -176,23 +176,6 @@ Verbeter de prestaties van uw documentconversie door:
 | **Licentie niet gevonden** | Onjuist pad naar `.lic`‑bestand | Gebruik een absoluut pad of plaats het licentiebestand in het classpath en verwijs ernaar. |
 | **OutOfMemoryError** bij grote documenten | Volledig document geladen in het geheugen | Schakel over naar `Document.save(OutputStream, SaveOptions)` en schakel streaming in waar mogelijk. |
 
-## Veelgestelde vragen
-
-1. **Wat is Aspose.Words for Java?**  
-   Aspose.Words is een robuuste bibliotheek voor het maken, bewerken en converteren van Word‑documenten in Java‑applicaties.
-
-2. **Hoe ga ik om met licenties?**  
-   Begin met een gratis proefversie, vraag een tijdelijke licentie aan, of koop een volledige licentie voor productiegebruik.
-
-3. **Kan ik converteren naar andere formaten dan PostScript?**  
-   Ja, Aspose.Words ondersteunt meerdere uitvoerformaten, waaronder PDF en DOCX.
-
-4. **Wat zijn de vereisten voor deze gids?**  
-   U heeft een compatibele JDK, een IDE en Aspose.Words versie 25.3 of later nodig.
-
-5. **Hoe kan ik conversieproblemen oplossen?**  
-   Raadpleeg de Aspose.Words‑documentatie en community‑forums voor gedetailleerde tips voor probleemoplossing.
-
 ## Aanvullende FAQ
 
 **Q: Kan ik een met wachtwoord beveiligd Word‑bestand converteren?**  
@@ -203,6 +186,21 @@ A: Absoluut – loop door een verzameling bestands‑paden en pas voor elk dezel
 
 **Q: Werkt de boekvouw‑instelling met één‑pagina‑secties?**  
 A: De instelling wordt per sectie toegepast; zorg ervoor dat elke sectie de juiste paginainstelling heeft voor boekje‑paginering.
+
+**Q: Wat is Aspose.Words for Java?**  
+A: Aspose.Words is een robuuste bibliotheek voor het maken, bewerken en converteren van Word‑documenten in Java‑applicaties.
+
+**Q: Hoe ga ik om met licenties?**  
+A: Begin met een gratis proefversie, vraag een tijdelijke licentie aan, of koop een volledige licentie voor productiegebruik.
+
+**Q: Kan ik converteren naar andere formaten dan PostScript?**  
+A: Ja, Aspose.Words ondersteunt meerdere uitvoerformaten, waaronder PDF en DOCX.
+
+**Q: Wat zijn de vereisten voor deze gids?**  
+A: U heeft een compatibele JDK, een IDE en Aspose.Words versie 25.3 of later nodig.
+
+**Q: Hoe kan ik conversieproblemen oplossen?**  
+A: Raadpleeg de Aspose.Words‑documentatie en community‑forums voor gedetailleerde tips voor probleemoplossing.
 
 ## Bronnen
 

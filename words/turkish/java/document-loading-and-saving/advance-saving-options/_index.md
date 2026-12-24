@@ -143,8 +143,6 @@ public void doNotSavePictureBullet() throws Exception {
 **S: Geçici bir lisans seçeneği mevcut mu?**  
 **C:** Evet, geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
 
-## Ek Sıkça Sorulan Sorular
-
 **S: Parola koruması belge boyutunu etkiler mi?**  
 **C:** Şifreli dosya, şifreleme ek yükü nedeniyle biraz daha büyük olur, ancak artış genellikle ihmal edilebilir.
 

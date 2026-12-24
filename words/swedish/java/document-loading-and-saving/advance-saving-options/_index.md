@@ -141,8 +141,6 @@ A: Ja, Aspose.Words for Java är kompatibelt med olika Java‑bibliotek och ramv
 **Q: Finns det ett tillfälligt licensalternativ?**  
 A: Ja, du kan skaffa en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 
-## Ytterligare vanliga frågor
-
 **Q: Påverkar lösenordsskydd filstorleken?**  
 A: Den krypterade filen blir något större på grund av krypteringskostnaden, men ökningen är vanligtvis försumbar.
 

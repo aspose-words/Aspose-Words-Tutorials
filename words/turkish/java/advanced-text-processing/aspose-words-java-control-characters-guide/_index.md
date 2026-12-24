@@ -219,19 +219,6 @@ Bu kılavuzda, Aspose.Words for Java'da **kesintisiz boşluk** ve diğer kontrol
 
 **Eylem Çağrısı**: Gelişmiş belge kontrolü için Aspose.Words kullanarak bu çözümleri bir sonraki Java projenizde uygulamayı deneyin!
 
-## SSS Bölümü
-1. **Kontrol karakteri nedir?**
-
-Kontrol karakterleri, sekmeler ve sayfa sonları gibi metni biçimlendirmek için kullanılan özel, yazdırılamayan karakterlerdir.
-
-2. **Aspose.Words for Java'ya nasıl başlarım?**
-
-Maven veya Gradle bağımlılıklarını kullanarak projenizi kurun ve gerekirse ücretsiz deneme lisansı için başvurun.
-
-3. **Kontrol karakterleri çok sütunlu düzenleri yönetebilir mi?**
-
-Evet, birden fazla sütunda metni etkili bir şekilde yönetmek için `ControlChar.COLUMN_BREAK` kullanabilirsiniz.
-
 ## Sıkça Sorulan Sorular
 
 **S: Aspose kullanmadan Java'da kesintisiz boşluk nasıl eklerim?**
@@ -248,6 +235,18 @@ C: Kod, 25.3 ve sonraki sürümlerle çalışır.
 
 **S: Kontrol karakteri kullanımına dair daha fazla örneği nerede bulabilirim?**
 C: Ek kod parçacıkları için Aspose.Words dokümantasyonuna ve resmi API referansına bakın.
+
+**S: Kontrol karakteri nedir?**
+
+Kontrol karakterleri, sekmeler ve sayfa sonları gibi metni biçimlendirmek için kullanılan özel, yazdırılamayan karakterlerdir.
+
+2. **Aspose.Words for Java'ya nasıl başlarım?**
+
+Maven veya Gradle bağımlılıklarını kullanarak projenizi kurun ve gerekirse ücretsiz deneme lisansı için başvurun.
+
+3. **Kontrol karakterleri çok sütunlu düzenleri yönetebilir mi?**
+
+Evet, birden fazla sütunda metni etkili bir şekilde yönetmek için `ControlChar.COLUMN_BREAK` kullanabilirsiniz.
 
 ---
 

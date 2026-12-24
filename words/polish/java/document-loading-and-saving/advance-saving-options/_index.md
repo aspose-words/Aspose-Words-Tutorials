@@ -144,8 +144,6 @@ O: Tak, Aspose.Words for Java jest kompatybilny z różnymi bibliotekami i frame
 **P: Czy dostępna jest opcja tymczasowej licencji?**  
 O: Tak, tymczasową licencję można uzyskać [tutaj](https://purchase.aspose.com/temporary-license/).
 
-## Dodatkowe najczęściej zadawane pytania
-
 **P: Czy ochrona hasłem wpływa na rozmiar dokumentu?**  
 O: Zaszyfrowany plik jest nieco większy ze względu na narzut szyfrowania, ale wzrost zazwyczaj jest pomijalny.
 

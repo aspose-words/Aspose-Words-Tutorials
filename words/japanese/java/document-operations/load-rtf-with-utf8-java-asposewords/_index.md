@@ -154,30 +154,28 @@ A1: はい、評価モードで使用できます。ただし、有効なライ�
 A2: Aspose.Words は DOCX、PDF、HTML など複数の形式をサポートしています。
 
 **Q3: 大きなドキュメントを Aspose.Words で処理するには？**  
-A4: 十分なメモリ割り当てを確保し、ストリームベースの操作を使用して大きなファイルを効率的に処理することを検討してください。
+A3: 十分なメモリ割り当てを確保し、ストリームベースの操作を使用して大きなファイルを効率的に処理することを検討してください。
 
 **Q4: Aspose.Words をウェブアプリケーションに統合できますか？**  
-A5: はい、Java ベースのウェブアプリケーション内で使用でき、サーバー側でドキュメントデータを処理できます。
+A4: はい、Java ベースのウェブアプリケーション内で使用でき、サーバー側でドキュメントデータを処理できます。
 
 **Q5: Aspose.Words に関する問題が発生した場合、どこでサポートを受けられますか？**  
-A6: コミュニティおよびプロフェッショナルサポートは [Aspose フォーラム](https://forum.aspose.com/c/words/10) で確認してください。
+A5: コミュニティおよびプロフェッショナルサポートは [Aspose フォーラム](https://forum.aspose.com/c/words/10) で確認してください。
 
-## よくある質問
+**Q6: Aspose のライセンスをプログラムで適用するには？**  
+A6: `License license = new License(); license.setLicense("Aspose.Words.lic");` のようにライセンスファイルを読み込み、`Document` オブジェクトを作成する前に実行してください。
 
-**Q: Aspose のライセンスをプログラムで適用するには？**  
-A: `License license = new License(); license.setLicense("Aspose.Words.lic");` のようにライセンスファイルを読み込み、`Document` オブジェクトを作成する前に実行してください。
+**Q7: 読み込んだ RTF を直接 PDF に変換する方法はありますか？**  
+A7: はい、ドキュメントを読み込んだ後、`doc.save("output.pdf", SaveFormat.PDF);` を呼び出すことで変換できます。
 
-**Q: 読み込んだ RTF を直接 PDF に変換する方法はありますか？**  
-A: はい、ドキュメントを読み込んだ後、`doc.save("output.pdf", SaveFormat.PDF);` を呼び出すことで変換できます。
+**Q8: `RecognizeUtf8Text` オプションはパフォーマンスに影響しますか？**  
+A8: 影響は最小限で、UTF‑8 文字の解析段階にのみ影響します。
 
-**Q: `RecognizeUtf8Text` オプションはパフォーマンスに影響しますか？**  
-A: 影響は最小限で、UTF‑8 文字の解析段階にのみ影響します。
+**Q9: ファイルパスではなくストリームから RTF を読み込むことはできますか？**  
+A9: もちろんです。`RtfLoadOptions` を使用して `Document(InputStream, LoadOptions)` コンストラクタを利用してください。
 
-**Q: ファイルパスではなくストリームから RTF を読み込むことはできますか？**  
-A: もちろんです。`RtfLoadOptions` を使用して `Document(InputStream, LoadOptions)` コンストラクタを利用してください。
-
-**Q: 公式にサポートされている Java バージョンは？**  
-A: Aspose.Words 25.x は Java 8 から Java 21 までをサポートしています。
+**Q10: 公式にサポートされている Java バージョンは？**  
+A10: Aspose.Words 25.x は Java 8 から Java 21 までをサポートしています。
 
 ## リソース
 - **Documentation**: https://reference.aspose.com/words/java/

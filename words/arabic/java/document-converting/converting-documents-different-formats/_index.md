@@ -91,22 +91,20 @@ doc.save("output.pdf");
 ### أين يمكنني الوصول إلى وثائق Aspose.Words for Java؟
 يمكنك العثور على وثائق شاملة لـ Aspose.Words for Java على [Aspose.Words for Java API References](https://reference.aspose.com/words/java/).
 
-## أسئلة شائعة
+### كيف أحول ملف DOCX إلى HTML باستخدام Java؟
+حمّل المستند باستخدام `new Document("file.docx")` واستدعِ `doc.save("file.html", SaveFormat.HTML);`.
 
-**س: كيف أحول ملف DOCX إلى HTML باستخدام Java؟**  
-ج: حمّل المستند باستخدام `new Document("file.docx")` واستدعِ `doc.save("file.html", SaveFormat.HTML);`.
+### ما هي أفضل طريقة لتصدير DOCX كـ PDF في عملية دفعة؟
+قم بالتكرار عبر قائمة الملفات، حمّل كل ملف باستخدام `Document`، واستدعِ `save` بامتداد `.pdf`. فكر في إعادة استخدام كائن `FontSettings` واحد لتحسين الأداء.
 
-**س: ما هي أفضل طريقة لتصدير DOCX كـ PDF في عملية دفعة؟**  
-ج: قم بالتكرار عبر قائمة الملفات، حمّل كل ملف باستخدام `Document`، واستدعِ `save` بامتداد `.pdf`. فكر في إعادة استخدام كائن `FontSettings` واحد لتحسين الأداء.
+### هل يمكنني تحويل ملفات Word المحمية بكلمة مرور؟
+نعم—استخدم النسخة المتعددة `new Document("protected.docx", new LoadOptions("password"))` قبل الحفظ.
 
-**س: هل يمكنني تحويل ملفات Word المحمية بكلمة مرور؟**  
-ج: نعم—استخدم النسخة المتعددة `new Document("protected.docx", new LoadOptions("password"))` قبل الحفظ.
+### كيف يختلف “java convert document pdf” عن “export docx as pdf”؟
+كلاهما يستخدم طريقة `save` نفسها؛ الفرق مجرد دلالي. يكتشف API النوع المصدر تلقائيًا وينتج ملف PDF.
 
-**س: كيف يختلف “java convert document pdf” عن “export docx as pdf”؟**  
-ج: كلاهما يستخدم طريقة `save` نفسها؛ الفرق مجرد دلالي. يكتشف API النوع المصدر تلقائيًا وينتج ملف PDF.
-
-**س: هل هناك طريقة لتحويل Word إلى HTML مع الحفاظ على تنسيق CSS؟**  
-ج: اضبط `HtmlSaveOptions` مع `ExportCssClassNames = true` قبل استدعاء `save`.
+### هل هناك طريقة لتحويل Word إلى HTML مع الحفاظ على تنسيق CSS؟
+اضبط `HtmlSaveOptions` مع `ExportCssClassNames = true` قبل استدعاء `save`.
 
 ---
 

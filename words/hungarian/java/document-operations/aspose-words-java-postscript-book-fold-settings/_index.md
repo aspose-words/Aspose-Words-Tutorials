@@ -177,23 +177,6 @@ Növelje a dokumentumkonverzió teljesítményét az alábbiak szerint:
 | **Licenc nem található** | Hibás útvonal a `.lic` fájlhoz | Használjon abszolút útvonalat, vagy helyezze a licencfájlt az osztályútvonalra, és hivatkozzon rá ennek megfelelően. |
 | **OutOfMemoryError nagy dokumentumoknál** | A teljes dokumentum memóriába töltése | Váltson a `Document.save(OutputStream, SaveOptions)` metódusra, és ahol lehetséges, engedélyezze a streaminget. |
 
-## Gyakran feltett kérdések
-
-1. **Mi az Aspose.Words for Java?**  
-   Az Aspose.Words egy robusztus könyvtár Word dokumentumok létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
-
-2. **Hogyan kezeljem a licencelést?**  
-   Kezdje egy ingyenes próbaverzióval, kérjen ideiglenes licencet, vagy vásároljon teljes licencet a termelési használathoz.
-
-3. **Konvertálhatok más formátumokra is, mint a PostScript?**  
-   Igen, az Aspose.Words számos kimeneti formátumot támogat, többek között PDF‑et és DOCX‑et.
-
-4. **Mik a jelen útmutató előfeltételei?**  
-   Kompatibilis JDK, IDE, valamint az Aspose.Words 25.3 vagy újabb verziója szükséges.
-
-5. **Hogyan háríthatom el a konverziós problémákat?**  
-   Tekintse meg az Aspose.Words dokumentációt és a közösségi fórumokat részletes hibakeresési tippekért.
-
 ## További GYIK
 
 **K: Konvertálhatok jelszóval védett Word fájlt?**  
@@ -204,6 +187,21 @@ A: Természetesen – iteráljon egy fájlútvonal‑gyűjteményen, és minden 
 
 **K: Működik a könyvösszehajtási beállítás egyoldalas szakaszokkal?**  
 A: A beállítás szakaszonként kerül alkalmazásra; győződjön meg róla, hogy minden szakasz megfelelő oldalbeállítással rendelkezik a füzet‑oldalszámozáshoz.
+
+**K: Mi az Aspose.Words for Java?**  
+A: Az Aspose.Words egy robusztus könyvtár Word dokumentumok létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
+
+**K: Hogyan kezeljem a licencelést?**  
+A: Kezdje egy ingyenes próbaverzióval, kérjen ideiglenes licencet, vagy vásároljon teljes licencet a termelési használathoz.
+
+**K: Konvertálhatok más formátumokra is, mint a PostScript?**  
+A: Igen, az Aspose.Words számos kimeneti formátumot támogat, többek között PDF‑et és DOCX‑et.
+
+**K: Mik a jelen útmutató előfeltételei?**  
+A: Kompatibilis JDK, IDE, valamint az Aspose.Words 25.3 vagy újabb verziója szükséges.
+
+**K: Hogyan háríthatom el a konverziós problémákat?**  
+A: Tekintse meg az Aspose.Words dokumentációt és a közösségi fórumokat részletes hibakeresési tippekért.
 
 ## Források
 

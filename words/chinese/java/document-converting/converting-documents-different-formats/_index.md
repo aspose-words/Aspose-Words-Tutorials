@@ -101,22 +101,25 @@ Aspose.Words for Java 支持多种文档格式，包括 DOCX、PDF、HTML 等。
 
 完整的文档可在 [Aspose.Words for Java API References](https://reference.aspose.com/words/java/) 找到。
 
-## Frequently Asked Questions
+### How do I convert a DOCX file to HTML using Java?
 
-**Q: How do I convert a DOCX file to HTML using Java?**  
-A: Load the document with `new Document("file.docx")` and call `doc.save("file.html", SaveFormat.HTML);`.
+Load the document with `new Document("file.docx")` and call `doc.save("file.html", SaveFormat.HTML);`.
 
-**Q: What is the best way to export DOCX as PDF in a batch process?**  
-A: Loop through your file list, load each with `Document`, and call `save` with a `.pdf` extension. Consider reusing a single `FontSettings` instance for performance.
+### What is the best way to export DOCX as PDF in a batch process?
 
-**Q: Can I convert password‑protected Word files?**  
-A: Yes—use the overload `new Document("protected.docx", new LoadOptions("password"))` before saving.
+Loop through your file list, load each with `Document`, and call `save` with a `.pdf` extension. Consider reusing a single `FontSettings` instance for performance.
 
-**Q: How does “java convert document pdf” differ from “export docx as pdf”?**  
-A: Both use the same `save` method; the distinction is only semantic. The API automatically detects the source type and produces a PDF.
+### Can I convert password‑protected Word files?
 
-**Q: Is there a way to convert Word to HTML while preserving CSS styling?**  
-A: Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.
+Yes—use the overload `new Document("protected.docx", new LoadOptions("password"))` before saving.
+
+### How does “java convert document pdf” differ from “export docx as pdf”?
+
+Both use the same `save` method; the distinction is only semantic. The API automatically detects the source type and produces a PDF.
+
+### Is there a way to convert Word to HTML while preserving CSS styling?
+
+Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.
 
 ---
 

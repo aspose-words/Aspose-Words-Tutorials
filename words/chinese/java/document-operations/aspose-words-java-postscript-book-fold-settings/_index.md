@@ -175,23 +175,6 @@ public class UseBookFoldPrintingSettingsDataProvider {
 | **未找到许可证** | `.lic` 文件路径不正确 | 使用绝对路径，或将许可证文件放在类路径中并相应引用。 |
 | **大型文档出现 OutOfMemoryError** | 整个文档一次性加载到内存 | 改用 `Document.save(OutputStream, SaveOptions)`，并在可能的情况下启用流式处理。 |
 
-## 常见问答
-
-1. **什么是 Aspose.Words for Java？**  
-   Aspose.Words 是一个强大的库，用于在 Java 应用程序中创建、编辑和转换 Word 文档。
-
-2. **如何处理许可证？**  
-   您可以先使用免费试用，申请临时许可证，或购买正式许可证用于生产环境。
-
-3. **可以转换为除 PostScript 之外的其他格式吗？**  
-   可以，Aspose.Words 支持多种输出格式，包括 PDF 和 DOCX。
-
-4. **本指南的前提条件是什么？**  
-   您需要兼容的 JDK、IDE，以及 Aspose.Words 版本 25.3 或更高。
-
-5. **如何排查转换问题？**  
-   请参考 Aspose.Words 文档和社区论坛获取详细的故障排除技巧。
-
 ## 其他常见问答
 
 **问：我可以转换受密码保护的 Word 文件吗？**  
@@ -202,6 +185,21 @@ public class UseBookFoldPrintingSettingsDataProvider {
 
 **问：折页设置在单页节中有效吗？**  
 答：该设置是按节应用的；请确保每个节的页面设置正确，以实现小册子分页。
+
+**问: 什么是 Aspose.Words for Java？**  
+答: Aspose.Words 是一个强大的库，用于在 Java 应用程序中创建、编辑和转换 Word 文档。
+
+**问: 如何处理许可证？**  
+答: 您可以先使用免费试用，申请临时许可证，或购买正式许可证用于生产环境。
+
+**问: 可以转换为除 PostScript 之外的其他格式吗？**  
+答: 可以，Aspose.Words 支持多种输出格式，包括 PDF 和 DOCX。
+
+**问: 本指南的前提条件是什么？**  
+答: 您需要兼容的 JDK、IDE，以及 Aspose.Words 版本 25.3 或更高。
+
+**问: 如何排查转换问题？**  
+答: 请参考 Aspose.Words 文档和社区论坛获取详细的故障排除技巧。
 
 ## 资源
 
