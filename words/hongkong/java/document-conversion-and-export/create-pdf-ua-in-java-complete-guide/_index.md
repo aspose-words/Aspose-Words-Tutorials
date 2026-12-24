@@ -131,9 +131,6 @@ Aspose.Words for Java 支援 **50+ input and output formats**，且能在不將�
 以下是一個可直接執行的 Java 類別。將 Aspose.Words JAR 放入 classpath，將 `YOUR_DIRECTORY` 替換為實際的資料夾路徑，然後執行 `main` 方法。
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -146,7 +143,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 執行程式後會在目標資料夾產生 `ua‑compliant.pdf`。在 Acrobat Reader 中開啟，並於 *File → Properties → Description* 內驗證 **PDF/UA‑1** 標誌。

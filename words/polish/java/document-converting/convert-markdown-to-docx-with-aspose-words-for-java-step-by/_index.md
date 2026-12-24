@@ -242,6 +242,7 @@ public class MarkdownImportDemo {
 ``` | 
 
 Uruchomienie tej klasy generuje plik o nazwie **MarkdownImport.docx**, który wiernie odzwierciedla zawartość źródłowego markdown.
+```
 
 ## Kolejne kroki i powiązane tematy
 

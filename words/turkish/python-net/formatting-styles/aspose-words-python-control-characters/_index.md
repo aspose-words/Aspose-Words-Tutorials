@@ -62,7 +62,7 @@ Bu bölüm, metin içinde kontrol karakterlerinin kullanımını gösterir. Bu, 
 1. **Bir Belge ve Oluşturucu Oluşturma**
    Yeni bir tane oluşturarak başlayın `Document` nesne ve başlatma `DocumentBuilder`.
 
-    ```python
+```python
 belge = aw.Belge()
 oluşturucu = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ oluşturucu = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Belge İçeriğini Dönüştürme**
    Sayfa sonları gibi yapısal öğeler için kontrol karakterleri de dahil olmak üzere belge içeriğini bir dizeye dönüştürün.
 
-    ```python
+```python
 text_with_control_chars = f'Merhaba dünya!{aw.ControlChar.CR}' + \
                               f'Tekrar merhaba!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Kontrol Karakterleri İçeren Metin:', text_with_control_chars)
@@ -87,7 +87,7 @@ print('Kontrol Karakterleri İçeren Metin:', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ Bu bölüm, boşluklar, satır sonu işaretleri, sekmeler ve satır sonları gib
 1. **Boşluk ve Sekme Ekleme**
    Farklı türde boşluk karakterleri ve sekmeler eklemek için belirli yöntemleri kullanın.
 
-    ```python
+```python
 builder.write('Boşluktan önce.' + aw.ControlChar.SPACE_CHAR + 'Boşluktan sonra.')
 builder.write('Boşluktan önce.' + aw.ControlChar.NON_BREAKING_SPACE + 'Boşluktan sonra.')
 builder.write('Sekmeden önce.' + aw.ControlChar.TAB + 'Sekmeden sonra.')
@@ -111,7 +111,7 @@ builder.write('Sekmeden önce.' + aw.ControlChar.TAB + 'Sekmeden sonra.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Sayfa ve Bölüm Sonlarını İşleme**
    Sayfa ve bölüm sonlarını, belgenin yapısını yanlış etkilemeyecek şekilde ekleyin.
 
-    ```python
+```python
 builder.write('Paragraf sonundan önce.' + aw.ControlChar.PARAGRAPH_BREAK + 'Paragraf sonundan sonra.')
 self_check_paragraphs(oluşturucu, 3)
 
@@ -144,7 +144,7 @@ aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK ifadesini doğrulayın
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Belgeyi Kaydetme**
    Tüm değişikliklerin uygulandığından emin olmak için belgenizi kaydedin.
 
-    ```python
+```python
 doc.save("ÇIKTI_DİZİNİNİZ/ControlChar.insert_control_chars.docx")
 ```
 

@@ -62,7 +62,7 @@ Phần này trình bày cách sử dụng các ký tự điều khiển trong v�
 1. **Tạo một tài liệu và trình xây dựng**
    Bắt đầu bằng cách tạo một cái mới `Document` đối tượng và khởi tạo `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw. Tài liệu()
 người xây dựng = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ người xây dựng = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Chuyển đổi nội dung tài liệu**
    Chuyển đổi nội dung tài liệu thành chuỗi, bao gồm các ký tự điều khiển cho các thành phần cấu trúc như ngắt trang.
 
-    ```python
+```python
 text_with_control_chars = f'Xin chào thế giới!{aw.ControlChar.CR}' + \
                               f'Xin chào lần nữa!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Văn bản có ký tự điều khiển:', text_with_control_chars)
@@ -87,7 +87,7 @@ print('Văn bản có ký tự điều khiển:', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ Phần này trình bày cách chèn nhiều ký tự điều khiển khác nhau 
 1. **Chèn khoảng trắng và tab**
    Sử dụng các phương pháp cụ thể để chèn các loại ký tự khoảng trắng và tab khác nhau.
 
-    ```python
+```python
 builder.write('Trước dấu cách.' + aw.ControlChar.SPACE_CHAR + 'Sau dấu cách.')
 builder.write('Trước dấu cách.' + aw.ControlChar.NON_BREAKING_SPACE + 'Sau dấu cách.')
 builder.write('Trước tab.' + aw.ControlChar.TAB + 'Sau tab.')
@@ -111,7 +111,7 @@ builder.write('Trước tab.' + aw.ControlChar.TAB + 'Sau tab.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Xử lý ngắt trang và ngắt phần**
    Chèn ngắt trang và ngắt phần nhưng phải đảm bảo chúng không ảnh hưởng sai đến cấu trúc của tài liệu.
 
-    ```python
+```python
 builder.write('Trước khi ngắt đoạn văn.' + aw.ControlChar.PARAGRAPH_BREAK + 'Sau khi ngắt đoạn văn.')
 self_check_paragraphs(người xây dựng, 3)
 
@@ -144,7 +144,7 @@ khẳng định aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Lưu tài liệu**
    Lưu tài liệu của bạn để đảm bảo mọi thay đổi được áp dụng.
 
-    ```python
+```python
 doc.save("THƯ MỤC ĐẦU RA CỦA BẠN/ControlChar.insert_control_chars.docx")
 ```
 

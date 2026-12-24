@@ -62,7 +62,7 @@ builder = aw.DocumentBuilder(doc=doc)
 1. **ドキュメントとビルダーの作成**
    まずは新規作成 `Document` オブジェクトを初期化し、 `DocumentBuilder`。
 
-    ```python
+```python
 doc = aw.Document()
 ビルダー = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ doc = aw.Document()
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **ドキュメントコンテンツの変換**
    ページ区切りなどの構造要素の制御文字を含むドキュメントのコンテンツを文字列に変換します。
 
-    ```python
+```python
 text_with_control_chars = f'Hello world!{aw.ControlChar.CR}' + \
                               f'こんにちは！{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('制御文字を含むテキスト:', text_with_control_chars)
@@ -87,7 +87,7 @@ print('制御文字を含むテキスト:', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ print('Text with Control Characters Stripped:', stripped_output)
 1. **スペースとタブの挿入**
    特定の方法を使用して、さまざまな種類のスペース文字とタブを挿入します。
 
-    ```python
+```python
 builder.write('スペースの前。' + aw.ControlChar.SPACE_CHAR + 'スペースの後。')
 builder.write('スペースの前。' + aw.ControlChar.NON_BREAKING_SPACE + 'スペースの後。')
 builder.write('タブ前' + aw.ControlChar.TAB + 'タブ後')
@@ -111,7 +111,7 @@ builder.write('タブ前' + aw.ControlChar.TAB + 'タブ後')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **ページ区切りとセクション区切りの処理**
    ドキュメントの構造に誤った影響を与えないように注意しながら、ページ区切りとセクション区切りを挿入します。
 
-    ```python
+```python
 builder.write('段落区切りの前。' + aw.ControlChar.PARAGRAPH_BREAK + '段落区切りの後。')
 自己チェック段落(ビルダー、3)
 
@@ -144,7 +144,7 @@ aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK をアサートする
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **ドキュメントの保存**
    すべての変更が適用されていることを確認するには、ドキュメントを保存します。
 
-    ```python
+```python
 doc.save("YOUR_OUTPUT_DIRECTORY/ControlChar.insert_control_chars.docx")
 ```
 

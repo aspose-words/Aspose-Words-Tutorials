@@ -132,9 +132,6 @@ Aspose.Words for Java는 **50개 이상의 입력 및 출력 형식**을 지원�
 아래는 바로 실행 가능한 Java 클래스입니다. Aspose.Words JAR를 클래스패스에 배치하고, `YOUR_DIRECTORY`를 실제 폴더 경로로 교체한 뒤 `main` 메서드를 실행하세요.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -147,7 +144,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 프로그램을 실행하면 대상 폴더에 `ua‑compliant.pdf`가 생성됩니다. Acrobat Reader에서 열어 *File → Properties → Description* 아래에 **PDF/UA‑1** 플래그가 표시되는지 확인하세요.

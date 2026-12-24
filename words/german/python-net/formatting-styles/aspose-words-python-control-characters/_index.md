@@ -62,7 +62,7 @@ Dieser Abschnitt veranschaulicht die Verwendung von Steuerzeichen im Text. Dazu 
 1. **Erstellen eines Dokuments und eines Builders**
    Beginnen Sie mit der Erstellung eines neuen `Document` Objekt und Initialisierung des `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Dokument()
 Builder = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ Builder = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Konvertieren von Dokumentinhalten**
    Konvertieren Sie den Dokumentinhalt in eine Zeichenfolge, einschließlich Steuerzeichen für Strukturelemente wie Seitenumbrüche.
 
-    ```python
+```python
 text_with_control_chars = f'Hallo Welt!{aw.ControlChar.CR}' + \
                               f'Hallo nochmal!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 drucken('Text mit Steuerzeichen:', text_with_control_chars)
@@ -87,7 +87,7 @@ drucken('Text mit Steuerzeichen:', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ In diesem Abschnitt wird das Einfügen verschiedener Steuerzeichen in ein Dokume
 1. **Einfügen von Leerzeichen und Tabulatoren**
    Verwenden Sie spezielle Methoden, um verschiedene Arten von Leerzeichen und Tabulatoren einzufügen.
 
-    ```python
+```python
 builder.write('Vor dem Leerzeichen.' + aw.ControlChar.SPACE_CHAR + 'Nach dem Leerzeichen.')
 builder.write('Vor dem Leerzeichen.' + aw.ControlChar.NON_BREAKING_SPACE + 'Nach dem Leerzeichen.')
 builder.write('Vor Tab.' + aw.ControlChar.TAB + 'Nach Tab.')
@@ -111,7 +111,7 @@ builder.write('Vor Tab.' + aw.ControlChar.TAB + 'Nach Tab.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Umgang mit Seiten- und Abschnittsumbrüchen**
    Fügen Sie Seiten- und Abschnittsumbrüche ein und achten Sie dabei darauf, dass diese die Struktur des Dokuments nicht negativ beeinflussen.
 
-    ```python
+```python
 builder.write('Vor Absatzumbruch.' + aw.ControlChar.PARAGRAPH_BREAK + 'Nach Absatzumbruch.')
 self_check_paragraphs(Ersteller, 3)
 
@@ -144,7 +144,7 @@ behaupten aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Speichern des Dokuments**
    Speichern Sie Ihr Dokument, um sicherzustellen, dass alle Änderungen übernommen werden.
 
-    ```python
+```python
 doc.save("IHR_AUSGABEVERZEICHNIS/ControlChar.insert_control_chars.docx")
 ```
 

@@ -250,6 +250,7 @@ namespace WordToMarkdownDemo
                 }
 
                 // Update the Markdown
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

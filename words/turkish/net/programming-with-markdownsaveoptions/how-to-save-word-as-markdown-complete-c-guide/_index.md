@@ -252,6 +252,7 @@ namespace WordToMarkdownDemo
                 }
 
                 // Markdown'ı güncelle
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

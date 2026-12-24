@@ -62,7 +62,7 @@ Deze sectie demonstreert het gebruik van controletekens in tekst. Dit omvat het 
 1. **Een document en builder maken**
    Begin met het maken van een nieuwe `Document` object en initialiseren van de `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Document()
 bouwer = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ bouwer = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Documentinhoud converteren**
    Converteer de inhoud van het document naar een tekenreeks, inclusief stuurcodes voor structurele elementen zoals pagina-einden.
 
-    ```python
+```python
 text_with_control_chars = f'Hallo wereld!{aw.ControlChar.CR}' + \
                               Hallo nogmaals! {aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Tekst met controletekens:', text_with_control_chars)
@@ -87,7 +87,7 @@ print('Tekst met controletekens:', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ In dit gedeelte wordt beschreven hoe u verschillende besturingskarakters in een 
 1. **Spaties en tabs invoegen**
    Gebruik specifieke methoden om verschillende soorten spaties en tabs in te voegen.
 
-    ```python
+```python
 builder.write('Vóór spatie.' + aw.ControlChar.SPACE_CHAR + 'Na spatie.')
 builder.write('Vóór spatie.' + aw.ControlChar.NON_BREAKING_SPACE + 'Na spatie.')
 builder.write('Vóór tabblad.' + aw.ControlChar.TAB + 'Na tabblad.')
@@ -111,7 +111,7 @@ builder.write('Vóór tabblad.' + aw.ControlChar.TAB + 'Na tabblad.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Omgaan met pagina- en sectie-einden**
    Voeg pagina- en sectie-einden in, maar zorg ervoor dat dit de structuur van het document niet negatief beïnvloedt.
 
-    ```python
+```python
 builder.write('Vóór alinea-einde.' + aw.ControlChar.PARAGRAPH_BREAK + 'Na alinea-einde.')
 zelf_controle_paragrafen(bouwer, 3)
 
@@ -144,7 +144,7 @@ bevestigen aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Het document opslaan**
    Sla uw document op om er zeker van te zijn dat alle wijzigingen worden toegepast.
 
-    ```python
+```python
 doc.save("UW_UITVOERMAP/ControlChar.insert_control_chars.docx")
 ```
 

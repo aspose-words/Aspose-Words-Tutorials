@@ -204,6 +204,7 @@ public class PieChartGenerator {
         // Adjust these paths for your environment
         String inputPath = "YOUR_DIRECTORY/input.docx";
         String outputPath = "YOUR_DIRECTORY/output.docx";
+```
 
 
 ## Co warto nauczyć się dalej?

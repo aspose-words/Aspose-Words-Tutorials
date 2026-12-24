@@ -134,9 +134,6 @@ Meskipun Aspose menjamin kepatuhan ketika `PdfCompliance.PDF_UA_1` diatur, Anda 
 Berikut adalah kelas Java siap‑jalankan. Letakkan JAR Aspose.Words pada classpath, ganti `YOUR_DIRECTORY` dengan jalur folder yang sebenarnya, dan jalankan metode `main`.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -149,7 +146,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 Menjalankan program membuat `ua‑compliant.pdf` di folder target. Buka di Acrobat Reader dan verifikasi bendera **PDF/UA‑1** di bawah *File → Properties → Description*.

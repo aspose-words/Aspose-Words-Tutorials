@@ -132,9 +132,6 @@ Even though Aspose guarantees compliance when `PdfCompliance.PDF_UA_1` is set, y
 Below is a ready‑to‑run Java class. Place the Aspose.Words JAR on the classpath, replace `YOUR_DIRECTORY` with an actual folder path, and execute the `main` method.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -147,7 +144,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 Running the program creates `ua‑compliant.pdf` in the target folder. Open it in Acrobat Reader and verify the **PDF/UA‑1** flag under *File → Properties → Description*.

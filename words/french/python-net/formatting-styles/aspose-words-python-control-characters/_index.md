@@ -62,7 +62,7 @@ Cette section illustre l'utilisation des caractères de contrôle dans le texte.
 1. **Création d'un document et d'un générateur**
    Commencez par créer un nouveau `Document` objet et initialisation du `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Document()
 constructeur = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ constructeur = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Conversion du contenu du document**
    Convertissez le contenu du document en chaîne, y compris les caractères de contrôle pour les éléments structurels tels que les sauts de page.
 
-    ```python
+```python
 text_with_control_chars = f'Bonjour tout le monde !{aw.ControlChar.CR}' + \
                               f'Bonjour à nouveau ! {aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Texte avec caractères de contrôle :', text_with_control_chars)
@@ -87,7 +87,7 @@ print('Texte avec caractères de contrôle :', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ Cette section couvre l'insertion de divers caractères de contrôle dans un docu
 1. **Insertion d'espaces et de tabulations**
    Utilisez des méthodes spécifiques pour insérer différents types de caractères d’espacement et de tabulations.
 
-    ```python
+```python
 builder.write('Avant l'espace.' + aw.ControlChar.SPACE_CHAR + 'Après l'espace.')
 builder.write('Avant l'espace.' + aw.ControlChar.NON_BREAKING_SPACE + 'Après l'espace.')
 builder.write('Avant l'onglet.' + aw.ControlChar.TAB + 'Après l'onglet.')
@@ -111,7 +111,7 @@ builder.write('Avant l'onglet.' + aw.ControlChar.TAB + 'Après l'onglet.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Gestion des sauts de page et de section**
    Insérez des sauts de page et de section en vous assurant qu'ils n'affectent pas de manière incorrecte la structure du document.
 
-    ```python
+```python
 builder.write('Avant le saut de paragraphe.' + aw.ControlChar.PARAGRAPH_BREAK + 'Après le saut de paragraphe.')
 self_check_paragraphs(générateur, 3)
 
@@ -144,7 +144,7 @@ affirmer aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Sauvegarde du document**
    Enregistrez votre document pour vous assurer que toutes les modifications sont appliquées.
 
-    ```python
+```python
 doc.save("VOTRE_RÉPERTOIRES_DE_SORTIE/ControlChar.insert_control_chars.docx")
 ```
 

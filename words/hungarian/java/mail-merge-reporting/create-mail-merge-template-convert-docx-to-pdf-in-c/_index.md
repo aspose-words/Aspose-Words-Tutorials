@@ -247,6 +247,7 @@ class Program
             MailMerger.merge(template, data, merged);
             Console.WriteLine($"✅ Merged DOCX at {merged}");
         }
+```
 
 
 ## Kapcsolódó útmutatók

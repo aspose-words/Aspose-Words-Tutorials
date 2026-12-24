@@ -62,7 +62,7 @@ Det här avsnittet demonstrerar användningen av kontrolltecken i text. Detta in
 1. **Skapa ett dokument och en verktygsbyggare**
    Börja med att skapa en ny `Document` objektet och initiera `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Dokument()
 byggare = aw.Dokumentbyggare(doc=doc)
 ```
@@ -70,7 +70,7 @@ byggare = aw.Dokumentbyggare(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Konvertera dokumentinnehåll**
    Konvertera dokumentinnehållet till en sträng, inklusive kontrolltecken för strukturella element som sidbrytningar.
 
-    ```python
+```python
 text_with_control_chars = f'Hej världen!{aw.ControlChar.CR}' + \
                               f'Hej igen!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Text med kontrolltecken:', text_med_kontrolltecken)
@@ -87,7 +87,7 @@ print('Text med kontrolltecken:', text_med_kontrolltecken)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ Det här avsnittet behandlar hur man infogar olika kontrolltecken i ett dokument
 1. **Infoga mellanslag och tabbar**
    Använd specifika metoder för att infoga olika typer av mellanslag och tabbtecken.
 
-    ```python
+```python
 builder.write('Före mellanslag.' + aw.ControlChar.SPACE_CHAR + 'Efter mellanslag.')
 builder.write('Före mellanslag.' + aw.ControlChar.NON_BREAKING_SPACE + 'Efter mellanslag.')
 builder.write('Före fliken.' + aw.ControlChar.TAB + 'Efter fliken.')
@@ -111,7 +111,7 @@ builder.write('Före fliken.' + aw.ControlChar.TAB + 'Efter fliken.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Hantera sid- och avsnittsbrytningar**
    Infoga sid- och avsnittsbrytningar och se till att de inte påverkar dokumentets struktur felaktigt.
 
-    ```python
+```python
 builder.write('Före styckebrytning.' + aw.ControlChar.PARAGRAPH_BREAK + 'Efter styckebrytning.')
 self_check_paragraphs(byggare, 3)
 
@@ -144,7 +144,7 @@ assert aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Spara dokumentet**
    Spara ditt dokument för att säkerställa att alla ändringar tillämpas.
 
-    ```python
+```python
 doc.save("DIN_UTMATNINGSKATALOG/ControlChar.insert_control_chars.docx")
 ```
 

@@ -55,7 +55,6 @@ A tartalomjegyzék megjelenését testreszabhatja a betűtípusok, stílusok és
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## A tartalomjegyzék formázása
 

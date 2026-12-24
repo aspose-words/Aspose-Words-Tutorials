@@ -62,7 +62,7 @@ builder = aw.DocumentBuilder(doc=doc)
 1. **إنشاء مستند ومنشئ**
    ابدأ بإنشاء حساب جديد `Document` الكائن وتهيئة `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Document()
 المنشئ = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ doc = aw.Document()
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **تحويل محتوى المستند**
    تحويل محتوى المستند إلى سلسلة، بما في ذلك أحرف التحكم للعناصر الهيكلية مثل فواصل الصفحات.
 
-    ```python
+```python
 text_with_control_chars = f'مرحبا بالعالم!{aw.ControlChar.CR}' + \
                               مرحباً مرة أخرى!{aw.ControlChar.CR} + aw.ControlChar.PAGE_BREAK
 طباعة('نص مع أحرف التحكم:', text_with_control_chars)
@@ -87,7 +87,7 @@ text_with_control_chars = f'مرحبا بالعالم!{aw.ControlChar.CR}' + \
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ print('Text with Control Characters Stripped:', stripped_output)
 1. **إدراج المسافات وعلامات التبويب**
    استخدم طرقًا محددة لإدراج أنواع مختلفة من أحرف المسافة وعلامات التبويب.
 
-    ```python
+```python
 builder.write('قبل المسافة.' + aw.ControlChar.SPACE_CHAR + 'بعد المسافة.')
 builder.write('قبل المسافة.' + aw.ControlChar.NON_BREAKING_SPACE + 'بعد المسافة.')
 builder.write('قبل علامة التبويب.' + aw.ControlChar.TAB + 'بعد علامة التبويب.')
@@ -111,7 +111,7 @@ builder.write('قبل علامة التبويب.' + aw.ControlChar.TAB + 'بعد
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **التعامل مع فواصل الصفحات والأقسام**
    قم بإدراج فواصل الصفحات والأقسام مع التأكد من أنها لا تؤثر على بنية المستند بشكل غير صحيح.
 
-    ```python
+```python
 builder.write('قبل فاصل الفقرة.' + aw.ControlChar.PARAGRAPH_BREAK + 'بعد فاصل الفقرة.')
 self_check_paragraphs(المنشئ، 3)
 
@@ -144,7 +144,7 @@ builder.write('قبل فاصل الصفحة.' + aw.ControlChar.PAGE_BREAK + 'ب�
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **حفظ المستند**
    احفظ مستندك للتأكد من تطبيق كافة التغييرات.
 
-    ```python
+```python
 حفظ المستند ("دليل الإخراج الخاص بك/ControlChar.insert_control_chars.docx")
 ```
 

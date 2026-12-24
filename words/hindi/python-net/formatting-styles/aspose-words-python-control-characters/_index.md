@@ -62,7 +62,7 @@ builder = aw.DocumentBuilder(doc=doc)
 1. **दस्तावेज़ और बिल्डर बनाना**
    एक नया निर्माण करके प्रारंभ करें `Document` ऑब्जेक्ट और आरंभीकरण `DocumentBuilder`.
 
-    ```python
+```python
 दस्तावेज़ = aw.Document()
 बिल्डर = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ builder = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **दस्तावेज़ सामग्री परिवर्तित करना**
    दस्तावेज़ की सामग्री को स्ट्रिंग में परिवर्तित करें, जिसमें पृष्ठ विराम जैसे संरचनात्मक तत्वों के लिए नियंत्रण वर्ण शामिल हों।
 
-    ```python
+```python
 text_with_control_chars = f'नमस्ते दुनिया!{aw.ControlChar.CR}' + \
                               f'नमस्ते फिर से!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 प्रिंट('नियंत्रण वर्णों वाला पाठ:', text_with_control_chars)
@@ -87,7 +87,7 @@ text_with_control_chars = f'नमस्ते दुनिया!{aw.ControlCha
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ print('Text with Control Characters Stripped:', stripped_output)
 1. **रिक्त स्थान और टैब सम्मिलित करना**
    विभिन्न प्रकार के स्पेस वर्ण और टैब सम्मिलित करने के लिए विशिष्ट विधियों का उपयोग करें।
 
-    ```python
+```python
 builder.write('स्पेस से पहले.' + aw.ControlChar.SPACE_CHAR + 'स्पेस के बाद.')
 builder.write('स्पेस से पहले.' + aw.ControlChar.NON_BREAKING_SPACE + 'स्पेस के बाद.')
 builder.write('टैब से पहले.' + aw.ControlChar.TAB + 'टैब के बाद.')
@@ -111,7 +111,7 @@ builder.write('टैब से पहले.' + aw.ControlChar.TAB + 'टैब
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **पृष्ठ और अनुभाग विराम को संभालना**
    पृष्ठ और अनुभाग विराम सम्मिलित करते समय यह सुनिश्चित करें कि वे दस्तावेज़ की संरचना को गलत तरीके से प्रभावित न करें।
 
-    ```python
+```python
 builder.write('पैराग्राफ ब्रेक से पहले.' + aw.ControlChar.PARAGRAPH_BREAK + 'पैराग्राफ ब्रेक के बाद.')
 self_check_paragraphs(बिल्डर, 3)
 
@@ -144,7 +144,7 @@ aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK का दावा �
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **दस्तावेज़ को सहेजना**
    यह सुनिश्चित करने के लिए कि सभी परिवर्तन लागू हो गए हैं, अपने दस्तावेज़ को सहेजें.
 
-    ```python
+```python
 doc.save("YOUR_OUTPUT_DIRECTORY/ControlChar.insert_control_chars.docx")
 ```
 

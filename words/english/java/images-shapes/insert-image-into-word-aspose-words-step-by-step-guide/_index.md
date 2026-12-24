@@ -211,6 +211,7 @@ import com.aspose.words.*;
 
 public class InsertAndHideImage {
     public static void main(String
+```
 
 
 ## What Should You Learn Next?

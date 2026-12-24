@@ -238,6 +238,7 @@ When you run the program (e.g., `dotnet run`), you should see something similar 
 
 ```
 Loaded document: C:\Projects\Summarizer
+```
 
 
 ## What Should You Learn Next?

@@ -132,9 +132,6 @@ Aspose.Words for Java 支持 **50 多种输入和输出格式**，并且能够�
 以下是一个可直接运行的 Java 类。将 Aspose.Words JAR 放在类路径上，将 `YOUR_DIRECTORY` 替换为实际文件夹路径，然后执行 `main` 方法。
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -147,7 +144,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 运行程序后会在目标文件夹中生成 `ua‑compliant.pdf`。在 Acrobat Reader 中打开它，并在 *文件 → 属性 → 描述* 下验证 **PDF/UA‑1** 标志。

@@ -55,7 +55,6 @@ U kunt het uiterlijk van uw inhoudsopgave aanpassen door lettertypen, stijlen en
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## De inhoudsopgave stylen
 

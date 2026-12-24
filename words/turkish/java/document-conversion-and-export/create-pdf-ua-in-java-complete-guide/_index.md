@@ -134,9 +134,6 @@ Word belgenizi yükleyin, PDF seçeneklerini yapılandırın ve sonucu kaydedin 
 Aşağıda çalıştırmaya hazır bir Java sınıfı bulunmaktadır. Aspose.Words JAR'ını sınıf yoluna koyun, `YOUR_DIRECTORY`'yi gerçek bir klasör yolu ile değiştirin ve `main` metodunu çalıştırın.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -149,7 +146,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 Programı çalıştırmak, hedef klasörde `ua‑compliant.pdf` dosyasını oluşturur. Acrobat Reader'da açın ve *File → Properties → Description* altında **PDF/UA‑1** bayrağını doğrulayın.

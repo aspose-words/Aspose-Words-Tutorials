@@ -62,7 +62,7 @@ Ez a szakasz bemutatja a vezérlőkarakterek használatát a szövegben. Ez mag�
 1. **Dokumentum és szerkesztő létrehozása**
    Kezdje egy új létrehozásával `Document` objektum és inicializálása `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Dokumentum()
 builder = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ builder = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Dokumentumtartalom konvertálása**
    Alakítsa át a dokumentum tartalmát karakterlánccá, beleértve a szerkezeti elemek, például az oldaltörések vezérlőkaraktereit is.
 
-    ```python
+```python
 text_with_control_chars = f'Helló világ!{aw.ControlChar.CR}' + \
                               f'Szia újra!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Szöveg vezérlőkarakterekkel:', text_with_control_chars)
@@ -87,7 +87,7 @@ print('Szöveg vezérlőkarakterekkel:', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ Ez a szakasz különféle vezérlőkarakterek dokumentumba való beszúrását t
 1. **Szóközök és tabulátorok beszúrása**
    Különböző típusú szóközök és tabulátorok beszúrásához használjon speciális módszereket.
 
-    ```python
+```python
 builder.write('Szóköz előtt.' + aw.ControlChar.SPACE_CHAR + 'Szóköz után.')
 builder.write('Szóköz előtt.' + aw.ControlChar.NON_BREAKING_SPACE + 'Szóköz után.')
 builder.write('Tabulátor előtt.' + aw.ControlChar.TAB + 'Tabulátor után.')
@@ -111,7 +111,7 @@ builder.write('Tabulátor előtt.' + aw.ControlChar.TAB + 'Tabulátor után.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Oldal- és szakasztörések kezelése**
    Oldal- és szakasztöréseket illesszen be, ügyelve arra, hogy azok ne befolyásolják helytelenül a dokumentum szerkezetét.
 
-    ```python
+```python
 builder.write('Bekezdéstörés előtt.' + aw.ControlChar.PARAGRAPH_BREAK + 'Bekezdéstörés után.')
 önellenőrző_bekezdések(építő, 3)
 
@@ -144,7 +144,7 @@ assert aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **A dokumentum mentése**
    Mentse el a dokumentumot, hogy minden módosítás érvénybe lépjen.
 
-    ```python
+```python
 doc.save("A_KIMENETI_KÖNYVTÁR/VezérlőKarakter.vezérlő_karakter_beszúrása.docx")
 ```
 

@@ -55,7 +55,6 @@ Sie können das Erscheinungsbild Ihres Inhaltsverzeichnisses anpassen, indem Sie
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## Gestaltung des Inhaltsverzeichnisses
 

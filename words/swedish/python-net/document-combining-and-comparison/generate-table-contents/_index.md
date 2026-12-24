@@ -55,7 +55,6 @@ Du kan anpassa utseendet på din innehållsförteckning genom att justera tecken
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## Styla innehållsförteckningen
 

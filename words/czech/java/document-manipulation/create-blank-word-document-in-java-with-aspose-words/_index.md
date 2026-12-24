@@ -199,6 +199,7 @@ public class SDTDemo {
         sdt.setPlaceholderName("Enter name here");        // set placeholder text
 
         // Step 5
+```
 
 
 ## Co byste se měli naučit dál?

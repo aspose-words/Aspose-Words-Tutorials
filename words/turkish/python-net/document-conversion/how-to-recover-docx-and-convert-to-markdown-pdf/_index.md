@@ -205,6 +205,7 @@ if __name__ == "__main__":
     source_docx = "YOUR_DIRECTORY/corrupted.docx"
     destination_folder = "YOUR_DIRECTORY"
     recover_and_convert(source_docx, destination
+```
 
 
 ## Sonra Ne Öğrenmelisiniz?

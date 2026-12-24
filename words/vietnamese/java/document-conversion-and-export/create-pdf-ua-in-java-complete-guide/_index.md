@@ -134,9 +134,6 @@ Mặc dù Aspose đảm bảo tuân thủ khi đặt `PdfCompliance.PDF_UA_1`, b
 Dưới đây là một lớp Java sẵn sàng chạy. Đặt JAR Aspose.Words vào classpath, thay thế `YOUR_DIRECTORY` bằng đường dẫn thư mục thực tế, và thực thi phương thức `main`.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -149,7 +146,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 Chạy chương trình sẽ tạo `ua‑compliant.pdf` trong thư mục đích. Mở nó trong Acrobat Reader và xác minh cờ **PDF/UA‑1** dưới *File → Properties → Description*.

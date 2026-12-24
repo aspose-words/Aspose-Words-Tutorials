@@ -62,7 +62,7 @@ Bagian ini menunjukkan penggunaan karakter kontrol dalam teks. Ini termasuk meng
 1. **Membuat Dokumen dan Builder**
    Mulailah dengan membuat yang baru `Document` objek dan inisialisasi `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Dokumen()
 pembangun = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ pembangun = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Mengonversi Konten Dokumen**
    Mengubah konten dokumen menjadi string, termasuk karakter kontrol untuk elemen struktural seperti hentian halaman.
 
-    ```python
+```python
 teks_dengan_karakter_kontrol = f'Halo dunia!{aw.ControlChar.CR}' + \
                               f'Halo lagi!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Teks dengan Karakter Kontrol:', text_with_control_chars)
@@ -87,7 +87,7 @@ print('Teks dengan Karakter Kontrol:', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ Bagian ini mencakup penyisipan berbagai karakter kontrol ke dalam dokumen, seper
 1. **Memasukkan Spasi dan Tab**
    Gunakan metode khusus untuk menyisipkan berbagai jenis karakter spasi dan tab.
 
-    ```python
+```python
 builder.write('Sebelum spasi.' + aw.ControlChar.SPACE_CHAR + 'Setelah spasi.')
 builder.write('Sebelum spasi.' + aw.ControlChar.NON_BREAKING_SPACE + 'Setelah spasi.')
 builder.write('Sebelum tab.' + aw.ControlChar.TAB + 'Setelah tab.')
@@ -111,7 +111,7 @@ builder.write('Sebelum tab.' + aw.ControlChar.TAB + 'Setelah tab.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Menangani Hentian Halaman dan Bagian**
    Sisipkan jeda halaman dan bagian sambil memastikan hal tersebut tidak memengaruhi struktur dokumen secara tidak benar.
 
-    ```python
+```python
 builder.write('Sebelum jeda paragraf.' + aw.ControlChar.PARAGRAF_BREAK + 'Setelah jeda paragraf.')
 self_check_paragraphs(pembangun, 3)
 
@@ -144,7 +144,7 @@ menegaskan aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Menyimpan Dokumen**
    Simpan dokumen Anda untuk memastikan semua perubahan diterapkan.
 
-    ```python
+```python
 doc.save("DIREKTORI_KELUARAN_ANDA/ControlChar.masukkan_karakter_kontrol.docx")
 ```
 

@@ -55,7 +55,6 @@ for para in doc.get_child_nodes(aw.NodeType.PARAGRAPH, True):
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## 목차 스타일링
 

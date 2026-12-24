@@ -62,7 +62,7 @@ builder = aw.DocumentBuilder(doc=doc)
 1. **Δημιουργία εγγράφου και δόμησης**
    Ξεκινήστε δημιουργώντας ένα νέο `Document` αντικείμενο και αρχικοποίηση του `DocumentBuilder`.
 
-    ```python
+```python
 έγγραφο = aw.Έγγραφο()
 builder = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ builder = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Μετατροπή περιεχομένου εγγράφου**
    Μετατρέψτε το περιεχόμενο του εγγράφου σε συμβολοσειρά, συμπεριλαμβανομένων χαρακτήρων ελέγχου για δομικά στοιχεία, όπως αλλαγές σελίδας.
 
-    ```python
+```python
 text_with_control_chars = f'Γεια σου κόσμε!{aw.ControlChar.CR}' + \
                               Γεια σας ξανά!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 εκτύπωση('Κείμενο με χαρακτήρες ελέγχου:', text_with_control_chars)
@@ -87,7 +87,7 @@ text_with_control_chars = f'Γεια σου κόσμε!{aw.ControlChar.CR}' + \
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ print('Text with Control Characters Stripped:', stripped_output)
 1. **Εισαγωγή κενών και στηλοθετών**
    Χρησιμοποιήστε συγκεκριμένες μεθόδους για να εισαγάγετε διαφορετικούς τύπους χαρακτήρων διαστήματος και στηλοθετών.
 
-    ```python
+```python
 builder.write('Πριν από το κενό.' + aw.ControlChar.SPACE_CHAR + 'Μετά το κενό.')
 builder.write('Πριν από το κενό.' + aw.ControlChar.NON_BREAKING_SPACE + 'Μετά το κενό.')
 builder.write('Πριν από την καρτέλα.' + aw.ControlChar.TAB + 'Μετά την καρτέλα.')
@@ -111,7 +111,7 @@ builder.write('Πριν από την καρτέλα.' + aw.ControlChar.TAB + '�
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Χειρισμός αλλαγών σελίδας και ενότητας**
    Εισαγάγετε αλλαγές σελίδας και ενότητας, διασφαλίζοντας ότι δεν επηρεάζουν εσφαλμένα τη δομή του εγγράφου.
 
-    ```python
+```python
 builder.write('Πριν από την αλλαγή παραγράφου.' + aw.ControlChar.PARAGRAPH_BREAK + 'Μετά την αλλαγή παραγράφου.')
 self_check_paragraphs(εργαλείο δημιουργίας, 3)
 
@@ -144,7 +144,7 @@ builder.write('Πριν από την αλλαγή σελίδας.' + aw.Control
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Αποθήκευση του εγγράφου**
    Αποθηκεύστε το έγγραφό σας για να βεβαιωθείτε ότι έχουν εφαρμοστεί όλες οι αλλαγές.
 
-    ```python
+```python
 doc.save("ΚΑΤΑΛΟΓΟΣ_ΕΞΟΔΟΥ_ΣΑΣ/Χαρακτήρας_Ελέγχου.εισαγωγή_χαρακτήρων_ελέγχου.docx")
 ```
 

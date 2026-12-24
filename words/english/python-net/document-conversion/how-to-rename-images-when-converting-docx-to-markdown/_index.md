@@ -254,6 +254,7 @@ output_md = "YOUR_DIRECTORY/CustomResources.md"
 doc.save(output_md, md_options)
 
 print(f"✅ Markdown
+```
 
 
 ## What Should You Learn Next?

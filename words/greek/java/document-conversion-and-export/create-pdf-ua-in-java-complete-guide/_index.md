@@ -134,9 +134,6 @@ url: /el/java/document-conversion-and-export/create-pdf-ua-in-java-complete-guid
 Παρακάτω υπάρχει μια έτοιμη προς εκτέλεση κλάση Java. Τοποθετήστε το JAR του Aspose.Words στο classpath, αντικαταστήστε το `YOUR_DIRECTORY` με μια πραγματική διαδρομή φακέλου, και εκτελέστε τη μέθοδο `main`.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -149,7 +146,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 Η εκτέλεση του προγράμματος δημιουργεί το `ua‑compliant.pdf` στον φάκελο προορισμού. Ανοίξτε το στο Acrobat Reader και επαληθεύστε τη σημαία **PDF/UA‑1** κάτω από *File → Properties → Description*.

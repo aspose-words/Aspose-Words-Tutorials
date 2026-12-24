@@ -134,9 +134,6 @@ Bár az Aspose garantálja a megfelelőséget, ha a `PdfCompliance.PDF_UA_1` be 
 Az alábbiakban egy kész‑a‑futtatásra Java osztály található. Helyezze az Aspose.Words JAR-t a classpath-ra, cserélje le a `YOUR_DIRECTORY`-t egy valós mappára, és futtassa a `main` metódust.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -149,7 +146,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 A program futtatása létrehozza a `ua‑compliant.pdf` fájlt a célmappában. Nyissa meg az Acrobat Readerben, és ellenőrizze a **PDF/UA‑1** jelzőt a *File → Properties → Description* alatt.

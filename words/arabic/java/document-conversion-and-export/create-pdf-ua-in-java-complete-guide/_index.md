@@ -132,9 +132,6 @@ Aspose.Words for Java يدعم **أكثر من 50 تنسيقًا للإدخال 
 فيما يلي فئة Java جاهزة للتنفيذ. ضع ملف JAR الخاص بـ Aspose.Words على مسار الـ classpath، استبدل `YOUR_DIRECTORY` بمسار فعلي، ثم نفّذ طريقة `main`.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -147,7 +144,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 تشغيل البرنامج يُنشئ ملف `ua‑compliant.pdf` في المجلد المستهدف. افتحه في Acrobat Reader وتحقق من علم **PDF/UA‑1** تحت *File → Properties → Description*.

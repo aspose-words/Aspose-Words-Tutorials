@@ -62,7 +62,7 @@ builder = aw.DocumentBuilder(doc=doc)
 1. **문서 및 빌더 만들기**
    새로운 것을 만들어서 시작하세요 `Document` 객체를 생성하고 초기화합니다. `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.문서()
 빌더 = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ doc = aw.문서()
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **문서 콘텐츠 변환**
    구조적 요소(예: 페이지 나누기)에 대한 제어 문자를 포함하여 문서 내용을 문자열로 변환합니다.
 
-    ```python
+```python
 text_with_control_chars = f'안녕하세요!{aw.ControlChar.CR}' + \
                               f'안녕하세요!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('제어 문자가 포함된 텍스트:', text_with_control_chars)
@@ -87,7 +87,7 @@ print('제어 문자가 포함된 텍스트:', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ print('Text with Control Characters Stripped:', stripped_output)
 1. **공백 및 탭 삽입**
    다양한 유형의 공백 문자와 탭을 삽입하려면 특정 방법을 사용합니다.
 
-    ```python
+```python
 builder.write('공백 앞에.' + aw.ControlChar.SPACE_CHAR + '공백 뒤에.')
 builder.write('공백 앞에.' + aw.ControlChar.NON_BREAKING_SPACE + '공백 뒤에.')
 builder.write('탭 이전.' + aw.ControlChar.TAB + '탭 이후.')
@@ -111,7 +111,7 @@ builder.write('탭 이전.' + aw.ControlChar.TAB + '탭 이후.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **페이지 및 섹션 나누기 처리**
    문서의 구조에 잘못된 영향을 미치지 않도록 주의하면서 페이지와 섹션 나누기를 삽입합니다.
 
-    ```python
+```python
 builder.write('단락 나누기 전.' + aw.ControlChar.PARAGRAPH_BREAK + '단락 나누기 후.')
 자체 검사 문단(빌더, 3)
 
@@ -144,7 +144,7 @@ aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK를 주장합니다.
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **문서 저장**
    모든 변경 사항이 적용되었는지 확인하려면 문서를 저장하세요.
 
-    ```python
+```python
 doc.save("당신의_출력_디렉토리/ControlChar.insert_control_chars.docx")
 ```
 

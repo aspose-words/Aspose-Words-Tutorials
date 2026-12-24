@@ -56,7 +56,6 @@ You can customize the appearance of your table of contents by adjusting fonts, s
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## Styling the Table of Contents
 

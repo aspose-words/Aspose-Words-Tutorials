@@ -55,7 +55,6 @@ Bạn có thể tùy chỉnh giao diện của mục lục bằng cách điều 
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## Định dạng mục lục
 

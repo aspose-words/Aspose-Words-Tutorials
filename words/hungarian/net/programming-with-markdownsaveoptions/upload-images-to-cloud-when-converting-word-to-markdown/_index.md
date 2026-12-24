@@ -241,6 +241,7 @@ A program futtatása `sample.docx`‑szel, amely két képet tartalmaz, a követ
   ```markdown
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
+  ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

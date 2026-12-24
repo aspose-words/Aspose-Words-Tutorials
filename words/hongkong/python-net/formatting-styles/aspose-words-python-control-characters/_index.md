@@ -62,7 +62,7 @@ builder = aw.DocumentBuilder(doc=doc)
 1. **建立文件和建構器**
    首先創建一個新的 `Document` 物件並初始化 `DocumentBuilder`。
 
-    ```python
+```python
 doc = aw.Document()
 建構器 = aw.DocumentBuilder（doc=doc）
 ```
@@ -70,7 +70,7 @@ doc = aw.Document()
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **轉換文檔內容**
    將文件內容轉換為字串，包括分頁符號等結構元素的控製字元。
 
-    ```python
+```python
 text_with_control_chars = f'你好，世界！ {aw.ControlChar.CR}' + \
                               f'再次問好！ {aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('帶有控製字元的文字：', text_with_control_chars)
@@ -87,7 +87,7 @@ print('帶有控製字元的文字：', text_with_control_chars)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ print('Text with Control Characters Stripped:', stripped_output)
 1. **插入空格和製表符**
    使用特定的方法插入不同類型的空格字元和製表符。
 
-    ```python
+```python
 builder.write('空格前。' + aw.ControlChar.SPACE_CHAR + '空格後。')
 builder.write('空格前。' + aw.ControlChar.NON_BREAKING_SPACE + '空格後。')
 builder.write('製表符之前。' + aw.ControlChar.TAB + '製表符之後。')
@@ -111,7 +111,7 @@ builder.write('製表符之前。' + aw.ControlChar.TAB + '製表符之後。')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **處理分頁符號和分節符**
    插入分頁符和分節符，同時確保它們不會錯誤地影響文件的結構。
 
-    ```python
+```python
 builder.write('段落分隔前。' + aw.ControlChar.PARAGRAPH_BREAK + '段落分隔後。')
 self_check_paragraphs（生成器，3）
 
@@ -144,7 +144,7 @@ builder.write('分頁符號之前。' + aw.ControlChar.PAGE_BREAK + '分頁符�
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **儲存文件**
    儲存您的文件以確保所有變更都已套用。
 
-    ```python
+```python
 doc.save("您的輸出目錄/ControlChar.insert_control_chars.docx")
 ```
 

@@ -240,6 +240,7 @@ Wanneer je het programma uitvoert (bijv. `dotnet run`), zie je iets vergelijkbaa
 
 ```
 Loaded document: C:\Projects\Summarizer
+```
 
 
 ## Wat moet je hierna leren?

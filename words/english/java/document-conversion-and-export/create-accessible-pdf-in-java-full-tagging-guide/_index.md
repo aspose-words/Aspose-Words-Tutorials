@@ -239,6 +239,7 @@ public class AccessiblePdfDemo {
         page.getParagraphs().add(fragment);
 
         // Optional: set metadata for better accessibility
+```
 
 
 ## Related Tutorials

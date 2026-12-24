@@ -62,7 +62,7 @@ Tato část ukazuje použití řídicích znaků v textu. To zahrnuje převod ob
 1. **Vytvoření dokumentu a nástroje pro tvorbu**
    Začněte vytvořením nového `Document` objektu a inicializace `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Dokument()
 builder = aw.TvůrceDokumentů(doc=doc)
 ```
@@ -70,7 +70,7 @@ builder = aw.TvůrceDokumentů(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Převod obsahu dokumentu**
    Převeďte obsah dokumentu na řetězec, včetně řídicích znaků pro strukturální prvky, jako jsou zalomení stránek.
 
-    ```python
+```python
 text_with_control_chars = f'Ahoj světe!{aw.ControlChar.CR}' + \
                               f'Zdravím znovu!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Text s řídicími znaky:', text_s_řídicími_znaky)
@@ -87,7 +87,7 @@ print('Text s řídicími znaky:', text_s_řídicími_znaky)
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ Tato část se zabývá vkládáním různých řídicích znaků do dokumentu, 
 1. **Vkládání mezer a tabulátorů**
    Pro vkládání různých typů mezer a tabulátorů použijte specifické metody.
 
-    ```python
+```python
 builder.write('Před mezerou.' + aw.ControlChar.SPACE_CHAR + 'Za mezerou.')
 builder.write('Před mezerou.' + aw.ControlChar.NON_BREAKING_SPACE + 'Za mezerou.')
 builder.write('Před tabulací.' + aw.ControlChar.TAB + 'Za tabulací.')
@@ -111,7 +111,7 @@ builder.write('Před tabulací.' + aw.ControlChar.TAB + 'Za tabulací.')
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Zpracování zalomení stránek a oddílů**
    Vkládejte zalomení stránek a oddílů a ujistěte se, že neovlivní strukturu dokumentu nesprávně.
 
-    ```python
+```python
 builder.write('Před zalomením odstavce.' + aw.ControlChar.PARAGRAPH_BREAK + 'Za zalomením odstavce.')
 self_check_paragraphs(builder, 3)
 
@@ -144,7 +144,7 @@ assert aw.ControlChar.PAGE_BREAK == aw.ControlChar.SECTION_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Uložení dokumentu**
    Uložte dokument, abyste se ujistili, že se projeví všechny změny.
 
-    ```python
+```python
 doc.save("VÁŠ_VÝSTUPNÍ_ADRESÁŘ/ControlChar.vložit_řídicí_znaky.docx")
 ```
 

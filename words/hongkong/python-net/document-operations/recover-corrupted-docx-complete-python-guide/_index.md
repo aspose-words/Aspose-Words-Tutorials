@@ -235,6 +235,7 @@ load_options.recovery_mode = aw.loading.RecoveryMode.RECOVER
 try:
     doc = aw.Document(INPUT_PATH, load_options)
     print("✅ Document loaded
+```
 
 
 ## 接下來你應該學什麼？

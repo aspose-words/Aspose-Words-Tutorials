@@ -184,6 +184,7 @@ if __name__ == "__main__":
     # Update these paths to match your environment
     INPUT_PATH = "YOUR_DIRECTORY/math.docx"
     OUTPUT_PATH = "
+```
 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

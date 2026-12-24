@@ -54,8 +54,7 @@ Anda dapat menyesuaikan tampilan daftar isi dengan menyesuaikan font, gaya, dan 
 # Sesuaikan tampilan daftar isi
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
-" "Bahasa Indonesia"`
-``
+```
 
 ## Menata Daftar Isi
 

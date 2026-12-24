@@ -62,7 +62,7 @@ builder = aw.DocumentBuilder(doc=doc)
 1. **Создание документа и конструктора**
    Начните с создания нового `Document` объект и инициализация `DocumentBuilder`.
 
-    ```python
+```python
 doc = aw.Документ()
 строитель = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ doc = aw.Документ()
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **Преобразование содержимого документа**
    Преобразуйте содержимое документа в строку, включая управляющие символы для структурных элементов, таких как разрывы страниц.
 
-    ```python
+```python
 text_with_control_chars = f'Привет, мир!{aw.ControlChar.CR}' + \
                               f'Приветствую снова!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 print('Текст с управляющими символами:', text_with_control_chars)
@@ -87,7 +87,7 @@ print('Текст с управляющими символами:', text_with_co
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ print('Text with Control Characters Stripped:', stripped_output)
 1. **Вставка пробелов и табуляции**
    Используйте специальные методы для вставки различных типов пробелов и символов табуляции.
 
-    ```python
+```python
 builder.write('Перед пробелом.' + aw.ControlChar.SPACE_CHAR + 'После пробела.')
 builder.write('Перед пробелом.' + aw.ControlChar.NON_BREAKING_SPACE + 'После пробела.')
 builder.write('Перед табуляцией.' + aw.ControlChar.TAB + 'После табуляции.')
@@ -111,7 +111,7 @@ builder.write('Перед табуляцией.' + aw.ControlChar.TAB + 'Пос�
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **Обработка разрывов страниц и разделов**
    Вставляйте разрывы страниц и разделов, следя за тем, чтобы они не влияли неправильно на структуру документа.
 
-    ```python
+```python
 builder.write('Перед разрывом абзаца.' + aw.ControlChar.PARAGRAPH_BREAK + 'После разрыва абзаца.')
 self_check_paragraphs(строитель, 3)
 
@@ -144,7 +144,7 @@ builder.write('Перед разрывом страницы.' + aw.ControlChar.P
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **Сохранение документа**
    Сохраните документ, чтобы убедиться, что все изменения вступили в силу.
 
-    ```python
+```python
 doc.save("ВАШ_ВЫХОДНОЙ_КАТАЛОГ/ControlChar.insert_control_chars.docx")
 ```
 

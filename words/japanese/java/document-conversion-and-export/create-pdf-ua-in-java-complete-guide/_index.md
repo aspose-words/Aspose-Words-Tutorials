@@ -132,9 +132,6 @@ Word 文書を読み込み、PDF オプションを設定し、結果を保存�
 以下は実行可能な Java クラスです。Aspose.Words JAR をクラスパスに配置し、`YOUR_DIRECTORY` を実際のフォルダパスに置き換えて、`main` メソッドを実行してください。
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -147,7 +144,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 プログラムを実行すると、ターゲットフォルダに `ua‑compliant.pdf` が作成されます。Acrobat Reader で開き、*File → Properties → Description* に表示される **PDF/UA‑1** フラグを確認してください。

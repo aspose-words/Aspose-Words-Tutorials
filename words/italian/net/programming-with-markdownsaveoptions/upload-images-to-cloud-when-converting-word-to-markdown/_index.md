@@ -241,6 +241,7 @@ Eseguendo il programma con `sample.docx` che contiene due immagini otterrai:
   ```markdown
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
+  ```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

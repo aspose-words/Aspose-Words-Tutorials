@@ -248,6 +248,7 @@ void AddCustomNoteTag(Document doc, string noteText)
     noteParagraph.ParagraphFormat.StyleIdentifier = StyleIdentifier.Note;
 
     // Insert at
+```
 
 
 ## What Should You Learn Next?

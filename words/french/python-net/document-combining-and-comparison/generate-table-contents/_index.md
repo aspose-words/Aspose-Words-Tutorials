@@ -55,7 +55,6 @@ Vous pouvez personnaliser l'apparence de votre table des matières en ajustant l
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## Styliser la table des matières
 

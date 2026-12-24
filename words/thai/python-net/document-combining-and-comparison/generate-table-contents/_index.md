@@ -54,8 +54,7 @@ for para in doc.get_child_nodes(aw.NodeType.PARAGRAPH, True):
 # ปรับแต่งรูปลักษณ์ของสารบัญ
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
--`
-``
+```
 
 ## การจัดรูปแบบสารบัญ
 

@@ -241,6 +241,7 @@ Uruchomienie programu z `sample.docx`, który zawiera dwa obrazy, spowoduje wyge
   ```markdown
   ![Image 1](https://myaccount.blob.core.windows.net/images/image001.png)
   ![Image 2
+  ```
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

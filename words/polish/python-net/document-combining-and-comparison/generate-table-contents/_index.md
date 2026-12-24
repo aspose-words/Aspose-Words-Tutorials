@@ -55,7 +55,6 @@ Możesz dostosować wygląd spisu treści, dostosowując czcionki, style i forma
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
 ```
-``
 
 ## Stylizowanie spisu treści
 

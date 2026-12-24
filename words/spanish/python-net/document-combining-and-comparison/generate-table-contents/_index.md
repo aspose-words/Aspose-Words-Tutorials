@@ -54,8 +54,7 @@ Puedes personalizar la apariencia de tu tabla de contenido ajustando las fuentes
 # Personalizar la apariencia de la tabla de contenidos
 for para in toc_body.get_child_nodes(aw.NodeType.PARAGRAPH, False):
     para.paragraph_format.style_name = "TOC Entries"
-"`
-``
+```
 
 ## Dar estilo a la tabla de contenidos
 

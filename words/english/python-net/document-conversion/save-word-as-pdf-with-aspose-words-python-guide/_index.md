@@ -239,6 +239,7 @@ if __name__ == "__main__":
 
     convert_docx_to_pdf(INPUT_DOCX, OUTPUT_PDF)
     open_pdf(
+```
 
 
 ## What Should You Learn Next?

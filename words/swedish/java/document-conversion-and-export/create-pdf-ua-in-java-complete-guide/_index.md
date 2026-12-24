@@ -134,9 +134,6 @@ Att anropa `save` på `Document`‑instansen skriver den PDF/UA‑kompatibla fil
 Nedan är en klar‑till‑kör Java‑klass. Placera Aspose.Words‑JAR‑filen på classpath, ersätt `YOUR_DIRECTORY` med en faktisk mappväg, och kör `main`‑metoden.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -149,7 +146,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 När programmet körs skapas `ua‑compliant.pdf` i mål‑mappen. Öppna den i Acrobat Reader och verifiera **PDF/UA‑1**‑flaggan under *File → Properties → Description*.

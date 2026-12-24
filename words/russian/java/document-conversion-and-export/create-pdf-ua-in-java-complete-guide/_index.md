@@ -134,9 +134,6 @@ Aspose.Words for Java поддерживает **более 50 форматов 
 Ниже представлен готовый к запуску класс Java. Поместите JAR‑файл Aspose.Words в classpath, замените `YOUR_DIRECTORY` на реальный путь к папке и запустите метод `main`.
 
 ```java
-// Placeholder for the actual code block – original tutorial uses a placeholder.
-// The real implementation would create a Document, configure PdfSaveOptions, and call save().
-```java
 import com.aspose.words.Document;
 import com.aspose.words.PdfSaveOptions;
 import com.aspose.words.PdfCompliance;
@@ -149,7 +146,6 @@ public class PdfUaGenerator {
         // The rest of the process continues below...
     }
 }
-```
 ```
 
 Запуск программы создаёт `ua‑compliant.pdf` в целевой папке. Откройте его в Acrobat Reader и проверьте флаг **PDF/UA‑1** в разделе *File → Properties → Description*.

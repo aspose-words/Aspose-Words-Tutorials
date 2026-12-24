@@ -62,7 +62,7 @@ builder = aw.DocumentBuilder(doc=doc)
 1. **การสร้างเอกสารและตัวสร้าง**
    เริ่มต้นด้วยการสร้างใหม่ `Document` วัตถุและการเริ่มต้น `DocumentBuilder`-
 
-    ```python
+```python
 เอกสาร = aw.Document()
 ตัวสร้าง = aw.DocumentBuilder(doc=doc)
 ```
@@ -70,7 +70,7 @@ builder = aw.DocumentBuilder(doc=doc)
 2. **Inserting Paragraphs with Text**
    Use `DocumentBuilder` to insert text into your document.
 
-    ```python
+```python
 builder.writeln('Hello world!')
 builder.writeln('Hello again!')
 ```
@@ -78,7 +78,7 @@ builder.writeln('Hello again!')
 3. **การแปลงเนื้อหาเอกสาร**
    แปลงเนื้อหาเอกสารเป็นสตริง รวมทั้งอักขระควบคุมสำหรับองค์ประกอบโครงสร้างเช่นตัวแบ่งหน้า
 
-    ```python
+```python
 text_with_control_chars = f'สวัสดีโลก!{aw.ControlChar.CR}' + \
                               สวัสดีอีกครั้ง!{aw.ControlChar.CR}' + aw.ControlChar.PAGE_BREAK
 พิมพ์('ข้อความที่มีอักขระควบคุม:', text_with_control_chars)
@@ -87,7 +87,7 @@ text_with_control_chars = f'สวัสดีโลก!{aw.ControlChar.CR}' + \
 4. **Stripping Certain Control Characters**
    Optionally, strip some control characters to simplify the output.
 
-    ```python
+```python
 text_stripped = doc.get_text().strip()
 stripped_output = f'Hello world!{aw.ControlChar.CR}' + 'Hello again!'
 print('Text with Control Characters Stripped:', stripped_output)
@@ -102,7 +102,7 @@ print('Text with Control Characters Stripped:', stripped_output)
 1. **การแทรกช่องว่างและแท็บ**
    ใช้เฉพาะวิธีในการแทรกอักขระช่องว่างและแท็บประเภทต่างๆ
 
-    ```python
+```python
 builder.write('ก่อนช่องว่าง' + aw.ControlChar.SPACE_CHAR + 'หลังช่องว่าง')
 builder.write('ก่อนช่องว่าง' + aw.ControlChar.NON_BREAKING_SPACE + 'หลังช่องว่าง')
 builder.write('ก่อนแท็บ' + aw.ControlChar.TAB + 'หลังแท็บ')
@@ -111,7 +111,7 @@ builder.write('ก่อนแท็บ' + aw.ControlChar.TAB + 'หลังแ
 2. **Inserting Line and Paragraph Breaks**
    Use control characters to manage line and paragraph breaks within the document.
 
-    ```python
+```python
 builder.write('Before line break.' + aw.ControlChar.LINE_BREAK + 'After line break.')
 
 # Check paragraph count after inserting a line feed (LF)
@@ -129,7 +129,7 @@ assert aw.ControlChar.LINE_FEED == aw.ControlChar.LF
 3. **การจัดการการแบ่งหน้าและส่วน**
    แทรกตัวแบ่งหน้าและส่วนโดยให้แน่ใจว่าจะไม่ส่งผลกระทบต่อโครงสร้างเอกสารอย่างไม่ถูกต้อง
 
-    ```python
+```python
 builder.write('ก่อนจะแบ่งย่อหน้า' + aw.ControlChar.PARAGRAPH_BREAK + 'หลังจะแบ่งย่อหน้า')
 self_check_paragraphs(ผู้สร้าง, 3)
 
@@ -144,7 +144,7 @@ builder.write('ก่อนแบ่งหน้า' + aw.ControlChar.PAGE_BREAK
 4. **Managing Column Breaks**
    Create sections with multiple columns using column breaks.
 
-    ```python
+```python
 doc.append_child(aw.Section(doc))
 builder.move_to_section(1)
 builder.current_section.page_setup.text_columns.set_count(2)
@@ -154,7 +154,7 @@ builder.write('Text at end of column 1.' + aw.ControlChar.COLUMN_BREAK + 'Text a
 5. **การบันทึกเอกสาร**
    บันทึกเอกสารของคุณเพื่อให้แน่ใจว่าการเปลี่ยนแปลงทั้งหมดถูกนำไปใช้
 
-    ```python
+```python
 บันทึก doc("ไดเรกทอรี_OUTPUT_ของคุณ/ControlChar.insert_control_chars.docx")
 ```
 
