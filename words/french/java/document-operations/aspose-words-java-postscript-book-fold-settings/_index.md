@@ -176,7 +176,16 @@ Améliorez les performances de votre conversion de documents en :
 | **Licence introuvable** | Chemin incorrect vers le fichier `.lic` | Utilisez un chemin absolu ou placez le fichier de licence dans le classpath et référencez‑le en conséquence. |
 | **OutOfMemoryError** sur de gros documents | Document entier chargé en mémoire | Passez à `Document.save(OutputStream, SaveOptions)` et activez le streaming lorsque c’est possible. |
 
-## Questions fréquentes
+## FAQ supplémentaires
+
+**Q : Puis‑je convertir un fichier Word protégé par mot de passe ?**  
+R : Oui, chargez le document avec les options de chargement appropriées incluant le mot de passe.
+
+**Q : Est‑il possible de convertir plusieurs documents en lot ?**  
+R : Absolument – parcourez une collection de chemins de fichiers et appliquez les mêmes `PsSaveOptions` à chacun.
+
+**Q : Le paramètre de pliage de livre fonctionne‑t‑il avec des sections d’une seule page ?**  
+R : Le paramètre est appliqué par section ; assurez‑vous que chaque section possède la configuration de mise en page correcte pour la pagination en livret.
 
 1. **Qu’est‑ce qu’Aspose.Words for Java ?**  
    Aspose.Words est une bibliothèque robuste pour créer, modifier et convertir des documents Word dans des applications Java.
@@ -192,17 +201,6 @@ Améliorez les performances de votre conversion de documents en :
 
 5. **Comment dépanner les problèmes de conversion ?**  
    Consultez la documentation d’Aspose.Words et les forums communautaires pour des conseils détaillés de dépannage.
-
-## FAQ supplémentaires
-
-**Q : Puis‑je convertir un fichier Word protégé par mot de passe ?**  
-R : Oui, chargez le document avec les options de chargement appropriées incluant le mot de passe.
-
-**Q : Est‑il possible de convertir plusieurs documents en lot ?**  
-R : Absolument – parcourez une collection de chemins de fichiers et appliquez les mêmes `PsSaveOptions` à chacun.
-
-**Q : Le paramètre de pliage de livre fonctionne‑t‑il avec des sections d’une seule page ?**  
-R : Le paramètre est appliqué par section ; assurez‑vous que chaque section possède la configuration de mise en page correcte pour la pagination en livret.
 
 ## Ressources
 

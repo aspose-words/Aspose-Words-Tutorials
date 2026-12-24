@@ -144,30 +144,28 @@ A1: Ano, knihovnu můžete používat v evaluačním režimu. Některé funkce v
 A2: Aspose.Words podporuje řadu formátů včetně DOCX, PDF, HTML a dalších.
 
 **Q3: Jak zacházet s velkými dokumenty v Aspose.Words?**  
-A4: Zajistěte dostatečnou alokaci paměti a zvažte použití operací založených na streamech pro efektivní zpracování velkých souborů.
+A3: Zajistěte dostatečnou alokaci paměti a zvažte použití operací založených na streamech pro efektivní zpracování velkých souborů.
 
 **Q4: Lze Aspose.Words integrovat do webových aplikací?**  
-A5: Ano, lze jej použít v Java‑based webových aplikacích pro zpracování dokumentových dat na straně serveru.
+A4: Ano, lze jej použít v Java‑based webových aplikacích pro zpracování dokumentových dat na straně serveru.
 
 **Q5: Kde najdu podporu, pokud narazím na problémy s Aspose.Words?**  
-A6: Navštivte [Aspose forum](https://forum.aspose.com/c/words/10) pro komunitní a profesionální podporu.
+A5: Navštivte [Aspose forum](https://forum.aspose.com/c/words/10) pro komunitní a profesionální podporu.
 
-## Často kladené otázky
+**Q6: Jak programově aplikovat licenci Aspose?**  
+A6: Načtěte soubor licence pomocí `License license = new License(); license.setLicense("Aspose.Words.lic");` před vytvořením jakýchkoli objektů `Document`.
 
-**Q: Jak programově aplikovat licenci Aspose?**  
-A: Načtěte soubor licence pomocí `License license = new License(); license.setLicense("Aspose.Words.lic");` před vytvořením jakýchkoli objektů `Document`.
+**Q7: Existuje způsob, jak přímo převést načtený RTF do PDF?**  
+A7: Ano, po načtení dokumentu můžete zavolat `doc.save("output.pdf", SaveFormat.PDF);`.
 
-**Q: Existuje způsob, jak přímo převést načtený RTF do PDF?**  
-A: Ano, po načtení dokumentu můžete zavolat `doc.save("output.pdf", SaveFormat.PDF);`.
+**Q8: Ovlivňuje volba `RecognizeUtf8Text` výkon?**  
+A8: Dopad je minimální; ovlivňuje pouze fázi parsování pro znaky UTF‑8.
 
-**Q: Ovlivňuje volba `RecognizeUtf8Text` výkon?**  
-A: Dopad je minimální; ovlivňuje pouze fázi parsování pro znaky UTF‑8.
+**Q9: Mohu načíst RTF ze streamu místo cesty k souboru?**  
+A9: Samozřejmě — použijte konstruktor `Document(InputStream, LoadOptions)` s `RtfLoadOptions`.
 
-**Q: Mohu načíst RTF ze streamu místo cesty k souboru?**  
-A: Samozřejmě — použijte konstruktor `Document(InputStream, LoadOptions)` s `RtfLoadOptions`.
-
-**Q: Jaké verze Javy jsou oficiálně podporovány?**  
-A: Aspose.Words 25.x podporuje Java 8 až Java 21.
+**Q10: Jaké verze Javy jsou oficiálně podporovány?**  
+A10: Aspose.Words 25.x podporuje Java 8 až Java 21.
 
 ## Zdroje
 - **Documentation**: https://reference.aspose.com/words/java/

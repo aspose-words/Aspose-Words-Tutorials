@@ -200,17 +200,6 @@ builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at b
 
 ## 常見問題解答
 
-1. **什麼是控製字元？ **  
-   控制字元是用於格式化文字的特殊不可列印字元，例如 Tab 與頁面分隔。
-
-2. **如何開始使用 Aspose.Words for Java？ ** 
-   透過 Maven 或 Gradle 加入相依性，並申請免費試用授權（如有需要）。
-
-3. **控製字元可以處理多列佈局嗎？ **  
-   可以，使用 `ControlChar.COLUMN_BREAK` 即可有效管理多欄文字。
-
-## 常見問題解答
-
 **問：如何在不使用 Aspose 的情況下在 Java 中插入不間斷空格？ **  
 A: 使用 Unicode 跳脫序列 `"\u00A0"` 或 `Character.toString('\u00A0')` 於字串常數中。
 
@@ -225,6 +214,15 @@ A: 版本 25.3 及以上皆可執行本範例。
 
 **問：在哪裡可以找到更多關於控製字元用法的範例？ **
 A: 請參閱 Aspose.Words 官方文件與 API 參考，裡面有更多範例程式碼。
+
+1. **什麼是控製字元？ **  
+   控制字元是用於格式化文字的特殊不可列印字元，例如 Tab 與頁面分隔。
+
+2. **如何開始使用 Aspose.Words for Java？ ** 
+   透過 Maven 或 Gradle 加入相依性，並申請免費試用授權（如有需要）。
+
+3. **控製字元可以處理多列佈局嗎？ **  
+   可以，使用 `ControlChar.COLUMN_BREAK` 即可有效管理多欄文字。
 
 ---
 

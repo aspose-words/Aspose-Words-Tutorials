@@ -197,16 +197,6 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách làm chủ **non br
 
 **Kêu gọi hành động**: Hãy thử triển khai các giải pháp này trong dự án Java tiếp theo của bạn bằng Aspose.Words để cải thiện kiểm soát tài liệu!
 
-## Phần Câu hỏi thường gặp
-1. **What is a control character?**  
-   Control characters are special non‑printable characters used to format text, such as tabs and page breaks.
-
-2. **How do I get started with Aspose.Words for Java?**  
-   Set up your project using Maven or Gradle dependencies and apply for a free trial license if needed.
-
-3. **Can control characters handle multi‑column layouts?**  
-   Yes, you can use `ControlChar.COLUMN_BREAK` to manage text across multiple columns effectively.
-
 ## Câu hỏi thường gặp
 **Q: Làm thế nào để chèn một khoảng trắng không ngắt trong Java mà không dùng Aspose?**  
 A: Sử dụng escape Unicode `"\u00A0"` hoặc `Character.toString('\u00A0')` trong các literal chuỗi của bạn.
@@ -222,6 +212,15 @@ A: Mã hoạt động với phiên bản 25.3 và các phiên bản sau này.
 
 **Q: Tôi có thể tìm thêm ví dụ về việc sử dụng ký tự điều khiển ở đâu?**  
 A: Tham khảo tài liệu Aspose.Words và tài liệu API chính thức để có thêm các đoạn mã mẫu.
+
+1. **What is a control character?**  
+   Control characters are special non‑printable characters used to format text, such as tabs and page breaks.
+
+2. **How do I get started with Aspose.Words for Java?**  
+   Set up your project using Maven or Gradle dependencies and apply for a free trial license if needed.
+
+3. **Can control characters handle multi‑column layouts?**  
+   Yes, you can use `ControlChar.COLUMN_BREAK` to manage text across multiple columns effectively.
 
 ---
 

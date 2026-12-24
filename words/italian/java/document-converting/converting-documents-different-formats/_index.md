@@ -102,22 +102,25 @@ Sì, Aspose.Words for Java è adatto sia per progetti personali che commerciali.
 
 Puoi trovare la documentazione completa di Aspose.Words for Java su [Aspose.Words for Java API References](https://reference.aspose.com/words/java/).
 
-## Domande frequenti
+### Come converto un file DOCX in HTML usando Java?
 
-**Q: Come converto un file DOCX in HTML usando Java?**  
-A: Carica il documento con `new Document("file.docx")` e chiama `doc.save("file.html", SaveFormat.HTML);`.
+Carica il documento con `new Document("file.docx")` e chiama `doc.save("file.html", SaveFormat.HTML);`.
 
-**Q: Qual è il modo migliore per esportare DOCX come PDF in un processo batch?**  
-A: Scorri la tua lista di file, carica ciascuno con `Document`, e chiama `save` con estensione `.pdf`. Considera di riutilizzare un'unica istanza di `FontSettings` per migliorare le prestazioni.
+### Qual è il modo migliore per esportare DOCX come PDF in un processo batch?
 
-**Q: Posso convertire file Word protetti da password?**  
-A: Sì—usa la sovraccarico `new Document("protected.docx", new LoadOptions("password"))` prima del salvataggio.
+Scorri la tua lista di file, carica ciascuno con `Document`, e chiama `save` con estensione `.pdf`. Considera di riutilizzare un'unica istanza di `FontSettings` per migliorare le prestazioni.
 
-**Q: In che modo “java convert document pdf” differisce da “export docx as pdf”?**  
-A: Entrambi usano lo stesso metodo `save`; la differenza è solo semantica. L'API rileva automaticamente il tipo di origine e produce un PDF.
+### Posso convertire file Word protetti da password?
 
-**Q: Esiste un modo per convertire Word in HTML preservando lo stile CSS?**  
-A: Imposta `HtmlSaveOptions` con `ExportCssClassNames = true` prima di chiamare `save`.
+Sì—usa la sovraccarico `new Document("protected.docx", new LoadOptions("password"))` prima del salvataggio.
+
+### In che modo “java convert document pdf” differisce da “export docx as pdf”?
+
+Entrambi usano lo stesso metodo `save`; la differenza è solo semantica. L'API rileva automaticamente il tipo di origine e produce un PDF.
+
+### Esiste un modo per convertire Word in HTML preservando lo stile CSS?
+
+Imposta `HtmlSaveOptions` con `ExportCssClassNames = true` prima di chiamare `save`.
 
 ---
 

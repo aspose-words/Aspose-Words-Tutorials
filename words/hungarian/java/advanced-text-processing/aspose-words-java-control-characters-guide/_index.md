@@ -205,16 +205,6 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan sajátíthatja el a **nem tö
 
 **Cselekvésre ösztönzés**: Próbálja meg megvalósítani ezeket a megoldásokat a következő Java projektjében az Aspose.Words segítségével a fokozott dokumentumkezelés érdekében!
 
-## GYIK szakasz
-1. **Mi az a vezérlőkarakter?**
-A vezérlőkarakterek speciális, nem nyomtatható karakterek, amelyeket szöveg formázására használnak, például tabulátorok és oldaltörések.
-
-2. **Hogyan kezdhetem el az Aspose.Words for Java használatát?**
-Állítsa be projektjét Maven vagy Gradle függőségek használatával, és szükség esetén igényeljen ingyenes próbalicencet.
-
-3. **Kezdhetik a vezérlőkarakterek a többoszlopos elrendezéseket?**
-Igen, a `ControlChar.COLUMN_BREAK` segítségével hatékonyan kezelheti a szöveget több oszlopban.
-
 ## Gyakran Ismételt Kérdések
 
 **K: Hogyan szúrhatok be nem törhető szóközt Java-ban Aspose nélkül?**
@@ -231,6 +221,15 @@ V: A kód a 25.3-as és újabb verziókkal működik.
 
 **K: Hol találok további példákat a vezérlőkarakter használatára?**
 V: További részletekért látogassa meg az Aspose.Words dokumentációját és a hivatalos API-referenciát.
+
+1. **Mi az a vezérlőkarakter?**
+A vezérlőkarakterek speciális, nem nyomtatható karakterek, amelyeket szöveg formázására használnak, például tabulátorok és oldaltörések.
+
+2. **Hogyan kezdhetem el az Aspose.Words for Java használatát?**
+Állítsa be projektjét Maven vagy Gradle függőségek használatával, és szükség esetén igényeljen ingyenes próbalicencet.
+
+3. **Kezdhetik a vezérlőkarakterek a többoszlopos elrendezéseket?**
+Igen, a `ControlChar.COLUMN_BREAK` segítségével hatékonyan kezelheti a szöveget több oszlopban.
 
 ---
 

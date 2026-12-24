@@ -197,16 +197,6 @@ Dans ce guide, nous avons exploré comment maîtriser **l’espace insécable ja
 
 **Call‑to‑action** : Essayez d’implémenter ces solutions dans votre prochain projet Java en utilisant Aspose.Words pour un contrôle de document amélioré !
 
-## FAQ Section
-1. **Qu’est‑ce qu’un caractère de contrôle ?**  
-   Les caractères de contrôle sont des caractères spéciaux non imprimables utilisés pour formater le texte, comme les tabulations et les sauts de page.
-
-2. **Comment démarrer avec Aspose.Words pour Java ?**  
-   Configurez votre projet en ajoutant les dépendances Maven ou Gradle et demandez une licence d’essai gratuite si nécessaire.
-
-3. **Les caractères de contrôle peuvent‑ils gérer les mises en page multi‑colonnes ?**  
-   Oui, vous pouvez utiliser `ControlChar.COLUMN_BREAK` pour gérer le texte sur plusieurs colonnes de manière efficace.
-
 ## Frequently Asked Questions
 
 **Q : Comment insérer un espace insécable en Java sans Aspose ?**  
@@ -223,6 +213,15 @@ R : Le code fonctionne avec la version 25.3 et ultérieure.
 
 **Q : Où trouver davantage d’exemples d’utilisation des caractères de contrôle ?**  
 R : Consultez la documentation Aspose.Words et la référence officielle de l’API pour d’autres extraits de code.
+
+1. **Qu’est‑ce qu’un caractère de contrôle ?**  
+   Les caractères de contrôle sont des caractères spéciaux non imprimables utilisés pour formater le texte, comme les tabulations et les sauts de page.
+
+2. **Comment démarrer avec Aspose.Words pour Java ?**  
+   Configurez votre projet en ajoutant les dépendances Maven ou Gradle et demandez une licence d’essai gratuite si nécessaire.
+
+3. **Les caractères de contrôle peuvent‑ils gérer les mises en page multi‑colonnes ?**  
+   Oui, vous pouvez utiliser `ControlChar.COLUMN_BREAK` pour gérer le texte sur plusieurs colonnes de manière efficace.
 
 ---
 

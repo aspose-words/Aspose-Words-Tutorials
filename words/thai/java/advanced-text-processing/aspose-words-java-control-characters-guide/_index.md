@@ -193,16 +193,6 @@ builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at b
 
 **Call‑to‑action**: ลองนำโซลูชันเหล่านี้ไปใช้ในโครงการ Java ถัดไปของคุณด้วย Aspose.Words เพื่อการควบคุมเอกสารที่ดียิ่งขึ้น!
 
-## ส่วนคำถามที่พบบ่อย
-1. **What is a control character?**  
-   อักขระควบคุมคืออักขระพิเศษที่ไม่สามารถพิมพ์ได้ ใช้สำหรับจัดรูปแบบข้อความ เช่น แท็บและ page break.
-
-2. **How do I get started with Aspose.Words for Java?**  
-   ตั้งค่าโครงการของคุณโดยใช้ dependencies ของ Maven หรือ Gradle และขอไลเซนส์ทดลองฟรีหากจำเป็น.
-
-3. **Can control characters handle multi‑column layouts?**  
-   ใช่ คุณสามารถใช้ `ControlChar.COLUMN_BREAK` เพื่อจัดการข้อความในหลายคอลัมน์ได้อย่างมีประสิทธิภาพ.
-
 ## คำถามที่พบบ่อย
 **Q: How do I insert a non breaking space in Java without Aspose?**  
 A: ใช้ Unicode escape `"\u00A0"` หรือ `Character.toString('\u00A0')` ใน literal ของสตริงของคุณ.
@@ -218,6 +208,15 @@ A: โค้ดทำงานกับเวอร์ชัน 25.3 ขึ้�
 
 **Q: Where can I find more examples of control character usage?**  
 A: เยี่ยมชมเอกสาร Aspose.Words และอ้างอิง API อย่างเป็นทางการสำหรับตัวอย่างเพิ่มเติม.
+
+1. **What is a control character?**  
+   อักขระควบคุมคืออักขระพิเศษที่ไม่สามารถพิมพ์ได้ ใช้สำหรับจัดรูปแบบข้อความ เช่น แท็บและ page break.
+
+2. **How do I get started with Aspose.Words for Java?**  
+   ตั้งค่าโครงการของคุณโดยใช้ dependencies ของ Maven หรือ Gradle และขอไลเซนส์ทดลองฟรีหากจำเป็น.
+
+3. **Can control characters handle multi‑column layouts?**  
+   ใช่ คุณสามารถใช้ `ControlChar.COLUMN_BREAK` เพื่อจัดการข้อความในหลายคอลัมน์ได้อย่างมีประสิทธิภาพ.
 
 ---
 

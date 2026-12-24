@@ -143,30 +143,28 @@ A1: 可以在評估模式下使用函式庫，但在套用有效授權前，某�
 A2: 除了 RTF，Aspose.Words 還支援多種格式，包括 DOCX、PDF、HTML 等。
 
 **Q3: How do I handle large documents with Aspose.Words?**  
-A4: 確保有足夠的記憶體配置，並考慮使用基於串流的操作以有效處理大型檔案。
+A3: 確保有足夠的記憶體配置，並考慮使用基於串流的操作以有效處理大型檔案。
 
 **Q4: Can Aspose.Words be integrated into web applications?**  
-A5: 可以，Aspose.Words 可於基於 Java 的 Web 應用程式中使用，以在伺服器端處理文件資料。
+A4: 可以，Aspose.Words 可於基於 Java 的 Web 應用程式中使用，以在伺服器端處理文件資料。
 
 **Q5: Where can I find support if I encounter issues with Aspose.Words?**  
-A6: 前往[Aspose 論壇](https://forum.aspose.com/c/words/10)取得社群與專業支援。
+A5: 前往[Aspose 論壇](https://forum.aspose.com/c/words/10)取得社群與專業支援。
 
-## 常見問答
+**Q6: How do I apply an Aspose license programmatically?**  
+A6: 使用 `License license = new License(); license.setLicense("Aspose.Words.lic");` 在建立任何 `Document` 物件之前載入授權檔案。
 
-**Q: How do I apply an Aspose license programmatically?**  
-A: 使用 `License license = new License(); license.setLicense("Aspose.Words.lic");` 在建立任何 `Document` 物件之前載入授權檔案。
+**Q7: Is there a way to convert the loaded RTF directly to PDF?**  
+A7: 可以，載入文件後呼叫 `doc.save("output.pdf", SaveFormat.PDF);` 即可完成轉換。
 
-**Q: Is there a way to convert the loaded RTF directly to PDF?**  
-A: 可以，載入文件後呼叫 `doc.save("output.pdf", SaveFormat.PDF);` 即可完成轉換。
+**Q8: Does the `RecognizeUtf8Text` option affect performance?**  
+A8: 影響極小，僅在解析階段對 UTF‑8 字元進行辨識。
 
-**Q: Does the `RecognizeUtf8Text` option affect performance?**  
-A: 影響極小，僅在解析階段對 UTF‑8 字元進行辨識。
+**Q9: Can I load RTF from a stream instead of a file path?**  
+A9: 完全可以——使用 `Document(InputStream, LoadOptions)` 建構子搭配 `RtfLoadOptions` 即可。
 
-**Q: Can I load RTF from a stream instead of a file path?**  
-A: 完全可以——使用 `Document(InputStream, LoadOptions)` 建構子搭配 `RtfLoadOptions` 即可。
-
-**Q: What Java versions are officially supported?**  
-A: Aspose.Words 25.x 正式支援 Java 8 至 Java 21。
+**Q10: What Java versions are officially supported?**  
+A10: Aspose.Words 25.x 正式支援 Java 8 至 Java 21。
 
 ## 資源
 - **Documentation**: https://reference.aspose.com/words/java/

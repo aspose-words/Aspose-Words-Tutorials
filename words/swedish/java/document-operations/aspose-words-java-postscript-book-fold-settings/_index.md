@@ -176,7 +176,16 @@ Förbättra prestandan för din dokumentkonvertering genom att:
 | **Licens ej hittad** | Felaktig sökväg till `.lic`‑filen | Använd en absolut sökväg eller placera licensfilen i classpath och referera till den därefter. |
 | **OutOfMemoryError** på stora dokument | Hela dokumentet laddas in i minnet | Byt till `Document.save(OutputStream, SaveOptions)` och aktivera streaming där det är möjligt. |
 
-## Vanliga frågor
+## Ytterligare vanliga frågor
+
+**Q: Kan jag konvertera en lösenordsskyddad Word‑fil?**  
+A: Ja, ladda dokumentet med lämpliga laddningsalternativ som inkluderar lösenordet.
+
+**Q: Är det möjligt att konvertera flera dokument i ett batch?**  
+A: Absolut – loopa igenom en samling av filsökvägar och tillämpa samma `PsSaveOptions` för varje.
+
+**Q: Fungerar bokvikt‑inställningen med en‑sidiga sektioner?**  
+A: Inställningen tillämpas per sektion; se till att varje sektion har korrekt sidinställning för häftpaginerings.
 
 1. **Vad är Aspose.Words för Java?**  
    Aspose.Words är ett robust bibliotek för att skapa, redigera och konvertera Word‑dokument i Java‑applikationer.
@@ -192,17 +201,6 @@ Förbättra prestandan för din dokumentkonvertering genom att:
 
 5. **Hur kan jag felsöka konverteringsproblem?**  
    Se Aspose.Words‑dokumentationen och community‑forum för detaljerade felsökningstips.
-
-## Ytterligare vanliga frågor
-
-**Q: Kan jag konvertera en lösenordsskyddad Word‑fil?**  
-A: Ja, ladda dokumentet med lämpliga laddningsalternativ som inkluderar lösenordet.
-
-**Q: Är det möjligt att konvertera flera dokument i ett batch?**  
-A: Absolut – loopa igenom en samling av filsökvägar och tillämpa samma `PsSaveOptions` för varje.
-
-**Q: Fungerar bokvikt‑inställningen med en‑sidiga sektioner?**  
-A: Inställningen tillämpas per sektion; se till att varje sektion har korrekt sidinställning för häftpaginerings.
 
 ## Resurser
 

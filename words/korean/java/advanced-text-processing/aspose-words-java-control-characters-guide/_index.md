@@ -198,16 +198,6 @@ builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at b
 
 **Call‑to‑action**: 다음 Java 프로젝트에서 Aspose.Words를 사용해 이러한 솔루션을 구현해 보세요!
 
-## FAQ 섹션
-1. **What is a control character?**  
-   제어 문자는 탭 및 페이지 브레이크와 같이 텍스트 서식에 사용되는 특수 비인쇄 문자입니다.
-
-2. **How do I get started with Aspose.Words for Java?**  
-   Maven 또는 Gradle 의존성을 사용해 프로젝트를 설정하고 필요하면 무료 평가판 라이선스를 신청하십시오.
-
-3. **Can control characters handle multi‑column layouts?**  
-   예, `ControlChar.COLUMN_BREAK`를 사용해 여러 컬럼에 걸친 텍스트를 효과적으로 관리할 수 있습니다.
-
 ## 자주 묻는 질문
 
 **Q: How do I insert a non breaking space in Java without Aspose?**  
@@ -224,6 +214,15 @@ A: 코드는 버전 25.3 이상에서 작동합니다.
 
 **Q: Where can I find more examples of control character usage?**  
 A: 추가 스니펫은 Aspose.Words 문서와 공식 API 레퍼런스를 방문하십시오.
+
+1. **What is a control character?**  
+   제어 문자는 탭 및 페이지 브레이크와 같이 텍스트 서식에 사용되는 특수 비인쇄 문자입니다.
+
+2. **How do I get started with Aspose.Words for Java?**  
+   Maven 또는 Gradle 의존성을 사용해 프로젝트를 설정하고 필요하면 무료 평가판 라이선스를 신청하십시오.
+
+3. **Can control characters handle multi‑column layouts?**  
+   예, `ControlChar.COLUMN_BREAK`를 사용해 여러 컬럼에 걸친 텍스트를 효과적으로 관리할 수 있습니다.
 
 ---
 

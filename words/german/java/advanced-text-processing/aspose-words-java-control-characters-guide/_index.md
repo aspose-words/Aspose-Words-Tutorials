@@ -197,16 +197,6 @@ In diesem Leitfaden haben wir untersucht, wie man **nicht trennendes Leerzeichen
 
 **Aufruf zum Handeln**: Versuchen Sie, diese Lösungen in Ihrem nächsten Java‑Projekt mit Aspose.Words umzusetzen, um eine verbesserte Dokumentensteuerung zu erreichen!
 
-## FAQ‑Abschnitt
-1. **Was ist ein Steuerzeichen?**  
-   Steuerzeichen sind spezielle nicht‑druckbare Zeichen, die zur Textformatierung verwendet werden, wie Tabs und Seitenumbrüche.
-
-2. **Wie starte ich mit Aspose.Words für Java?**  
-   Richten Sie Ihr Projekt mit Maven‑ oder Gradle‑Abhängigkeiten ein und beantragen Sie bei Bedarf eine kostenlose Testlizenz.
-
-3. **Können Steuerzeichen mehrspaltige Layouts handhaben?**  
-   Ja, Sie können `ControlChar.COLUMN_BREAK` verwenden, um Text über mehrere Spalten hinweg effektiv zu verwalten.
-
 ## Häufig gestellte Fragen
 
 **Q: Wie füge ich ein nicht trennendes Leerzeichen in Java ohne Aspose ein?**  
@@ -223,6 +213,15 @@ A: Der Code funktioniert mit Version 25.3 und später.
 
 **Q: Wo finde ich weitere Beispiele für die Verwendung von Steuerzeichen?**  
 A: Besuchen Sie die Aspose.Words‑Dokumentation und die offizielle API‑Referenz für zusätzliche Snippets.
+
+1. **Was ist ein Steuerzeichen?**  
+   Steuerzeichen sind spezielle nicht‑druckbare Zeichen, die zur Textformatierung verwendet werden, wie Tabs und Seitenumbrüche.
+
+2. **Wie starte ich mit Aspose.Words für Java?**  
+   Richten Sie Ihr Projekt mit Maven‑ oder Gradle‑Abhängigkeiten ein und beantragen Sie bei Bedarf eine kostenlose Testlizenz.
+
+3. **Können Steuerzeichen mehrspaltige Layouts handhaben?**  
+   Ja, Sie können `ControlChar.COLUMN_BREAK` verwenden, um Text über mehrere Spalten hinweg effektiv zu verwalten.
 
 ---
 

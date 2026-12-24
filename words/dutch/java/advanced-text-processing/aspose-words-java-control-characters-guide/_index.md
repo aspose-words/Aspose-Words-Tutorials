@@ -197,16 +197,6 @@ In deze gids hebben we onderzocht hoe je **non breaking space java** en andere c
 
 **Call‑to‑action**: Probeer deze oplossingen te implementeren in je volgende Java‑project met Aspose.Words voor verbeterde documentcontrole!
 
-## FAQ‑sectie
-1. **Wat is een controleteken?**  
-   Controletekens zijn speciale niet‑afdrukbare tekens die worden gebruikt om tekst te formatteren, zoals tabs en pagina‑breaks.
-
-2. **Hoe begin ik met Aspose.Words voor Java?**  
-   Stel je project in met Maven‑ of Gradle‑afhankelijkheden en vraag indien nodig een gratis proeflicentie aan.
-
-3. **Kunnen controletekens multi‑column lay‑outs aan?**  
-   Ja, je kunt `ControlChar.COLUMN_BREAK` gebruiken om tekst over meerdere kolommen effectief te beheren.
-
 ## Veelgestelde vragen
 
 **Q: Hoe voeg ik een non breaking space in Java in zonder Aspose?**  
@@ -223,6 +213,15 @@ A: De code werkt met versie 25.3 en later.
 
 **Q: Waar kan ik meer voorbeelden van controleteken‑gebruik vinden?**  
 A: Bezoek de Aspose.Words‑documentatie en de officiële API‑referentie voor extra codefragmenten.
+
+1. **Wat is een controleteken?**  
+   Controletekens zijn speciale niet‑afdrukbare tekens die worden gebruikt om tekst te formatteren, zoals tabs en pagina‑breaks.
+
+2. **Hoe begin ik met Aspose.Words voor Java?**  
+   Stel je project in met Maven‑ of Gradle‑afhankelijkheden en vraag indien nodig een gratis proeflicentie aan.
+
+3. **Kunnen controletekens multi‑column lay‑outs aan?**  
+   Ja, je kunt `ControlChar.COLUMN_BREAK` gebruiken om tekst over meerdere kolommen effectief te beheren.
 
 ---
 

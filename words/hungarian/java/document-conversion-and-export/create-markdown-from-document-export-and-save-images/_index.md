@@ -250,21 +250,6 @@ Nyisd meg az `ExportedDoc.md`‑t – a képhivatkozás a `md-resources/sample-i
 ![markdown létrehozása dokumentumból példa](placeholder.png "markdown létrehozása dokumentumból példa")
 [markdown létrehozása dokumentumból példa](placeholder.png "markdown létrehozása dokumentumból példa")
 
-## Gyakran feltett változatok
-
-| Forgatókönyv | Hogyan módosítsuk a kódot |
-|--------------|---------------------------|
-| **Kép exportálás kihagyása** (beágyazás Base64‑ként) | Hagyjuk ki teljesen a `ResourceSavingCallback`‑et, vagy állítsuk be a callbackben `args.OutputFileName = null;`. |
-| **Képformátum módosítása** (pl. minden PNG) | A callbackben módosítsd a `args.ResourceFileName`‑t, és opcionálisan konvertáld a streamet írás előtt. |
-| **Egyéni mappa név** | Cseréld le a `"md-resources/"`‑t bármely relatív vagy abszolút útvonalra, amit szeretnél. |
-| **Több dokumentum egy kötegben** | Iterálj egy `Document` objektumok gyűjteményén, újrahasználva ugyanazt a `MarkdownSaveOptions` példányt (csak győződj meg róla, hogy a mappa ki legyen tisztítva vagy egyedileg legyen elnevezve minden futtatásnál). |
-
-## Gyakori problémák és megoldások
-- **A képek nem jelennek meg a markdown előnézetben** – Ellenőrizd, hogy a markdownban szereplő relatív útvonal (`md-resources/image001.png`) megegyezik-e a tényleges mappa helyével a `.md` fájlhoz képest.  
-- **Duplikált képnevek felülírást okoznak** – Adj egy egyedi azonosítót (GUID vagy növekvő számláló) a callbackben, hogy garantáld a különböző fájlneveket.  
-- **Nagy dokumentumok memória nyomást okoznak** – Használd a `Document.OptimizeResources()`‑t mentés előtt; ez csökkenti a memóriahasználatot a nem használt streamek eldobásával.  
-- **Nem támogatott képformátumok** – Az Aspose.Words támogatja a PNG, JPEG, BMP, GIF és TIFF formátumokat. Konvertáld a nem támogatott formátumokat ezek egyikére, mielőtt a forrásdokumentumba adnád őket.
-
 ## Gyakran feltett kérdések
 
 **Q: Használhatom ezt a megközelítést egy ASP .NET Web API‑ban, amely ZIP fájlt ad vissza?**  
@@ -281,6 +266,19 @@ A: Töltsd be a dokumentumot a `new Document("file.docx", new LoadOptions { Pass
 
 **Q: Mely .NET verziók támogatottak hivatalosan?**  
 A: Az Aspose.Words támogatja a .NET Framework 4.7+, .NET Core 3.1+, .NET 5, .NET 6 és újabb verziókat.
+
+| Forgatókönyv | Hogyan módosítsuk a kódot |
+|--------------|---------------------------|
+| **Kép exportálás kihagyása** (beágyazás Base64‑ként) | Hagyjuk ki teljesen a `ResourceSavingCallback`‑et, vagy állítsuk be a callbackben `args.OutputFileName = null;`. |
+| **Képformátum módosítása** (pl. minden PNG) | A callbackben módosítsd a `args.ResourceFileName`‑t, és opcionálisan konvertáld a streamet írás előtt. |
+| **Egyéni mappa név** | Cseréld le a `"md-resources/"`‑t bármely relatív vagy abszolút útvonalra, amit szeretnél. |
+| **Több dokumentum egy kötegben** | Iterálj egy `Document` objektumok gyűjteményén, újrahasználva ugyanazt a `MarkdownSaveOptions` példányt (csak győződj meg róla, hogy a mappa ki legyen tisztítva vagy egyedileg legyen elnevezve minden futtatásnál). |
+
+## Gyakori problémák és megoldások
+- **A képek nem jelennek meg a markdown előnézetben** – Ellenőrizd, hogy a markdownban szereplő relatív útvonal (`md-resources/image001.png`) megegyezik-e a tényleges mappa helyével a `.md` fájlhoz képest.  
+- **Duplikált képnevek felülírást okoznak** – Adj egy egyedi azonosítót (GUID vagy növekvő számláló) a callbackben, hogy garantáld a különböző fájlneveket.  
+- **Nagy dokumentumok memória nyomást okoznak** – Használd a `Document.OptimizeResources()`‑t mentés előtt; ez csökkenti a memóriahasználatot a nem használt streamek eldobásával.  
+- **Nem támogatott képformátumok** – Az Aspose.Words támogatja a PNG, JPEG, BMP, GIF és TIFF formátumokat. Konvertáld a nem támogatott formátumokat ezek egyikére, mielőtt a forrásdokumentumba adnád őket.
 
 ## Következtetés
 

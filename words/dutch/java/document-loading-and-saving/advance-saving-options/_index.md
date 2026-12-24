@@ -144,8 +144,6 @@ A: Ja, Aspose.Words for Java is compatibel met diverse Java‑bibliotheken en -f
 **Q: Is er een tijdelijke licentie‑optie beschikbaar?**  
 A: Ja, je kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 
-## Aanvullende veelgestelde vragen
-
 **Q: Heeft wachtwoordbeveiliging invloed op de bestandsgrootte?**  
 A: Het versleutelde bestand is iets groter door de encryptie‑overhead, maar de toename is meestal verwaarloosbaar.
 

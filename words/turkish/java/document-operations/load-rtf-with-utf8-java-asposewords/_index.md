@@ -152,22 +152,20 @@ C4: Evet, Java‑tabanlı web uygulamaları içinde sunucu tarafında belge veri
 **S5: Aspose.Words ile ilgili sorun yaşarsam nereden destek alabilirim?**  
 C5: Topluluk ve profesyonel destek için [Aspose forumuna](https://forum.aspose.com/c/words/10) başvurabilirsiniz.
 
-## Sık Sorulan Sorular
+**S6: Aspose lisansını programatik olarak nasıl uygularım?**  
+C6: `License license = new License(); license.setLicense("Aspose.Words.lic");` kodunu herhangi bir `Document` nesnesi oluşturmadan önce çalıştırın.
 
-**S: Aspose lisansını programatik olarak nasıl uygularım?**  
-C: `License license = new License(); license.setLicense("Aspose.Words.lic");` kodunu herhangi bir `Document` nesnesi oluşturmadan önce çalıştırın.
+**S7: Yüklenen RTF'yi doğrudan PDF'ye dönüştürmek mümkün mü?**  
+C7: Evet, belgeyi yükledikten sonra `doc.save("output.pdf", SaveFormat.PDF);` çağrısını yapabilirsiniz.
 
-**S: Yüklenen RTF'yi doğrudan PDF'ye dönüştürmek mümkün mü?**  
-C: Evet, belgeyi yükledikten sonra `doc.save("output.pdf", SaveFormat.PDF);` çağrısını yapabilirsiniz.
+**S8: `RecognizeUtf8Text` seçeneği performansı etkiler mi?**  
+C8: Etkisi çok düşüktür; yalnızca UTF‑8 karakterlerinin ayrıştırma aşamasını etkiler.
 
-**S: `RecognizeUtf8Text` seçeneği performansı etkiler mi?**  
-C: Etkisi çok düşüktür; yalnızca UTF‑8 karakterlerinin ayrıştırma aşamasını etkiler.
+**S9: RTF'yi dosya yolu yerine bir akıştan (stream) yükleyebilir miyim?**  
+C9: Kesinlikle—`Document(InputStream, LoadOptions)` yapıcısını `RtfLoadOptions` ile birlikte kullanın.
 
-**S: RTF'yi dosya yolu yerine bir akıştan (stream) yükleyebilir miyim?**  
-C: Kesinlikle—`Document(InputStream, LoadOptions)` yapıcısını `RtfLoadOptions` ile birlikte kullanın.
-
-**S: Resmi olarak hangi Java sürümleri destekleniyor?**  
-C: Aspose.Words 25.x, Java 8'den Java 21'e kadar destek sağlar.
+**S10: Resmi olarak hangi Java sürümleri destekleniyor?**  
+C10: Aspose.Words 25.x, Java 8'den Java 21'e kadar destek sağlar.
 
 ## Kaynaklar
 - **Belgelendirme**: https://reference.aspose.com/words/java/

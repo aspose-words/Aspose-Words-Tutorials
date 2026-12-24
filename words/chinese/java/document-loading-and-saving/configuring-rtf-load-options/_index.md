@@ -102,22 +102,25 @@ RtfLoadOptions 提供了多种配置 RTF 文档加载方式的选项。常用的
 
 您可以参考 [Aspose.Words for Java 文档](https://reference.aspose.com/words/java/) 获取全面的信息、API 参考以及使用示例。
 
-## Frequently Asked Questions
+### 启用 `RecognizeUtf8Text` 会影响性能吗？
 
-**Q: 启用 `RecognizeUtf8Text` 会影响性能吗？**  
-A: 影响很小；加载器只会额外检查一次 UTF‑8 字节模式。
+影响很小；加载器只会额外检查一次 UTF‑8 字节模式。
 
-**Q: 我可以从流而不是文件路径加载 RTF 文件吗？**  
-A: 可以 – 使用 `Document(InputStream, loadOptions)` 构造函数。
+### 我可以从流而不是文件路径加载 RTF 文件吗？
 
-**Q: 加载 RTF 后能否将文档保存为其他格式？**  
-A: 完全可以。例如，调用 `doc.save("output.pdf", SaveFormat.PDF);` 将其转换为 PDF。
+可以 – 使用 `Document(InputStream, loadOptions)` 构造函数。
 
-**Q: 使用这些选项需要哪个版本的 Aspose.Words？**  
-A: `RecognizeUtf8Text` 属性自 Aspose.Words 20.12（Java）起已提供。
+### 加载 RTF 后能否将文档保存为其他格式？
 
-**Q: 如何以编程方式应用许可证？**  
-A: 实例化 `License` 并在使用任何 API 方法前调用 `setLicense("Aspose.Words.Java.lic")`。
+完全可以。例如，调用 `doc.save("output.pdf", SaveFormat.PDF);` 将其转换为 PDF。
+
+### 使用这些选项需要哪个版本的 Aspose.Words？
+
+`RecognizeUtf8Text` 属性自 Aspose.Words 20.12（Java）起已提供。
+
+### 如何以编程方式应用许可证？
+
+实例化 `License` 并在使用任何 API 方法前调用 `setLicense("Aspose.Words.Java.lic")`。
 
 ## Conclusion
 

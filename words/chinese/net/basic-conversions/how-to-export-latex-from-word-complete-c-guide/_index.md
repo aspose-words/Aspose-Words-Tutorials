@@ -106,7 +106,19 @@ Another paragraph with an inline equation $a^2 + b^2 = c^2$.
 
 请注意，公式现在已是纯 LaTeX，而周围的正文保持不变。这就是整个 **如何导出 LaTeX** 工作流，代码编写时间不到 30 秒。
 
-## 步骤 4：验证结果并解决常见问题
+## 常见问题
+
+**Q: 这在 .doc（旧版）文件上也能工作吗？**  
+A: 可以。Aspose.Words 能加载 `.doc` 文件，但转换质量取决于公式最初的存储方式。为获得最佳效果，请使用现代的 `.docx` 格式。
+
+**Q: 我能直接导出为 `.tex` 文件而不是 `.txt` 吗？**  
+A: 目前库不直接支持。LaTeX 导出是绑定在纯文本保存器上的。不过，由于内容已经是有效的 LaTeX，你可以在后期将 `.txt` 重命名为 `.tex`。
+
+**Q: 那自定义宏或宏包呢？**  
+A: 导出器仅生成核心 LaTeX 数学语法。如果你的公式依赖自定义宏，需要手动在 LaTeX 前导中添加相应的 `\usepackage{…}` 行。
+
+**Q: 有没有办法在 LaTeX 中保留原始 Word 的样式（字体、颜色）？**  
+A: 直接保留不可行。LaTeX 与 Word 使用不同的样式模型。你可以对 `.txt` 进行后处理，添加 `\textcolor{}` 或 `\textbf{}` 等命令，但这需要自定义脚本。
 
 ### 验证转换
 
@@ -172,20 +184,6 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 ![导出 LaTeX 流程图](https://example.com/images/export-latex.png "导出 LaTeX")
 
 *该图展示了流程：Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt 输出。*
-
-## 常见问题
-
-**Q: 这在 .doc（旧版）文件上也能工作吗？**  
-A: 可以。Aspose.Words 能加载 `.doc` 文件，但转换质量取决于公式最初的存储方式。为获得最佳效果，请使用现代的 `.docx` 格式。
-
-**Q: 我能直接导出为 `.tex` 文件而不是 `.txt` 吗？**  
-A: 目前库不直接支持。LaTeX 导出是绑定在纯文本保存器上的。不过，由于内容已经是有效的 LaTeX，你可以在后期将 `.txt` 重命名为 `.tex`。
-
-**Q: 那自定义宏或宏包呢？**  
-A: 导出器仅生成核心 LaTeX 数学语法。如果你的公式依赖自定义宏，需要手动在 LaTeX 前导中添加相应的 `\usepackage{…}` 行。
-
-**Q: 有没有办法在 LaTeX 中保留原始 Word 的样式（字体、颜色）？**  
-A: 直接保留不可行。LaTeX 与 Word 使用不同的样式模型。你可以对 `.txt` 进行后处理，添加 `\textcolor{}` 或 `\textbf{}` 等命令，但这需要自定义脚本。
 
 ## 总结
 

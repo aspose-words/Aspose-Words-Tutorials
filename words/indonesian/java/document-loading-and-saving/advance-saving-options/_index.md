@@ -144,8 +144,6 @@ A: Ya, Aspose.Words for Java kompatibel dengan berbagai perpustakaan dan kerangk
 **Q: Apakah ada opsi lisensi sementara yang tersedia?**  
 A: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan Tambahan yang Sering Diajukan
-
 **Q: Apakah perlindungan kata sandi memengaruhi ukuran dokumen?**  
 A: File terenkripsi sedikit lebih besar karena overhead enkripsi, tetapi peningkatannya biasanya dapat diabaikan.
 

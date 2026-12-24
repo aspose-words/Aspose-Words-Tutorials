@@ -256,22 +256,6 @@ class Program
 ![create markdown from document example](placeholder.png "create markdown from document example")
 [create markdown from document example](placeholder.png "create markdown from document example")
 
-## Häufig gestellte Variationen
-
-| Szenario | Wie der Code anzupassen ist |
-|----------|-----------------------------|
-| **Bildexport überspringen** (als Base64 einbetten) | `ResourceSavingCallback` vollständig weglassen oder `args.OutputFileName = null;` im Callback setzen. |
-| **Bildformat ändern** (z. B. alles zu PNG) | Im Callback `args.ResourceFileName` anpassen und optional den Stream vor dem Schreiben konvertieren. |
-| **Eigenen Ordnernamen verwenden** | `"md-resources/"` durch einen beliebigen relativen oder absoluten Pfad ersetzen. |
-| **Mehrere Dokumente stapelweise verarbeiten** | Über eine Sammlung von `Document`‑Objekten iterieren, dieselbe `MarkdownSaveOptions`‑Instanz wiederverwenden (nur sicherstellen, dass der Ordner pro Durchlauf geleert oder eindeutig benannt wird). |
-
-## Häufige Probleme und Lösungen
-
-- **Bilder werden in der Markdown‑Vorschau nicht angezeigt** – Prüfen Sie, ob der relative Pfad im Markdown (`md-resources/image001.png`) mit dem tatsächlichen Ordnerstandort relativ zur `.md`‑Datei übereinstimmt.  
-- **Doppelte Bildnamen führen zu Überschreibungen** – Hängen Sie im Callback einen eindeutigen Bezeichner (GUID oder inkrementellen Zähler) an, um eindeutige Dateinamen zu garantieren.  
-- **Große Dokumente verursachen Speicherbelastung** – Verwenden Sie `Document.OptimizeResources()` vor dem Speichern; das reduziert den Speicherverbrauch, indem ungenutzte Streams freigegeben werden.  
-- **Nicht unterstützte Bildformate** – Aspose.Words unterstützt PNG, JPEG, BMP, GIF und TIFF. Konvertieren Sie nicht unterstützte Formate vor dem Hinzufügen zum Quell‑Dokument in eines dieser Formate.  
-
 ## Häufig gestellte Fragen
 
 **F: Kann ich diesen Ansatz in einer ASP .NET Web‑API verwenden, die eine ZIP‑Datei zurückgibt?**  
@@ -288,6 +272,20 @@ A: Laden Sie das Dokument mit `new Document("file.docx", new LoadOptions { Passw
 
 **F: Welche .NET‑Versionen werden offiziell unterstützt?**  
 A: Aspose.Words unterstützt .NET Framework 4.7+, .NET Core 3.1+, .NET 5, .NET 6 und später.
+
+| Szenario | Wie der Code anzupassen ist |
+|----------|-----------------------------|
+| **Bildexport überspringen** (als Base64 einbetten) | `ResourceSavingCallback` vollständig weglassen oder `args.OutputFileName = null;` im Callback setzen. |
+| **Bildformat ändern** (z. B. alles zu PNG) | Im Callback `args.ResourceFileName` anpassen und optional den Stream vor dem Schreiben konvertieren. |
+| **Eigenen Ordnernamen verwenden** | `"md-resources/"` durch einen beliebigen relativen oder absoluten Pfad ersetzen. |
+| **Mehrere Dokumente stapelweise verarbeiten** | Über eine Sammlung von `Document`‑Objekten iterieren, dieselbe `MarkdownSaveOptions`‑Instanz wiederverwenden (nur sicherstellen, dass der Ordner pro Durchlauf geleert oder eindeutig benannt wird). |
+
+## Häufige Probleme und Lösungen
+
+- **Bilder werden in der Markdown‑Vorschau nicht angezeigt** – Prüfen Sie, ob der relative Pfad im Markdown (`md-resources/image001.png`) mit dem tatsächlichen Ordnerstandort relativ zur `.md`‑Datei übereinstimmt.  
+- **Doppelte Bildnamen führen zu Überschreibungen** – Hängen Sie im Callback einen eindeutigen Bezeichner (GUID oder inkrementellen Zähler) an, um eindeutige Dateinamen zu garantieren.  
+- **Große Dokumente verursachen Speicherbelastung** – Verwenden Sie `Document.OptimizeResources()` vor dem Speichern; das reduziert den Speicherverbrauch, indem ungenutzte Streams freigegeben werden.  
+- **Nicht unterstützte Bildformate** – Aspose.Words unterstützt PNG, JPEG, BMP, GIF und TIFF. Konvertieren Sie nicht unterstützte Formate vor dem Hinzufügen zum Quell‑Dokument in eines dieser Formate.  
 
 ## Fazit
 

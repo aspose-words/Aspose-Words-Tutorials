@@ -175,7 +175,16 @@ Enhance your document conversion performance by:
 | **License not found** | Incorrect path to `.lic` file | Use an absolute path or place the license file in the classpath and reference it accordingly. |
 | **OutOfMemoryError** on large docs | Whole document loaded in memory | Switch to `Document.save(OutputStream, SaveOptions)` and enable streaming where possible. |
 
-## Frequently Asked Questions
+## Additional FAQ
+
+**Q: Can I convert a password‑protected Word file?**  
+A: Yes, load the document with the appropriate load options that include the password.
+
+**Q: Is it possible to convert multiple documents in a batch?**  
+A: Absolutely – loop through a collection of file paths and apply the same `PsSaveOptions` for each.
+
+**Q: Does the book‑fold setting work with single‑page sections?**  
+A: The setting is applied per section; ensure each section has the correct page setup for booklet pagination.
 
 1. **What is Aspose.Words for Java?**  
    Aspose.Words is a robust library for creating, editing, and converting Word documents in Java applications.
@@ -191,17 +200,6 @@ Enhance your document conversion performance by:
 
 5. **How can I troubleshoot conversion issues?**  
    Refer to the Aspose.Words documentation and community forums for detailed troubleshooting tips.
-
-## Additional FAQ
-
-**Q: Can I convert a password‑protected Word file?**  
-A: Yes, load the document with the appropriate load options that include the password.
-
-**Q: Is it possible to convert multiple documents in a batch?**  
-A: Absolutely – loop through a collection of file paths and apply the same `PsSaveOptions` for each.
-
-**Q: Does the book‑fold setting work with single‑page sections?**  
-A: The setting is applied per section; ensure each section has the correct page setup for booklet pagination.
 
 ## Resources
 

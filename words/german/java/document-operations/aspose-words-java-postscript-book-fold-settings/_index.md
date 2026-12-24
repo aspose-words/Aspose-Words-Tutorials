@@ -176,7 +176,16 @@ Verbessern Sie die Leistung Ihrer Dokumentkonvertierung durch:
 | **Lizenz nicht gefunden** | Falscher Pfad zur `.lic`‑Datei | Verwenden Sie einen absoluten Pfad oder legen Sie die Lizenzdatei in den Klassenpfad und referenzieren Sie sie entsprechend. |
 | **OutOfMemoryError** bei großen Dokumenten | Gesamtes Dokument im Speicher geladen | Wechseln Sie zu `Document.save(OutputStream, SaveOptions)` und aktivieren Sie Streaming, wo möglich. |
 
-## Häufig gestellte Fragen
+## Zusätzliche FAQ
+
+**F: Kann ich eine passwortgeschützte Word‑Datei konvertieren?**  
+A: Ja, laden Sie das Dokument mit den entsprechenden Ladeoptionen, die das Passwort enthalten.
+
+**F: Ist es möglich, mehrere Dokumente stapelweise zu konvertieren?**  
+A: Absolut – iterieren Sie über eine Sammlung von Dateipfaden und wenden Sie für jedes dieselben `PsSaveOptions` an.
+
+**F: Funktioniert die Book‑Fold‑Einstellung bei einseitigen Abschnitten?**  
+A: Die Einstellung wird pro Abschnitt angewendet; stellen Sie sicher, dass jeder Abschnitt die korrekte Seiteneinrichtung für die Broschüren‑Paginierung hat.
 
 1. **Was ist Aspose.Words für Java?**  
    Aspose.Words ist eine leistungsstarke Bibliothek zum Erstellen, Bearbeiten und Konvertieren von Word‑Dokumenten in Java‑Anwendungen.
@@ -192,17 +201,6 @@ Verbessern Sie die Leistung Ihrer Dokumentkonvertierung durch:
 
 5. **Wie kann ich Konvertierungsprobleme beheben?**  
    Konsultieren Sie die Aspose.Words‑Dokumentation und die Community‑Foren für detaillierte Tipps zur Fehlersuche.
-
-## Zusätzliche FAQ
-
-**F: Kann ich eine passwortgeschützte Word‑Datei konvertieren?**  
-A: Ja, laden Sie das Dokument mit den entsprechenden Ladeoptionen, die das Passwort enthalten.
-
-**F: Ist es möglich, mehrere Dokumente stapelweise zu konvertieren?**  
-A: Absolut – iterieren Sie über eine Sammlung von Dateipfaden und wenden Sie für jedes dieselben `PsSaveOptions` an.
-
-**F: Funktioniert die Book‑Fold‑Einstellung bei einseitigen Abschnitten?**  
-A: Die Einstellung wird pro Abschnitt angewendet; stellen Sie sicher, dass jeder Abschnitt die korrekte Seiteneinrichtung für die Broschüren‑Paginierung hat.
 
 ## Ressourcen
 

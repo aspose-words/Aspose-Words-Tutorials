@@ -101,22 +101,25 @@ Ya, Anda dapat melakukan berbagai modifikasi pada dokumen setelah memuatnya deng
 
 Anda dapat merujuk ke [dokumentasi Aspose.Words untuk Java](https://reference.aspose.com/words/java/) untuk informasi komprehensif, referensi API, dan contoh penggunaan pustaka.
 
-## Pertanyaan yang Sering Diajukan
+### Apakah mengaktifkan `RecognizeUtf8Text` memengaruhi kinerja?
 
-**Q: Apakah mengaktifkan `RecognizeUtf8Text` memengaruhi kinerja?**  
-A: Dampaknya minimal; pemuat hanya melakukan pemeriksaan tambahan untuk pola byte UTF‑8.
+Dampaknya minimal; pemuat hanya melakukan pemeriksaan tambahan untuk pola byte UTF‑8.
 
-**Q: Bisakah saya memuat file RTF dari stream alih-alih path file?**  
-A: Ya – gunakan konstruktor `Document(InputStream, loadOptions)`.
+### Bisakah saya memuat file RTF dari stream alih-alih path file?
 
-**Q: Apakah memungkinkan menyimpan dokumen dalam format berbeda setelah memuat RTF?**  
-A: Tentu saja. Panggil `doc.save("output.pdf", SaveFormat.PDF);` untuk mengonversi ke PDF, misalnya.
+Ya – gunakan konstruktor `Document(InputStream, loadOptions)`.
 
-**Q: Versi Aspose.Words berapa yang diperlukan untuk opsi ini?**  
-A: Properti `RecognizeUtf8Text` telah tersedia sejak Aspose.Words 20.12 untuk Java.
+### Apakah memungkinkan menyimpan dokumen dalam format berbeda setelah memuat RTF?
 
-**Q: Bagaimana cara menerapkan lisensi secara programatis?**  
-A: Buat instance `License` dan panggil `setLicense("Aspose.Words.Java.lic")` sebelum menggunakan metode API apa pun.
+Tentu saja. Panggil `doc.save("output.pdf", SaveFormat.PDF);` untuk mengonversi ke PDF, misalnya.
+
+### Versi Aspose.Words berapa yang diperlukan untuk opsi ini?
+
+Properti `RecognizeUtf8Text` telah tersedia sejak Aspose.Words 20.12 untuk Java.
+
+### Bagaimana cara menerapkan lisensi secara programatis?
+
+Buat instance `License` dan panggil `setLicense("Aspose.Words.Java.lic")` sebelum menggunakan metode API apa pun.
 
 ## Kesimpulan
 

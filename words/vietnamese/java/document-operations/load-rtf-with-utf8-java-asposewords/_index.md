@@ -144,30 +144,28 @@ A1: Có, bạn có thể dùng thư viện ở chế độ đánh giá. Tuy nhi�
 A2: Aspose.Words hỗ trợ nhiều định dạng bao gồm DOCX, PDF, HTML và nhiều hơn nữa.
 
 **Q3: Làm sao để xử lý các tài liệu lớn với Aspose.Words?**  
-A4: Đảm bảo cấp phát đủ bộ nhớ và cân nhắc sử dụng các thao tác dựa trên stream để xử lý hiệu quả các tệp lớn.
+A3: Đảm bảo cấp phát đủ bộ nhớ và cân nhắc sử dụng các thao tác dựa trên stream để xử lý hiệu quả các tệp lớn.
 
 **Q4: Aspose.Words có thể tích hợp vào ứng dụng web không?**  
-A5: Có, nó có thể được sử dụng trong các ứng dụng web dựa trên Java để xử lý dữ liệu tài liệu phía máy chủ.
+A4: Có, nó có thể được sử dụng trong các ứng dụng web dựa trên Java để xử lý dữ liệu tài liệu phía máy chủ.
 
 **Q5: Tôi có thể tìm hỗ trợ ở đâu nếu gặp vấn đề với Aspose.Words?**  
-A6: Truy cập [diễn đàn Aspose](https://forum.aspose.com/c/words/10) để nhận hỗ trợ từ cộng đồng và đội ngũ chuyên gia.
+A5: Truy cập [diễn đàn Aspose](https://forum.aspose.com/c/words/10) để nhận hỗ trợ từ cộng đồng và đội ngũ chuyên gia.
 
-## Các câu hỏi thường gặp
+**Q6: Làm sao áp dụng giấy phép Aspose trong mã?**  
+A6: Tải file giấy phép bằng `License license = new License(); license.setLicense("Aspose.Words.lic");` trước khi tạo bất kỳ đối tượng `Document` nào.
 
-**Hỏi: Làm sao áp dụng giấy phép Aspose trong mã?**  
-Đáp: Tải file giấy phép bằng `License license = new License(); license.setLicense("Aspose.Words.lic");` trước khi tạo bất kỳ đối tượng `Document` nào.
+**Q7: Có cách nào chuyển đổi trực tiếp RTF đã tải sang PDF không?**  
+A7: Có, sau khi tải tài liệu bạn có thể gọi `doc.save("output.pdf", SaveFormat.PDF);`.
 
-**Hỏi: Có cách nào chuyển đổi trực tiếp RTF đã tải sang PDF không?**  
-Đáp: Có, sau khi tải tài liệu bạn có thể gọi `doc.save("output.pdf", SaveFormat.PDF);`.
+**Q8: Tùy chọn `RecognizeUtf8Text` có ảnh hưởng tới hiệu năng không?**  
+A8: Ảnh hưởng là tối thiểu; nó chỉ ảnh hưởng đến giai đoạn phân tích cú pháp cho các ký tự UTF‑8.
 
-**Hỏi: Tùy chọn `RecognizeUtf8Text` có ảnh hưởng tới hiệu năng không?**  
-Đáp: Ảnh hưởng là tối thiểu; nó chỉ ảnh hưởng đến giai đoạn phân tích cú pháp cho các ký tự UTF‑8.
+**Q9: Tôi có thể tải RTF từ một luồng (stream) thay vì đường dẫn tệp không?**  
+A9: Chắc chắn—sử dụng hàm khởi tạo `Document(InputStream, LoadOptions)` cùng với `RtfLoadOptions`.
 
-**Hỏi: Tôi có thể tải RTF từ một luồng (stream) thay vì đường dẫn tệp không?**  
-Đáp: Chắc chắn—sử dụng hàm khởi tạo `Document(InputStream, LoadOptions)` cùng với `RtfLoadOptions`.
-
-**Hỏi: Những phiên bản Java nào được Aspose.Words hỗ trợ chính thức?**  
-Đáp: Aspose.Words 25.x hỗ trợ Java 8 đến Java 21.
+**Q10: Những phiên bản Java nào được Aspose.Words hỗ trợ chính thức?**  
+A10: Aspose.Words 25.x hỗ trợ Java 8 đến Java 21.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/words/java/

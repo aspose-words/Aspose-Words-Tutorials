@@ -77,7 +77,23 @@ url: /zh/java/document-conversion-and-export/embed-images-as-base64-when-convert
 
 > **先决条件：** Java 17（或任何近期的 LTS 版本），Maven 或 Gradle，以及 Aspose.Words for Java 许可证（免费试用可用于测试）。
 
-## 常见问题快速解答
+## 常见问题
+
+**Q: 这适用于 .doc 文件吗？**  
+A: 是的。Aspose.Words 对 `.doc` 和 `.docx` 采用统一处理，只需将 `Document` 指向旧文件即可。
+
+**Q: 我可以控制图像格式吗？**  
+A: 默认情况下 Aspose.Words 使用 PNG。你可以在启用 Base64 之前通过 `markdownSaveOptions.setImageFormat(ImageSaveOptions.ImageFormat.JPEG)` 更改为 JPEG。
+
+**Q: 如果我需要一个单独的图像文件夹而不是 Base64，该怎么办？**  
+A: 将 `markdownSaveOptions.setExportImagesAsBase64(false)`，并可选地使用 `markdownSaveOptions.setImagesFolder("images")` 指定文件夹。
+
+**Q: LaTeX 输出与 Pandoc 兼容吗？**  
+A: 完全兼容。Pandoc 将 `$…$` 和 `$$…$$` 块视为原始 LaTeX，因而可以直接将 Markdown 管道化生成 PDF、HTML 或 EPUB。
+
+**Q: 如何降低对大型 DOCX 文件的内存使用？**  
+A: 增大 JVM 堆内存（`-Xmx4g`）或将源文档拆分为多个章节，分别转换。
+
 - **我可以在不使用额外文件的情况下嵌入图像吗？** 是的——将 `ExportImagesAsBase64` 设置为 `true`，每张图片都会变成 data URI。
 - **公式会是图像还是 LaTeX？** LaTeX。将 `OfficeMathExportMode` 设置为 `LATEX` 可获得原始的 `$…$` 块。
 - **这也适用于 .doc 文件吗？** 当然。Aspose.Words 对 `.doc` 和 `.docx` 采用相同的处理方式。
@@ -251,23 +267,6 @@ LaTeX 提供清晰、可缩放的数学渲染，浏览器可通过 MathJax 或 K
 3. 原始文档结构得以保留。
 
 如果出现异常，请再次确认 `OfficeMathExportMode` 已设置为 `LATEX`——默认是 `IMAGE`，会将公式替换为 PNG，违背 **export markdown with latex** 的目标。
-
-## 常见问题
-
-**Q: 这适用于 .doc 文件吗？**  
-A: 是的。Aspose.Words 对 `.doc` 和 `.docx` 采用统一处理，只需将 `Document` 指向旧文件即可。
-
-**Q: 我可以控制图像格式吗？**  
-A: 默认情况下 Aspose.Words 使用 PNG。你可以在启用 Base64 之前通过 `markdownSaveOptions.setImageFormat(ImageSaveOptions.ImageFormat.JPEG)` 更改为 JPEG。
-
-**Q: 如果我需要一个单独的图像文件夹而不是 Base64，该怎么办？**  
-A: 将 `markdownSaveOptions.setExportImagesAsBase64(false)`，并可选地使用 `markdownSaveOptions.setImagesFolder("images")` 指定文件夹。
-
-**Q: LaTeX 输出与 Pandoc 兼容吗？**  
-A: 完全兼容。Pandoc 将 `$…$` 和 `$$…$$` 块视为原始 LaTeX，因而可以直接将 Markdown 管道化生成 PDF、HTML 或 EPUB。
-
-**Q: 如何降低对大型 DOCX 文件的内存使用？**  
-A: 增大 JVM 堆内存（`-Xmx4g`）或将源文档拆分为多个章节，分别转换。
 
 ## 结论
 

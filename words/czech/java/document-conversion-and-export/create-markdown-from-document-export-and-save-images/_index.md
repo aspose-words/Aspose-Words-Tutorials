@@ -253,22 +253,6 @@ class Program
 ![vytvořit markdown z dokumentu příklad](placeholder.png "vytvořit markdown z dokumentu příklad")
 [vytvořit markdown z dokumentu příklad](placeholder.png "vytvořit markdown z dokumentu příklad")
 
-## Často kladené varianty
-
-| Scenario | How to adapt the code |
-|----------|----------------------|
-| **Skip image export** (embed as Base64) | Zcela vynechejte `ResourceSavingCallback`, nebo v callbacku nastavte `args.OutputFileName = null;`. |
-| **Change image format** (e.g., all PNG) | V rámci callbacku upravte `args.ResourceFileName` a případně před zápisem převěďte stream. |
-| **Custom folder name** | Nahraďte `"md-resources/"` libovolnou relativní nebo absolutní cestou, kterou preferujete. |
-| **Multiple documents in a batch** | Procházejte kolekci objektů `Document`, znovu použijte stejnou instanci `MarkdownSaveOptions` (pouze zajistěte, že složka je vyčištěna nebo má jedinečný název pro každý běh). |
-
-## Časté problémy a řešení
-
-- **Obrázky se nezobrazují v markdown náhledu** – Ověřte, že relativní cesta v markdown (`md-resources/image001.png`) odpovídá skutečnému umístění složky relativně k souboru `.md`.  
-- **Duplicitní názvy obrázků způsobují přepsání** – Přidejte unikátní identifikátor (GUID nebo inkrementální čítač) v callbacku, aby byly názvy souborů jedinečné.  
-- **Velké dokumenty způsobují tlak na paměť** – Použijte `Document.OptimizeResources()` před uložením; tím se sníží spotřeba paměti uvolněním nepoužívaných streamů.  
-- **Nepodporované formáty obrázků** – Aspose.Words podporuje PNG, JPEG, BMP, GIF a TIFF. Před přidáním do zdrojového dokumentu převěďte nepodporované formáty na jeden z těchto.
-
 ## Často kladené otázky
 
 **Q: Mohu použít tento přístup v ASP .NET Web API, který vrací ZIP soubor?**  
@@ -285,6 +269,20 @@ A: Načtěte dokument pomocí `new Document("file.docx", new LoadOptions { Passw
 
 **Q: Jaké verze .NET jsou oficiálně podporovány?**  
 A: Aspose.Words podporuje .NET Framework 4.7+, .NET Core 3.1+, .NET 5, .NET 6 a novější.
+
+| Scenario | How to adapt the code |
+|----------|----------------------|
+| **Skip image export** (embed as Base64) | Zcela vynechejte `ResourceSavingCallback`, nebo v callbacku nastavte `args.OutputFileName = null;`. |
+| **Change image format** (e.g., all PNG) | V rámci callbacku upravte `args.ResourceFileName` a případně před zápisem převěďte stream. |
+| **Custom folder name** | Nahraďte `"md-resources/"` libovolnou relativní nebo absolutní cestou, kterou preferujete. |
+| **Multiple documents in a batch** | Procházejte kolekci objektů `Document`, znovu použijte stejnou instanci `MarkdownSaveOptions` (pouze zajistěte, že složka je vyčištěna nebo má jedinečný název pro každý běh). |
+
+## Časté problémy a řešení
+
+- **Obrázky se nezobrazují v markdown náhledu** – Ověřte, že relativní cesta v markdown (`md-resources/image001.png`) odpovídá skutečnému umístění složky relativně k souboru `.md`.  
+- **Duplicitní názvy obrázků způsobují přepsání** – Přidejte unikátní identifikátor (GUID nebo inkrementální čítač) v callbacku, aby byly názvy souborů jedinečné.  
+- **Velké dokumenty způsobují tlak na paměť** – Použijte `Document.OptimizeResources()` před uložením; tím se sníží spotřeba paměti uvolněním nepoužívaných streamů.  
+- **Nepodporované formáty obrázků** – Aspose.Words podporuje PNG, JPEG, BMP, GIF a TIFF. Před přidáním do zdrojového dokumentu převěďte nepodporované formáty na jeden z těchto.
 
 ## Závěr
 

@@ -176,7 +176,16 @@ Zvyšte výkon konverze dokumentů tím, že:
 | **Licence nebyla nalezena** | Nesprávná cesta k souboru `.lic` | Použijte absolutní cestu nebo umístěte licenční soubor do classpath a odkazujte na něj odpovídajícím způsobem. |
 | **OutOfMemoryError** u velkých dokumentů | Celý dokument načtený v paměti | Přepněte na `Document.save(OutputStream, SaveOptions)` a povolte streaming, kde je to možné. |
 
-## Často kladené otázky
+## Další FAQ
+
+**Q: Mohu převést soubor Word chráněný heslem?**  
+A: Ano, načtěte dokument s příslušnými možnostmi načítání, které zahrnují heslo.
+
+**Q: Je možné převést více dokumentů najednou?**  
+A: Rozhodně – projděte kolekci cest k souborům a pro každý použijte stejné `PsSaveOptions`.
+
+**Q: Funguje nastavení book‑fold u sekcí s jednou stránkou?**  
+A: Nastavení se aplikuje na každou sekci; ujistěte se, že každá sekce má správné nastavení stránky pro stránkování brožury.
 
 1. **Co je Aspose.Words pro Java?**  
    Aspose.Words je robustní knihovna pro vytváření, úpravu a konverzi Word dokumentů v Java aplikacích.
@@ -192,17 +201,6 @@ Zvyšte výkon konverze dokumentů tím, že:
 
 5. **Jak mohu řešit problémy s konverzí?**  
    Odkazujte se na dokumentaci Aspose.Words a komunitní fóra pro podrobné tipy na řešení problémů.
-
-## Další FAQ
-
-**Q: Mohu převést soubor Word chráněný heslem?**  
-A: Ano, načtěte dokument s příslušnými možnostmi načítání, které zahrnují heslo.
-
-**Q: Je možné převést více dokumentů najednou?**  
-A: Rozhodně – projděte kolekci cest k souborům a pro každý použijte stejné `PsSaveOptions`.
-
-**Q: Funguje nastavení book‑fold u sekcí s jednou stránkou?**  
-A: Nastavení se aplikuje na každou sekci; ujistěte se, že každá sekce má správné nastavení stránky pro stránkování brožury.
 
 ## Zdroje
 

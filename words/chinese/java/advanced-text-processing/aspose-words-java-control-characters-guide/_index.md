@@ -198,17 +198,6 @@ builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at b
 
 **Call‑to‑action**：在下一个 Java 项目中使用 Aspose.Words 实现这些解决方案，提升文档控制力！
 
-## 常见问题解答
-
-1. **什么是控制字符？**  
-   控制字符是用于格式化文本的特殊不可打印字符，如制表符和分页符。
-
-2. **如何开始使用 Aspose.Words for Java？** 
-   使用 Maven 或 Gradle 添加依赖，并在需要时申请免费试用许可证。
-
-3. **控制字符可以处理多列布局吗？**  
-   可以，使用 `ControlChar.COLUMN_BREAK` 可在多列布局中有效管理文本。
-
 ## 常见问题
 
 **问：如何在不使用 Aspose 的情况下在 Java 中插入不间断空格？**  
@@ -225,6 +214,15 @@ A: 示例代码适用于 25.3 及更高版本。
 
 **问：在哪里可以找到更多关于控制字符用法的示例？**  
 A: 请访问 Aspose.Words 文档和官方 API 参考，获取更多代码片段。
+
+1. **什么是控制字符？**  
+   控制字符是用于格式化文本的特殊不可打印字符，如制表符和分页符。
+
+2. **如何开始使用 Aspose.Words for Java？** 
+   使用 Maven 或 Gradle 添加依赖，并在需要时申请免费试用许可证。
+
+3. **控制字符可以处理多列布局吗？**  
+   可以，使用 `ControlChar.COLUMN_BREAK` 可在多列布局中有效管理文本。
 
 ---
 
