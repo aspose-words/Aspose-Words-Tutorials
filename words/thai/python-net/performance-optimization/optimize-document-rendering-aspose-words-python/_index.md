@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### บันทึกผลลัพธ์
 สุดท้ายให้บันทึกเอกสารที่เรนเดอร์ของคุณเป็นรูปภาพ:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### เคล็ดลับการแก้ไขปัญหา
 - ตรวจสอบให้แน่ใจว่าเส้นทางได้รับการตั้งค่าอย่างถูกต้องสำหรับไดเร็กทอรีอินพุตและเอาต์พุต

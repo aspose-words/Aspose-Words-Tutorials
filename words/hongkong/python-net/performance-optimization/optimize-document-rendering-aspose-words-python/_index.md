@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### 保存輸出
 最後，將渲染的文檔儲存為圖像：
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### 故障排除提示
 - 確保正確設定輸入和輸出目錄的路徑。

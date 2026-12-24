@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Lưu đầu ra
 Cuối cùng, lưu tài liệu đã kết xuất của bạn dưới dạng hình ảnh:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Mẹo khắc phục sự cố
 - Đảm bảo đường dẫn được thiết lập chính xác cho thư mục đầu vào và đầu ra.

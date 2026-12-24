@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### 出力を保存する
 最後に、レンダリングされたドキュメントを画像として保存します。
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### トラブルシューティングのヒント
 - 入力ディレクトリと出力ディレクトリのパスが正しく設定されていることを確認します。

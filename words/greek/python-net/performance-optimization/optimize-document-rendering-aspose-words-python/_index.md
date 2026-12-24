@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Αποθήκευση της εξόδου
 Τέλος, αποθηκεύστε το αποτυπωμένο έγγραφό σας ως εικόνα:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Συμβουλές αντιμετώπισης προβλημάτων
 - Βεβαιωθείτε ότι οι διαδρομές έχουν οριστεί σωστά για τους καταλόγους εισόδου και εξόδου.

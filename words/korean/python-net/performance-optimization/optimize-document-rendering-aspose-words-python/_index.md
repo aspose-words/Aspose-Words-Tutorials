@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### 출력 저장
 마지막으로, 렌더링된 문서를 이미지로 저장합니다.
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### 문제 해결 팁
 - 입력 및 출력 디렉토리에 대한 경로가 올바르게 설정되었는지 확인하세요.

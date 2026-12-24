@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Sla de uitvoer op
 Sla ten slotte uw gerenderde document op als een afbeelding:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Tips voor probleemoplossing
 - Zorg ervoor dat de paden voor de invoer- en uitvoermappen correct zijn ingesteld.

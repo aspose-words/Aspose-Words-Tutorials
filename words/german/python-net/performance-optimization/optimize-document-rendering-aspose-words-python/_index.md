@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Speichern der Ausgabe
 Speichern Sie abschließend Ihr gerendertes Dokument als Bild:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Tipps zur Fehlerbehebung
 - Stellen Sie sicher, dass die Pfade für die Eingabe- und Ausgabeverzeichnisse richtig festgelegt sind.

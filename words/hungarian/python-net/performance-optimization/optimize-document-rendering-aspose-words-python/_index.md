@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Mentse el a kimenetet
 Végül mentse el a renderelt dokumentumot képként:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Hibaelhárítási tippek
 - Győződjön meg arról, hogy a bemeneti és kimeneti könyvtárak elérési útjai helyesen vannak beállítva.

@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### आउटपुट सहेजें
 अंत में, अपने रेंडर किए गए दस्तावेज़ को छवि के रूप में सहेजें:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### समस्या निवारण युक्तियों
 - सुनिश्चित करें कि इनपुट और आउटपुट निर्देशिकाओं के लिए पथ सही ढंग से सेट किए गए हैं।

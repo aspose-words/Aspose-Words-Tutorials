@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Spara utdata
 Slutligen, spara ditt renderade dokument som en bild:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Felsökningstips
 - Se till att sökvägarna är korrekt inställda för in- och utmatningskataloger.

@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Simpan Outputnya
 Terakhir, simpan dokumen yang telah Anda render sebagai gambar:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Tips Pemecahan Masalah
 - Pastikan jalur ditetapkan dengan benar untuk direktori input dan output.

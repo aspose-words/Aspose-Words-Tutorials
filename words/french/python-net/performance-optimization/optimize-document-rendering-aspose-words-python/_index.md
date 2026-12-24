@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Enregistrer la sortie
 Enfin, enregistrez votre document rendu sous forme d’image :
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Conseils de dépannage
 - Assurez-vous que les chemins sont correctement définis pour les répertoires d’entrée et de sortie.

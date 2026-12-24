@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Uložit výstup
 Nakonec uložte vykreslený dokument jako obrázek:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Tipy pro řešení problémů
 - Ujistěte se, že jsou cesty ke vstupním a výstupním adresářům správně nastaveny.

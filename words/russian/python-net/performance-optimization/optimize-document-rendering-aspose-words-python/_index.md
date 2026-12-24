@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Сохраните вывод
 Наконец, сохраните созданный документ как изображение:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Советы по устранению неполадок
 - Убедитесь, что пути для входных и выходных каталогов заданы правильно.

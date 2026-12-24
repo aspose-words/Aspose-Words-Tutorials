@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### Çıktıyı Kaydet
 Son olarak, oluşturulan belgenizi resim olarak kaydedin:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### Sorun Giderme İpuçları
 - Giriş ve çıkış dizinleri için yolların doğru şekilde ayarlandığından emin olun.

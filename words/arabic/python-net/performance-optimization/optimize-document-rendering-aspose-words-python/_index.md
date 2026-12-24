@@ -108,7 +108,8 @@ doc.render_to_size(1, graphics, 90, 10, 50, 100)
 ```
 ##### حفظ الناتج
 وأخيرًا، احفظ المستند الذي قمت بمعالجته كصورة:
-```pythonmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
+```python
+bmp.save(YOUR_OUTPUT_DIRECTORY + 'Rendering.render_to_size.png')
 ```
 #### نصائح استكشاف الأخطاء وإصلاحها
 - تأكد من تعيين المسارات بشكل صحيح لدلائل الإدخال والإخراج.
