@@ -237,10 +237,9 @@ public class MarkdownImportDemo {
         }
     }
 }
-```) | 
+```
 
 Running this class produces a file named **MarkdownImport.docx** that faithfully reflects the source markdown content.
-```
 
 ## अगले कदम और संबंधित विषय
 

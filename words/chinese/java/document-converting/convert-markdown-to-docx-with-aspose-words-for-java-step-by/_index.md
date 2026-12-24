@@ -234,10 +234,9 @@ public class MarkdownImportDemo {
         }
     }
 }
-``` | 直接在代码中使用 `LoadOptions` 进行预处理，然后按常规方式加载文档即可。 |
+```
 
 运行上述类会生成名为 **MarkdownImport.docx** 的文件，完整保留源 Markdown 内容的格式。
-```
 
 ## 后续步骤与相关主题
 

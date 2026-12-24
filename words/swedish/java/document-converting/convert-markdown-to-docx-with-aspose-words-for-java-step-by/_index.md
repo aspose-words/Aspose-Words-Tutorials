@@ -237,11 +237,10 @@ public class MarkdownImportDemo {
         }
     }
 }
-``` |
+```
 
 
 Att köra den här klassen skapar en fil med namnet **MarkdownImport.docx** som troget återger käll‑markdown‑innehållet.
-```
 
 ## Nästa steg och relaterade ämnen
 

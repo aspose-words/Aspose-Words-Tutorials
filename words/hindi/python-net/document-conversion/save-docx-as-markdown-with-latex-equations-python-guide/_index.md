@@ -146,7 +146,7 @@ print(f"Conversion complete! Markdown saved to: {md_path}")
 
 ### अपेक्षित आउटपुट (अंश)
 
-````markdown
+```markdown
 # My Equation Document
 
 Here is an inline equation $E = mc^2$ that appears within a sentence.

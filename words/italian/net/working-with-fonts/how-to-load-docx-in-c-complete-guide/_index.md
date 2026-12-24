@@ -190,7 +190,9 @@ Se non avviene alcuna sostituzione, vedrai solo la riga finale.
 
 ### E se volessi **impedire** la sostituzione del tutto?
 
-Puoi disabilitare la sostituzione automatica dei font cancellando `DefaultFontName` e gestendo l'avviso come errore```csharp
+Puoi disabilitare la sostituzione automatica dei font cancellando `DefaultFontName` e gestendo l'avviso come errore
+
+```csharp
 loadOptions.FontSettings.SubstitutionWarning += (s, e) =>
 {
     throw new InvalidOperationException(
