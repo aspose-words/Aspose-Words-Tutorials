@@ -142,6 +142,8 @@ A: Yes, Aspose.Words for Java is compatible with various Java libraries and fram
 **Q: Is there a temporary license option available?**  
 A: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
+## Additional Frequently Asked Questions
+
 **Q: Does password protection affect document size?**  
 A: The encrypted file is slightly larger due to encryption overhead, but the increase is usually negligible.
 

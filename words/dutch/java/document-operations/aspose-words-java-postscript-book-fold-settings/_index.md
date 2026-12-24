@@ -176,16 +176,7 @@ Verbeter de prestaties van uw documentconversie door:
 | **Licentie niet gevonden** | Onjuist pad naar `.lic`‑bestand | Gebruik een absoluut pad of plaats het licentiebestand in het classpath en verwijs ernaar. |
 | **OutOfMemoryError** bij grote documenten | Volledig document geladen in het geheugen | Schakel over naar `Document.save(OutputStream, SaveOptions)` en schakel streaming in waar mogelijk. |
 
-## Aanvullende FAQ
-
-**Q: Kan ik een met wachtwoord beveiligd Word‑bestand converteren?**  
-A: Ja, laad het document met de juiste laadopties die het wachtwoord bevatten.
-
-**Q: Is het mogelijk om meerdere documenten in één batch te converteren?**  
-A: Absoluut – loop door een verzameling bestands‑paden en pas voor elk dezelfde `PsSaveOptions` toe.
-
-**Q: Werkt de boekvouw‑instelling met één‑pagina‑secties?**  
-A: De instelling wordt per sectie toegepast; zorg ervoor dat elke sectie de juiste paginainstelling heeft voor boekje‑paginering.
+## Veelgestelde vragen
 
 1. **Wat is Aspose.Words for Java?**  
    Aspose.Words is een robuuste bibliotheek voor het maken, bewerken en converteren van Word‑documenten in Java‑applicaties.
@@ -201,6 +192,17 @@ A: De instelling wordt per sectie toegepast; zorg ervoor dat elke sectie de juis
 
 5. **Hoe kan ik conversieproblemen oplossen?**  
    Raadpleeg de Aspose.Words‑documentatie en community‑forums voor gedetailleerde tips voor probleemoplossing.
+
+## Aanvullende FAQ
+
+**Q: Kan ik een met wachtwoord beveiligd Word‑bestand converteren?**  
+A: Ja, laad het document met de juiste laadopties die het wachtwoord bevatten.
+
+**Q: Is het mogelijk om meerdere documenten in één batch te converteren?**  
+A: Absoluut – loop door een verzameling bestands‑paden en pas voor elk dezelfde `PsSaveOptions` toe.
+
+**Q: Werkt de boekvouw‑instelling met één‑pagina‑secties?**  
+A: De instelling wordt per sectie toegepast; zorg ervoor dat elke sectie de juiste paginainstelling heeft voor boekje‑paginering.
 
 ## Bronnen
 

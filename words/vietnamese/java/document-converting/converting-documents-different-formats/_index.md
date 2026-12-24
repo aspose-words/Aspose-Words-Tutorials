@@ -104,25 +104,22 @@ Có, Aspose.Words cho Java phù hợp cho cả dự án cá nhân và thương m
 
 Bạn có thể tìm thấy tài liệu đầy đủ cho Aspose.Words cho Java tại [Aspose.Words for Java API References](https://reference.aspose.com/words/java/).
 
-### Làm thế nào để chuyển đổi tệp DOCX sang HTML bằng Java?
+## Câu hỏi thường gặp
 
-Tải tài liệu bằng `new Document("file.docx")` và gọi `doc.save("file.html", SaveFormat.HTML);`.
+**Q: Làm thế nào để chuyển đổi tệp DOCX sang HTML bằng Java?**  
+A: Tải tài liệu bằng `new Document("file.docx")` và gọi `doc.save("file.html", SaveFormat.HTML);`.
 
-### Cách tốt nhất để xuất DOCX thành PDF trong quy trình batch là gì?
+**Q: Cách tốt nhất để xuất DOCX thành PDF trong quy trình batch là gì?**  
+A: Lặp qua danh sách tệp của bạn, tải mỗi tệp bằng `Document`, và gọi `save` với phần mở rộng `.pdf`. Xem xét tái sử dụng một thể hiện `FontSettings` duy nhất để tăng hiệu suất.
 
-Lặp qua danh sách tệp của bạn, tải mỗi tệp bằng `Document`, và gọi `save` với phần mở rộng `.pdf`. Xem xét tái sử dụng một thể hiện `FontSettings` duy nhất để tăng hiệu suất.
+**Q: Tôi có thể chuyển đổi các tệp Word được bảo vệ bằng mật khẩu không?**  
+A: Có — sử dụng overload `new Document("protected.docx", new LoadOptions("password"))` trước khi lưu.
 
-### Tôi có thể chuyển đổi các tệp Word được bảo vệ bằng mật khẩu không?
+**Q: “java convert document pdf” khác gì so với “export docx as pdf”?**  
+A: Cả hai đều sử dụng cùng một phương thức `save`; sự khác biệt chỉ là ngữ nghĩa. API tự động phát hiện loại nguồn và tạo ra PDF.
 
-Có — sử dụng overload `new Document("protected.docx", new LoadOptions("password"))` trước khi lưu.
-
-### “java convert document pdf” khác gì so với “export docx as pdf”?
-
-Cả hai đều sử dụng cùng một phương thức `save`; sự khác biệt chỉ là ngữ nghĩa. API tự động phát hiện loại nguồn và tạo ra PDF.
-
-### Có cách nào để chuyển đổi Word sang HTML đồng thời giữ nguyên kiểu CSS không?
-
-Đặt `HtmlSaveOptions` với `ExportCssClassNames = true` trước khi gọi `save`.
+**Q: Có cách nào để chuyển đổi Word sang HTML đồng thời giữ nguyên kiểu CSS không?**  
+A: Đặt `HtmlSaveOptions` với `ExportCssClassNames = true` trước khi gọi `save`.
 
 ---
 

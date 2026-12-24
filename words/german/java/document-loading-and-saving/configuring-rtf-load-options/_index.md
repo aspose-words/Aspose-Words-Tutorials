@@ -103,25 +103,22 @@ Ja, Sie können nach dem Laden mit den angegebenen Optionen verschiedene Änderu
 
 Weitere Informationen finden Sie in der [Aspose.Words for Java documentation](https://reference.aspose.com/words/java/), die umfassende Details, API‑Referenzen und Beispiele zur Nutzung der Bibliothek enthält.
 
-### Beeinflusst das Aktivieren von `RecognizeUtf8Text` die Leistung?
+## Häufig gestellte Fragen
 
-Der Einfluss ist minimal; der Loader führt lediglich eine zusätzliche Prüfung auf UTF‑8‑Byte‑Muster durch.
+**Q: Beeinflusst das Aktivieren von `RecognizeUtf8Text` die Leistung?**  
+A: Der Einfluss ist minimal; der Loader führt lediglich eine zusätzliche Prüfung auf UTF‑8‑Byte‑Muster durch.
 
-### Kann ich eine RTF‑Datei aus einem Stream statt aus einem Dateipfad laden?
+**Q: Kann ich eine RTF‑Datei aus einem Stream statt aus einem Dateipfad laden?**  
+A: Ja – verwenden Sie den Konstruktor `Document(InputStream, loadOptions)`.
 
-Ja – verwenden Sie den Konstruktor `Document(InputStream, loadOptions)`.
+**Q: Ist es möglich, das Dokument nach dem Laden von RTF in ein anderes Format zu speichern?**  
+A: Absolut. Rufen Sie `doc.save("output.pdf", SaveFormat.PDF);` auf, um beispielsweise nach PDF zu konvertieren.
 
-### Ist es möglich, das Dokument nach dem Laden von RTF in ein anderes Format zu speichern?
+**Q: Welche Version von Aspose.Words wird für diese Optionen benötigt?**  
+A: Die Eigenschaft `RecognizeUtf8Text` ist seit Aspose.Words 20.12 für Java verfügbar.
 
-Absolut. Rufen Sie `doc.save("output.pdf", SaveFormat.PDF);` auf, um beispielsweise nach PDF zu konvertieren.
-
-### Welche Version von Aspose.Words wird für diese Optionen benötigt?
-
-Die Eigenschaft `RecognizeUtf8Text` ist seit Aspose.Words 20.12 für Java verfügbar.
-
-### Wie wende ich eine Lizenz programmgesteuert an?
-
-Instanziieren Sie `License` und rufen Sie `setLicense("Aspose.Words.Java.lic")` auf, bevor Sie API‑Methoden verwenden.
+**Q: Wie wende ich eine Lizenz programmgesteuert an?**  
+A: Instanziieren Sie `License` und rufen Sie `setLicense("Aspose.Words.Java.lic")` auf, bevor Sie API‑Methoden verwenden.
 
 ## Fazit
 

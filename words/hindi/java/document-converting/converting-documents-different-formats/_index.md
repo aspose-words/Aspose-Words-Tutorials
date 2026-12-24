@@ -93,20 +93,22 @@ Aspose.Words for Java विभिन्न दस्तावेज़ फ़�
 ### मैं Aspose.Words for Java दस्तावेज़ीकरण कहाँ प्राप्त कर सकता हूँ?
 आप Aspose.Words for Java के विस्तृत दस्तावेज़ीकरण को यहाँ पा सकते हैं: [Aspose.Words for Java API References](https://reference.aspose.com/words/java/).
 
-### मैं Java में DOCX फ़ाइल को HTML में कैसे कन्वर्ट करूँ?
-दस्तावेज़ को `new Document("file.docx")` से लोड करें और `doc.save("file.html", SaveFormat.HTML);` कॉल करें।
+## अक्सर पूछे जाने वाले प्रश्न
 
-### बैच प्रोसेस में DOCX को PDF के रूप में एक्सपोर्ट करने का सबसे अच्छा तरीका क्या है?
-अपनी फ़ाइल सूची पर लूप चलाएँ, प्रत्येक को `Document` से लोड करें, और `.pdf` एक्सटेंशन के साथ `save` कॉल करें। प्रदर्शन के लिए एक ही `FontSettings` इंस्टेंस को पुनः उपयोग करने पर विचार करें।
+**Q: मैं Java में DOCX फ़ाइल को HTML में कैसे कन्वर्ट करूँ?**  
+A: दस्तावेज़ को `new Document("file.docx")` से लोड करें और `doc.save("file.html", SaveFormat.HTML);` कॉल करें।
 
-### क्या मैं पासवर्ड‑सुरक्षित Word फ़ाइलों को कन्वर्ट कर सकता हूँ?
-हाँ—सेव करने से पहले `new Document("protected.docx", new LoadOptions("password"))` ओवरलोड का उपयोग करें।
+**Q: बैच प्रोसेस में DOCX को PDF के रूप में एक्सपोर्ट करने का सबसे अच्छा तरीका क्या है?**  
+A: अपनी फ़ाइल सूची पर लूप चलाएँ, प्रत्येक को `Document` से लोड करें, और `.pdf` एक्सटेंशन के साथ `save` कॉल करें। प्रदर्शन के लिए एक ही `FontSettings` इंस्टेंस को पुनः उपयोग करने पर विचार करें।
 
-### “java convert document pdf” और “export docx as pdf” में क्या अंतर है?
-दोनों एक ही `save` मेथड का उपयोग करते हैं; अंतर केवल अर्थ में है। API स्वचालित रूप से स्रोत प्रकार का पता लगाता है और PDF बनाता है।
+**Q: क्या मैं पासवर्ड‑सुरक्षित Word फ़ाइलों को कन्वर्ट कर सकता हूँ?**  
+A: हाँ—सेव करने से पहले `new Document("protected.docx", new LoadOptions("password"))` ओवरलोड का उपयोग करें।
 
-### क्या Word को HTML में कन्वर्ट करते समय CSS स्टाइलिंग को संरक्षित रखने का कोई तरीका है?
-`save` कॉल करने से पहले `HtmlSaveOptions` को `ExportCssClassNames = true` सेट करें।
+**Q: “java convert document pdf” और “export docx as pdf” में क्या अंतर है?**  
+A: दोनों एक ही `save` मेथड का उपयोग करते हैं; अंतर केवल अर्थ में है। API स्वचालित रूप से स्रोत प्रकार का पता लगाता है और PDF बनाता है।
+
+**Q: क्या Word को HTML में कन्वर्ट करते समय CSS स्टाइलिंग को संरक्षित रखने का कोई तरीका है?**  
+A: `save` कॉल करने से पहले `HtmlSaveOptions` को `ExportCssClassNames = true` सेट करें।
 
 ---
 

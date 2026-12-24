@@ -144,28 +144,30 @@ A1: Sì, puoi usare la libreria in modalità di valutazione. Tuttavia, alcune fu
 A2: Aspose.Words supporta molti formati tra cui DOCX, PDF, HTML e altri.
 
 **Q3: Come gestisco documenti di grandi dimensioni con Aspose.Words?**  
-A3: Assicurati di avere un'adeguata allocazione di memoria e considera l'uso di operazioni basate su stream per una gestione efficiente di file di grandi dimensioni.
+A4: Assicurati di avere un'adeguata allocazione di memoria e considera l'uso di operazioni basate su stream per una gestione efficiente di file di grandi dimensioni.
 
 **Q4: Aspose.Words può essere integrato in applicazioni web?**  
-A4: Sì, può essere usato all'interno di applicazioni web basate su Java per elaborare i dati dei documenti sul lato server.
+A5: Sì, può essere usato all'interno di applicazioni web basate su Java per elaborare i dati dei documenti sul lato server.
 
 **Q5: Dove posso trovare supporto se incontro problemi con Aspose.Words?**  
-A5: Visita il [forum di Aspose](https://forum.aspose.com/c/words/10) per supporto della community e professionale.
+A6: Visita il [forum di Aspose](https://forum.aspose.com/c/words/10) per supporto della community e professionale.
 
-**Q6: Come applico una licenza Aspose programmaticamente?**  
-A6: Carica il file di licenza con `License license = new License(); license.setLicense("Aspose.Words.lic");` prima di creare qualsiasi oggetto `Document`.
+## Domande frequenti
 
-**Q7: Esiste un modo per convertire direttamente l'RTF caricato in PDF?**  
-A7: Sì, dopo aver caricato il documento puoi chiamare `doc.save("output.pdf", SaveFormat.PDF);`.
+**Q: Come applico una licenza Aspose programmaticamente?**  
+A: Carica il file di licenza con `License license = new License(); license.setLicense("Aspose.Words.lic");` prima di creare qualsiasi oggetto `Document`.
 
-**Q8: L'opzione `RecognizeUtf8Text` influisce sulle prestazioni?**  
-A8: L'impatto è minimo; influisce solo sulla fase di parsing dei caratteri UTF‑8.
+**Q: Esiste un modo per convertire direttamente l'RTF caricato in PDF?**  
+A: Sì, dopo aver caricato il documento puoi chiamare `doc.save("output.pdf", SaveFormat.PDF);`.
 
-**Q9: Posso caricare RTF da uno stream invece che da un percorso file?**  
-A9: Assolutamente—usa il costruttore `Document(InputStream, LoadOptions)` con `RtfLoadOptions`.
+**Q: L'opzione `RecognizeUtf8Text` influisce sulle prestazioni?**  
+A: L'impatto è minimo; influisce solo sulla fase di parsing dei caratteri UTF‑8.
 
-**Q10: Quali versioni di Java sono ufficialmente supportate?**  
-A10: Aspose.Words 25.x supporta Java 8 fino a Java 21.
+**Q: Posso caricare RTF da uno stream invece che da un percorso file?**  
+A: Assolutamente—usa il costruttore `Document(InputStream, LoadOptions)` con `RtfLoadOptions`.
+
+**Q: Quali versioni di Java sono ufficialmente supportate?**  
+A: Aspose.Words 25.x supporta Java 8 fino a Java 21.
 
 ## Risorse
 - **Documentazione**: https://reference.aspose.com/words/java/

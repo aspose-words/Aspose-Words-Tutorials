@@ -103,25 +103,22 @@ doc.save("Your Directory Path" + "WorkingWithRtfLoadOptions.RecognizeUtf8Text.rt
 
 يمكنك الرجوع إلى [توثيق Aspose.Words للـ Java](https://reference.aspose.com/words/java/) للحصول على معلومات شاملة، مرجع API، وأمثلة على استخدام المكتبة.
 
-### هل يؤثر تمكين `RecognizeUtf8Text` على الأداء؟
+## أسئلة شائعة
 
-التأثير ضئيل؛ يقوم المحمل فقط بإجراء فحص إضافي لأنماط بايت UTF‑8.
+**س: هل يؤثر تمكين `RecognizeUtf8Text` على الأداء؟**  
+ج: التأثير ضئيل؛ يقوم المحمل فقط بإجراء فحص إضافي لأنماط بايت UTF‑8.
 
-### هل يمكنني تحميل ملف RTF من تدفق بدلاً من مسار ملف؟
+**س: هل يمكنني تحميل ملف RTF من تدفق بدلاً من مسار ملف؟**  
+ج: نعم – استخدم المُنشئ `Document(InputStream, loadOptions)`.
 
-نعم – استخدم المُنشئ `Document(InputStream, loadOptions)`.
+**س: هل يمكن حفظ المستند بتنسيق مختلف بعد تحميل RTF؟**  
+ج: بالتأكيد. استدعِ `doc.save("output.pdf", SaveFormat.PDF);` للتحويل إلى PDF، على سبيل المثال.
 
-### هل يمكن حفظ المستند بتنسيق مختلف بعد تحميل RTF؟
+**س: ما نسخة Aspose.Words المطلوبة لهذه الخيارات؟**  
+ج: خاصية `RecognizeUtf8Text` متاحة منذ Aspose.Words 20.12 للـ Java.
 
-بالتأكيد. استدعِ `doc.save("output.pdf", SaveFormat.PDF);` للتحويل إلى PDF، على سبيل المثال.
-
-### ما نسخة Aspose.Words المطلوبة لهذه الخيارات؟
-
-خاصية `RecognizeUtf8Text` متاحة منذ Aspose.Words 20.12 للـ Java.
-
-### كيف يمكنني تطبيق ترخيص برمجيًا؟
-
-أنشئ كائن `License` واستدعِ `setLicense("Aspose.Words.Java.lic")` قبل استخدام أي من طرق API.
+**س: كيف يمكنني تطبيق ترخيص برمجيًا؟**  
+ج: أنشئ كائن `License` واستدعِ `setLicense("Aspose.Words.Java.lic")` قبل استخدام أي من طرق API.
 
 ## الخلاصة
 

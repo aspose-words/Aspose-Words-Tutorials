@@ -176,16 +176,7 @@ Mejore el rendimiento de la conversión de documentos mediante:
 | **Licencia no encontrada** | Ruta incorrecta al archivo `.lic` | Use una ruta absoluta o coloque el archivo de licencia en el classpath y haga referencia a él en consecuencia. |
 | **OutOfMemoryError** en documentos grandes | Documento completo cargado en memoria | Cambie a `Document.save(OutputStream, SaveOptions)` y habilite streaming donde sea posible. |
 
-## Preguntas frecuentes adicionales
-
-**P: ¿Puedo convertir un archivo Word protegido con contraseña?**  
-R: Sí, cargue el documento con las opciones de carga apropiadas que incluyan la contraseña.
-
-**P: ¿Es posible convertir varios documentos en lote?**  
-R: Absolutamente – recorra una colección de rutas de archivo y aplique el mismo `PsSaveOptions` a cada uno.
-
-**P: ¿La configuración de doblado de libro funciona con secciones de una sola página?**  
-R: La configuración se aplica por sección; asegúrese de que cada sección tenga la configuración de página correcta para la paginación tipo folleto.
+## Preguntas frecuentes
 
 1. **¿Qué es Aspose.Words para Java?**  
    Aspose.Words es una biblioteca robusta para crear, editar y convertir documentos Word en aplicaciones Java.
@@ -201,6 +192,17 @@ R: La configuración se aplica por sección; asegúrese de que cada sección ten
 
 5. **¿Cómo puedo solucionar problemas de conversión?**  
    Consulte la documentación de Aspose.Words y los foros de la comunidad para obtener consejos detallados de solución de problemas.
+
+## Preguntas frecuentes adicionales
+
+**P: ¿Puedo convertir un archivo Word protegido con contraseña?**  
+R: Sí, cargue el documento con las opciones de carga apropiadas que incluyan la contraseña.
+
+**P: ¿Es posible convertir varios documentos en lote?**  
+R: Absolutamente – recorra una colección de rutas de archivo y aplique el mismo `PsSaveOptions` a cada uno.
+
+**P: ¿La configuración de doblado de libro funciona con secciones de una sola página?**  
+R: La configuración se aplica por sección; asegúrese de que cada sección tenga la configuración de página correcta para la paginación tipo folleto.
 
 ## Recursos
 

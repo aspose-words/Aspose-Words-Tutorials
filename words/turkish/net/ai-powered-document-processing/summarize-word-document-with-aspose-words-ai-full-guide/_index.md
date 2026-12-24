@@ -277,6 +277,8 @@ The Q3 earnings rose 15% YoY, driven primarily by the new SaaS offering. Custome
 
 That’s a clean, **extract summary from report** you can now display in dashboards, emails, or search indexes.
 
+## Frequently Asked Questions (FAQ)
+
 ## Sıkça Sorulan Sorular (SSS)
 
 **Q: Can I summarize a PDF instead of a Word file?**  

@@ -102,25 +102,22 @@ Ja, Aspose.Words for Java is geschikt voor zowel persoonlijke als commerciële p
 
 Je kunt uitgebreide documentatie voor Aspose.Words for Java vinden op [Aspose.Words for Java API References](https://reference.aspose.com/words/java/).
 
-### Hoe converteer ik een DOCX‑bestand naar HTML met Java?
+## Veelgestelde vragen
 
-Laad het document met `new Document("file.docx")` en roep `doc.save("file.html", SaveFormat.HTML);` aan.
+**Q: Hoe converteer ik een DOCX‑bestand naar HTML met Java?**  
+A: Laad het document met `new Document("file.docx")` en roep `doc.save("file.html", SaveFormat.HTML);` aan.
 
-### Wat is de beste manier om DOCX als PDF te exporteren in een batch‑proces?
+**Q: Wat is de beste manier om DOCX als PDF te exporteren in een batch‑proces?**  
+A: Loop door je bestandenlijst, laad elk met `Document`, en roep `save` aan met een `.pdf`‑extensie. Overweeg een enkele `FontSettings`‑instantie te hergebruiken voor betere prestaties.
 
-Loop door je bestandenlijst, laad elk met `Document`, en roep `save` aan met een `.pdf`‑extensie. Overweeg een enkele `FontSettings`‑instantie te hergebruiken voor betere prestaties.
+**Q: Kan ik wachtwoord‑beveiligde Word‑bestanden converteren?**  
+A: Ja—gebruik de overload `new Document("protected.docx", new LoadOptions("password"))` vóór het opslaan.
 
-### Kan ik wachtwoord‑beveiligde Word‑bestanden converteren?
+**Q: Hoe verschilt “java convert document pdf” van “export docx as pdf”?**  
+A: Beide gebruiken dezelfde `save`‑methode; het verschil is alleen semantisch. De API detecteert automatisch het brontype en genereert een PDF.
 
-Ja—gebruik de overload `new Document("protected.docx", new LoadOptions("password"))` vóór het opslaan.
-
-### Hoe verschilt “java convert document pdf” van “export docx as pdf”?
-
-Beide gebruiken dezelfde `save`‑methode; het verschil is alleen semantisch. De API detecteert automatisch het brontype en genereert een PDF.
-
-### Is er een manier om Word naar HTML te converteren terwijl de CSS‑styling behouden blijft?
-
-Stel `HtmlSaveOptions` in met `ExportCssClassNames = true` vóór het aanroepen van `save`.
+**Q: Is er een manier om Word naar HTML te converteren terwijl de CSS‑styling behouden blijft?**  
+A: Stel `HtmlSaveOptions` in met `ExportCssClassNames = true` vóór het aanroepen van `save`.
 
 ---
 

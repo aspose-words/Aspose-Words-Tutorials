@@ -142,6 +142,8 @@ A: 可以，Aspose.Words for Java 相容於多種 Java 函式庫與框架。
 **Q: 是否提供臨時授權選項？**  
 A: 有，您可在此取得臨時授權 [here](https://purchase.aspose.com/temporary-license/)。
 
+## 其他常見問答
+
 **Q: 密碼保護會影響文件大小嗎？**  
 A: 加密後的檔案會因加密開銷略為增大，但通常增幅可忽略不計。
 

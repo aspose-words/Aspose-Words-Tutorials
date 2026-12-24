@@ -108,19 +108,7 @@ Another paragraph with an inline equation $a^2 + b^2 = c^2$.
 
 請注意，方程式現在已是純 LaTeX，而周圍的文字保持不變。這就是完整的 **如何匯出 LaTeX** 工作流程，僅需不到 30 秒的程式碼。
 
-## 常見問與答
-
-**Q: 這能用於 .doc（舊版）檔案嗎？**  
-A: 可以。Aspose.Words 能載入 `.doc` 檔案，但轉換品質取決於方程式最初的儲存方式。為取得最佳效果，請使用現代的 `.docx` 格式。
-
-**Q: 我可以直接匯出為 `.tex` 檔案而不是 `.txt` 嗎？**  
-A: 目前函式庫不支援直接匯出。LaTeX 匯出是與純文字儲存器綁定的。不過，你可以在之後將 `.txt` 重新命名為 `.tex`，因為內容已經是有效的 LaTeX。
-
-**Q: 那自訂巨集或套件呢？**  
-A: 匯出器僅產生核心 LaTeX 數學語法。若你的方程式依賴自訂巨集，必須手動在 LaTeX 前置區加入相應的 `\usepackage{…}` 行。
-
-**Q: 有沒有方法在 LaTeX 中保留原始 Word 的樣式（字型、顏色）？**  
-A: 直接保留並不可行。LaTeX 與 Word 使用不同的樣式模型。你可以在 `.txt` 後處理，加入 `\textcolor{}` 或 `\textbf{}` 指令，但需要自行撰寫腳本。
+## 步驟 4：驗證結果並處理常見問題
 
 ### 驗證轉換結果
 
@@ -186,6 +174,20 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 ![如何匯出 latex 圖示](https://example.com/images/export-latex.png "如何匯出 latex")
 
 *此圖示顯示流程：Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt 輸出。*
+
+## 常見問與答
+
+**Q: 這能用於 .doc（舊版）檔案嗎？**  
+A: 可以。Aspose.Words 能載入 `.doc` 檔案，但轉換品質取決於方程式最初的儲存方式。為取得最佳效果，請使用現代的 `.docx` 格式。
+
+**Q: 我可以直接匯出為 `.tex` 檔案而不是 `.txt` 嗎？**  
+A: 目前函式庫不支援直接匯出。LaTeX 匯出是與純文字儲存器綁定的。不過，你可以在之後將 `.txt` 重新命名為 `.tex`，因為內容已經是有效的 LaTeX。
+
+**Q: 那自訂巨集或套件呢？**  
+A: 匯出器僅產生核心 LaTeX 數學語法。若你的方程式依賴自訂巨集，必須手動在 LaTeX 前置區加入相應的 `\usepackage{…}` 行。
+
+**Q: 有沒有方法在 LaTeX 中保留原始 Word 的樣式（字型、顏色）？**  
+A: 直接保留並不可行。LaTeX 與 Word 使用不同的樣式模型。你可以在 `.txt` 後處理，加入 `\textcolor{}` 或 `\textbf{}` 指令，但需要自行撰寫腳本。
 
 ## 結語
 

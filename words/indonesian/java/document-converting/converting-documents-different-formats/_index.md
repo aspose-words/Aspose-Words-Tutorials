@@ -103,25 +103,22 @@ Ya, Aspose.Words for Java cocok untuk proyek pribadi maupun komersial. Anda dapa
 
 Anda dapat menemukan dokumentasi lengkap untuk Aspose.Words for Java di [Aspose.Words for Java API References](https://reference.aspose.com/words/java/).
 
-### Bagaimana cara mengonversi file DOCX ke HTML menggunakan Java?
+## Pertanyaan yang Sering Diajukan
 
-Load the document with `new Document("file.docx")` and call `doc.save("file.html", SaveFormat.HTML);`.
+**Q: Bagaimana cara mengonversi file DOCX ke HTML menggunakan Java?**  
+A: Load the document with `new Document("file.docx")` and call `doc.save("file.html", SaveFormat.HTML);`.
 
-### Apa cara terbaik untuk mengekspor DOCX sebagai PDF dalam proses batch?
+**Q: Apa cara terbaik untuk mengekspor DOCX sebagai PDF dalam proses batch?**  
+A: Loop through your file list, load each with `Document`, and call `save` with a `.pdf` extension. Consider reusing a single `FontSettings` instance for performance.
 
-Loop through your file list, load each with `Document`, and call `save` with a `.pdf` extension. Consider reusing a single `FontSettings` instance for performance.
+**Q: Bisakah saya mengonversi file Word yang dilindungi password?**  
+A: Yes—use the overload `new Document("protected.docx", new LoadOptions("password"))` before saving.
 
-### Bisakah saya mengonversi file Word yang dilindungi password?
+**Q: Bagaimana “java convert document pdf” berbeda dari “export docx as pdf”?**  
+A: Both use the same `save` method; the distinction is only semantic. The API automatically detects the source type and produces a PDF.
 
-Yes—use the overload `new Document("protected.docx", new LoadOptions("password"))` before saving.
-
-### Bagaimana “java convert document pdf” berbeda dari “export docx as pdf”?
-
-Both use the same `save` method; the distinction is only semantic. The API automatically detects the source type and produces a PDF.
-
-### Apakah ada cara mengonversi Word ke HTML sambil mempertahankan styling CSS?
-
-Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.
+**Q: Apakah ada cara mengonversi Word ke HTML sambil mempertahankan styling CSS?**  
+A: Set `HtmlSaveOptions` with `ExportCssClassNames = true` before calling `save`.
 
 ---
 

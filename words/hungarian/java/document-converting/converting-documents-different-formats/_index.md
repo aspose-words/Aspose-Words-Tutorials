@@ -103,25 +103,22 @@ Igen, az Aspose.Words for Java alkalmas személyes és kereskedelmi projektekhez
 
 Átfogó dokumentációt az Aspose.Words for Java-hoz a [Aspose.Words for Java API References](https://reference.aspose.com/words/java/) oldalon talál.
 
-### Hogyan konvertálok egy DOCX fájlt HTML‑re Java‑ban?
+## Gyakran Ismételt Kérdések
 
-Töltse be a dokumentumot a `new Document("file.docx")`‑vel, és hívja a `doc.save("file.html", SaveFormat.HTML);`‑t.
+**Q: Hogyan konvertálok egy DOCX fájlt HTML‑re Java‑ban?**  
+A: Töltse be a dokumentumot a `new Document("file.docx")`‑vel, és hívja a `doc.save("file.html", SaveFormat.HTML);`‑t.
 
-### Mi a legjobb módja a DOCX PDF‑ként való exportálásának kötegelt folyamatban?
+**Q: Mi a legjobb módja a DOCX PDF‑ként való exportálásának kötegelt folyamatban?**  
+A: Iteráljon a fájllistán, töltse be mindegyiket `Document`‑del, és hívja a `save`‑et `.pdf` kiterjesztéssel. A teljesítmény érdekében fontolja meg egyetlen `FontSettings` példány újrahasználatát.
 
-Iteráljon a fájllistán, töltse be mindegyiket `Document`‑del, és hívja a `save`‑et `.pdf` kiterjesztéssel. A teljesítmény érdekében fontolja meg egyetlen `FontSettings` példány újrahasználatát.
+**Q: Konvertálhatok jelszóval védett Word fájlokat?**  
+A: Igen—használja a `new Document("protected.docx", new LoadOptions("password"))` túlterhelést a mentés előtt.
 
-### Konvertálhatok jelszóval védett Word fájlokat?
+**Q: Miben különbözik a “java convert document pdf” a “export docx as pdf” kifejezéstől?**  
+A: Mindkettő ugyanazt a `save` metódust használja; a különbség csak szemantikai. Az API automatikusan felismeri a forrástípust és PDF‑et állít elő.
 
-Igen—használja a `new Document("protected.docx", new LoadOptions("password"))` túlterhelést a mentés előtt.
-
-### Miben különbözik a “java convert document pdf” a “export docx as pdf” kifejezéstől?
-
-Mindkettő ugyanazt a `save` metódust használja; a különbség csak szemantikai. Az API automatikusan felismeri a forrástípust és PDF‑et állít elő.
-
-### Van mód arra, hogy a Word‑ot HTML‑re konvertáljam, miközben megőrzöm a CSS stílusokat?
-
-Állítsa be a `HtmlSaveOptions`‑t `ExportCssClassNames = true` értékkel a `save` hívása előtt.
+**Q: Van mód arra, hogy a Word‑ot HTML‑re konvertáljam, miközben megőrzöm a CSS stílusokat?**  
+A: Állítsa be a `HtmlSaveOptions`‑t `ExportCssClassNames = true` értékkel a `save` hívása előtt.
 
 ---
 

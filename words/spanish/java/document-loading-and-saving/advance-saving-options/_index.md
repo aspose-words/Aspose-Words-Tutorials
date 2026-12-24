@@ -144,6 +144,8 @@ R: Sí, Aspose.Words for Java es compatible con diversas bibliotecas y framework
 **P: ¿Existe una opción de licencia temporal disponible?**  
 R: Sí, puede obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 
+## Preguntas frecuentes adicionales
+
 **P: ¿La protección con contraseña afecta el tamaño del documento?**  
 R: El archivo cifrado es ligeramente más grande debido a la sobrecarga del cifrado, pero el aumento suele ser insignificante.
 

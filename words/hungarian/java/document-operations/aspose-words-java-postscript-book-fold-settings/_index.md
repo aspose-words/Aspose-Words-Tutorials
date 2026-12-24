@@ -177,16 +177,7 @@ Növelje a dokumentumkonverzió teljesítményét az alábbiak szerint:
 | **Licenc nem található** | Hibás útvonal a `.lic` fájlhoz | Használjon abszolút útvonalat, vagy helyezze a licencfájlt az osztályútvonalra, és hivatkozzon rá ennek megfelelően. |
 | **OutOfMemoryError nagy dokumentumoknál** | A teljes dokumentum memóriába töltése | Váltson a `Document.save(OutputStream, SaveOptions)` metódusra, és ahol lehetséges, engedélyezze a streaminget. |
 
-## További GYIK
-
-**K: Konvertálhatok jelszóval védett Word fájlt?**  
-A: Igen, töltse be a dokumentumot a megfelelő betöltési opciókkal, amelyek tartalmazzák a jelszót.
-
-**K: Lehetőség van több dokumentum kötegelt konvertálására?**  
-A: Természetesen – iteráljon egy fájlútvonal‑gyűjteményen, és minden egyes fájlra alkalmazza ugyanazt a `PsSaveOptions`‑t.
-
-**K: Működik a könyvösszehajtási beállítás egyoldalas szakaszokkal?**  
-A: A beállítás szakaszonként kerül alkalmazásra; győződjön meg róla, hogy minden szakasz megfelelő oldalbeállítással rendelkezik a füzet‑oldalszámozáshoz.
+## Gyakran feltett kérdések
 
 1. **Mi az Aspose.Words for Java?**  
    Az Aspose.Words egy robusztus könyvtár Word dokumentumok létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
@@ -202,6 +193,17 @@ A: A beállítás szakaszonként kerül alkalmazásra; győződjön meg róla, h
 
 5. **Hogyan háríthatom el a konverziós problémákat?**  
    Tekintse meg az Aspose.Words dokumentációt és a közösségi fórumokat részletes hibakeresési tippekért.
+
+## További GYIK
+
+**K: Konvertálhatok jelszóval védett Word fájlt?**  
+A: Igen, töltse be a dokumentumot a megfelelő betöltési opciókkal, amelyek tartalmazzák a jelszót.
+
+**K: Lehetőség van több dokumentum kötegelt konvertálására?**  
+A: Természetesen – iteráljon egy fájlútvonal‑gyűjteményen, és minden egyes fájlra alkalmazza ugyanazt a `PsSaveOptions`‑t.
+
+**K: Működik a könyvösszehajtási beállítás egyoldalas szakaszokkal?**  
+A: A beállítás szakaszonként kerül alkalmazásra; győződjön meg róla, hogy minden szakasz megfelelő oldalbeállítással rendelkezik a füzet‑oldalszámozáshoz.
 
 ## Források
 

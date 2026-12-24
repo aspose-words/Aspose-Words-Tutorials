@@ -101,25 +101,22 @@ Aspose.Words for Java 支援多種文件格式，包括 DOCX、PDF、HTML 等。
 
 您可於 [Aspose.Words for Java API References](https://reference.aspose.com/words/java/) 找到完整的文件說明。
 
-### 如何使用 Java 將 DOCX 檔案轉換為 HTML？
+## 常見問題
 
-使用 `new Document("file.docx")` 載入文件，然後呼叫 `doc.save("file.html", SaveFormat.HTML);`。
+**Q: 如何使用 Java 將 DOCX 檔案轉換為 HTML？**  
+A: 使用 `new Document("file.docx")` 載入文件，然後呼叫 `doc.save("file.html", SaveFormat.HTML);`。
 
-### 在批次處理中匯出 DOCX 為 PDF 的最佳方法是什麼？
+**Q: 在批次處理中匯出 DOCX 為 PDF 的最佳方法是什麼？**  
+A: 迭代您的檔案清單，使用 `Document` 載入每個檔案，然後以 `.pdf` 副檔名呼叫 `save`。為提升效能，可重複使用單一的 `FontSettings` 實例。
 
-迭代您的檔案清單，使用 `Document` 載入每個檔案，然後以 `.pdf` 副檔名呼叫 `save`。為提升效能，可重複使用單一的 `FontSettings` 實例。
+**Q: 我能轉換受密碼保護的 Word 檔案嗎？**  
+A: 可以——在儲存前使用 `new Document("protected.docx", new LoadOptions("password"))` 這個重載。
 
-### 我能轉換受密碼保護的 Word 檔案嗎？
+**Q: “java convert document pdf” 與 “export docx as pdf” 有何不同？**  
+A: 兩者皆使用相同的 `save` 方法；差異僅在語意上。API 會自動偵測來源類型並產生 PDF。
 
-可以——在儲存前使用 `new Document("protected.docx", new LoadOptions("password"))` 這個重載。
-
-### “java convert document pdf” 與 “export docx as pdf” 有何不同？
-
-兩者皆使用相同的 `save` 方法；差異僅在語意上。API 會自動偵測來源類型並產生 PDF。
-
-### 有沒有方法在將 Word 轉換為 HTML 時保留 CSS 樣式？
-
-在呼叫 `save` 前，將 `HtmlSaveOptions` 的 `ExportCssClassNames = true` 設定好。
+**Q: 有沒有方法在將 Word 轉換為 HTML 時保留 CSS 樣式？**  
+A: 在呼叫 `save` 前，將 `HtmlSaveOptions` 的 `ExportCssClassNames = true` 設定好。
 
 ---
 

@@ -142,28 +142,30 @@ A1: 예, 평가 모드로 라이브러리를 사용할 수 있습니다. 다만,
 A2: Aspose.Words는 DOCX, PDF, HTML 등 다양한 형식을 지원합니다.
 
 **Q3: Aspose.Words로 대용량 문서를 어떻게 처리하나요?**  
-A3: 충분한 메모리를 할당하고, 스트림 기반 작업을 사용해 대용량 파일을 효율적으로 처리하십시오.
+A4: 충분한 메모리를 할당하고, 스트림 기반 작업을 사용해 대용량 파일을 효율적으로 처리하십시오.
 
 **Q4: Aspose.Words를 웹 애플리케이션에 통합할 수 있나요?**  
-A4: 예, Java 기반 웹 애플리케이션에서 서버 측 문서 데이터를 처리하는 데 사용할 수 있습니다.
+A5: 예, Java 기반 웹 애플리케이션에서 서버 측 문서 데이터를 처리하는 데 사용할 수 있습니다.
 
 **Q5: Aspose.Words 사용 중 문제가 발생하면 어디서 지원을 받을 수 있나요?**  
-A5: 커뮤니티 및 전문가 지원을 위해 [Aspose forum](https://forum.aspose.com/c/words/10)을 방문하십시오.
+A6: 커뮤니티 및 전문가 지원을 위해 [Aspose forum](https://forum.aspose.com/c/words/10)을 방문하십시오.
 
-**Q6: Aspose 라이선스를 프로그래밍 방식으로 적용하려면 어떻게 해야 하나요?**  
-A6: `License license = new License(); license.setLicense("Aspose.Words.lic");` 코드를 `Document` 객체를 생성하기 전에 실행하여 라이선스 파일을 로드합니다.
+## 자주 묻는 질문
 
-**Q7: 로드한 RTF를 바로 PDF로 변환할 수 있나요?**  
-A7: 예, 문서를 로드한 후 `doc.save("output.pdf", SaveFormat.PDF);` 를 호출하면 PDF로 저장됩니다.
+**Q: Aspose 라이선스를 프로그래밍 방식으로 적용하려면 어떻게 해야 하나요?**  
+A: `License license = new License(); license.setLicense("Aspose.Words.lic");` 코드를 `Document` 객체를 생성하기 전에 실행하여 라이선스 파일을 로드합니다.
 
-**Q8: `RecognizeUtf8Text` 옵션이 성능에 영향을 미치나요?**  
-A8: 영향은 최소 수준이며, UTF‑8 문자 파싱 단계에만 영향을 줍니다.
+**Q: 로드한 RTF를 바로 PDF로 변환할 수 있나요?**  
+A: 예, 문서를 로드한 후 `doc.save("output.pdf", SaveFormat.PDF);` 를 호출하면 PDF로 저장됩니다.
 
-**Q9: 파일 경로 대신 스트림에서 RTF를 로드할 수 있나요?**  
-A9: 물론입니다—`Document(InputStream, LoadOptions)` 생성자를 `RtfLoadOptions`와 함께 사용하면 됩니다.
+**Q: `RecognizeUtf8Text` 옵션이 성능에 영향을 미치나요?**  
+A: 영향은 최소 수준이며, UTF‑8 문자 파싱 단계에만 영향을 줍니다.
 
-**Q10: 공식적으로 지원되는 Java 버전은 무엇인가요?**  
-A10: Aspose.Words 25.x는 Java 8부터 Java 21까지 지원합니다.
+**Q: 파일 경로 대신 스트림에서 RTF를 로드할 수 있나요?**  
+A: 물론입니다—`Document(InputStream, LoadOptions)` 생성자를 `RtfLoadOptions`와 함께 사용하면 됩니다.
+
+**Q: 공식적으로 지원되는 Java 버전은 무엇인가요?**  
+A: Aspose.Words 25.x는 Java 8부터 Java 21까지 지원합니다.
 
 ## 리소스
 - **Documentation**: https://reference.aspose.com/words/java/

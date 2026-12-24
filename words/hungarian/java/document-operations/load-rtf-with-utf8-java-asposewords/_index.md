@@ -145,28 +145,30 @@ A1: Igen, a könyvtár értékelő módban használható. Azonban bizonyos funkc
 A2: Az Aspose.Words több formátumot támogat, többek között DOCX, PDF, HTML és továbbiakat.
 
 **Q3: Hogyan kezeljek nagy dokumentumokat az Aspose.Words‑szal?**  
-A3: Biztosítson elegendő memóriaallokációt, és fontolja meg a stream‑alapú műveletek használatát a nagy fájlok hatékony kezelése érdekében.
+A4: Biztosítson elegendő memóriaallokációt, és fontolja meg a stream‑alapú műveletek használatát a nagy fájlok hatékony kezelése érdekében.
 
 **Q4: Integrálható-e az Aspose.Words webalkalmazásokba?**  
-A4: Igen, használható Java‑alapú webalkalmazásokban a dokumentumadatok szerveroldali feldolgozásához.
+A5: Igen, használható Java‑alapú webalkalmazásokban a dokumentumadatok szerveroldali feldolgozásához.
 
 **Q5: Hol találok támogatást, ha problémáim adódnak az Aspose.Words‑szal?**  
-A5: Látogassa meg az [Aspose fórumot](https://forum.aspose.com/c/words/10) a közösségi és szakmai támogatásért.
+A6: Látogassa meg az [Aspose fórumot](https://forum.aspose.com/c/words/10) a közösségi és szakmai támogatásért.
 
-**Q6: Hogyan alkalmazzak Aspose licencet programozottan?**  
-A6: Töltse be a licencfájlt a `License license = new License(); license.setLicense("Aspose.Words.lic");` kóddal, mielőtt bármilyen `Document` objektumot létrehozná.
+## Gyakran Ismételt Kérdések
 
-**Q7: Van lehetőség a betöltött RTF közvetlen PDF‑re konvertálására?**  
-A7: Igen, a dokumentum betöltése után meghívhatja a `doc.save("output.pdf", SaveFormat.PDF);` metódust.
+**Q: Hogyan alkalmazzak Aspose licencet programozottan?**  
+A: Töltse be a licencfájlt a `License license = new License(); license.setLicense("Aspose.Words.lic");` kóddal, mielőtt bármilyen `Document` objektumot létrehozná.
 
-**Q8: Befolyásolja a `RecognizeUtf8Text` opció a teljesítményt?**  
-A8: A hatás minimális; csak a UTF‑8 karakterek elemzési szakaszát érinti.
+**Q: Van lehetőség a betöltött RTF közvetlen PDF‑re konvertálására?**  
+A: Igen, a dokumentum betöltése után meghívhatja a `doc.save("output.pdf", SaveFormat.PDF);` metódust.
 
-**Q9: Betölthetek RTF‑t stream‑ből is, nem csak fájlútvonalból?**  
-A9: Természetesen – használja a `Document(InputStream, LoadOptions)` konstruktorát `RtfLoadOptions`‑szal.
+**Q: Befolyásolja a `RecognizeUtf8Text` opció a teljesítményt?**  
+A: A hatás minimális; csak a UTF‑8 karakterek elemzési szakaszát érinti.
 
-**Q10: Mely Java verziók támogatottak hivatalosan?**  
-A10: Az Aspose.Words 25.x Java 8‑tól Java 21‑ig támogatja.
+**Q: Betölthetek RTF‑t stream‑ből is, nem csak fájlútvonalból?**  
+A: Természetesen – használja a `Document(InputStream, LoadOptions)` konstruktorát `RtfLoadOptions`‑szal.
+
+**Q: Mely Java verziók támogatottak hivatalosan?**  
+A: Az Aspose.Words 25.x Java 8‑tól Java 21‑ig támogatja.
 
 ## Források
 - **Dokumentáció**: https://reference.aspose.com/words/java/

@@ -103,25 +103,22 @@ Ja, je kunt verschillende aanpassingen aan het document uitvoeren nadat je het m
 
 Je kunt de [Aspose.Words voor Java‑documentatie](https://reference.aspose.com/words/java/) raadplegen voor uitgebreide informatie, API‑referentie en voorbeelden over het gebruik van de bibliotheek.
 
-### Heeft het inschakelen van `RecognizeUtf8Text` invloed op de prestaties?
+## Frequently Asked Questions
 
-De impact is minimaal; de lader voert alleen een extra controle uit op UTF‑8‑byte‑patronen.
+**Q: Heeft het inschakelen van `RecognizeUtf8Text` invloed op de prestaties?**  
+A: De impact is minimaal; de lader voert alleen een extra controle uit op UTF‑8‑byte‑patronen.
 
-### Kan ik een RTF‑bestand laden vanuit een stream in plaats van een bestandspad?
+**Q: Kan ik een RTF‑bestand laden vanuit een stream in plaats van een bestandspad?**  
+A: Ja – gebruik de `Document(InputStream, loadOptions)`‑constructor.
 
-Ja – gebruik de `Document(InputStream, loadOptions)`‑constructor.
+**Q: Is het mogelijk om het document in een ander formaat op te slaan na het laden van RTF?**  
+A: Zeker. Roep `doc.save("output.pdf", SaveFormat.PDF);` aan om bijvoorbeeld naar PDF te converteren.
 
-### Is het mogelijk om het document in een ander formaat op te slaan na het laden van RTF?
+**Q: Welke versie van Aspose.Words is vereist voor deze opties?**  
+A: De eigenschap `RecognizeUtf8Text` is beschikbaar sinds Aspose.Words 20.12 voor Java.
 
-Zeker. Roep `doc.save("output.pdf", SaveFormat.PDF);` aan om bijvoorbeeld naar PDF te converteren.
-
-### Welke versie van Aspose.Words is vereist voor deze opties?
-
-De eigenschap `RecognizeUtf8Text` is beschikbaar sinds Aspose.Words 20.12 voor Java.
-
-### Hoe pas ik een licentie programmatisch toe?
-
-Instantieer `License` en roep `setLicense("Aspose.Words.Java.lic")` aan vóór het gebruiken van API‑methoden.
+**Q: Hoe pas ik een licentie programmatisch toe?**  
+A: Instantieer `License` en roep `setLicense("Aspose.Words.Java.lic")` aan vóór het gebruiken van API‑methoden.
 
 ## Conclusie
 

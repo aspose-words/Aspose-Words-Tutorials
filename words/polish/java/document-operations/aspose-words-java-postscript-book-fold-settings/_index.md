@@ -176,16 +176,7 @@ Zwiększ wydajność konwersji dokumentów poprzez:
 | **Licencja nie znaleziona** | Nieprawidłowa ścieżka do pliku `.lic` | Użyj ścieżki bezwzględnej lub umieść plik licencji w classpath i odwołuj się do niego odpowiednio. |
 | **OutOfMemoryError przy dużych dokumentach** | Cały dokument ładowany do pamięci | Przejdź na `Document.save(OutputStream, SaveOptions)` i w miarę możliwości włącz strumieniowanie. |
 
-## Dodatkowe FAQ
-
-**Q: Czy mogę konwertować plik Word chroniony hasłem?**  
-A: Tak, wczytaj dokument z odpowiednimi opcjami ładowania, które zawierają hasło.
-
-**Q: Czy można konwertować wiele dokumentów jednocześnie?**  
-A: Oczywiście – iteruj po kolekcji ścieżek plików i zastosuj te same `PsSaveOptions` dla każdego z nich.
-
-**Q: Czy ustawienie book‑fold działa z sekcjami jednostronicowymi?**  
-A: Ustawienie jest stosowane per sekcja; upewnij się, że każda sekcja ma prawidłową konfigurację układu stron dla paginacji broszury.
+## Najczęściej zadawane pytania
 
 1. **Co to jest Aspose.Words for Java?**  
    Aspose.Words to potężna biblioteka umożliwiająca tworzenie, edytowanie i konwertowanie dokumentów Word w aplikacjach Java.
@@ -201,6 +192,17 @@ A: Ustawienie jest stosowane per sekcja; upewnij się, że każda sekcja ma praw
 
 5. **Jak mogę rozwiązywać problemy z konwersją?**  
    Skorzystaj z dokumentacji Aspose.Words oraz forów społecznościowych, gdzie znajdziesz szczegółowe wskazówki diagnostyczne.
+
+## Dodatkowe FAQ
+
+**Q: Czy mogę konwertować plik Word chroniony hasłem?**  
+A: Tak, wczytaj dokument z odpowiednimi opcjami ładowania, które zawierają hasło.
+
+**Q: Czy można konwertować wiele dokumentów jednocześnie?**  
+A: Oczywiście – iteruj po kolekcji ścieżek plików i zastosuj te same `PsSaveOptions` dla każdego z nich.
+
+**Q: Czy ustawienie book‑fold działa z sekcjami jednostronicowymi?**  
+A: Ustawienie jest stosowane per sekcja; upewnij się, że każda sekcja ma prawidłową konfigurację układu stron dla paginacji broszury.
 
 ## Zasoby
 

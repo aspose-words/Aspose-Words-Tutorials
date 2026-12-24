@@ -145,14 +145,16 @@ R : Oui, Aspose.Words for Java est compatible avec diverses bibliothèques et 
 **Q : Existe‑t‑il une option de licence temporaire ?**  
 R : Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-**Q: La protection par mot de passe affecte‑t‑elle la taille du document ?**  
-R: Le fichier chiffré est légèrement plus volumineux en raison de la surcharge du chiffrement, mais l'augmentation est généralement négligeable.
+## Questions fréquentes supplémentaires
 
-**Q: Puis‑je définir différents mots de passe pour la lecture seule et les permissions de modification ?**  
-R: Aspose.Words prend en charge un seul mot de passe pour ouvrir le document. Pour des permissions plus granulaires, envisagez d'utiliser la conversion PDF avec des paramètres de protection séparés.
+**Q : La protection par mot de passe affecte‑t‑elle la taille du document ?**  
+R : Le fichier chiffré est légèrement plus volumineux en raison de la surcharge du chiffrement, mais l'augmentation est généralement négligeable.
 
-**Q: Ces options d'enregistrement sont‑elles disponibles pour tous les formats Word (DOC, DOCX, RTF) ?**  
-R: Oui, `DocSaveOptions` fonctionne avec tous les formats pris en charge par Aspose.Words, bien que certaines options soient spécifiques à un format (par ex., les puces d'image ne concernent que le DOCX).
+**Q : Puis‑je définir différents mots de passe pour la lecture seule et les permissions de modification ?**  
+R : Aspose.Words prend en charge un seul mot de passe pour ouvrir le document. Pour des permissions plus granulaires, envisagez d'utiliser la conversion PDF avec des paramètres de protection séparés.
+
+**Q : Ces options d'enregistrement sont‑elles disponibles pour tous les formats Word (DOC, DOCX, RTF) ?**  
+R : Oui, `DocSaveOptions` fonctionne avec tous les formats pris en charge par Aspose.Words, bien que certaines options soient spécifiques à un format (par ex., les puces d'image ne concernent que le DOCX).
 
 **Dernière mise à jour** : 2026-02-22  
 **Testé avec** : Aspose.Words for Java 24.12  

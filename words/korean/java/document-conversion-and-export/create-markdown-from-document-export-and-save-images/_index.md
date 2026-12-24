@@ -248,6 +248,20 @@ class Program
 ![create markdown from document example](placeholder.png "create markdown from document example")
 [create markdown from document example](placeholder.png "create markdown from document example")
 
+## 자주 묻는 변형
+| 시나리오 | 코드를 적용하는 방법 |
+|----------|----------------------|
+| **이미지 내보내기 건너뛰기** (Base64로 삽입) | `ResourceSavingCallback`을 완전히 생략하거나 콜백 내부에서 `args.OutputFileName = null;`로 설정합니다. |
+| **이미지 형식 변경** (예: 모두 PNG) | 콜백 내부에서 `args.ResourceFileName`을 수정하고 필요에 따라 스트림을 변환한 후 기록합니다. |
+| **사용자 정의 폴더 이름** | `"md-resources/"`를 원하는 상대 또는 절대 경로로 교체합니다. |
+| **배치에서 다수 문서 처리** | `Document` 객체 컬렉션을 순회하면서 동일한 `MarkdownSaveOptions` 인스턴스를 재사용합니다(실행마다 폴더를 비우거나 고유하게 지정해야 함). |
+
+## 일반적인 문제와 해결책
+- **이미지가 마크다운 미리보기에서 보이지 않음** – 마크다운에 있는 상대 경로(`md-resources/image001.png`)가 `.md` 파일 기준 실제 폴더 위치와 일치하는지 확인하세요.  
+- **중복 이미지 이름으로 인한 덮어쓰기** – 콜백 내부에서 고유 식별자(GUID 또는 증가 카운터)를 추가해 파일명을 구분하도록 합니다.  
+- **대용량 문서로 인한 메모리 압박** – 저장 전에 `Document.OptimizeResources()`를 사용하면 사용되지 않는 스트림을 해제해 메모리 사용량을 줄입니다.  
+- **지원되지 않는 이미지 형식** – Aspose.Words는 PNG, JPEG, BMP, GIF, TIFF를 지원합니다. 지원되지 않는 형식은 소스 문서에 추가하기 전에 이 중 하나로 변환하세요.
+
 ## 자주 묻는 질문
 **Q: 이 방식을 ZIP 파일을 반환하는 ASP .NET Web API에서 사용할 수 있나요?**  
 A: 예. 마크다운과 이미지를 임시 폴더에 생성하고 `ZipArchive`에 추가한 뒤 ZIP을 클라이언트에 스트리밍합니다. 동일한 `MarkdownSaveOptions`와 콜백을 그대로 사용할 수 있습니다.
@@ -263,19 +277,6 @@ A: 마크다운 저장 루틴을 호출하기 전에 `new Document("file.docx", 
 
 **Q: 공식적으로 지원되는 .NET 버전은 무엇인가요?**  
 A: Aspose.Words는 .NET Framework 4.7+, .NET Core 3.1+, .NET 5, .NET 6 이상을 지원합니다.
-
-| 시나리오 | 코드를 적용하는 방법 |
-|----------|----------------------|
-| **이미지 내보내기 건너뛰기** (Base64로 삽입) | `ResourceSavingCallback`을 완전히 생략하거나 콜백 내부에서 `args.OutputFileName = null;`로 설정합니다. |
-| **이미지 형식 변경** (예: 모두 PNG) | 콜백 내부에서 `args.ResourceFileName`을 수정하고 필요에 따라 스트림을 변환한 후 기록합니다. |
-| **사용자 정의 폴더 이름** | `"md-resources/"`를 원하는 상대 또는 절대 경로로 교체합니다. |
-| **배치에서 다수 문서 처리** | `Document` 객체 컬렉션을 순회하면서 동일한 `MarkdownSaveOptions` 인스턴스를 재사용합니다(실행마다 폴더를 비우거나 고유하게 지정해야 함). |
-
-## 일반적인 문제와 해결책
-- **이미지가 마크다운 미리보기에서 보이지 않음** – 마크다운에 있는 상대 경로(`md-resources/image001.png`)가 `.md` 파일 기준 실제 폴더 위치와 일치하는지 확인하세요.  
-- **중복 이미지 이름으로 인한 덮어쓰기** – 콜백 내부에서 고유 식별자(GUID 또는 증가 카운터)를 추가해 파일명을 구분하도록 합니다.  
-- **대용량 문서로 인한 메모리 압박** – 저장 전에 `Document.OptimizeResources()`를 사용하면 사용되지 않는 스트림을 해제해 메모리 사용량을 줄입니다.  
-- **지원되지 않는 이미지 형식** – Aspose.Words는 PNG, JPEG, BMP, GIF, TIFF를 지원합니다. 지원되지 않는 형식은 소스 문서에 추가하기 전에 이 중 하나로 변환하세요.
 
 ## 결론
 우리는 **docx를 마크다운으로 변환하는 방법**, **문서를 마크다운으로 내보내는 방법**, 그리고 **이미지를 하위 폴더에 저장하는 방법**을 깔끔한 콜백 기반 패턴으로 시연했습니다. 주요 요점은 다음과 같습니다:

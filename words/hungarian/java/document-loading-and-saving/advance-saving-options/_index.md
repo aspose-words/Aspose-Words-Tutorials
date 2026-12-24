@@ -144,6 +144,8 @@ A: Igen, az Aspose.Words for Java kompatibilis különböző Java könyvtárakka
 **Q: Elérhető ideiglenes licenc opció?**  
 A: Igen, ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) szerezhet.
 
+## További gyakran ismételt kérdések
+
 **Q: Befolyásolja a jelszóvédelem a dokumentum méretét?**  
 A: A titkosított fájl kissé nagyobb a titkosítási többlet miatt, de a növekedés általában elhanyagolható.
 

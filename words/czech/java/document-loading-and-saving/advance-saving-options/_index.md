@@ -144,6 +144,8 @@ A: Ano, Aspose.Words pro Java je kompatibilní s různými Java knihovnami a fra
 **Q: Existuje možnost dočasné licence?**  
 A: Ano, dočasnou licenci můžete získat [zde](https://purchase.aspose.com/temporary-license/).
 
+## Další často kladené otázky
+
 **Q: Ovlivňuje ochrana heslem velikost dokumentu?**  
 A: Šifrovaný soubor je o něco větší kvůli režii šifrování, ale nárůst je obvykle zanedbatelný.
 

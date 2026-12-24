@@ -101,25 +101,22 @@ Igen, a dokumentumot különféle módon módosíthatja a betöltés után a meg
 
 A [Aspose.Words for Java dokumentációban](https://reference.aspose.com/words/java/) részletes információkat, API-referenciát és példákat talál a könyvtár használatáról.
 
-### Befolyásolja a `RecognizeUtf8Text` engedélyezése a teljesítményt?
+## Gyakran Ismételt Kérdések
 
-A hatás minimális; a betöltő csak egy extra ellenőrzést végez az UTF‑8 bájtmintákra.
+**K: Befolyásolja a `RecognizeUtf8Text` engedélyezése a teljesítményt?**  
+V: A hatás minimális; a betöltő csak egy extra ellenőrzést végez az UTF‑8 bájtmintákra.
 
-### Betölthetek RTF fájlt adatfolyamból a fájlútvonal helyett?
+**K: Betölthetek RTF fájlt adatfolyamból a fájlútvonal helyett?**  
+V: Igen – használja a `Document(InputStream, loadOptions)` konstruktort.
 
-Igen – használja a `Document(InputStream, loadOptions)` konstruktort.
+**K: Lehet-e a dokumentumot más formátumban menteni az RTF betöltése után?**  
+V: Teljesen. Hívja meg például a `doc.save("output.pdf", SaveFormat.PDF);` metódust a PDF konvertáláshoz.
 
-### Lehet-e a dokumentumot más formátumban menteni az RTF betöltése után?
+**K: Milyen Aspose.Words verzió szükséges ezekhez a beállításokhoz?**  
+V: A `RecognizeUtf8Text` tulajdonság már az Aspose.Words 20.12 for Java verziótól elérhető.
 
-Teljesen. Hívja meg például a `doc.save("output.pdf", SaveFormat.PDF);` metódust a PDF konvertáláshoz.
-
-### Milyen Aspose.Words verzió szükséges ezekhez a beállításokhoz?
-
-A `RecognizeUtf8Text` tulajdonság már az Aspose.Words 20.12 for Java verziótól elérhető.
-
-### Hogyan alkalmazzak licencet programozottan?
-
-Hozzon létre egy `License` példányt, és hívja meg a `setLicense("Aspose.Words.Java.lic")` metódust, mielőtt bármely API metódust használna.
+**K: Hogyan alkalmazzak licencet programozottan?**  
+V: Hozzon létre egy `License` példányt, és hívja meg a `setLicense("Aspose.Words.Java.lic")` metódust, mielőtt bármely API metódust használna.
 
 ## Összegzés
 

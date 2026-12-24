@@ -197,6 +197,16 @@ Neste guia, exploramos como dominar **non breaking space java** e outros caracte
 
 **Call‑to‑action**: Experimente implementar essas soluções em seu próximo projeto Java usando Aspose.Words para um controle aprimorado de documentos!
 
+## Seção de Perguntas Frequentes
+1. **O que é um caractere de controle?**  
+   Caracteres de controle são caracteres especiais não imprimíveis usados para formatar texto, como tabs e quebras de página.
+
+2. **Como começar com Aspose.Words para Java?**  
+   Configure seu projeto usando dependências Maven ou Gradle e solicite uma licença de avaliação gratuita, se necessário.
+
+3. **Os caracteres de controle podem lidar com layouts de múltiplas colunas?**  
+   Sim, você pode usar `ControlChar.COLUMN_BREAK` para gerenciar texto em várias colunas de forma eficaz.
+
 ## Perguntas Frequentes
 
 **Q: Como inserir um non breaking space em Java sem Aspose?**  
@@ -213,15 +223,6 @@ A: O código funciona com a versão 25.3 ou posterior.
 
 **Q: Onde encontrar mais exemplos de uso de caracteres de controle?**  
 A: Visite a documentação do Aspose.Words e a referência oficial da API para obter snippets adicionais.
-
-1. **O que é um caractere de controle?**  
-   Caracteres de controle são caracteres especiais não imprimíveis usados para formatar texto, como tabs e quebras de página.
-
-2. **Como começar com Aspose.Words para Java?**  
-   Configure seu projeto usando dependências Maven ou Gradle e solicite uma licença de avaliação gratuita, se necessário.
-
-3. **Os caracteres de controle podem lidar com layouts de múltiplas colunas?**  
-   Sim, você pode usar `ControlChar.COLUMN_BREAK` para gerenciar texto em várias colunas de forma eficaz.
 
 ---
 

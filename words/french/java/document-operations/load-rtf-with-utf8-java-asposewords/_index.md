@@ -137,35 +137,37 @@ En suivant ce guide, vous avez maintenant les compétences pour **convertir du t
 Pour explorer davantage les fonctionnalités d’Aspose.Words, consultez leur vaste [documentation](https://reference.aspose.com/words/java/) ou expérimentez d’autres tâches de traitement de documents telles que la conversion et la modification.
 
 ## FAQ Section
-**Q1: Puis‑je utiliser Aspose.Words for Java sans acheter de licence ?**  
-A1: Oui, vous pouvez utiliser la bibliothèque en mode d’évaluation. Cependant, certaines fonctionnalités seront limitées tant que vous n’aurez pas appliqué une licence valide.
+**Q1 : Puis‑je utiliser Aspose.Words for Java sans acheter de licence ?**  
+A1 : Oui, vous pouvez utiliser la bibliothèque en mode d’évaluation. Cependant, certaines fonctionnalités seront limitées tant que vous n’aurez pas appliqué une licence valide.
 
-**Q2: Quels formats de fichiers Aspose.Words prend‑il en charge en plus du RTF ?**  
-A2: Aspose.Words prend en charge de nombreux formats, dont DOCX, PDF, HTML, et bien d’autres.
+**Q2 : Quels formats de fichiers Aspose.Words prend‑il en charge en plus du RTF ?**  
+A2 : Aspose.Words prend en charge de nombreux formats, dont DOCX, PDF, HTML, et bien d’autres.
 
-**Q3: Comment gérer de gros documents avec Aspose.Words ?**  
-A3: Assurez‑vous d’une allocation mémoire adéquate et envisagez d’utiliser des opérations basées sur des flux pour gérer efficacement les gros fichiers.
+**Q3 : Comment gérer de gros documents avec Aspose.Words ?**  
+A4 : Assurez‑vous d’une allocation mémoire adéquate et envisagez d’utiliser des opérations basées sur des flux pour gérer efficacement les gros fichiers.
 
-**Q4: Aspose.Words peut‑il être intégré à des applications web ?**  
-A4: Oui, il peut être utilisé dans des applications web basées sur Java pour traiter les données de documents côté serveur.
+**Q4 : Aspose.Words peut‑il être intégré à des applications web ?**  
+A5 : Oui, il peut être utilisé dans des applications web basées sur Java pour traiter les données de documents côté serveur.
 
-**Q5: Où puis‑je trouver de l’aide si je rencontre des problèmes avec Aspose.Words ?**  
-A5: Consultez le [Aspose forum](https://forum.aspose.com/c/words/10) pour obtenir un support communautaire et professionnel.
+**Q5 : Où puis‑je trouver de l’aide si je rencontre des problèmes avec Aspose.Words ?**  
+A6 : Consultez le [Aspose forum](https://forum.aspose.com/c/words/10) pour obtenir un support communautaire et professionnel.
 
-**Q6: How do I apply an Aspose license programmatically?**  
-A6: Load the license file with `License license = new License(); license.setLicense("Aspose.Words.lic");` before creating any `Document` objects.
+## Frequently Asked Questions
 
-**Q7: Is there a way to convert the loaded RTF directly to PDF?**  
-A7: Yes, after loading the document you can call `doc.save("output.pdf", SaveFormat.PDF);`.
+**Q : How do I apply an Aspose license programmatically?**  
+A : Load the license file with `License license = new License(); license.setLicense("Aspose.Words.lic");` before creating any `Document` objects.
 
-**Q8: Does the `RecognizeUtf8Text` option affect performance?**  
-A8: The impact is minimal; it only influences the parsing stage for UTF‑8 characters.
+**Q : Is there a way to convert the loaded RTF directly to PDF?**  
+A : Yes, after loading the document you can call `doc.save("output.pdf", SaveFormat.PDF);`.
 
-**Q9: Can I load RTF from a stream instead of a file path?**  
-A9: Absolutely—use the `Document(InputStream, LoadOptions)` constructor with `RtfLoadOptions`.
+**Q : Does the `RecognizeUtf8Text` option affect performance?**  
+A : The impact is minimal; it only influences the parsing stage for UTF‑8 characters.
 
-**Q10: What Java versions are officially supported?**  
-A10: Aspose.Words 25.x supports Java 8 through Java 21.
+**Q : Can I load RTF from a stream instead of a file path?**  
+A : Absolutely—use the `Document(InputStream, LoadOptions)` constructor with `RtfLoadOptions`.
+
+**Q : What Java versions are officially supported?**  
+A : Aspose.Words 25.x supports Java 8 through Java 21.
 
 ## Resources
 - **Documentation** : https://reference.aspose.com/words/java/

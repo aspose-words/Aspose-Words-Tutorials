@@ -144,6 +144,8 @@ A: Ja, Aspose.Words für Java ist mit verschiedenen Java‑Bibliotheken und -Fra
 **F: Gibt es eine temporäre Lizenzoption?**  
 A: Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) erhalten.
 
+## Weitere häufig gestellte Fragen
+
 **F: Beeinflusst der Passwortschutz die Dokumentgröße?**  
 A: Die verschlüsselte Datei ist aufgrund des Verschlüsselungs‑Overheads etwas größer, aber die Zunahme ist in der Regel vernachlässigbar.
 

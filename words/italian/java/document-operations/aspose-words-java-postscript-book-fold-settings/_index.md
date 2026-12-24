@@ -174,16 +174,7 @@ Migliora le prestazioni della conversione dei documenti mediante:
 | **Licenza non trovata** | Percorso errato al file `.lic` | Usa un percorso assoluto o posiziona il file di licenza nel classpath e riferiscilo di conseguenza. |
 | **OutOfMemoryError** su documenti grandi | Intero documento caricato in memoria | Passa a `Document.save(OutputStream, SaveOptions)` e abilita lo streaming dove possibile. |
 
-## FAQ aggiuntive
-
-**D: Posso convertire un file Word protetto da password?**  
-R: Sì, carica il documento con le opzioni di caricamento appropriate che includono la password.  
-
-**D: È possibile convertire più documenti in batch?**  
-R: Assolutamente – itera su una collezione di percorsi file e applica le stesse `PsSaveOptions` a ciascuno.  
-
-**D: L'impostazione di piegatura del libro funziona con sezioni a pagina singola?**  
-R: L'impostazione viene applicata per sezione; assicurati che ogni sezione abbia la configurazione di pagina corretta per la paginazione dell'opuscolo.  
+## Domande frequenti
 
 1. **Cos'è Aspose.Words per Java?**  
    Aspose.Words è una libreria robusta per creare, modificare e convertire documenti Word in applicazioni Java.  
@@ -199,6 +190,17 @@ R: L'impostazione viene applicata per sezione; assicurati che ogni sezione abbia
 
 5. **Come posso risolvere i problemi di conversione?**  
    Consulta la documentazione di Aspose.Words e i forum della community per suggerimenti dettagliati di troubleshooting.  
+
+## FAQ aggiuntive
+
+**D: Posso convertire un file Word protetto da password?**  
+R: Sì, carica il documento con le opzioni di caricamento appropriate che includono la password.  
+
+**D: È possibile convertire più documenti in batch?**  
+R: Assolutamente – itera su una collezione di percorsi file e applica le stesse `PsSaveOptions` a ciascuno.  
+
+**D: L'impostazione di piegatura del libro funziona con sezioni a pagina singola?**  
+R: L'impostazione viene applicata per sezione; assicurati che ogni sezione abbia la configurazione di pagina corretta per la paginazione dell'opuscolo.  
 
 ## Risorse
 

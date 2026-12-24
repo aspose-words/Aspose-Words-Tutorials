@@ -257,6 +257,22 @@ Open `ExportedDoc.md` – the image reference will point to `md-resources/sample
 ![create markdown from document example](placeholder.png "create markdown from document example")
 [create markdown from document example](placeholder.png "create markdown from document example")
 
+## Frequently asked variations
+
+| Scenario | How to adapt the code |
+|----------|----------------------|
+| **Skip image export** (embed as Base64) | Omit `ResourceSavingCallback` entirely, or set `args.OutputFileName = null;` inside the callback. |
+| **Change image format** (e.g., all PNG) | Inside the callback, modify `args.ResourceFileName` and optionally convert the stream before writing. |
+| **Custom folder name** | Replace `"md-resources/"` with any relative or absolute path you prefer. |
+| **Multiple documents in a batch** | Loop over a collection of `Document` objects, reusing the same `MarkdownSaveOptions` instance (just ensure the folder is cleared or uniquely named per run). |
+
+## Common issues and solutions
+
+- **Images not appearing in the markdown preview** – Verify that the relative path in the markdown (`md-resources/image001.png`) matches the actual folder location relative to the `.md` file.  
+- **Duplicate image names causing overwrites** – Append a unique identifier (GUID or incremental counter) inside the callback to guarantee distinct filenames.  
+- **Large documents causing memory pressure** – Use `Document.OptimizeResources()` before saving; this reduces memory consumption by disposing of unused streams.  
+- **Unsupported image formats** – Aspose.Words supports PNG, JPEG, BMP, GIF, and TIFF. Convert unsupported formats to one of these before adding them to the source document.
+
 ## Frequently asked questions
 
 **Q: Can I use this approach in an ASP .NET Web API that returns a ZIP file?**  
@@ -273,20 +289,6 @@ A: Load the document with `new Document("file.docx", new LoadOptions { Password 
 
 **Q: What .NET versions are officially supported?**  
 A: Aspose.Words supports .NET Framework 4.7+, .NET Core 3.1+, .NET 5, .NET 6 and later.
-
-| Scenario | How to adapt the code |
-|----------|----------------------|
-| **Skip image export** (embed as Base64) | Omit `ResourceSavingCallback` entirely, or set `args.OutputFileName = null;` inside the callback. |
-| **Change image format** (e.g., all PNG) | Inside the callback, modify `args.ResourceFileName` and optionally convert the stream before writing. |
-| **Custom folder name** | Replace `"md-resources/"` with any relative or absolute path you prefer. |
-| **Multiple documents in a batch** | Loop over a collection of `Document` objects, reusing the same `MarkdownSaveOptions` instance (just ensure the folder is cleared or uniquely named per run). |
-
-## Common issues and solutions
-
-- **Images not appearing in the markdown preview** – Verify that the relative path in the markdown (`md-resources/image001.png`) matches the actual folder location relative to the `.md` file.  
-- **Duplicate image names causing overwrites** – Append a unique identifier (GUID or incremental counter) inside the callback to guarantee distinct filenames.  
-- **Large documents causing memory pressure** – Use `Document.OptimizeResources()` before saving; this reduces memory consumption by disposing of unused streams.  
-- **Unsupported image formats** – Aspose.Words supports PNG, JPEG, BMP, GIF, and TIFF. Convert unsupported formats to one of these before adding them to the source document.
 
 ## Conclusion
 

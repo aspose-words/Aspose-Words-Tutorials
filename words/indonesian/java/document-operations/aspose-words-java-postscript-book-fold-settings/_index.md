@@ -176,16 +176,7 @@ Tingkatkan kinerja konversi dokumen Anda dengan:
 | **Lisensi tidak ditemukan** | Path ke file `.lic` salah | Gunakan path absolut atau letakkan file lisensi di classpath dan referensikan sesuai. |
 | **OutOfMemoryError** pada dokumen besar | Seluruh dokumen dimuat ke memori | Beralih ke `Document.save(OutputStream, SaveOptions)` dan aktifkan streaming bila memungkinkan. |
 
-## FAQ Tambahan
-
-**T: Bisakah saya mengonversi file Word yang dilindungi password?**  
-J: Ya, muat dokumen dengan opsi pemuatan yang mencakup password.
-
-**T: Apakah memungkinkan mengonversi banyak dokumen secara batch?**  
-J: Tentu – lakukan loop pada koleksi path file dan terapkan `PsSaveOptions` yang sama untuk masing‑masing.
-
-**T: Apakah pengaturan book‑fold berfungsi pada bagian dengan satu halaman?**  
-J: Pengaturan diterapkan per bagian; pastikan setiap bagian memiliki pengaturan halaman yang tepat untuk paginasi booklet.
+## Pertanyaan yang Sering Diajukan
 
 1. **Apa itu Aspose.Words untuk Java?**  
    Aspose.Words adalah perpustakaan kuat untuk membuat, mengedit, dan mengonversi dokumen Word dalam aplikasi Java.
@@ -201,6 +192,17 @@ J: Pengaturan diterapkan per bagian; pastikan setiap bagian memiliki pengaturan 
 
 5. **Bagaimana cara memecahkan masalah konversi?**  
    Lihat dokumentasi Aspose.Words dan forum komunitas untuk tips pemecahan masalah yang detail.
+
+## FAQ Tambahan
+
+**T: Bisakah saya mengonversi file Word yang dilindungi password?**  
+J: Ya, muat dokumen dengan opsi pemuatan yang mencakup password.
+
+**T: Apakah memungkinkan mengonversi banyak dokumen secara batch?**  
+J: Tentu – lakukan loop pada koleksi path file dan terapkan `PsSaveOptions` yang sama untuk masing‑masing.
+
+**T: Apakah pengaturan book‑fold berfungsi pada bagian dengan satu halaman?**  
+J: Pengaturan diterapkan per bagian; pastikan setiap bagian memiliki pengaturan halaman yang tepat untuk paginasi booklet.
 
 ## Sumber Daya
 

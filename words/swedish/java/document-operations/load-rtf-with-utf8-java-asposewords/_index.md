@@ -144,28 +144,30 @@ A1: Ja, du kan använda biblioteket i utvärderingsläge. Vissa funktioner är d
 A2: Aspose.Words stödjer flera format inklusive DOCX, PDF, HTML och fler.
 
 **Q3: Hur hanterar jag stora dokument med Aspose.Words?**  
-A3: Säkerställ tillräcklig minnesallokering och överväg att använda ström‑baserade operationer för effektiv hantering av stora filer.
+A4: Säkerställ tillräcklig minnesallokering och överväg att använda ström‑baserade operationer för effektiv hantering av stora filer.
 
 **Q4: Kan Aspose.Words integreras i webbapplikationer?**  
-A4: Ja, det kan användas i Java‑baserade webbapplikationer för att bearbeta dokumentdata på serversidan.
+A5: Ja, det kan användas i Java‑baserade webbapplikationer för att bearbeta dokumentdata på serversidan.
 
 **Q5: Var kan jag hitta support om jag stöter på problem med Aspose.Words?**  
-A5: Besök [Aspose forum](https://forum.aspose.com/c/words/10) för gemenskaps‑ och professionell support.
+A6: Besök [Aspose forum](https://forum.aspose.com/c/words/10) för gemenskaps‑ och professionell support.
 
-**Q6: Hur applicerar jag en Aspose‑licens programatiskt?**  
-A6: Ladda licensfilen med `License license = new License(); license.setLicense("Aspose.Words.lic");` innan du skapar några `Document`‑objekt.
+## Frequently Asked Questions
 
-**Q7: Finns det ett sätt att konvertera det laddade RTF‑dokumentet direkt till PDF?**  
-A7: Ja, efter att ha laddat dokumentet kan du anropa `doc.save("output.pdf", SaveFormat.PDF);`.
+**Q: Hur applicerar jag en Aspose‑licens programatiskt?**  
+A: Ladda licensfilen med `License license = new License(); license.setLicense("Aspose.Words.lic");` innan du skapar några `Document`‑objekt.
 
-**Q8: Påverkar `RecognizeUtf8Text`‑alternativet prestandan?**  
-A8: Påverkan är minimal; det påverkar endast parsningstadiet för UTF‑8‑tecken.
+**Q: Finns det ett sätt att konvertera det laddade RTF‑dokumentet direkt till PDF?**  
+A: Ja, efter att ha laddat dokumentet kan du anropa `doc.save("output.pdf", SaveFormat.PDF);`.
 
-**Q9: Kan jag ladda RTF från en ström istället för en filsökväg?**  
-A9: Absolut — använd `Document(InputStream, LoadOptions)`‑konstruktorn med `RtfLoadOptions`.
+**Q: Påverkar `RecognizeUtf8Text`‑alternativet prestandan?**  
+A: Påverkan är minimal; det påverkar endast parsningstadiet för UTF‑8‑tecken.
 
-**Q10: Vilka Java‑versioner stöds officiellt?**  
-A10: Aspose.Words 25.x stödjer Java 8 genom Java 21.
+**Q: Kan jag ladda RTF från en ström istället för en filsökväg?**  
+A: Absolut — använd `Document(InputStream, LoadOptions)`‑konstruktorn med `RtfLoadOptions`.
+
+**Q: Vilka Java‑versioner stöds officiellt?**  
+A: Aspose.Words 25.x stödjer Java 8 genom Java 21.
 
 ## Resources
 - **Documentation**: https://reference.aspose.com/words/java/

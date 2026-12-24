@@ -102,25 +102,22 @@ doc.save("Your Directory Path" + "WorkingWithRtfLoadOptions.RecognizeUtf8Text.rt
 
 請參考 [Aspose.Words for Java 文件](https://reference.aspose.com/words/java/)，其中包含完整的說明、API 參考與範例。
 
-### 啟用 `RecognizeUtf8Text` 會影響效能嗎？
+## Frequently Asked Questions
 
-影響極小；載入器僅會額外檢查 UTF‑8 位元組模式。
+**Q: 啟用 `RecognizeUtf8Text` 會影響效能嗎？**  
+A: 影響極小；載入器僅會額外檢查 UTF‑8 位元組模式。
 
-### 我可以從串流而非檔案路徑載入 RTF 檔案嗎？
+**Q: 我可以從串流而非檔案路徑載入 RTF 檔案嗎？**  
+A: 可以 – 使用 `Document(InputStream, loadOptions)` 建構子。
 
-可以 – 使用 `Document(InputStream, loadOptions)` 建構子。
+**Q: 載入 RTF 後能否將文件儲存為其他格式？**  
+A: 當然可以。例：`doc.save("output.pdf", SaveFormat.PDF);` 可將文件轉為 PDF。
 
-### 載入 RTF 後能否將文件儲存為其他格式？
+**Q: 需要哪個版本的 Aspose.Words 才支援這些選項？**  
+A: `RecognizeUtf8Text` 屬性自 Aspose.Words 20.12 for Java 起即已提供。
 
-當然可以。例：`doc.save("output.pdf", SaveFormat.PDF);` 可將文件轉為 PDF。
-
-### 需要哪個版本的 Aspose.Words 才支援這些選項？
-
-`RecognizeUtf8Text` 屬性自 Aspose.Words 20.12 for Java 起即已提供。
-
-### 如何以程式方式套用授權？
-
-建立 `License` 物件並呼叫 `setLicense("Aspose.Words.Java.lic")`，於使用任何 API 前先設定授權。
+**Q: 如何以程式方式套用授權？**  
+A: 建立 `License` 物件並呼叫 `setLicense("Aspose.Words.Java.lic")`，於使用任何 API 前先設定授權。
 
 ## 結論
 

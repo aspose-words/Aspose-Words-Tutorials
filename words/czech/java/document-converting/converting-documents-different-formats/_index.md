@@ -102,25 +102,22 @@ Ano, Aspose.Words pro Java je vhodný jak pro osobní, tak pro komerční projek
 
 Komplexní dokumentaci k Aspose.Words pro Java najdete na [Aspose.Words pro Java API Reference](https://reference.aspose.com/words/java/).
 
-### Jak převést soubor DOCX na HTML pomocí Javy?
+## Často kladené otázky
 
-Načtěte dokument pomocí `new Document("file.docx")` a zavolejte `doc.save("file.html", SaveFormat.HTML);`.
+**Q: Jak převést soubor DOCX na HTML pomocí Javy?**  
+A: Načtěte dokument pomocí `new Document("file.docx")` a zavolejte `doc.save("file.html", SaveFormat.HTML);`.
 
-### Jaký je nejlepší způsob, jak exportovat DOCX jako PDF v dávkovém procesu?
+**Q: Jaký je nejlepší způsob, jak exportovat DOCX jako PDF v dávkovém procesu?**  
+A: Procházejte seznam souborů, načtěte každý pomocí `Document` a zavolejte `save` s příponou `.pdf`. Pro lepší výkon zvažte opakované použití jedné instance `FontSettings`.
 
-Procházejte seznam souborů, načtěte každý pomocí `Document` a zavolejte `save` s příponou `.pdf`. Pro lepší výkon zvažte opakované použití jedné instance `FontSettings`.
+**Q: Mohu převádět soubory Word chráněné heslem?**  
+A: Ano—před uložením použijte přetížení `new Document("protected.docx", new LoadOptions("password"))`.
 
-### Mohu převádět soubory Word chráněné heslem?
+**Q: Jak se liší “java convert document pdf” od “export docx as pdf”?**  
+A: Obě používají stejnou metodu `save`; rozdíl je jen sémantický. API automaticky detekuje typ zdroje a vytvoří PDF.
 
-Ano—před uložením použijte přetížení `new Document("protected.docx", new LoadOptions("password"))`.
-
-### Jak se liší “java convert document pdf” od “export docx as pdf”?
-
-Obě používají stejnou metodu `save`; rozdíl je jen sémantický. API automaticky detekuje typ zdroje a vytvoří PDF.
-
-### Existuje způsob, jak převést Word na HTML při zachování CSS stylování?
-
-Nastavte `HtmlSaveOptions` s `ExportCssClassNames = true` před voláním `save`.
+**Q: Existuje způsob, jak převést Word na HTML při zachování CSS stylování?**  
+A: Nastavte `HtmlSaveOptions` s `ExportCssClassNames = true` před voláním `save`.
 
 ---
 

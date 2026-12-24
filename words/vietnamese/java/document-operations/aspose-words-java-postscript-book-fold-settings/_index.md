@@ -176,16 +176,7 @@ Cải thiện hiệu năng chuyển đổi tài liệu của bạn bằng cách:
 | **Không tìm thấy giấy phép** | Đường dẫn tới tệp `.lic` không chính xác | Sử dụng đường dẫn tuyệt đối hoặc đặt tệp giấy phép trong classpath và tham chiếu phù hợp. |
 | **OutOfMemoryError** khi xử lý tài liệu lớn | Toàn bộ tài liệu được nạp vào bộ nhớ | Chuyển sang `Document.save(OutputStream, SaveOptions)` và bật streaming khi có thể. |
 
-## FAQ bổ sung
-
-**H: Có thể chuyển đổi tệp Word được bảo vệ bằng mật khẩu không?**  
-Đ: Có, nạp tài liệu với các tùy chọn tải phù hợp bao gồm mật khẩu.
-
-**H: Có thể chuyển đổi nhiều tài liệu cùng lúc không?**  
-Đ: Chắc chắn – lặp qua một tập hợp các đường dẫn tệp và áp dụng cùng một `PsSaveOptions` cho mỗi tài liệu.
-
-**H: Cài đặt gập sách có hoạt động với các phần chỉ có một trang không?**  
-Đ: Cài đặt này được áp dụng cho từng phần; hãy đảm bảo mỗi phần có cấu hình trang đúng để phân trang dạng cuốn sách.
+## Câu hỏi thường gặp
 
 1. **Aspose.Words for Java là gì?**  
    Aspose.Words là một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi tài liệu Word trong các ứng dụng Java.
@@ -201,6 +192,17 @@ Cải thiện hiệu năng chuyển đổi tài liệu của bạn bằng cách:
 
 5. **Làm sao để khắc phục các vấn đề chuyển đổi?**  
    Tham khảo tài liệu Aspose.Words và diễn đàn cộng đồng để có các mẹo khắc phục chi tiết.
+
+## FAQ bổ sung
+
+**H: Có thể chuyển đổi tệp Word được bảo vệ bằng mật khẩu không?**  
+Đ: Có, nạp tài liệu với các tùy chọn tải phù hợp bao gồm mật khẩu.
+
+**H: Có thể chuyển đổi nhiều tài liệu cùng lúc không?**  
+Đ: Chắc chắn – lặp qua một tập hợp các đường dẫn tệp và áp dụng cùng một `PsSaveOptions` cho mỗi tài liệu.
+
+**H: Cài đặt gập sách có hoạt động với các phần chỉ có một trang không?**  
+Đ: Cài đặt này được áp dụng cho từng phần; hãy đảm bảo mỗi phần có cấu hình trang đúng để phân trang dạng cuốn sách.
 
 ## Tài nguyên
 
