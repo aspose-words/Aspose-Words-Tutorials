@@ -3,7 +3,7 @@ date: 2025-12-10
 description: Leer hoe u een watermerk toevoegt, docx naar pdf converteert en barcode‑labels
   genereert met Aspose.Words for Java. Uitgebreide gids voor documentconversie en
   export.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "Documentconversie en export"
 second_title: Aspose.Words Java Document Processing API
 title: Hoe een watermerk toe te voegen – Documentconversie en export met Aspose.Words
   voor Java

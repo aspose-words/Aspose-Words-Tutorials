@@ -2,7 +2,7 @@
 date: 2025-12-10
 description: Tìm hiểu cách thêm watermark, chuyển đổi docx sang pdf và tạo nhãn mã
   vạch bằng Aspose.Words cho Java. Hướng dẫn toàn diện về chuyển đổi và xuất tài liệu.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "Chuyển đổi và xuất tài liệu"
 second_title: Aspose.Words Java Document Processing API
 title: Cách Thêm Đánh Dấu Nước – Chuyển Đổi và Xuất Tài Liệu với Aspose.Words cho
   Java

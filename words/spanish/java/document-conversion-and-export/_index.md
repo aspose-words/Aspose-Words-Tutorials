@@ -3,7 +3,7 @@ date: 2025-12-10
 description: Aprenda a agregar marcas de agua, convertir docx a pdf y generar etiquetas
   de código de barras usando Aspose.Words para Java. Guía completa para la conversión
   y exportación de documentos.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "Conversión y exportación de documentos"
 second_title: Aspose.Words Java Document Processing API
 title: Cómo agregar una marca de agua – Conversión y exportación de documentos con
   Aspose.Words para Java

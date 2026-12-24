@@ -3,7 +3,7 @@ date: 2025-12-10
 description: Apprenez à ajouter un filigrane, convertir des fichiers docx en PDF et
   générer des étiquettes de code‑barres avec Aspose.Words for Java. Guide complet
   pour la conversion et l’exportation de documents.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "Conversion et exportation de documents"
 second_title: Aspose.Words Java Document Processing API
 title: Comment ajouter un filigrane – Conversion de documents et exportation avec
   Aspose.Words pour Java

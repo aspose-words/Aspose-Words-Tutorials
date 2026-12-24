@@ -2,7 +2,7 @@
 date: 2025-12-10
 description: تعلم كيفية إضافة علامة مائية، تحويل ملفات docx إلى pdf، وإنشاء ملصقات
   الباركود باستخدام Aspose.Words للغة Java. دليل شامل لتحويل المستندات وتصديرها.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "تحويل المستندات وتصديرها"
 second_title: Aspose.Words Java Document Processing API
 title: كيفية إضافة علامة مائية – تحويل المستند وتصديره باستخدام Aspose.Words للـ Java
 url: /ar/java/document-conversion-and-export/

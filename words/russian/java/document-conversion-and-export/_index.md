@@ -3,7 +3,7 @@ date: 2025-12-10
 description: Узнайте, как добавить водяной знак, преобразовать docx в pdf и создать
   штрихкоды с помощью Aspose.Words для Java. Полное руководство по конвертации и экспорту
   документов.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "Преобразование и экспорт документов"
 second_title: Aspose.Words Java Document Processing API
 title: Как добавить водяной знак — конвертация и экспорт документов с Aspose.Words
   для Java

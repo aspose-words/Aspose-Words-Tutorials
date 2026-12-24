@@ -3,7 +3,7 @@ date: 2025-12-10
 description: Μάθετε πώς να προσθέτετε υδατογράφημα, να μετατρέπετε docx σε pdf και
   να δημιουργείτε ετικέτες barcode χρησιμοποιώντας το Aspose.Words for Java. Πλήρης
   οδηγός για τη μετατροπή και εξαγωγή εγγράφων.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "Μετατροπή και εξαγωγή εγγράφων"
 second_title: Aspose.Words Java Document Processing API
 title: Πώς να προσθέσετε υδατογράφημα – Μετατροπή εγγράφων και εξαγωγή με το Aspose.Words
   για Java

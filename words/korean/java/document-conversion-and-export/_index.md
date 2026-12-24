@@ -2,7 +2,7 @@
 date: 2025-12-10
 description: Aspose.Words for Java를 사용하여 워터마크를 추가하고, docx를 PDF로 변환하며, 바코드 라벨을 생성하는
   방법을 배워보세요. 문서 변환 및 내보내기에 대한 포괄적인 가이드.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "문서 변환 및 내보내기"
 second_title: Aspose.Words Java Document Processing API
 title: 워터마크 추가 방법 – Aspose.Words for Java를 이용한 문서 변환 및 내보내기
 url: /ko/java/document-conversion-and-export/

@@ -2,7 +2,7 @@
 date: 2025-12-10
 description: เรียนรู้วิธีเพิ่มลายน้ำ, แปลงไฟล์ docx เป็น pdf, และสร้างป้ายบาร์โค้ดโดยใช้
   Aspose.Words สำหรับ Java. คู่มือครบถ้วนสำหรับการแปลงและส่งออกเอกสาร.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "การแปลงและส่งออกเอกสาร"
 second_title: Aspose.Words Java Document Processing API
 title: วิธีเพิ่มลายน้ำ – การแปลงเอกสารและการส่งออกด้วย Aspose.Words สำหรับ Java
 url: /th/java/document-conversion-and-export/

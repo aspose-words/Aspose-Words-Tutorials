@@ -3,7 +3,7 @@ date: 2025-12-10
 description: Dowiedz się, jak dodać znak wodny, konwertować pliki docx na pdf oraz
   generować etykiety kodów kreskowych przy użyciu Aspose.Words for Java. Kompleksowy
   przewodnik po konwersji dokumentów i ich eksportowaniu.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "Konwersja i eksport dokumentów"
 second_title: Aspose.Words Java Document Processing API
 title: Jak dodać znak wodny – konwersja dokumentów i eksport przy użyciu Aspose.Words
   dla Javy

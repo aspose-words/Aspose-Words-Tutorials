@@ -3,7 +3,7 @@ date: 2025-12-10
 description: Ismerje meg, hogyan adhat hozzá vízjelet, konvertálhatja a docx fájlokat
   PDF‑be, és generálhat vonalkódcímkéket az Aspose.Words for Java használatával. Átfogó
   útmutató a dokumentumkonverzióhoz és exportáláshoz.
-linktitle: How to Add Watermark – Document Conversion and Export
+"linktitle": "Dokumentumkonverzió és exportálás"
 second_title: Aspose.Words Java Document Processing API
 title: Hogyan adjunk hozzá vízjelet – Dokumentumkonverzió és exportálás az Aspose.Words
   for Java-val
