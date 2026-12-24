@@ -180,6 +180,9 @@ Exportiere Word‑Gleichungen nach LaTeX mit Python. Dieser Leitfaden zeigt, wie
 ### [Wie man docx mit Barrierefreiheit mittels Python in PDF konvertiert](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 DOCX in PDF konvertieren und dabei die Barrierefreiheit erhalten. Lernen Sie, ein Word-Dokument in PDF mit PDF/UA‑Konformität in Python zu exportieren.
 
+### [docx nach Markdown mit Python und Aspose.Words konvertieren](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

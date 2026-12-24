@@ -193,6 +193,9 @@ Ekspor persamaan Word ke LaTeX menggunakan Python. Panduan ini menunjukkan cara 
 ### [Cara mengonversi docx ke pdf dengan aksesibilitas menggunakan Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Konversi docx ke pdf sambil mempertahankan aksesibilitas. Pelajari cara mengekspor dokumen Word sebagai pdf dengan kepatuhan PDF/UA di Python.
 
+### [Konversi docx ke markdown dengan Python dan Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Konversi docx ke markdown menggunakan Aspose.Words untuk Python. Panduan ini menunjukkan cara menyimpan Word sebagai markdown dan mengekspor persamaan ke LaTeX dalam hanya tiga langkah.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -179,6 +179,9 @@ Python kullanarak Word denklemlerini LaTeX'e aktarın. Bu kılavuz, Word'ü txt 
 ### [Python kullanarak erişilebilirlik özellikli docx'i pdf'ye nasıl dönüştürürsünüz](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 erişilebilirliği koruyarak docx'i pdf'ye dönüştür. Python'da PDF/UA uyumluluğu ile Word belgesini pdf olarak dışa aktarmayı öğrenin.
 
+### [Python ve Aspose.Words ile docx'i markdown'a dönüştür](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

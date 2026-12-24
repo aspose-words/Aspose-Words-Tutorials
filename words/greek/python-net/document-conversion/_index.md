@@ -198,6 +198,9 @@
 ### [Πώς να μετατρέψετε το docx σε pdf με προσβασιμότητα χρησιμοποιώντας την Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Μετατρέψτε docx σε pdf διατηρώντας την προσβασιμότητα. Μάθετε πώς να εξάγετε έγγραφο Word ως pdf με συμμόρφωση PDF/UA σε Python.
 
+### [Μετατροπή docx σε markdown με Python και Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Μετατρέψτε docx σε markdown χρησιμοποιώντας το Aspose.Words για Python. Αυτός ο οδηγός δείχνει πώς να αποθηκεύσετε το Word ως markdown και να εξάγετε εξισώσεις σε LaTeX σε μόλις τρία βήματα.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

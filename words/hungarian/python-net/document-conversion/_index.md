@@ -125,6 +125,9 @@ Exportálja a Word egyenleteket LaTeX-be Python segítségével. Ez az útmutat�
 ### [Hogyan konvertáljunk docx-et pdf-re hozzáférhetőséggel Python használatával](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Konvertálja a docx-et pdf-re, miközben megőrzi az akadálymentességet. Tanulja meg, hogyan exportáljon Word-dokumentumot PDF-be PDF/UA megfelelőséggel Pythonban.
 
+### [DOCX konvertálása markdown formátumba Python és Aspose.Words segítségével](./convert-docx-to-markdown-with-python-and-aspose-words/)
+A docx konvertálása markdown formátumba az Aspose.Words for Python segítségével. Ez az útmutató megmutatja, hogyan lehet a Word dokumentumot markdownként menteni, és a képleteket LaTeX-be exportálni mindössze három lépésben.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

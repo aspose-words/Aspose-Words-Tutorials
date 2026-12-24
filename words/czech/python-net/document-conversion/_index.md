@@ -262,6 +262,9 @@ Exportujte rovnice z Wordu do LaTeXu pomocí Pythonu. Tento průvodce ukazuje, j
 ### [Jak převést docx na pdf s přístupností pomocí Pythonu](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Převést docx na pdf při zachování přístupnosti. Naučte se exportovat dokument Word jako pdf s dodržením PDF/UA v Pythonu.
 
+### [Převod docx na markdown pomocí Pythonu a Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Převést docx na markdown pomocí Aspose.Words pro Python. Tento průvodce ukazuje, jak uložit Word jako markdown a exportovat rovnice do LaTeXu ve třech krocích.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

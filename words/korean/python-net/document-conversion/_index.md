@@ -146,6 +146,9 @@ Python을 사용하여 Word 수식을 LaTeX로 내보내기. 이 가이드는 Wo
 ### [Python을 사용하여 접근성을 고려한 docx를 PDF로 변환하는 방법](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 접근성을 유지하면서 docx를 pdf로 변환합니다. Python에서 PDF/UA 준수를 만족하는 워드 문서를 pdf로 내보내는 방법을 배워보세요.
 
+### [Python과 Aspose.Words를 사용하여 docx를 markdown으로 변환하기](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Aspose.Words for Python을 사용하여 docx를 markdown으로 변환합니다. 이 가이드는 Word 문서를 markdown으로 저장하고 수식을 LaTeX로 내보내는 방법을 세 단계만에 보여줍니다.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

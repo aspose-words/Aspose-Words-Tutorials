@@ -180,6 +180,9 @@
 ### [كيفية تحويل ملف docx إلى pdf مع إمكانية الوصول باستخدام بايثون](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 تحويل docx إلى pdf مع الحفاظ على إمكانية الوصول. تعلم كيفية تصدير مستند Word كملف pdf مع التوافق مع PDF/UA باستخدام Python.
 
+### [تحويل docx إلى markdown باستخدام Python و Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+تحويل ملف docx إلى markdown باستخدام Aspose.Words لـ Python. يوضح هذا الدليل كيفية حفظ مستند Word كـ markdown وتصدير المعادلات إلى LaTeX في ثلاث خطوات فقط.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

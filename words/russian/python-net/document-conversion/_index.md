@@ -261,6 +261,9 @@
 ### [Как конвертировать docx в pdf с доступностью с помощью Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Конвертировать docx в pdf, сохраняя доступность. Узнайте, как экспортировать документ Word в pdf с соблюдением стандарта PDF/UA в Python.
 
+### [Преобразовать docx в markdown с помощью Python и Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
