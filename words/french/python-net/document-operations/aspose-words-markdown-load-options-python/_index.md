@@ -145,16 +145,21 @@ Dans ce tutoriel, nous avons exploré le puissant `MarkdownLoadOptions` d'Aspose
 Prêt à améliorer vos capacités de traitement de documents ? Mettez en œuvre ces solutions dès aujourd'hui et optimisez vos flux de travail !
 
 ## Section FAQ
-1. **Comment obtenir une licence d'essai gratuite pour Aspose.Words ?**
-   - Visitez le [Site Web d'Aspose](https://releases.aspose.com/words/python/) pour télécharger une licence temporaire.
-2. **Puis-je utiliser Aspose.Words avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour .NET, Java et plus encore.
-3. **Quels sont les problèmes courants lors du chargement de fichiers Markdown ?**
-   - Assurez-vous que votre syntaxe Markdown est correcte ; vérifiez toutes les options nécessaires dans `MarkdownLoadOptions`.
-4. **Aspose.Words est-il adapté au traitement de documents à grande échelle ?**
-   - Absolument ! Il est conçu pour gérer efficacement des opérations documentaires complexes.
-5. **Où puis-je trouver une documentation plus détaillée sur les fonctionnalités d'Aspose.Words ?**
-   - Explorez le [Documentation sur Aspose Words](https://reference.aspose.com/words/python-net/) pour des guides et des références complets.
+
+**Comment obtenir une licence d'essai gratuite pour Aspose.Words ?**  
+Visitez le [Site Web d'Aspose](https://releases.aspose.com/words/python/) pour télécharger une licence temporaire.
+
+**Puis-je utiliser Aspose.Words avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour .NET, Java et plus encore.
+
+**Quels sont les problèmes courants lors du chargement de fichiers Markdown ?**  
+Assurez-vous que votre syntaxe Markdown est correcte ; vérifiez toutes les options nécessaires dans `MarkdownLoadOptions`.
+
+**Aspose.Words est-il adapté au traitement de documents à grande échelle ?**  
+Absolument ! Il est conçu pour gérer efficacement des opérations documentaires complexes.
+
+**Où puis-je trouver une documentation plus détaillée sur les fonctionnalités d'Aspose.Words ?**  
+Explorez le [Documentation sur Aspose Words](https://reference.aspose.com/words/python-net/) pour des guides et des références complets.
 
 ## Ressources
 - **Documentation**: [Référence Python Aspose Words](https://reference.aspose.com/words/python-net/)

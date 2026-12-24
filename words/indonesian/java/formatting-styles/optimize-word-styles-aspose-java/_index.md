@@ -151,16 +151,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.W
 **Langkah Berikutnya**: Bereksperimenlah dengan teknik ini dalam proyek Anda dan jelajahi seluruh kemampuan Aspose.Words.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Pertimbangkan untuk memecah dokumen besar menjadi bagian-bagian yang lebih kecil untuk diproses.
-2. **Bagaimana jika gaya saya masih muncul setelah pembersihan?**
-   - Pastikan semua contoh di mana gaya diterapkan dihapus atau ditandai dengan benar sebagai tidak digunakan.
-3. **Bisakah teknik ini digunakan dengan format dokumen lain?**
-   - Aspose.Wors mendukung berbagai format; namun, manajemen gaya mungkin sedikit berbeda di antara format-format tersebut.
-4. **Apakah ada dampak kinerja saat menghapus gaya dan daftar?**
-   - Meskipun proses ini dapat menghabiskan sumber daya untuk dokumen besar, namun pada akhirnya menghasilkan ukuran file yang lebih kecil.
-5. **Bagaimana cara memastikan keamanan utas selama manipulasi dokumen?**
-   - Gunakan mekanisme sinkronisasi atau utas terpisah untuk menangani akses bersamaan ke `Document` objek.
+
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Pertimbangkan untuk memecah dokumen besar menjadi bagian-bagian yang lebih kecil untuk diproses.
+
+**Bagaimana jika gaya saya masih muncul setelah pembersihan?**  
+Pastikan semua contoh di mana gaya diterapkan dihapus atau ditandai dengan benar sebagai tidak digunakan.
+
+**Bisakah teknik ini digunakan dengan format dokumen lain?**  
+Aspose.Wors mendukung berbagai format; namun, manajemen gaya mungkin sedikit berbeda di antara format-format tersebut.
+
+**Apakah ada dampak kinerja saat menghapus gaya dan daftar?**  
+Meskipun proses ini dapat menghabiskan sumber daya untuk dokumen besar, namun pada akhirnya menghasilkan ukuran file yang lebih kecil.
+
+**Bagaimana cara memastikan keamanan utas selama manipulasi dokumen?**  
+Gunakan mekanisme sinkronisasi atau utas terpisah untuk menangani akses bersamaan ke `Document` objek.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.Words](https://reference.aspose.com/words/java/)

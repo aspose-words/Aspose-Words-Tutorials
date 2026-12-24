@@ -191,20 +191,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Pelajari lebih dalam deng
 
 ## Bagian FAQ
 
-1. **Apa itu penggabungan sel vertikal di Aspose.Words?**
-   - Penggabungan sel vertikal menggabungkan beberapa baris dalam satu kolom, menciptakan satu sel yang lebih besar di seluruh baris tersebut.
+**Apa itu penggabungan sel vertikal di Aspose.Words?**  
+Penggabungan sel vertikal menggabungkan beberapa baris dalam satu kolom, menciptakan satu sel yang lebih besar di seluruh baris tersebut.
 
-2. **Bagaimana cara mengatur padding untuk sel tabel di Python menggunakan Aspose.Words?**
-   - Menggunakan `builder.cell_format.set_paddings(left, top, right, bottom)` untuk menentukan bantalan dalam titik.
+**Bagaimana cara mengatur padding untuk sel tabel di Python menggunakan Aspose.Words?**  
+Menggunakan `builder.cell_format.set_paddings(left, top, right, bottom)` untuk menentukan bantalan dalam titik.
 
-3. **Bisakah saya menggabungkan keduanya secara horizontal dan vertikal pada saat yang bersamaan?**
-   - Ya, dengan mengatur properti format sel yang sesuai untuk penggabungan horizontal dan vertikal secara berurutan.
+**Bisakah saya menggabungkan keduanya secara horizontal dan vertikal pada saat yang bersamaan?**  
+Ya, dengan mengatur properti format sel yang sesuai untuk penggabungan horizontal dan vertikal secara berurutan.
 
-4. **Apa saja masalah umum saat penggabungan tabel?**
-   - Pastikan terminasi baris dan sel yang tepat (`end_row()`Bahasa Indonesia: `end_table()`) untuk menghindari perilaku yang tidak diharapkan.
+**Apa saja masalah umum saat penggabungan tabel?**  
+Pastikan terminasi baris dan sel yang tepat (`end_row()`Bahasa Indonesia: `end_table()`) untuk menghindari perilaku yang tidak diharapkan.
 
-5. **Bagaimana cara mengoptimalkan kinerja saat memproses dokumen besar?**
-   - Profilkan aplikasi Anda, gunakan teknik penanganan data yang efisien, dan minimalkan operasi yang tidak perlu.
+**Bagaimana cara mengoptimalkan kinerja saat memproses dokumen besar?**  
+Profilkan aplikasi Anda, gunakan teknik penanganan data yang efisien, dan minimalkan operasi yang tidak perlu.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Words](https://reference.aspose.com/words/python-net/)

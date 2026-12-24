@@ -189,20 +189,20 @@ Renombrar campos de combinación en documentos de Word con Aspose.Words para Jav
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué versiones de Java son compatibles con Aspose.Words?**
-   - Se recomienda JDK 8 o superior.
-   
-2. **¿Puedo cambiar el nombre de los campos en un documento de Word existente?**
-   - Sí, utilice los pasos proporcionados para cargar y modificar cualquier documento existente.
+**¿Qué versiones de Java son compatibles con Aspose.Words?**  
+Se recomienda JDK 8 o superior.
 
-3. **¿Cómo puedo manejar documentos grandes de manera eficiente?**
-   - Optimice el rendimiento minimizando el recorrido de nodos y utilizando opciones que ahorran memoria.
+**¿Puedo cambiar el nombre de los campos en un documento de Word existente?**  
+Sí, utilice los pasos proporcionados para cargar y modificar cualquier documento existente.
 
-4. **¿Dónde puedo encontrar más recursos sobre Aspose.Words?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/words/java/) para guías completas y ejemplos.
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Optimice el rendimiento minimizando el recorrido de nodos y utilizando opciones que ahorran memoria.
 
-5. **¿Qué pasa si encuentro errores durante la implementación?**
-   - Consulta los foros oficiales en [Soporte de Aspose](https://forum.aspose.com/c/words/10) o consulte los consejos de solución de problemas proporcionados en esta guía.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Words?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/words/java/) para guías completas y ejemplos.
+
+**¿Qué pasa si encuentro errores durante la implementación?**  
+Consulta los foros oficiales en [Soporte de Aspose](https://forum.aspose.com/c/words/10) o consulte los consejos de solución de problemas proporcionados en esta guía.
 
 ## Recursos
 

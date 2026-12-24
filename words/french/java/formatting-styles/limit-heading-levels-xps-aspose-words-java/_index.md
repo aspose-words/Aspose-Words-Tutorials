@@ -177,16 +177,20 @@ Vous savez maintenant comment contrôler les niveaux de titre lors de l'exportat
 
 ## Section FAQ
 
-1. **Puis-je également limiter les niveaux de titre pour les conversions PDF ?**
-   - Oui, des fonctionnalités similaires sont disponibles en utilisant `PdfSaveOptions`.
-2. **Que faire si mon document comporte plus de trois niveaux de titre ?**
-   - Vous pouvez définir le nombre de niveaux dont vous avez besoin avec le `setHeadingsOutlineLevels` méthode.
-3. **Comment gérer les exceptions lors de la conversion de documents ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions et garantir que votre application gère les erreurs avec élégance.
-4. **La limitation des niveaux de cap a-t-elle un impact sur les performances ?**
-   - En général, cela réduit le temps de traitement en se concentrant uniquement sur les rubriques spécifiques.
-5. **Puis-je appliquer cette fonctionnalité au traitement par lots de plusieurs documents ?**
-   - Oui, parcourez votre collection de documents et appliquez la même logique à chaque fichier.
+**Puis-je également limiter les niveaux de titre pour les conversions PDF ?**  
+Oui, des fonctionnalités similaires sont disponibles en utilisant `PdfSaveOptions`.
+
+**Que faire si mon document comporte plus de trois niveaux de titre ?**  
+Vous pouvez définir le nombre de niveaux dont vous avez besoin avec le `setHeadingsOutlineLevels` méthode.
+
+**Comment gérer les exceptions lors de la conversion de documents ?**  
+Utilisez des blocs try-catch pour gérer les exceptions et garantir que votre application gère les erreurs avec élégance.
+
+**La limitation des niveaux de cap a-t-elle un impact sur les performances ?**  
+En général, cela réduit le temps de traitement en se concentrant uniquement sur les rubriques spécifiques.
+
+**Puis-je appliquer cette fonctionnalité au traitement par lots de plusieurs documents ?**  
+Oui, parcourez votre collection de documents et appliquez la même logique à chaque fichier.
 
 ## Ressources
 

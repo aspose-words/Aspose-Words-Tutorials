@@ -164,16 +164,21 @@ Experimentera med ytterligare Aspose.Words-funktioner och utforska integrationsm
 **Uppmaning till handling:** Försök att implementera lösningarna som diskuteras i den här guiden i dina projekt och se hur de effektiviserar dina dokumenthanteringsuppgifter!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora dokument effektivt?**
-   - Använd minneseffektiva tekniker, som att bearbeta sektioner oberoende av varandra.
-2. **Vad händer om min källnumrering inte matchar den förväntade utdata?**
-   - Dubbelkolla importformatinställningarna och se till att listorna är korrekt formaterade i källdokumenten.
-3. **Kan jag infoga flera bokmärken samtidigt?**
-   - Ja, iterera över en lista med bokmärkesnamn för att infoga olika innehållsdelar.
-4. **Är Aspose.Words fritt att använda för kommersiella projekt?**
-   - En testlicens finns tillgänglig, men ett köp krävs för kommersiell användning utan begränsningar.
-5. **Hur felsöker jag importfel i listor?**
-   - Kontrollera att alla importerade noder upprätthåller sina överordnade-underordnade relationer korrekt.
+
+**Hur hanterar jag stora dokument effektivt?**  
+Använd minneseffektiva tekniker, som att bearbeta sektioner oberoende av varandra.
+
+**Vad händer om min källnumrering inte matchar den förväntade utdata?**  
+Dubbelkolla importformatinställningarna och se till att listorna är korrekt formaterade i källdokumenten.
+
+**Kan jag infoga flera bokmärken samtidigt?**  
+Ja, iterera över en lista med bokmärkesnamn för att infoga olika innehållsdelar.
+
+**Är Aspose.Words fritt att använda för kommersiella projekt?**  
+En testlicens finns tillgänglig, men ett köp krävs för kommersiell användning utan begränsningar.
+
+**Hur felsöker jag importfel i listor?**  
+Kontrollera att alla importerade noder upprätthåller sina överordnade-underordnade relationer korrekt.
 
 ## Resurser
 - [Aspose.Words-dokumentation](https://reference.aspose.com/words/python-net/)

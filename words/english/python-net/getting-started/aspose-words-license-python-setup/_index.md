@@ -179,20 +179,20 @@ By now, you should be equipped to set up an Aspose.Words license using both file
 
 ## FAQ Section
 
-1. **How long is a temporary license valid?**
-   - Temporary licenses are typically valid for 30 days, allowing you ample time for testing.
-   
-2. **Can I switch between file and stream licensing methods?**
-   - Yes, both methods are interchangeable depending on your application's needs.
+**How long is a temporary license valid?**  
+Temporary licenses are typically valid for 30 days, allowing you ample time for testing.
 
-3. **What happens if the license isn't set correctly?**
-   - You'll encounter limitations in functionality until a valid license is applied.
+**Can I switch between file and stream licensing methods?**  
+Yes, both methods are interchangeable depending on your application's needs.
 
-4. **Is Aspose.Words available for other programming languages?**
-   - Yes, Aspose provides libraries for multiple languages including .NET, Java, and more.
+**What happens if the license isn't set correctly?**  
+You'll encounter limitations in functionality until a valid license is applied.
 
-5. **How do I purchase a full license?**
-   - Visit the [Aspose Purchase page](https://purchase.aspose.com/buy) to explore options and obtain your license.
+**Is Aspose.Words available for other programming languages?**  
+Yes, Aspose provides libraries for multiple languages including .NET, Java, and more.
+
+**How do I purchase a full license?**  
+Visit the [Aspose Purchase page](https://purchase.aspose.com/buy) to explore options and obtain your license.
 
 ## Resources
 

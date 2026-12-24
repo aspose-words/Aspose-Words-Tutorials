@@ -158,16 +158,21 @@ Aby zoptymalizować wydajność:
 Dzięki temu przewodnikowi nauczyłeś się, jak kompresować i dzielić dokumenty programu Word za pomocą **Aspose.Words dla Javy**, dzięki czemu Twoje pliki Excela będą bardziej wydajne i zorganizowane. Poznaj je dalej, integrując te funkcje z większymi systemami lub eksperymentując z innymi możliwościami Aspose. Wdrażaj te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Words for Java?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie dokumentami Word, w tym konwersję do formatów XLSX.
-2. **Jak obsługiwać duże pliki za pomocą Aspose.Words?**
-   - Zoptymalizuj wydajność, dostosowując ustawienia zasobów i planując zadania w okresach niskiego wykorzystania.
-3. **Czy mogę używać Aspose.Words bez zakupu?**
-   - Tak, poprzez licencje próbne w celach ewaluacyjnych.
-4. **Jakie są korzyści z dzielenia dokumentów na wiele arkuszy kalkulacyjnych?**
-   - Poprawia czytelność i organizację, zwłaszcza w przypadku obszernych i złożonych dokumentów.
-5. **Jak działa automatyczne wykrywanie daty i godziny podczas konwersji XLSX?**
-   - Aspose.Words automatycznie rozpoznaje i formatuje datę/godzinę podczas konwersji na podstawie analizy treści.
+
+**Do czego służy Aspose.Words for Java?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie dokumentami Word, w tym konwersję do formatów XLSX.
+
+**Jak obsługiwać duże pliki za pomocą Aspose.Words?**  
+Zoptymalizuj wydajność, dostosowując ustawienia zasobów i planując zadania w okresach niskiego wykorzystania.
+
+**Czy mogę używać Aspose.Words bez zakupu?**  
+Tak, poprzez licencje próbne w celach ewaluacyjnych.
+
+**Jakie są korzyści z dzielenia dokumentów na wiele arkuszy kalkulacyjnych?**  
+Poprawia czytelność i organizację, zwłaszcza w przypadku obszernych i złożonych dokumentów.
+
+**Jak działa automatyczne wykrywanie daty i godziny podczas konwersji XLSX?**  
+Aspose.Words automatycznie rozpoznaje i formatuje datę/godzinę podczas konwersji na podstawie analizy treści.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja języka Java dla Aspose Words](https://reference.aspose.com/words/java/)

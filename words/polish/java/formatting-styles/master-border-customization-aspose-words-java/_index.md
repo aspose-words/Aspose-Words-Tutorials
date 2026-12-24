@@ -139,19 +139,19 @@ Dzięki temu przewodnikowi nauczyłeś się iterować i modyfikować obramowania
 
 ## Sekcja FAQ
 
-1. **Jaki jest domyślny styl linii dla obramowań?**
+**Jaki jest domyślny styl linii dla obramowań?**  
 Domyślny styl linii to `LineStyle.NONE`.
 
-2. **Jak mogę zmienić kolor wszystkich obramowań w dokumencie?**
+**Jak mogę zmienić kolor wszystkich obramowań w dokumencie?**  
 Przejrzyj granice każdego akapitu i użyj `border.setColor()` aby ustawić wybrany kolor.
 
-3. **Czy można usuwać tylko określone obramowania (np. lewe lub prawe) z akapitów?**
+**Czy można usuwać tylko określone obramowania (np. lewe lub prawe) z akapitów?**  
 Tak, dostęp do poszczególnych granic można uzyskać za pomocą takich metod jak `getLeftBorder()` przed zastosowaniem zmian.
 
-4. **Co zrobić, jeśli dokument nie zostanie zapisany prawidłowo po zmianie obramowania?**
+**Co zrobić, jeśli dokument nie zostanie zapisany prawidłowo po zmianie obramowania?**  
 Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy masz uprawnienia do zapisu w nim.
 
-5. **Czy mogę używać Aspose.Words bez licencji w celach komercyjnych?**
+**Czy mogę używać Aspose.Words bez licencji w celach komercyjnych?**  
 W przypadku zastosowań komercyjnych konieczne jest nabycie pełnej licencji, aby uniknąć ograniczeń dotyczących okresu próbnego.
 
 ## Zasoby

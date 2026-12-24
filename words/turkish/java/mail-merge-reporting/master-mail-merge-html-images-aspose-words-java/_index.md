@@ -203,20 +203,20 @@ Artık HTML ve URL'lerden resim ekleme gibi gelişmiş posta birleştirme işlem
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Words nedir?**
-   - Java'da posta birleştirme işlemleri de dahil olmak üzere kapsamlı belge işleme yetenekleri sağlayan bir kütüphanedir.
-   
-2. **Bir posta birleştirme alanına HTML nasıl ekleyebilirim?**
-   - Kullanın `IFieldMergingCallback` Posta birleştirme işlemi sırasında özel HTML eklemeyi işlemek için kullanılan arayüz.
+**Java için Aspose.Words nedir?**  
+Java'da posta birleştirme işlemleri de dahil olmak üzere kapsamlı belge işleme yetenekleri sağlayan bir kütüphanedir.
 
-3. **Aspose.Words'ü ücretsiz kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı ücretsiz deneme lisansıyla başlayabilirsiniz.
+**Bir posta birleştirme alanına HTML nasıl ekleyebilirim?**  
+Kullanın `IFieldMergingCallback` Posta birleştirme işlemi sırasında özel HTML eklemeyi işlemek için kullanılan arayüz.
 
-4. **URL'den belgeme nasıl resim eklerim?**
-   - Kullanın `execute` yöntemi `MailMerge` URL'ye karşılık gelen bir akıştan elde edilen görüntü baytlarını sağlayan sınıf.
+**Aspose.Words'ü ücretsiz kullanabilir miyim?**  
+Evet, değerlendirme amaçlı ücretsiz deneme lisansıyla başlayabilirsiniz.
 
-5. **Aspose.Words kullanırken performans açısından nelere dikkat edilmeli?**
-   - Belge boyutunu ve veri yüklemesini etkin bir şekilde yönetin ve optimum performans için akışları verimli bir şekilde işleyin.
+**URL'den belgeme nasıl resim eklerim?**  
+Kullanın `execute` yöntemi `MailMerge` URL'ye karşılık gelen bir akıştan elde edilen görüntü baytlarını sağlayan sınıf.
+
+**Aspose.Words kullanırken performans açısından nelere dikkat edilmeli?**  
+Belge boyutunu ve veri yüklemesini etkin bir şekilde yönetin ve optimum performans için akışları verimli bir şekilde işleyin.
 
 ## Kaynaklar
 

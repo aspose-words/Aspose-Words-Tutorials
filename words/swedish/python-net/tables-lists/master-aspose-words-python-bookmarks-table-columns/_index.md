@@ -134,9 +134,12 @@ Att behärska infogning, borttagning och hantering av bokmärken med Aspose.Word
 - Utforska integrationen av Aspose.Words i större applikationer för automatiserade dokumentarbetsflöden.
 **Uppmaning till handling:** Implementera dessa tekniker i ditt nästa projekt för att uppleva fördelarna på nära håll!
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Words för Python?**
-   - Installera med `pip install aspose-words`.
-2. **Kan bokmärken användas med andra dokumentformat?**
-   - Ja, Aspose.Words stöder flera format, inklusive DOCX och PDF.
-3. **Vilka är begränsningarna med bokmärken för tabellkolumner?**
-   - De kan bara användas i tabeller som har tydligt definierade rader och kolumner.
+
+**Hur installerar jag Aspose.Words för Python?**  
+Installera med `pip install aspose-words`.
+
+**Kan bokmärken användas med andra dokumentformat?**  
+Ja, Aspose.Words stöder flera format, inklusive DOCX och PDF.
+
+**Vilka är begränsningarna med bokmärken för tabellkolumner?**  
+De kan bara användas i tabeller som har tydligt definierade rader och kolumner.

@@ -196,20 +196,20 @@ Ready to take your skills further? Dive deeper by exploring our comprehensive re
 
 ## FAQ Section
 
-1. **What is vertical cell merging in Aspose.Words?**
-   - Vertical cell merging combines multiple rows within a column, creating one larger cell across those rows.
+**What is vertical cell merging in Aspose.Words?**  
+Vertical cell merging combines multiple rows within a column, creating one larger cell across those rows.
 
-2. **How do I set padding for table cells in Python using Aspose.Words?**
-   - Use `builder.cell_format.set_paddings(left, top, right, bottom)` to specify paddings in points.
+**How do I set padding for table cells in Python using Aspose.Words?**  
+Use `builder.cell_format.set_paddings(left, top, right, bottom)` to specify paddings in points.
 
-3. **Can I merge both horizontally and vertically at the same time?**
-   - Yes, by setting the appropriate cell format properties for horizontal and vertical merges in sequence.
+**Can I merge both horizontally and vertically at the same time?**  
+Yes, by setting the appropriate cell format properties for horizontal and vertical merges in sequence.
 
-4. **What are some common issues with table merging?**
-   - Ensure proper row and cell termination (`end_row()`, `end_table()`) to avoid unexpected behavior.
+**What are some common issues with table merging?**  
+Ensure proper row and cell termination (`end_row()`, `end_table()`) to avoid unexpected behavior.
 
-5. **How do I optimize performance when processing large documents?**
-   - Profile your application, use efficient data handling techniques, and minimize unnecessary operations.
+**How do I optimize performance when processing large documents?**  
+Profile your application, use efficient data handling techniques, and minimize unnecessary operations.
 
 ## Resources
 - [Aspose.Words Documentation](https://reference.aspose.com/words/python-net/)

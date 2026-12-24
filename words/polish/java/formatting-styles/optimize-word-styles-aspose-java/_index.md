@@ -151,16 +151,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak używać Aspose.Words for Java do
 **Następne kroki**:Eksperymentuj z tymi technikami w swoich projektach i poznaj pełen zakres możliwości Aspose.Words.
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Warto rozważyć podzielenie większych dokumentów na mniejsze sekcje w celu ich przetworzenia.
-2. **Co zrobić, jeśli moje style nadal będą widoczne po oczyszczeniu?**
-   - Upewnij się, że wszystkie wystąpienia, w których zastosowano style, zostały usunięte lub prawidłowo oznaczone jako nieużywane.
-3. **Czy te techniki można stosować w innych formatach dokumentów?**
-   - Aspose.Words obsługuje różne formaty, jednak zarządzanie stylami może się w nich nieznacznie różnić.
-4. **Czy usuwanie stylów i list ma wpływ na wydajność?**
-   - Choć w przypadku dużych dokumentów proces ten może zużywać zasoby, ostatecznie skutkuje mniejszym rozmiarem plików.
-5. **Jak zapewnić bezpieczeństwo wątków podczas manipulowania dokumentem?**
-   - Użyj mechanizmów synchronizacji lub oddzielnych wątków, aby obsługiwać równoczesny dostęp do `Document` obiekty.
+
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Warto rozważyć podzielenie większych dokumentów na mniejsze sekcje w celu ich przetworzenia.
+
+**Co zrobić, jeśli moje style nadal będą widoczne po oczyszczeniu?**  
+Upewnij się, że wszystkie wystąpienia, w których zastosowano style, zostały usunięte lub prawidłowo oznaczone jako nieużywane.
+
+**Czy te techniki można stosować w innych formatach dokumentów?**  
+Aspose.Words obsługuje różne formaty, jednak zarządzanie stylami może się w nich nieznacznie różnić.
+
+**Czy usuwanie stylów i list ma wpływ na wydajność?**  
+Choć w przypadku dużych dokumentów proces ten może zużywać zasoby, ostatecznie skutkuje mniejszym rozmiarem plików.
+
+**Jak zapewnić bezpieczeństwo wątków podczas manipulowania dokumentem?**  
+Użyj mechanizmów synchronizacji lub oddzielnych wątków, aby obsługiwać równoczesny dostęp do `Document` obiekty.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Words Dokumentacja Java](https://reference.aspose.com/words/java/)

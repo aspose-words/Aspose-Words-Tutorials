@@ -174,16 +174,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mempelajari lebih dalam fungs
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Words untuk Python?**
-   - Pustaka yang memungkinkan manipulasi dokumen Word dalam berbagai format menggunakan Python.
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Words?**
-   - Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk membeli atau mendapatkan lisensi sementara dari [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
-3. **Bisakah proses ini menangani semua jenis tanda tangan digital?**
-   - Menangani tanda tangan digital standar dalam berkas DOCX; format tertentu mungkin memerlukan langkah tambahan.
-4. **Bagaimana jika saya mengalami kesalahan saat memuat tanda tangan?**
-   - Pastikan jalur dokumen benar dan berkas berisi tanda tangan digital yang valid.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk Python?**
-   - Memeriksa [Dokumentasi Aspose](https://reference.aspose.com/words/python-net/) atau kunjungi forum mereka untuk mendapatkan dukungan.
+**Apa itu Aspose.Words untuk Python?**  
+Pustaka yang memungkinkan manipulasi dokumen Word dalam berbagai format menggunakan Python.
+
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Words?**  
+Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk membeli atau mendapatkan lisensi sementara dari [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
+
+**Bisakah proses ini menangani semua jenis tanda tangan digital?**  
+Menangani tanda tangan digital standar dalam berkas DOCX; format tertentu mungkin memerlukan langkah tambahan.
+
+**Bagaimana jika saya mengalami kesalahan saat memuat tanda tangan?**  
+Pastikan jalur dokumen benar dan berkas berisi tanda tangan digital yang valid.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk Python?**  
+Memeriksa [Dokumentasi Aspose](https://reference.aspose.com/words/python-net/) atau kunjungi forum mereka untuk mendapatkan dukungan.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/words/python-net/

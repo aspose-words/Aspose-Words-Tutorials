@@ -156,16 +156,21 @@ Ao utilizar o Aspose.Words para Python, você pode aprimorar significativamente 
 Explore mais integrando esses recursos em aplicativos ou sistemas maiores para desbloquear novas possibilidades no processamento de dados.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Words para Python?**
-   - Uma biblioteca poderosa para processamento de documentos que inclui suporte para manipulação de arquivos XLSX.
-2. **Como posso compactar um arquivo do Excel usando o Aspose?**
-   - Defina o `compression_level` para `MAXIMUM` em seu `XlsxSaveOptions`.
-3. **Cada seção do meu documento pode ser salva como uma planilha separada?**
-   - Sim, definindo o `section_mode` para `MULTIPLE_WORKSHEETS` em `XlsxSaveOptions`.
-4. **Como habilito a detecção automática de formato de data e hora?**
-   - Use o `date_time_parsing_mode = AUTO` nas suas opções de salvamento.
-5. **Onde posso encontrar mais recursos no Aspose.Words para Python?**
-   - Visita [Documentação oficial da Aspose](https://reference.aspose.com/words/python-net/) e seus [página de download](https://releases.aspose.com/words/python/).
+
+**O que é Aspose.Words para Python?**  
+Uma biblioteca poderosa para processamento de documentos que inclui suporte para manipulação de arquivos XLSX.
+
+**Como posso compactar um arquivo do Excel usando o Aspose?**  
+Defina o `compression_level` para `MAXIMUM` em seu `XlsxSaveOptions`.
+
+**Cada seção do meu documento pode ser salva como uma planilha separada?**  
+Sim, definindo o `section_mode` para `MULTIPLE_WORKSHEETS` em `XlsxSaveOptions`.
+
+**Como habilito a detecção automática de formato de data e hora?**  
+Use o `date_time_parsing_mode = AUTO` nas suas opções de salvamento.
+
+**Onde posso encontrar mais recursos no Aspose.Words para Python?**  
+Visita [Documentação oficial da Aspose](https://reference.aspose.com/words/python-net/) e seus [página de download](https://releases.aspose.com/words/python/).
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Words](https://reference.aspose.com/words/python-net/)

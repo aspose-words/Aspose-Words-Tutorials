@@ -174,16 +174,20 @@ Para uma exploração mais aprofundada, considere se aprofundar em outras funcio
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Words para Python?**
-   - Uma biblioteca que permite a manipulação de documentos do Word em vários formatos usando Python.
-2. **Como obtenho uma licença para o Aspose.Words?**
-   - Visita [Aspose Compra](https://purchase.aspose.com/buy) para comprar ou obter uma licença temporária de [Licença Temporária](https://purchase.aspose.com/temporary-license/).
-3. **Este processo pode lidar com todos os tipos de assinaturas digitais?**
-   - Ele lida com assinaturas digitais padrão em arquivos DOCX; formatos específicos podem exigir etapas adicionais.
-4. **E se eu encontrar erros ao carregar a assinatura?**
-   - Certifique-se de que o caminho do documento esteja correto e que o arquivo contenha assinaturas digitais válidas.
-5. **Onde posso encontrar mais recursos no Aspose.Words para Python?**
-   - Confira [Documentação Aspose](https://reference.aspose.com/words/python-net/) ou visite seus fóruns para obter suporte.
+**O que é Aspose.Words para Python?**  
+Uma biblioteca que permite a manipulação de documentos do Word em vários formatos usando Python.
+
+**Como obtenho uma licença para o Aspose.Words?**  
+Visita [Aspose Compra](https://purchase.aspose.com/buy) para comprar ou obter uma licença temporária de [Licença Temporária](https://purchase.aspose.com/temporary-license/).
+
+**Este processo pode lidar com todos os tipos de assinaturas digitais?**  
+Ele lida com assinaturas digitais padrão em arquivos DOCX; formatos específicos podem exigir etapas adicionais.
+
+**E se eu encontrar erros ao carregar a assinatura?**  
+Certifique-se de que o caminho do documento esteja correto e que o arquivo contenha assinaturas digitais válidas.
+
+**Onde posso encontrar mais recursos no Aspose.Words para Python?**  
+Confira [Documentação Aspose](https://reference.aspose.com/words/python-net/) ou visite seus fóruns para obter suporte.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/words/python-net/

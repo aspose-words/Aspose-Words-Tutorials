@@ -158,16 +158,21 @@ So optimieren Sie die Leistung:
 In dieser Anleitung haben Sie gelernt, wie Sie Word-Dokumente komprimieren und teilen können mit **Aspose.Words für Java**, wodurch Ihre Excel-Dateien effizienter und übersichtlicher werden. Integrieren Sie diese Funktionen in größere Systeme oder experimentieren Sie mit anderen Aspose-Funktionen. Implementieren Sie diese Lösungen noch heute in Ihre Projekte!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Words für Java verwendet?**
-   - Es handelt sich um eine Bibliothek zur programmgesteuerten Verwaltung von Word-Dokumenten, einschließlich der Konvertierung in XLSX-Formate.
-2. **Wie verarbeite ich große Dateien mit Aspose.Words?**
-   - Optimieren Sie die Leistung, indem Sie die Ressourceneinstellungen anpassen und Aufgaben für Zeiten mit geringer Auslastung planen.
-3. **Kann ich Aspose.Words ohne Kauf nutzen?**
-   - Ja, über Testlizenzen zu Evaluierungszwecken.
-4. **Welche Vorteile bietet die Aufteilung von Dokumenten in mehrere Arbeitsblätter?**
-   - Es verbessert die Lesbarkeit und Organisation, insbesondere bei großen oder komplexen Dokumenten.
-5. **Wie funktioniert die automatische Datums-/Uhrzeiterkennung bei der XLSX-Konvertierung?**
-   - Aspose.Words erkennt und formatiert Datums- und Uhrzeitangaben während der Konvertierung automatisch basierend auf der Inhaltsanalyse.
+
+**Wofür wird Aspose.Words für Java verwendet?**  
+Es handelt sich um eine Bibliothek zur programmgesteuerten Verwaltung von Word-Dokumenten, einschließlich der Konvertierung in XLSX-Formate.
+
+**Wie verarbeite ich große Dateien mit Aspose.Words?**  
+Optimieren Sie die Leistung, indem Sie die Ressourceneinstellungen anpassen und Aufgaben für Zeiten mit geringer Auslastung planen.
+
+**Kann ich Aspose.Words ohne Kauf nutzen?**  
+Ja, über Testlizenzen zu Evaluierungszwecken.
+
+**Welche Vorteile bietet die Aufteilung von Dokumenten in mehrere Arbeitsblätter?**  
+Es verbessert die Lesbarkeit und Organisation, insbesondere bei großen oder komplexen Dokumenten.
+
+**Wie funktioniert die automatische Datums-/Uhrzeiterkennung bei der XLSX-Konvertierung?**  
+Aspose.Words erkennt und formatiert Datums- und Uhrzeitangaben während der Konvertierung automatisch basierend auf der Inhaltsanalyse.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Words Java-Dokumentation](https://reference.aspose.com/words/java/)

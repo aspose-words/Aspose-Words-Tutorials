@@ -284,20 +284,20 @@ public static class CustomCssSavingCallback implements ICssSavingCallback {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Words for Java？**
-   - 一個庫，使開發人員能夠在 Java 應用程式中處理 Word 文檔，提供轉換、編輯和渲染等功能。
+**什麼是 Aspose.Words for Java？**  
+一個庫，使開發人員能夠在 Java 應用程式中處理 Word 文檔，提供轉換、編輯和渲染等功能。
 
-2. **如何使用 Aspose.Words 高效處理大型文件？**
-   - 使用批次並最佳化檔案 I/O 操作來有效管理記憶體使用情況。
+**如何使用 Aspose.Words 高效處理大型文件？**  
+使用批次並最佳化檔案 I/O 操作來有效管理記憶體使用情況。
 
-3. **除了頁面和圖像之外，我可以自訂其他文件元素的檔案名稱嗎？**
-   - 是的，您可以使用回呼來自訂文件各個部分（包括節和列）的檔案名稱。
+**除了頁面和圖像之外，我可以自訂其他文件元素的檔案名稱嗎？**  
+是的，您可以使用回呼來自訂文件各個部分（包括節和列）的檔案名稱。
 
-4. **在 Maven 專案中設定 Aspose.Words 時常見問題有哪些？**
-   - 確保您的 `pom.xml` 包含正確的依賴版本，並且您的儲存庫設定允許存取 Aspose 的庫。
+**在 Maven 專案中設定 Aspose.Words 時常見問題有哪些？**  
+確保您的 `pom.xml` 包含正確的依賴版本，並且您的儲存庫設定允許存取 Aspose 的庫。
 
-5. **如何在使用 Aspose.Words 進行 HTML 轉換期間管理 CSS 檔案？**
-   - 實施 `ICssSavingCallback` 介面用於自訂文件轉換過程中 CSS 文件的命名和儲存方式。
+**如何在使用 Aspose.Words 進行 HTML 轉換期間管理 CSS 檔案？**  
+實施 `ICssSavingCallback` 介面用於自訂文件轉換過程中 CSS 文件的命名和儲存方式。
 
 ## 資源
 

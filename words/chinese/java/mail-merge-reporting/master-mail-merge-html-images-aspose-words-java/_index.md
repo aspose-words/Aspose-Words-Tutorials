@@ -203,20 +203,20 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* 从流中提供
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Words for Java？**
-   - 它是一个在 Java 中提供广泛文档处理功能的库，包括邮件合并操作。
-   
-2. **如何在邮件合并字段中插入 HTML？**
-   - 使用 `IFieldMergingCallback` 用于在邮件合并过程中处理自定义 HTML 插入的界面。
+**什么是 Aspose.Words for Java？**  
+它是一个在 Java 中提供广泛文档处理功能的库，包括邮件合并操作。
 
-3. **我可以免费使用 Aspose.Words 吗？**
-   - 是的，您可以使用免费试用许可证进行评估。
+**如何在邮件合并字段中插入 HTML？**  
+使用 `IFieldMergingCallback` 用于在邮件合并过程中处理自定义 HTML 插入的界面。
 
-4. **如何将 URL 中的图像插入到我的文档中？**
-   - 使用 `execute` 方法 `MailMerge` 类，提供从与 URL 对应的流中获取的图像字节。
+**我可以免费使用 Aspose.Words 吗？**  
+是的，您可以使用免费试用许可证进行评估。
 
-5. **使用 Aspose.Words 时需要考虑哪些性能问题？**
-   - 有效地管理文档大小和数据加载，并高效处理流以获得最佳性能。
+**如何将 URL 中的图像插入到我的文档中？**  
+使用 `execute` 方法 `MailMerge` 类，提供从与 URL 对应的流中获取的图像字节。
+
+**使用 Aspose.Words 时需要考虑哪些性能问题？**  
+有效地管理文档大小和数据加载，并高效处理流以获得最佳性能。
 
 ## 资源
 

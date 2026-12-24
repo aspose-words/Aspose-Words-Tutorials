@@ -121,20 +121,20 @@ Document doc = new Document();
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Words for Java？**
-   - 用於在 Java 應用程式中以程式設計方式建立和操作 Word 文件的綜合庫。
+**什麼是 Aspose.Words for Java？**  
+用於在 Java 應用程式中以程式設計方式建立和操作 Word 文件的綜合庫。
 
-2. **合併文件時如何處理清單編號衝突？**
-   - 使用 `ImportFormatOptions` 與 `KeepSourceNumbering` 標記以保留或合併自訂清單編號。
+**合併文件時如何處理清單編號衝突？**  
+使用 `ImportFormatOptions` 與 `KeepSourceNumbering` 標記以保留或合併自訂清單編號。
 
-3. **Aspose.Words 可以在書籤等特定位置插入文件嗎？**
-   - 是的，你可以使用 `NodeImporter` 以及書籤引用，以便在需要的地方準確插入內容。
+**Aspose.Words 可以在書籤等特定位置插入文件嗎？**  
+是的，你可以使用 `NodeImporter` 以及書籤引用，以便在需要的地方準確插入內容。
 
-4. **使用 Aspose.Words for Java 時有哪些常見問題？**
-   - 常見的挑戰包括處理大檔案和在複雜操作期間有效地管理記憶體。
+**使用 Aspose.Words for Java 時有哪些常見問題？**  
+常見的挑戰包括處理大檔案和在複雜操作期間有效地管理記憶體。
 
-5. **在哪裡可以找到更多有關 Aspose.Words Java 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/words/java/) 並探索社區論壇以獲得更多支援。
+**在哪裡可以找到更多有關 Aspose.Words Java 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/words/java/) 並探索社區論壇以獲得更多支援。
 
 ## 資源
 - **文件**： [Aspose.Words 參考](https://reference.aspose.com/words/java/)

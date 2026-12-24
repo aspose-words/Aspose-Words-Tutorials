@@ -135,11 +135,21 @@ Saat bekerja dengan dokumen Word yang besar:
 Kini Anda memiliki alat untuk memanipulasi tabel Word secara efisien menggunakan Aspose.Words untuk Python. Teknik ini menyederhanakan tugas pengeditan dokumen Anda, mulai dari menghapus data yang tidak perlu dan menambahkan kolom baru hingga mengekstraksi teks. Pertimbangkan untuk menjelajahi fitur manipulasi tabel lainnya atau mengintegrasikan fungsionalitas ini ke dalam aplikasi yang lebih besar yang mengotomatiskan pembuatan dan pemrosesan laporan.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Words untuk Python?** Pustaka yang canggih untuk mengotomatiskan pembuatan dan manipulasi dokumen Word, termasuk manajemen tabel.
-2. **Bagaimana cara menangani dokumen besar secara efisien dengan Aspose.Words?** Baca dari [Dokumentasi Aspose](https://reference.aspose.com/words/python-net/) tentang teknik pengoptimalan kinerja.
-3. **Bisakah saya mengubah tabel di beberapa bagian dokumen Word?** Ya, ulangi setiap tabel menggunakan `doc.tables` dan menerapkan logika serupa seperti yang ditunjukkan di atas.
-4. **Bagaimana jika saya menemukan kesalahan saat menghapus kolom?** Periksa pengindeksan berbasis nol saat mereferensikan kolom dan pastikan indeks yang ditentukan ada dalam tabel Anda.
-5. **Bagaimana cara memulai dengan Aspose.Words jika dokumen saya dilindungi kata sandi?** Menggunakan `doc.password` untuk membuka kunci dokumen Anda sebelum membuat perubahan.
+
+**Apa itu Aspose.Words untuk Python?**  
+Pustaka yang canggih untuk mengotomatiskan pembuatan dan manipulasi dokumen Word, termasuk manajemen tabel.
+
+**Bagaimana cara menangani dokumen besar secara efisien dengan Aspose.Words?**  
+Baca dari [Dokumentasi Aspose](https://reference.aspose.com/words/python-net/) tentang teknik pengoptimalan kinerja.
+
+**Bisakah saya mengubah tabel di beberapa bagian dokumen Word?**  
+Ya, ulangi setiap tabel menggunakan `doc.tables` dan menerapkan logika serupa seperti yang ditunjukkan di atas.
+
+**Bagaimana jika saya menemukan kesalahan saat menghapus kolom?**  
+Periksa pengindeksan berbasis nol saat mereferensikan kolom dan pastikan indeks yang ditentukan ada dalam tabel Anda.
+
+**Bagaimana cara memulai dengan Aspose.Words jika dokumen saya dilindungi kata sandi?**  
+Menggunakan `doc.password` untuk membuka kunci dokumen Anda sebelum membuat perubahan.
 
 ## Sumber daya
 Untuk eksplorasi lebih lanjut, rujuk sumber daya berikut:

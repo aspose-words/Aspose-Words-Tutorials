@@ -182,20 +182,21 @@ Dans ce guide complet, vous avez appris à maîtriser la manipulation de tableau
 Pour approfondir vos compétences, explorez les fonctionnalités d'Aspose.Words et intégrez ces techniques à des projets plus vastes. Prêt à mettre vos nouvelles connaissances en pratique ? Essayez d'implémenter ces solutions dans votre prochain projet Java !
 
 ## Section FAQ (H2)
-1. **Comment gérer des documents Word volumineux contenant de nombreux tableaux ?**
-   - Optimisez en regroupant les opérations, réduisant ainsi la fréquence des sauvegardes de documents.
 
-2. **Aspose.Words peut-il manipuler d'autres éléments comme des images ou des en-têtes ?**
-   - Oui, il offre des fonctionnalités complètes pour manipuler divers composants de documents.
+**Comment gérer des documents Word volumineux contenant de nombreux tableaux ?**  
+Optimisez en regroupant les opérations, réduisant ainsi la fréquence des sauvegardes de documents.
 
-3. **Que faire si je dois insérer plusieurs colonnes à la fois ?**
-   - Effectuez une boucle sur les indices de colonne souhaités et appliquez-les `insertColumnBefore` de manière itérative.
+**Aspose.Words peut-il manipuler d'autres éléments comme des images ou des en-têtes ?**  
+Oui, il offre des fonctionnalités complètes pour manipuler divers composants de documents.
 
-4. **Existe-t-il un support pour différents formats de fichiers ?**
-   - Aspose.Words prend en charge plusieurs formats, notamment DOCX, PDF, HTML, etc.
+**Que faire si je dois insérer plusieurs colonnes à la fois ?**  
+Effectuez une boucle sur les indices de colonne souhaités et appliquez-les `insertColumnBefore` de manière itérative.
 
-5. **Comment résoudre les problèmes de formatage des cellules d’un tableau après manipulation ?**
-   - Assurez-vous que chaque cellule est correctement formatée après la manipulation en réappliquant tous les styles nécessaires.
+**Existe-t-il un support pour différents formats de fichiers ?**  
+Aspose.Words prend en charge plusieurs formats, notamment DOCX, PDF, HTML, etc.
+
+**Comment résoudre les problèmes de formatage des cellules d’un tableau après manipulation ?**  
+Assurez-vous que chaque cellule est correctement formatée après la manipulation en réappliquant tous les styles nécessaires.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/words/java/)

@@ -174,16 +174,20 @@ Voor verdere verkenning kunt u zich verdiepen in andere Aspose.Words-functionali
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Words voor Python?**
-   - Een bibliotheek waarmee u Word-documenten in verschillende formaten kunt bewerken met behulp van Python.
-2. **Hoe verkrijg ik een licentie voor Aspose.Words?**
-   - Bezoek [Aspose Aankoop](https://purchase.aspose.com/buy) voor het kopen of verkrijgen van een tijdelijke licentie van [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-3. **Kan dit proces alle soorten digitale handtekeningen verwerken?**
-   - Het verwerkt standaard digitale handtekeningen in DOCX-bestanden; voor specifieke formaten zijn mogelijk aanvullende stappen nodig.
-4. **Wat moet ik doen als ik fouten tegenkom bij het laden van de handtekening?**
-   - Zorg ervoor dat het documentpad correct is en dat het bestand geldige digitale handtekeningen bevat.
-5. **Waar kan ik meer informatie vinden over Aspose.Words voor Python?**
-   - Uitchecken [Aspose-documentatie](https://reference.aspose.com/words/python-net/) of bezoek hun forums voor ondersteuning.
+**Wat is Aspose.Words voor Python?**  
+Een bibliotheek waarmee u Word-documenten in verschillende formaten kunt bewerken met behulp van Python.
+
+**Hoe verkrijg ik een licentie voor Aspose.Words?**  
+Bezoek [Aspose Aankoop](https://purchase.aspose.com/buy) voor het kopen of verkrijgen van een tijdelijke licentie van [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
+
+**Kan dit proces alle soorten digitale handtekeningen verwerken?**  
+Het verwerkt standaard digitale handtekeningen in DOCX-bestanden; voor specifieke formaten zijn mogelijk aanvullende stappen nodig.
+
+**Wat moet ik doen als ik fouten tegenkom bij het laden van de handtekening?**  
+Zorg ervoor dat het documentpad correct is en dat het bestand geldige digitale handtekeningen bevat.
+
+**Waar kan ik meer informatie vinden over Aspose.Words voor Python?**  
+Uitchecken [Aspose-documentatie](https://reference.aspose.com/words/python-net/) of bezoek hun forums voor ondersteuning.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/words/python-net/

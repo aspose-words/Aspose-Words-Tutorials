@@ -155,20 +155,20 @@ PDF'lerinizi geliştirmeye hazır mısınız? Bu teknikleri bugün uygulamaya ba
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Words'ü nasıl kurarım?**
-   - Kullanmak `pip install aspose-words` projenize eklemek için.
+**Python için Aspose.Words'ü nasıl kurarım?**  
+Kullanmak `pip install aspose-words` projenize eklemek için.
 
-2. **Aspose.Words ile diğer belge formatlarındaki yer imlerini kullanabilir miyim?**
-   - Evet, Aspose.Words yer imlerinin de yönetilebildiği DOCX ve RTF gibi çeşitli formatları destekler.
+**Aspose.Words ile diğer belge formatlarındaki yer imlerini kullanabilir miyim?**  
+Evet, Aspose.Words yer imlerinin de yönetilebildiği DOCX ve RTF gibi çeşitli formatları destekler.
 
-3. **Yer imlerinde ana hat düzeyleri nelerdir?**
-   - Anahat düzeyleri, PDF okuyucularda görüntülenirken yer imlerinin hiyerarşik yapısını tanımlar.
+**Yer imlerinde ana hat düzeyleri nelerdir?**  
+Anahat düzeyleri, PDF okuyucularda görüntülenirken yer imlerinin hiyerarşik yapısını tanımlar.
 
-4. **Tüm yer imi ana hatlarını aynı anda nasıl kaldırabilirim?**
-   - Kullanmak `outline_levels.clear()` tüm yer imlerini varsayılan ayarlara sıfırlamak için.
+**Tüm yer imi ana hatlarını aynı anda nasıl kaldırabilirim?**  
+Kullanmak `outline_levels.clear()` tüm yer imlerini varsayılan ayarlara sıfırlamak için.
 
-5. **Aspose.Words hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/words/python-net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Words hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/words/python-net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

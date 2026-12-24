@@ -177,16 +177,20 @@ Sie haben nun gelernt, wie Sie Überschriftenebenen beim Exportieren von Word-Do
 
 ## FAQ-Bereich
 
-1. **Kann ich Überschriftenebenen auch für PDF-Konvertierungen begrenzen?**
-   - Ja, ähnliche Funktionen sind verfügbar mit `PdfSaveOptions`.
-2. **Was ist, wenn mein Dokument mehr als drei Überschriftenebenen hat?**
-   - Sie können beliebig viele Ebenen einstellen mit dem `setHeadingsOutlineLevels` Verfahren.
-3. **Wie gehe ich mit Ausnahmen während der Dokumentkonvertierung um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Ihre Anwendung Fehler ordnungsgemäß verarbeitet.
-4. **Gibt es Auswirkungen auf die Leistung, wenn Überschriftenebenen begrenzt werden?**
-   - Im Allgemeinen verkürzt sich die Verarbeitungszeit, da der Fokus nur auf bestimmten Überschriften liegt.
-5. **Kann ich diese Funktion bei der Stapelverarbeitung mehrerer Dokumente anwenden?**
-   - Ja, iterieren Sie über Ihre Dokumentsammlung und wenden Sie die gleiche Logik auf jede Datei an.
+**Kann ich Überschriftenebenen auch für PDF-Konvertierungen begrenzen?**  
+Ja, ähnliche Funktionen sind verfügbar mit `PdfSaveOptions`.
+
+**Was ist, wenn mein Dokument mehr als drei Überschriftenebenen hat?**  
+Sie können beliebig viele Ebenen einstellen mit dem `setHeadingsOutlineLevels` Verfahren.
+
+**Wie gehe ich mit Ausnahmen während der Dokumentkonvertierung um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Ihre Anwendung Fehler ordnungsgemäß verarbeitet.
+
+**Gibt es Auswirkungen auf die Leistung, wenn Überschriftenebenen begrenzt werden?**  
+Im Allgemeinen verkürzt sich die Verarbeitungszeit, da der Fokus nur auf bestimmten Überschriften liegt.
+
+**Kann ich diese Funktion bei der Stapelverarbeitung mehrerer Dokumente anwenden?**  
+Ja, iterieren Sie über Ihre Dokumentsammlung und wenden Sie die gleiche Logik auf jede Datei an.
 
 ## Ressourcen
 

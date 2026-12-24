@@ -138,16 +138,21 @@ Wir haben die Konvertierung von Word-Dateien (DOCX) in XAML mit fester Form mit 
 **Nächste Schritte:** Experimentieren Sie mit der Konvertierung verschiedener Dokumenttypen und sehen Sie, wie die Ressourcenverwaltung an Ihre Anforderungen angepasst werden kann.
 
 ## FAQ-Bereich
-1. **Was ist XAML?**
-   - XAML (Extensible Application Markup Language) ist eine deklarative XML-basierte Sprache, die zum Initialisieren strukturierter Werte und Objekte in .NET-Anwendungen verwendet wird.
-2. **Kann Aspose.Words große Dokumente effizient verarbeiten?**
-   - Ja, Aspose.Words ist für die Verwaltung großer Dokumentgrößen mit optimierter Leistung konzipiert.
-3. **Wie behebe ich Pfadfehler während der Konvertierung?**
-   - Stellen Sie sicher, dass alle angegebenen Pfade korrekt sind und auf Ihrem System zugänglich sind.
-4. **Gibt es eine Begrenzung für die Anzahl der vom Rückruf verwalteten Ressourcen?**
-   - Der Rückruf kann mehrere Ressourcen verarbeiten, stellt jedoch sicher, dass ausreichend Speicherplatz für die Ressourcenspeicherung vorhanden ist.
-5. **Welche häufigen Probleme treten beim Speichern von Dokumenten als XAML auf?**
-   - Häufige Probleme sind falsche Dateipfade und unzureichende Berechtigungen. Überprüfen Sie diese immer, bevor Sie Ihr Skript ausführen.
+
+**Was ist XAML?**  
+XAML (Extensible Application Markup Language) ist eine deklarative XML-basierte Sprache, die zum Initialisieren strukturierter Werte und Objekte in .NET-Anwendungen verwendet wird.
+
+**Kann Aspose.Words große Dokumente effizient verarbeiten?**  
+Ja, Aspose.Words ist für die Verwaltung großer Dokumentgrößen mit optimierter Leistung konzipiert.
+
+**Wie behebe ich Pfadfehler während der Konvertierung?**  
+Stellen Sie sicher, dass alle angegebenen Pfade korrekt sind und auf Ihrem System zugänglich sind.
+
+**Gibt es eine Begrenzung für die Anzahl der vom Rückruf verwalteten Ressourcen?**  
+Der Rückruf kann mehrere Ressourcen verarbeiten, stellt jedoch sicher, dass ausreichend Speicherplatz für die Ressourcenspeicherung vorhanden ist.
+
+**Welche häufigen Probleme treten beim Speichern von Dokumenten als XAML auf?**  
+Häufige Probleme sind falsche Dateipfade und unzureichende Berechtigungen. Überprüfen Sie diese immer, bevor Sie Ihr Skript ausführen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/words/python-net/)

@@ -157,16 +157,21 @@ Saat bekerja dengan dokumen besar atau pemrosesan batch:
 Menyesuaikan warna dan font tema di Aspose.Words Java memungkinkan pengembang membuat dokumen yang konsisten secara visual dan selaras dengan merek dengan mudah. Dengan mengikuti panduan ini, Anda telah mempelajari cara memanipulasi tema secara terprogram, yang meningkatkan estetika dan fungsionalitas. Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan Aspose.Words seperti konversi dokumen atau alur kerja otomatisasi.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Words untuk Java?**
-   - Gunakan manajemen dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
-2. **Dapatkah saya menggunakan fitur ini dalam aplikasi komersial?**
-   - Ya, tetapi Anda harus membeli lisensi setelah masa uji coba.
-3. **Apa itu font skrip kompleks?**
-   - Font yang digunakan untuk bahasa yang memerlukan penyajian teks lebih rumit daripada aksara Latin.
-4. **Apakah mungkin untuk menyesuaikan font untuk skrip yang berbeda-beda?**
-   - Meskipun panduan ini berfokus pada skrip Latin, Aspose.Words mendukung skrip lain melalui ComplexScript dan properti EastAsian.
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/words/10) untuk bantuan dari pakar komunitas.
+
+**Bagaimana cara menginstal Aspose.Words untuk Java?**  
+Gunakan manajemen dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
+
+**Dapatkah saya menggunakan fitur ini dalam aplikasi komersial?**  
+Ya, tetapi Anda harus membeli lisensi setelah masa uji coba.
+
+**Apa itu font skrip kompleks?**  
+Font yang digunakan untuk bahasa yang memerlukan penyajian teks lebih rumit daripada aksara Latin.
+
+**Apakah mungkin untuk menyesuaikan font untuk skrip yang berbeda-beda?**  
+Meskipun panduan ini berfokus pada skrip Latin, Aspose.Words mendukung skrip lain melalui ComplexScript dan properti EastAsian.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/words/10) untuk bantuan dari pakar komunitas.
 
 ## Sumber daya
 - **Dokumentasi:** Panduan lengkap dan referensi API di [Dokumentasi Aspose](https://reference.aspose.com/words/java/)

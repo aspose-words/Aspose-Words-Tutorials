@@ -203,20 +203,20 @@ doc.getMailMerge().execute(new String[]{"Logo"}, new Object[]{/* 從串流中提
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Words for Java？**
-   - 它是一個在 Java 中提供廣泛文件處理功能的庫，包括郵件合併操作。
-   
-2. **如何在郵件合併欄位中插入 HTML？**
-   - 使用 `IFieldMergingCallback` 用於在郵件合併過程中處理自訂 HTML 插入的介面。
+**什麼是 Aspose.Words for Java？**  
+它是一個在 Java 中提供廣泛文件處理功能的庫，包括郵件合併操作。
 
-3. **我可以免費使用 Aspose.Words 嗎？**
-   - 是的，您可以使用免費試用許可證進行評估。
+**如何在郵件合併欄位中插入 HTML？**  
+使用 `IFieldMergingCallback` 用於在郵件合併過程中處理自訂 HTML 插入的介面。
 
-4. **如何將 URL 中的圖像插入到我的文件中？**
-   - 使用 `execute` 方法 `MailMerge` 類，提供從與 URL 對應的流中獲取的圖像位元組。
+**我可以免費使用 Aspose.Words 嗎？**  
+是的，您可以使用免費試用許可證進行評估。
 
-5. **使用 Aspose.Words 時需要考慮哪些效能問題？**
-   - 有效地管理文件大小和資料加載，並高效處理流程以獲得最佳效能。
+**如何將 URL 中的圖像插入到我的文件中？**  
+使用 `execute` 方法 `MailMerge` 類，提供從與 URL 對應的流中獲取的圖像位元組。
+
+**使用 Aspose.Words 時需要考慮哪些效能問題？**  
+有效地管理文件大小和資料加載，並高效處理流程以獲得最佳效能。
 
 ## 資源
 

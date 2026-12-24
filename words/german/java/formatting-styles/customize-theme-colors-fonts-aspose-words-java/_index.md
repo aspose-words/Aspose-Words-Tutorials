@@ -157,16 +157,21 @@ Beim Arbeiten mit großen Dokumenten oder bei der Stapelverarbeitung:
 Durch die Anpassung von Designfarben und Schriftarten in Aspose.Words Java können Entwickler mühelos visuell konsistente und markenkonforme Dokumente erstellen. In dieser Anleitung haben Sie gelernt, wie Sie Designs programmatisch bearbeiten und so Ästhetik und Funktionalität verbessern. Als Nächstes könnten Sie zusätzliche Funktionen von Aspose.Words erkunden, beispielsweise die Dokumentenkonvertierung oder Automatisierung von Workflows.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Words für Java?**
-   - Verwenden Sie die Abhängigkeitsverwaltung von Maven oder Gradle wie oben gezeigt.
-2. **Kann ich diese Funktion in einer kommerziellen Anwendung verwenden?**
-   - Ja, aber Sie müssen nach der Testphase eine Lizenz erwerben.
-3. **Was sind komplexe Schreibschriften?**
-   - Schriftarten für Sprachen, die eine komplexere Textdarstellung erfordern als lateinische Schriften.
-4. **Ist es möglich, Schriftarten für verschiedene Skripte anzupassen?**
-   - Während sich dieser Leitfaden auf lateinische Schriften konzentriert, unterstützt Aspose.Words andere Schriften durch ComplexScript- und EastAsian-Eigenschaften.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/words/10) um Unterstützung durch Community-Experten.
+
+**Wie installiere ich Aspose.Words für Java?**  
+Verwenden Sie die Abhängigkeitsverwaltung von Maven oder Gradle wie oben gezeigt.
+
+**Kann ich diese Funktion in einer kommerziellen Anwendung verwenden?**  
+Ja, aber Sie müssen nach der Testphase eine Lizenz erwerben.
+
+**Was sind komplexe Schreibschriften?**  
+Schriftarten für Sprachen, die eine komplexere Textdarstellung erfordern als lateinische Schriften.
+
+**Ist es möglich, Schriftarten für verschiedene Skripte anzupassen?**  
+Während sich dieser Leitfaden auf lateinische Schriften konzentriert, unterstützt Aspose.Words andere Schriften durch ComplexScript- und EastAsian-Eigenschaften.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/words/10) um Unterstützung durch Community-Experten.
 
 ## Ressourcen
 - **Dokumentation:** Umfassende Anleitungen und API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/words/java/)

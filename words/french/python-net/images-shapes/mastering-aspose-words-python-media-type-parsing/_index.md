@@ -110,16 +110,21 @@ L'intégration d'Aspose.Words pour Python à votre application offre des fonctio
 - Explorez l’intégration avec les services Web pour une automatisation améliorée.
 
 ## Section FAQ
-1. **Comment gérer les types MIME non pris en charge ?**
-   - Utilisez la gestion des exceptions pour gérer les cas dans lesquels un type MIME ne peut pas être converti.
-2. **Aspose.Words peut-il traiter des documents cryptés ?**
-   - Oui, il peut détecter et travailler avec des fichiers cryptés à l'aide de fonctionnalités de cryptage intégrées.
-3. **Existe-t-il un support pour le traitement par lots d’images dans les documents Word ?**
-   - L'extraction et l'enregistrement des images sont simples ; parcourez les formes des documents pour gérer les lots efficacement.
-4. **Quels sont les problèmes courants lors de l’analyse des types MIME ?**
-   - Assurez-vous de gérer les exceptions pour les types de contenu non pris en charge ou non reconnus avec élégance.
-5. **Comment améliorer les performances avec de grands ensembles de données ?**
-   - Utilisez le traitement asynchrone et optimisez l’utilisation des ressources en traitant les documents par parties.
+
+**Comment gérer les types MIME non pris en charge ?**  
+Utilisez la gestion des exceptions pour gérer les cas dans lesquels un type MIME ne peut pas être converti.
+
+**Aspose.Words peut-il traiter des documents cryptés ?**  
+Oui, il peut détecter et travailler avec des fichiers cryptés à l'aide de fonctionnalités de cryptage intégrées.
+
+**Existe-t-il un support pour le traitement par lots d’images dans les documents Word ?**  
+L'extraction et l'enregistrement des images sont simples ; parcourez les formes des documents pour gérer les lots efficacement.
+
+**Quels sont les problèmes courants lors de l’analyse des types MIME ?**  
+Assurez-vous de gérer les exceptions pour les types de contenu non pris en charge ou non reconnus avec élégance.
+
+**Comment améliorer les performances avec de grands ensembles de données ?**  
+Utilisez le traitement asynchrone et optimisez l’utilisation des ressources en traitant les documents par parties.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Words](https://reference.aspose.com/words/python-net/)

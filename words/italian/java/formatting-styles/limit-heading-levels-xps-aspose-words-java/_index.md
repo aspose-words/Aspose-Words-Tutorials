@@ -177,16 +177,20 @@ Ora hai imparato come controllare i livelli di intestazione durante l'esportazio
 
 ## Sezione FAQ
 
-1. **Posso limitare i livelli di intestazione anche per le conversioni PDF?**
-   - Sì, una funzionalità simile è disponibile utilizzando `PdfSaveOptions`.
-2. **Cosa succede se il mio documento ha più di tre livelli di intestazione?**
-   - Puoi impostare qualsiasi numero di livelli di cui hai bisogno con `setHeadingsOutlineLevels` metodo.
-3. **Come gestisco le eccezioni durante la conversione dei documenti?**
-   - Utilizza blocchi try-catch per gestire le eccezioni e garantire che l'applicazione gestisca correttamente gli errori.
-4. **La limitazione dei livelli di intestazione ha un impatto sulle prestazioni?**
-   - In genere, riduce i tempi di elaborazione concentrandosi solo su titoli specifici.
-5. **Posso applicare questa funzionalità all'elaborazione batch di più documenti?**
-   - Sì, ripeti l'operazione sulla raccolta di documenti e applica la stessa logica a ciascun file.
+**Posso limitare i livelli di intestazione anche per le conversioni PDF?**  
+Sì, una funzionalità simile è disponibile utilizzando `PdfSaveOptions`.
+
+**Cosa succede se il mio documento ha più di tre livelli di intestazione?**  
+Puoi impostare qualsiasi numero di livelli di cui hai bisogno con `setHeadingsOutlineLevels` metodo.
+
+**Come gestisco le eccezioni durante la conversione dei documenti?**  
+Utilizza blocchi try-catch per gestire le eccezioni e garantire che l'applicazione gestisca correttamente gli errori.
+
+**La limitazione dei livelli di intestazione ha un impatto sulle prestazioni?**  
+In genere, riduce i tempi di elaborazione concentrandosi solo su titoli specifici.
+
+**Posso applicare questa funzionalità all'elaborazione batch di più documenti?**  
+Sì, ripeti l'operazione sulla raccolta di documenti e applica la stessa logica a ciascun file.
 
 ## Risorse
 

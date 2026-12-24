@@ -118,16 +118,21 @@ Entdecken Sie mehr von Aspose.Words, indem Sie die [offizielle Dokumentation](ht
 **Aufruf zum Handeln**: Implementieren Sie diese Lösung in Ihrem nächsten Projekt und erleben Sie den Unterschied!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Words?**
-   - Eine robuste Bibliothek zur Dokumentenverarbeitung, die verschiedene Formate, einschließlich PDFs, verarbeiten kann.
-2. **Wie installiere ich Aspose.Words für Python?**
-   - Verwenden `pip install aspose-words` um die Bibliothek zu Ihrem Projekt hinzuzufügen.
-3. **Kann ich Bilder auf allen Seiten einer PDF-Datei überspringen?**
-   - Ja, durch Konfiguration `page_count` angemessen und Einstellung `skip_pdf_images=True`.
-4. **Was ist, wenn meine Anwendung später sowohl Text als auch Bilder benötigt?**
-   - Laden Sie Dokumente, ohne Bilder zunächst zu überspringen, oder laden Sie sie bei Bedarf neu.
-5. **Wie verwalte ich große Mengen an PDFs effizient?**
-   - Implementieren Sie Stapelverarbeitungstechniken und nutzen Sie die Leistungsoptimierungsfunktionen von Aspose.Words.
+
+**Was ist Aspose.Words?**  
+Eine robuste Bibliothek zur Dokumentenverarbeitung, die verschiedene Formate, einschließlich PDFs, verarbeiten kann.
+
+**Wie installiere ich Aspose.Words für Python?**  
+Verwenden `pip install aspose-words` um die Bibliothek zu Ihrem Projekt hinzuzufügen.
+
+**Kann ich Bilder auf allen Seiten einer PDF-Datei überspringen?**  
+Ja, durch Konfiguration `page_count` angemessen und Einstellung `skip_pdf_images=True`.
+
+**Was ist, wenn meine Anwendung später sowohl Text als auch Bilder benötigt?**  
+Laden Sie Dokumente, ohne Bilder zunächst zu überspringen, oder laden Sie sie bei Bedarf neu.
+
+**Wie verwalte ich große Mengen an PDFs effizient?**  
+Implementieren Sie Stapelverarbeitungstechniken und nutzen Sie die Leistungsoptimierungsfunktionen von Aspose.Words.
 
 ## Ressourcen
 - [Aspose.Words-Dokumentation](https://reference.aspose.com/words/python-net/)

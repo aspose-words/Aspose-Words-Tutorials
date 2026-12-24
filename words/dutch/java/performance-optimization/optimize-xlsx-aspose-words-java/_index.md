@@ -158,16 +158,21 @@ Om de prestaties te optimaliseren:
 Door deze handleiding te volgen, hebt u geleerd hoe u Word-documenten kunt comprimeren en splitsen met behulp van **Aspose.Words voor Java**, waardoor uw Excel-bestanden efficiënter en overzichtelijker worden. Ontdek meer door deze functies te integreren in grotere systemen of te experimenteren met andere Aspose-mogelijkheden. Implementeer deze oplossingen vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Words voor Java gebruikt?**
-   - Het is een bibliotheek waarmee u Word-documenten programmatisch kunt beheren, inclusief conversie naar XLSX-indelingen.
-2. **Hoe werk ik met grote bestanden met Aspose.Words?**
-   - Optimaliseer de prestaties door resource-instellingen aan te passen en taken te plannen op momenten dat er weinig gebruik is.
-3. **Kan ik Aspose.Words gebruiken zonder iets te kopen?**
-   - Ja, via proeflicenties voor evaluatiedoeleinden.
-4. **Wat zijn de voordelen van het splitsen van documenten in meerdere werkbladen?**
-   - Het verbetert de leesbaarheid en organisatie, vooral bij grote of complexe documenten.
-5. **Hoe werkt automatische datum-/tijddetectie bij XLSX-conversie?**
-   - Aspose.Words herkent en formatteert automatisch datums en tijden tijdens de conversie op basis van de inhoudsanalyse.
+
+**Waarvoor wordt Aspose.Words voor Java gebruikt?**  
+Het is een bibliotheek waarmee u Word-documenten programmatisch kunt beheren, inclusief conversie naar XLSX-indelingen.
+
+**Hoe werk ik met grote bestanden met Aspose.Words?**  
+Optimaliseer de prestaties door resource-instellingen aan te passen en taken te plannen op momenten dat er weinig gebruik is.
+
+**Kan ik Aspose.Words gebruiken zonder iets te kopen?**  
+Ja, via proeflicenties voor evaluatiedoeleinden.
+
+**Wat zijn de voordelen van het splitsen van documenten in meerdere werkbladen?**  
+Het verbetert de leesbaarheid en organisatie, vooral bij grote of complexe documenten.
+
+**Hoe werkt automatische datum-/tijddetectie bij XLSX-conversie?**  
+Aspose.Words herkent en formatteert automatisch datums en tijden tijdens de conversie op basis van de inhoudsanalyse.
 
 ## Bronnen
 - **Documentatie:** [Aspose Words Java-documentatie](https://reference.aspose.com/words/java/)

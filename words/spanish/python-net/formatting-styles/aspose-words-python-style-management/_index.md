@@ -171,16 +171,21 @@ Al dominar la eliminación de estilos no utilizados y duplicados con Aspose.Word
 Explore más funciones de Aspose.Words para mejorar su capacidad de procesamiento de documentos. Experimente con diferentes opciones y configuraciones de limpieza para adaptarlas a sus necesidades específicas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo obtengo una licencia para Aspose.Words?**
-   - Adquirir una licencia temporal o completa a través de [página de compra](https://purchase.aspose.com/buy).
-2. **¿Puedo utilizar estas funciones en un entorno de nube?**
-   - Sí, Aspose.Words es compatible con varias plataformas en la nube.
-3. **¿Cuáles son algunos errores comunes al eliminar estilos?**
-   - Asegúrese de que todas las opciones de limpieza estén configuradas correctamente y verifique las dependencias de estilo antes de la eliminación.
-4. **¿Cómo afecta la eliminación de estilos no utilizados al tamaño del documento?**
-   - Puede reducir significativamente el tamaño del archivo al eliminar datos innecesarios.
-5. **¿Aspose.Words es de uso gratuito?**
-   - Hay una prueba gratuita disponible, pero las funciones completas requieren una licencia.
+
+**¿Cómo obtengo una licencia para Aspose.Words?**  
+Adquirir una licencia temporal o completa a través de [página de compra](https://purchase.aspose.com/buy).
+
+**¿Puedo utilizar estas funciones en un entorno de nube?**  
+Sí, Aspose.Words es compatible con varias plataformas en la nube.
+
+**¿Cuáles son algunos errores comunes al eliminar estilos?**  
+Asegúrese de que todas las opciones de limpieza estén configuradas correctamente y verifique las dependencias de estilo antes de la eliminación.
+
+**¿Cómo afecta la eliminación de estilos no utilizados al tamaño del documento?**  
+Puede reducir significativamente el tamaño del archivo al eliminar datos innecesarios.
+
+**¿Aspose.Words es de uso gratuito?**  
+Hay una prueba gratuita disponible, pero las funciones completas requieren una licencia.
 
 ## Recursos
 - [Documentación de Aspose.Words](https://reference.aspose.com/words/python-net/)

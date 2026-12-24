@@ -191,20 +191,20 @@ Készen állsz, hogy továbbfejlesszd a tudásodat? Merülj el mélyebben átfog
 
 ## GYIK szekció
 
-1. **Mi a függőleges cellaegyesítés az Aspose.Words-ben?**
-   - A függőleges cellaegyesítés több sort egyesít egy oszlopon belül, egyetlen nagyobb cellát hozva létre ezeken a sorokon keresztül.
+**Mi a függőleges cellaegyesítés az Aspose.Words-ben?**  
+A függőleges cellaegyesítés több sort egyesít egy oszlopon belül, egyetlen nagyobb cellát hozva létre ezeken a sorokon keresztül.
 
-2. **Hogyan állíthatom be a táblázatcellák kitöltést Pythonban az Aspose.Words használatával?**
-   - Használat `builder.cell_format.set_paddings(left, top, right, bottom)` pontokban megadott kitöltésekhez.
+**Hogyan állíthatom be a táblázatcellák kitöltést Pythonban az Aspose.Words használatával?**  
+Használat `builder.cell_format.set_paddings(left, top, right, bottom)` pontokban megadott kitöltésekhez.
 
-3. **Egyszerre lehet vízszintesen és függőlegesen is egyesíteni?**
-   - Igen, a megfelelő cellaformátum-tulajdonságok beállításával a vízszintes és függőleges egyesítésekhez sorban.
+**Egyszerre lehet vízszintesen és függőlegesen is egyesíteni?**  
+Igen, a megfelelő cellaformátum-tulajdonságok beállításával a vízszintes és függőleges egyesítésekhez sorban.
 
-4. **Milyen gyakori problémák merülhetnek fel a táblaegyesítés során?**
-   - Biztosítsa a megfelelő sor- és cellalezárást (`end_row()`, `end_table()`) a váratlan viselkedés elkerülése érdekében.
+**Milyen gyakori problémák merülhetnek fel a táblaegyesítés során?**  
+Biztosítsa a megfelelő sor- és cellalezárást (`end_row()`, `end_table()`) a váratlan viselkedés elkerülése érdekében.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű dokumentumok feldolgozásakor?**
-   - Készítsen profilt az alkalmazásához, használjon hatékony adatkezelési technikákat, és minimalizálja a felesleges műveleteket.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű dokumentumok feldolgozásakor?**  
+Készítsen profilt az alkalmazásához, használjon hatékony adatkezelési technikákat, és minimalizálja a felesleges műveleteket.
 
 ## Erőforrás
 - [Aspose.Words dokumentáció](https://reference.aspose.com/words/python-net/)

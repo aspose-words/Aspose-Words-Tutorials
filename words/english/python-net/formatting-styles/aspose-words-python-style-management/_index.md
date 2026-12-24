@@ -176,16 +176,21 @@ By mastering the removal of unused and duplicate styles using Aspose.Words for P
 Explore further features of Aspose.Words to enhance your document processing capabilities. Experiment with different cleanup options and configurations to suit your specific needs.
 
 ## FAQ Section
-1. **How do I obtain a license for Aspose.Words?**
-   - Acquire a temporary or full license via the [purchase page](https://purchase.aspose.com/buy).
-2. **Can I use these features in a cloud environment?**
-   - Yes, Aspose.Words is compatible with various cloud platforms.
-3. **What are some common errors when removing styles?**
-   - Ensure all cleanup options are correctly set and check for style dependencies before removal.
-4. **How does removing unused styles affect document size?**
-   - It can significantly reduce file size by eliminating unnecessary data.
-5. **Is Aspose.Words free to use?**
-   - There is a free trial available, but full features require a license.
+
+**How do I obtain a license for Aspose.Words?**  
+Acquire a temporary or full license via the [purchase page](https://purchase.aspose.com/buy).
+
+**Can I use these features in a cloud environment?**  
+Yes, Aspose.Words is compatible with various cloud platforms.
+
+**What are some common errors when removing styles?**  
+Ensure all cleanup options are correctly set and check for style dependencies before removal.
+
+**How does removing unused styles affect document size?**  
+It can significantly reduce file size by eliminating unnecessary data.
+
+**Is Aspose.Words free to use?**  
+There is a free trial available, but full features require a license.
 
 ## Resources
 - [Aspose.Words Documentation](https://reference.aspose.com/words/python-net/)

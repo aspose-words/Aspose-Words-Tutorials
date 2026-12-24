@@ -172,20 +172,20 @@ questo punto, dovresti essere in grado di configurare una licenza Aspose.Words u
 
 ## Sezione FAQ
 
-1. **Per quanto tempo è valida una patente temporanea?**
-   - Le licenze temporanee sono solitamente valide per 30 giorni, lasciandoti tutto il tempo necessario per effettuare i test.
-   
-2. **Posso passare dal metodo di licenza file a quello stream e viceversa?**
-   - Sì, entrambi i metodi sono intercambiabili a seconda delle esigenze della tua applicazione.
+**Per quanto tempo è valida una patente temporanea?**  
+Le licenze temporanee sono solitamente valide per 30 giorni, lasciandoti tutto il tempo necessario per effettuare i test.
 
-3. **Cosa succede se la licenza non è impostata correttamente?**
-   - Finché non verrà applicata una licenza valida, si riscontreranno delle limitazioni nelle funzionalità.
+**Posso passare dal metodo di licenza file a quello stream e viceversa?**  
+Sì, entrambi i metodi sono intercambiabili a seconda delle esigenze della tua applicazione.
 
-4. **Aspose.Words è disponibile per altri linguaggi di programmazione?**
-   - Sì, Aspose fornisce librerie per più linguaggi, tra cui .NET, Java e altri.
+**Cosa succede se la licenza non è impostata correttamente?**  
+Finché non verrà applicata una licenza valida, si riscontreranno delle limitazioni nelle funzionalità.
 
-5. **Come posso acquistare una licenza completa?**
-   - Visita il [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per esplorare le opzioni e ottenere la licenza.
+**Aspose.Words è disponibile per altri linguaggi di programmazione?**  
+Sì, Aspose fornisce librerie per più linguaggi, tra cui .NET, Java e altri.
+
+**Come posso acquistare una licenza completa?**  
+Visita il [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per esplorare le opzioni e ottenere la licenza.
 
 ## Risorse
 

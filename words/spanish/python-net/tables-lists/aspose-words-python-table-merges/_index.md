@@ -191,20 +191,20 @@ Este tutorial abordó técnicas esenciales para optimizar la combinación de tab
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es la fusión de celdas verticales en Aspose.Words?**
-   - La fusión de celdas verticales combina varias filas dentro de una columna, creando una celda más grande a lo largo de esas filas.
+**¿Qué es la fusión de celdas verticales en Aspose.Words?**  
+La fusión de celdas verticales combina varias filas dentro de una columna, creando una celda más grande a lo largo de esas filas.
 
-2. **¿Cómo configuro el relleno para las celdas de la tabla en Python usando Aspose.Words?**
-   - Usar `builder.cell_format.set_paddings(left, top, right, bottom)` para especificar rellenos en puntos.
+**¿Cómo configuro el relleno para las celdas de la tabla en Python usando Aspose.Words?**  
+Usar `builder.cell_format.set_paddings(left, top, right, bottom)` para especificar rellenos en puntos.
 
-3. **¿Puedo fusionar horizontal y verticalmente al mismo tiempo?**
-   - Sí, configurando las propiedades de formato de celda adecuadas para las fusiones horizontales y verticales en secuencia.
+**¿Puedo fusionar horizontal y verticalmente al mismo tiempo?**  
+Sí, configurando las propiedades de formato de celda adecuadas para las fusiones horizontales y verticales en secuencia.
 
-4. **¿Cuáles son algunos problemas comunes con la fusión de tablas?**
-   - Asegúrese de que la terminación de filas y celdas sea adecuada (`end_row()`, `end_table()`) para evitar comportamientos inesperados.
+**¿Cuáles son algunos problemas comunes con la fusión de tablas?**  
+Asegúrese de que la terminación de filas y celdas sea adecuada (`end_row()`, `end_table()`) para evitar comportamientos inesperados.
 
-5. **¿Cómo optimizo el rendimiento al procesar documentos grandes?**
-   - Perfile su aplicación, utilice técnicas eficientes de manejo de datos y minimice las operaciones innecesarias.
+**¿Cómo optimizo el rendimiento al procesar documentos grandes?**  
+Perfile su aplicación, utilice técnicas eficientes de manejo de datos y minimice las operaciones innecesarias.
 
 ## Recursos
 - [Documentación de Aspose.Words](https://reference.aspose.com/words/python-net/)

@@ -126,16 +126,20 @@ Wdróż rozwiązanie drukowania niestandardowego w swoim kolejnym projekcie i zo
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z różnymi rozmiarami papieru?**
-   Używać `printer_settings.paper_size` aby zdefiniować konkretne rozmiary, np. A4 lub Letter.
-2. **Czy mogę wydrukować tylko wybrane strony dokumentu?**
-   Tak, ustaw `PrintRange.SOME_PAGES` i podaj numery stron za pomocą `from_page` I `to_page`.
-3. **Co zrobić, jeśli moja drukarka nie obsługuje wybranej orientacji?**
-   Sprawdź możliwości swojej drukarki i odpowiednio dostosuj ustawienia.
-4. **Czy istnieje możliwość podglądu przed wydrukowaniem?**
-   Tak, użyj funkcji podglądu wydruku Aspose.Words, aby sprawdzić układ dokumentu.
-5. **Jak rozwiązywać typowe błędy?**
-   Sprawdź wszystkie konfiguracje i upewnij się, że są zgodne z zainstalowanymi sterownikami drukarki.
+**Jak radzić sobie z różnymi rozmiarami papieru?**  
+Używać `printer_settings.paper_size` aby zdefiniować konkretne rozmiary, np. A4 lub Letter.
+
+**Czy mogę wydrukować tylko wybrane strony dokumentu?**  
+Tak, ustaw `PrintRange.SOME_PAGES` i podaj numery stron za pomocą `from_page` I `to_page`.
+
+**Co zrobić, jeśli moja drukarka nie obsługuje wybranej orientacji?**  
+Sprawdź możliwości swojej drukarki i odpowiednio dostosuj ustawienia.
+
+**Czy istnieje możliwość podglądu przed wydrukowaniem?**  
+Tak, użyj funkcji podglądu wydruku Aspose.Words, aby sprawdzić układ dokumentu.
+
+**Jak rozwiązywać typowe błędy?**  
+Sprawdź wszystkie konfiguracje i upewnij się, że są zgodne z zainstalowanymi sterownikami drukarki.
 
 ## Zasoby
 - [Dokumentacja Aspose.Words Python](https://reference.aspose.com/words/python-net/)

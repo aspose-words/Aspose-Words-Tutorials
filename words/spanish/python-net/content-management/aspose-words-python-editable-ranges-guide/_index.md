@@ -143,16 +143,20 @@ Explore funciones más avanzadas de Aspose.Words o integre esta funcionalidad en
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un rango editable?**
-   - Un rango editable permite editar secciones específicas dentro de un documento protegido.
-2. **¿Puedo crear múltiples rangos anidados?**
-   - Sí, Aspose.Words admite la anidación de rangos para escenarios de edición complejos.
-3. **¿Cómo manejo las excepciones en rangos editables?**
-   - Utilice los mecanismos de manejo de excepciones de Python para administrar estructuras incorrectas.
-4. **¿Cuáles son las opciones de licencia para Aspose.Words?**
-   - Las opciones incluyen pruebas gratuitas, licencias temporales y licencias de compra completa.
-5. **¿Existen impactos en el rendimiento al utilizar rangos editables?**
-   - El rendimiento es generalmente eficiente, pero siempre monitoree el uso de recursos en documentos grandes.
+**¿Qué es un rango editable?**  
+Un rango editable permite editar secciones específicas dentro de un documento protegido.
+
+**¿Puedo crear múltiples rangos anidados?**  
+Sí, Aspose.Words admite la anidación de rangos para escenarios de edición complejos.
+
+**¿Cómo manejo las excepciones en rangos editables?**  
+Utilice los mecanismos de manejo de excepciones de Python para administrar estructuras incorrectas.
+
+**¿Cuáles son las opciones de licencia para Aspose.Words?**  
+Las opciones incluyen pruebas gratuitas, licencias temporales y licencias de compra completa.
+
+**¿Existen impactos en el rendimiento al utilizar rangos editables?**  
+El rendimiento es generalmente eficiente, pero siempre monitoree el uso de recursos en documentos grandes.
 
 ## Recursos
 

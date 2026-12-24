@@ -182,20 +182,21 @@ Trong hướng dẫn toàn diện này, bạn đã học cách thành thạo tha
 Để nâng cao kỹ năng của bạn hơn nữa, hãy khám phá thêm nhiều tính năng của Aspose.Words và tích hợp các kỹ thuật này vào các dự án lớn hơn. Sẵn sàng sử dụng kiến thức mới tìm được của bạn? Hãy thử triển khai các giải pháp này vào dự án Java tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để xử lý các tài liệu Word lớn có nhiều bảng?**
-   - Tối ưu hóa bằng cách xử lý hàng loạt các hoạt động, giảm tần suất lưu tài liệu.
 
-2. **Aspose.Words có thể điều khiển các thành phần khác như hình ảnh hoặc tiêu đề không?**
-   - Có, nó cung cấp chức năng toàn diện để thao tác nhiều thành phần tài liệu khác nhau.
+**Làm thế nào để xử lý các tài liệu Word lớn có nhiều bảng?**  
+Tối ưu hóa bằng cách xử lý hàng loạt các hoạt động, giảm tần suất lưu tài liệu.
 
-3. **Tôi phải làm sao nếu cần chèn nhiều cột cùng một lúc?**
-   - Thực hiện một vòng lặp qua các chỉ số cột mong muốn của bạn và áp dụng `insertColumnBefore` lặp đi lặp lại.
+**Aspose.Words có thể điều khiển các thành phần khác như hình ảnh hoặc tiêu đề không?**  
+Có, nó cung cấp chức năng toàn diện để thao tác nhiều thành phần tài liệu khác nhau.
 
-4. **Có hỗ trợ nhiều định dạng tập tin khác nhau không?**
-   - Aspose.Words hỗ trợ nhiều định dạng, bao gồm DOCX, PDF, HTML, v.v.
+**Tôi phải làm sao nếu cần chèn nhiều cột cùng một lúc?**  
+Thực hiện một vòng lặp qua các chỉ số cột mong muốn của bạn và áp dụng `insertColumnBefore` lặp đi lặp lại.
 
-5. **Làm thế nào để giải quyết vấn đề về định dạng ô trong bảng sau khi thao tác?**
-   - Đảm bảo rằng mỗi ô được định dạng chính xác sau khi chỉnh sửa bằng cách áp dụng lại bất kỳ kiểu nào cần thiết.
+**Có hỗ trợ nhiều định dạng tập tin khác nhau không?**  
+Aspose.Words hỗ trợ nhiều định dạng, bao gồm DOCX, PDF, HTML, v.v.
+
+**Làm thế nào để giải quyết vấn đề về định dạng ô trong bảng sau khi thao tác?**  
+Đảm bảo rằng mỗi ô được định dạng chính xác sau khi chỉnh sửa bằng cách áp dụng lại bất kỳ kiểu nào cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/words/java/)

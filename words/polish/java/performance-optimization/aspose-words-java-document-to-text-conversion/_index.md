@@ -135,20 +135,20 @@ Poznaj więcej funkcji oferowanych przez Aspose.Words lub spróbuj zintegrować 
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób obsługi dużych dokumentów za pomocą Aspose.Words?**
-   - Weź pod uwagę praktyki oszczędzania pamięci i wykorzystaj wielowątkowość do przetwarzania wsadowego.
+**Jaki jest najlepszy sposób obsługi dużych dokumentów za pomocą Aspose.Words?**  
+Weź pod uwagę praktyki oszczędzania pamięci i wykorzystaj wielowątkowość do przetwarzania wsadowego.
 
-2. **Czy mogę wyodrębnić tekst z dokumentów chronionych hasłem?**
-   - Tak, możesz ładować dokumenty z hasłami za pomocą `LoadOptions`.
+**Czy mogę wyodrębnić tekst z dokumentów chronionych hasłem?**  
+Tak, możesz ładować dokumenty z hasłami za pomocą `LoadOptions`.
 
-3. **Jak mogę zastąpić inne elementy formatowania oprócz tabulatorów?**
-   - Rozszerz wzorzec odwiedzającego, aby w razie potrzeby obsługiwał dodatkowe typy węzłów.
+**Jak mogę zastąpić inne elementy formatowania oprócz tabulatorów?**  
+Rozszerz wzorzec odwiedzającego, aby w razie potrzeby obsługiwał dodatkowe typy węzłów.
 
-4. **Jakie są alternatywne biblioteki do przetwarzania dokumentów w Javie?**
-   - Biblioteki takie jak Apache POI i iText oferują podobne funkcjonalności, ale mogą nie obsługiwać wszystkich funkcji Aspose.Words.
+**Jakie są alternatywne biblioteki do przetwarzania dokumentów w Javie?**  
+Biblioteki takie jak Apache POI i iText oferują podobne funkcjonalności, ale mogą nie obsługiwać wszystkich funkcji Aspose.Words.
 
-5. **W jaki sposób mogę podzielić się swoją opinią lub sugestiami dotyczącymi Aspose.Words?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/words/10) aby dzielić się swoimi spostrzeżeniami i nawiązywać kontakt z innymi użytkownikami.
+**W jaki sposób mogę podzielić się swoją opinią lub sugestiami dotyczącymi Aspose.Words?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/words/10) aby dzielić się swoimi spostrzeżeniami i nawiązywać kontakt z innymi użytkownikami.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/words/java/)

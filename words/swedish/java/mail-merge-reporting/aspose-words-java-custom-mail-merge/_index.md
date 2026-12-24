@@ -249,7 +249,8 @@ Redo att skapa avancerade dokument? Börja med att integrera Aspose.Words i dina
 
 ## FAQ-sektion
 
-1. **Vad är en anpassad datakälla för dokumentkoppling?**
-   - Det är en implementering av `IMailMergeDataSource` så att du kan använda anpassade Java-objekt för dokumentkopplingar i Aspose.Words.
-2. **Hur hanterar jag kapslade datastrukturer i dokumentkopplingar?**
-   - Använd `getChildDataSource` metod i dina datakällklasser för att hantera hierarkiska relationer effektivt.
+**Vad är en anpassad datakälla för dokumentkoppling?**  
+Det är en implementering av `IMailMergeDataSource` så att du kan använda anpassade Java-objekt för dokumentkopplingar i Aspose.Words.
+
+**Hur hanterar jag kapslade datastrukturer i dokumentkopplingar?**  
+Använd `getChildDataSource` metod i dina datakällklasser för att hantera hierarkiska relationer effektivt.

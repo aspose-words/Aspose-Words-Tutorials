@@ -284,20 +284,20 @@ Bu eğitimde, Java'da Aspose.Words geri aramalarıyla özel sayfa ve resim kayde
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Words nedir?**
-   - Geliştiricilerin Java uygulamalarında Word belgeleriyle çalışabilmelerini sağlayan, dönüştürme, düzenleme ve işleme gibi özellikler sunan bir kütüphanedir.
+**Java için Aspose.Words nedir?**  
+Geliştiricilerin Java uygulamalarında Word belgeleriyle çalışabilmelerini sağlayan, dönüştürme, düzenleme ve işleme gibi özellikler sunan bir kütüphanedir.
 
-2. **Aspose.Words ile büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve dosya G/Ç işlemlerini optimize edin.
+**Aspose.Words ile büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve dosya G/Ç işlemlerini optimize edin.
 
-3. **Sayfalar ve resimlerin dışında diğer belge öğelerinin dosya adlarını özelleştirebilir miyim?**
-   - Evet, bölümler ve sütunlar dahil olmak üzere çeşitli belge parçaları için dosya adlarını özelleştirmek amacıyla geri aramaları kullanabilirsiniz.
+**Sayfalar ve resimlerin dışında diğer belge öğelerinin dosya adlarını özelleştirebilir miyim?**  
+Evet, bölümler ve sütunlar dahil olmak üzere çeşitli belge parçaları için dosya adlarını özelleştirmek amacıyla geri aramaları kullanabilirsiniz.
 
-4. **Maven projesinde Aspose.Words kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Emin olun ki `pom.xml` Doğru bağımlılık sürümünü ve depo ayarlarınızın Aspose'un kütüphanelerine erişime izin verdiğini içerir.
+**Maven projesinde Aspose.Words kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Emin olun ki `pom.xml` Doğru bağımlılık sürümünü ve depo ayarlarınızın Aspose'un kütüphanelerine erişime izin verdiğini içerir.
 
-5. **Aspose.Words ile HTML dönüşümü sırasında CSS dosyalarını nasıl yönetebilirim?**
-   - Uygula `ICssSavingCallback` Belge dönüştürme sırasında CSS dosyalarının nasıl adlandırılacağı ve saklanacağını özelleştirmek için arayüz.
+**Aspose.Words ile HTML dönüşümü sırasında CSS dosyalarını nasıl yönetebilirim?**  
+Uygula `ICssSavingCallback` Belge dönüştürme sırasında CSS dosyalarının nasıl adlandırılacağı ve saklanacağını özelleştirmek için arayüz.
 
 ## Kaynaklar
 

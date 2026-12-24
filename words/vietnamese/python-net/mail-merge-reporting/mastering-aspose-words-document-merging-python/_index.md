@@ -164,16 +164,21 @@ Thử nghiệm các chức năng bổ sung của Aspose.Words và khám phá kh�
 **Kêu gọi hành động:** Hãy thử áp dụng các giải pháp được thảo luận trong hướng dẫn này vào dự án của bạn và xem chúng hợp lý hóa các tác vụ xử lý tài liệu như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ, chẳng hạn như xử lý các phần một cách độc lập.
-2. **Nếu số nguồn của tôi không khớp với đầu ra mong đợi thì sao?**
-   - Kiểm tra lại cài đặt định dạng nhập và đảm bảo danh sách được định dạng đúng trong tài liệu nguồn.
-3. **Tôi có thể chèn nhiều dấu trang cùng một lúc không?**
-   - Có, lặp lại danh sách tên dấu trang để chèn nhiều phần nội dung khác nhau.
-4. **Aspose.Words có miễn phí sử dụng cho các dự án thương mại không?**
-   - Có sẵn giấy phép dùng thử, nhưng cần phải mua để sử dụng cho mục đích thương mại mà không có giới hạn.
-5. **Làm thế nào để khắc phục lỗi nhập trong danh sách?**
-   - Xác minh rằng tất cả các nút được nhập đều duy trì mối quan hệ cha-con đúng cách.
+
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ, chẳng hạn như xử lý các phần một cách độc lập.
+
+**Nếu số nguồn của tôi không khớp với đầu ra mong đợi thì sao?**  
+Kiểm tra lại cài đặt định dạng nhập và đảm bảo danh sách được định dạng đúng trong tài liệu nguồn.
+
+**Tôi có thể chèn nhiều dấu trang cùng một lúc không?**  
+Có, lặp lại danh sách tên dấu trang để chèn nhiều phần nội dung khác nhau.
+
+**Aspose.Words có miễn phí sử dụng cho các dự án thương mại không?**  
+Có sẵn giấy phép dùng thử, nhưng cần phải mua để sử dụng cho mục đích thương mại mà không có giới hạn.
+
+**Làm thế nào để khắc phục lỗi nhập trong danh sách?**  
+Xác minh rằng tất cả các nút được nhập đều duy trì mối quan hệ cha-con đúng cách.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Words](https://reference.aspose.com/words/python-net/)

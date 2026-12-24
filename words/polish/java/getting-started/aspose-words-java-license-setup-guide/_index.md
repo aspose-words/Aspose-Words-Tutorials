@@ -136,20 +136,21 @@ Opanowując te metody, możesz usprawnić konfigurację licencji Aspose.Words w 
 Jesteś gotowy na więcej? Poznaj więcej aplikacji, integrując Aspose.Words z innymi systemami i optymalizując wydajność przetwarzania dokumentów na dużą skalę.
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli wystąpi błąd wyjątku licencji?**
-   - Upewnij się, że plik licencji jest prawidłowo umieszczony w dostępnych katalogach lub prawidłowo przekazywany za pomocą strumieni.
-   
-2. **Czy mogę używać wielu licencji w jednym projekcie?**
-   - Tak, ale należy nimi zarządzać ostrożnie, aby uniknąć konfliktów i zapewnić zgodność z warunkami licencji Aspose.
 
-3. **Jak postępować w przypadku wygaśnięcia licencji tymczasowej?**
-   - Aby zachować pełną funkcjonalność, odnów licencję na stronie internetowej Aspose przed jej wygaśnięciem.
+**Co zrobić, jeśli wystąpi błąd wyjątku licencji?**  
+Upewnij się, że plik licencji jest prawidłowo umieszczony w dostępnych katalogach lub prawidłowo przekazywany za pomocą strumieni.
 
-4. **Czy istnieje sposób, aby programowo sprawdzić czy licencja jest ważna?**
-   - Użyj obsługi wyjątków `setLicense` metody wykrywania i rozwiązywania wszelkich problemów.
+**Czy mogę używać wielu licencji w jednym projekcie?**  
+Tak, ale należy nimi zarządzać ostrożnie, aby uniknąć konfliktów i zapewnić zgodność z warunkami licencji Aspose.
 
-5. **Czy mogę zintegrować Aspose.Words z usługami w chmurze?**
-   - Oczywiście! Wykorzystaj elastyczność API, aby połączyć się z różnymi platformami w chmurze w celu zarządzania dokumentami.
+**Jak postępować w przypadku wygaśnięcia licencji tymczasowej?**  
+Aby zachować pełną funkcjonalność, odnów licencję na stronie internetowej Aspose przed jej wygaśnięciem.
+
+**Czy istnieje sposób, aby programowo sprawdzić czy licencja jest ważna?**  
+Użyj obsługi wyjątków `setLicense` metody wykrywania i rozwiązywania wszelkich problemów.
+
+**Czy mogę zintegrować Aspose.Words z usługami w chmurze?**  
+Oczywiście! Wykorzystaj elastyczność API, aby połączyć się z różnymi platformami w chmurze w celu zarządzania dokumentami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Words](https://reference.aspose.com/words/java/)

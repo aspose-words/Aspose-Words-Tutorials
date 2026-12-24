@@ -203,20 +203,20 @@ Poznałeś już sposób wykorzystania Aspose.Words for Java do wykonywania zaawa
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Words dla języka Java?**
-   - Jest to biblioteka udostępniająca rozbudowane możliwości przetwarzania dokumentów w Javie, w tym operacje korespondencji seryjnej.
-   
-2. **Jak mogę wstawić kod HTML do pola korespondencji seryjnej?**
-   - Użyj `IFieldMergingCallback` interfejs umożliwiający obsługę wstawiania niestandardowego kodu HTML podczas procesu korespondencji seryjnej.
+**Czym jest Aspose.Words dla języka Java?**  
+Jest to biblioteka udostępniająca rozbudowane możliwości przetwarzania dokumentów w Javie, w tym operacje korespondencji seryjnej.
 
-3. **Czy mogę używać Aspose.Words za darmo?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej w celach ewaluacyjnych.
+**Jak mogę wstawić kod HTML do pola korespondencji seryjnej?**  
+Użyj `IFieldMergingCallback` interfejs umożliwiający obsługę wstawiania niestandardowego kodu HTML podczas procesu korespondencji seryjnej.
 
-4. **Jak wstawić obraz z adresu URL do dokumentu?**
-   - Użyj `execute` metoda `MailMerge` Klasa, dostarczająca bajty obrazu uzyskane ze strumienia odpowiadającego adresowi URL.
+**Czy mogę używać Aspose.Words za darmo?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej w celach ewaluacyjnych.
 
-5. **Jakie kwestie związane z wydajnością należy brać pod uwagę podczas korzystania z Aspose.Words?**
-   - Zarządzaj rozmiarem dokumentów i ładowaniem danych w sposób efektywny oraz sprawnie obsługuj strumienie, aby uzyskać optymalną wydajność.
+**Jak wstawić obraz z adresu URL do dokumentu?**  
+Użyj `execute` metoda `MailMerge` Klasa, dostarczająca bajty obrazu uzyskane ze strumienia odpowiadającego adresowi URL.
+
+**Jakie kwestie związane z wydajnością należy brać pod uwagę podczas korzystania z Aspose.Words?**  
+Zarządzaj rozmiarem dokumentów i ładowaniem danych w sposób efektywny oraz sprawnie obsługuj strumienie, aby uzyskać optymalną wydajność.
 
 ## Zasoby
 

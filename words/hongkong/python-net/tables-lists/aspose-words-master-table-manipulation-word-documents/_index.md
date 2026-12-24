@@ -135,11 +135,21 @@ print(column.to_txt())
 現在，您擁有使用 Aspose.Words for Python 高效操作 Word 表格的工具。這些技術簡化了您的文件編輯任務，從刪除不必要的資料和新增列到提取文字。考慮探索其他表格操作功能或將此功能整合到自動產生和處理報告的大型應用程式中。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Words for Python？** 一個強大的庫，用於自動化 Word 文件的建立和操作，包括表格管理。
-2. **如何使用 Aspose.Words 高效處理大型文件？** 從閱讀 [Aspose 文檔](https://reference.aspose.com/words/python-net/) 關於效能優化技術。
-3. **我可以修改 Word 文件多個部分中的表格嗎？** 是的，使用迭代每個表 `doc.tables` 並應用如上所示的類似邏輯。
-4. **如果在刪除列時遇到錯誤怎麼辦？** 引用列時檢查從零開始的索引，並確保表中存在指定的索引。
-5. **如果我的文件受密碼保護，我該如何開始使用 Aspose.Words？** 使用 `doc.password` 在進行更改之前解鎖您的文件。
+
+**什麼是 Aspose.Words for Python？**  
+一個強大的庫，用於自動化 Word 文件的建立和操作，包括表格管理。
+
+**如何使用 Aspose.Words 高效處理大型文件？**  
+從閱讀 [Aspose 文檔](https://reference.aspose.com/words/python-net/) 關於效能優化技術。
+
+**我可以修改 Word 文件多個部分中的表格嗎？**  
+是的，使用迭代每個表 `doc.tables` 並應用如上所示的類似邏輯。
+
+**如果在刪除列時遇到錯誤怎麼辦？**  
+引用列時檢查從零開始的索引，並確保表中存在指定的索引。
+
+**如果我的文件受密碼保護，我該如何開始使用 Aspose.Words？**  
+使用 `doc.password` 在進行更改之前解鎖您的文件。
 
 ## 資源
 如需進一步探索，請參考以下資源：

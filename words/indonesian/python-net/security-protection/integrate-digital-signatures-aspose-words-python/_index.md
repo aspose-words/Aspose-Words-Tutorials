@@ -158,21 +158,21 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Words, pertimbangkan untuk memp
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah kesalahan sertifikat?**
-   - Pastikan jalur sertifikat Anda benar dan dapat diakses.
-   - Verifikasi bahwa kata sandi yang diberikan cocok dengan kata sandi yang digunakan untuk sertifikat digital.
+**Bagaimana cara memecahkan masalah kesalahan sertifikat?**  
+Pastikan jalur sertifikat Anda benar dan dapat diakses.
+- Verifikasi bahwa kata sandi yang diberikan cocok dengan kata sandi yang digunakan untuk sertifikat digital.
 
-2. **Bisakah Aspose.Words menangani beberapa tanda tangan dalam satu dokumen?**
-   - Ya, Anda dapat memasukkan beberapa baris tanda tangan menggunakan `person_id` nilai untuk membedakan antara penandatangan.
+**Bisakah Aspose.Words menangani beberapa tanda tangan dalam satu dokumen?**  
+Ya, Anda dapat memasukkan beberapa baris tanda tangan menggunakan `person_id` nilai untuk membedakan antara penandatangan.
 
-3. **Apa batasan versi uji coba gratis?**
-   - Versi uji coba gratis mungkin memberlakukan pembatasan pada ukuran dokumen atau frekuensi penandatanganan.
+**Apa batasan versi uji coba gratis?**  
+Versi uji coba gratis mungkin memberlakukan pembatasan pada ukuran dokumen atau frekuensi penandatanganan.
 
-4. **Bagaimana cara menyesuaikan tampilan baris tanda tangan digital?**
-   - Gunakan properti tambahan di dalam `SignatureLineOptions` untuk menyesuaikan font, warna, dan elemen visual lainnya.
+**Bagaimana cara menyesuaikan tampilan baris tanda tangan digital?**  
+Gunakan properti tambahan di dalam `SignatureLineOptions` untuk menyesuaikan font, warna, dan elemen visual lainnya.
 
-5. **Apakah mungkin untuk mencabut tanda tangan digital?**
-   - Tanda tangan digital dirancang agar mudah dirusak; pencabutannya biasanya melibatkan pembuatan versi dokumen baru dengan konten yang diperbarui.
+**Apakah mungkin untuk mencabut tanda tangan digital?**  
+Tanda tangan digital dirancang agar mudah dirusak; pencabutannya biasanya melibatkan pembuatan versi dokumen baru dengan konten yang diperbarui.
 
 ## Sumber daya
 

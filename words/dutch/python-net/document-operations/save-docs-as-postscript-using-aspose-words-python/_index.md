@@ -138,20 +138,20 @@ Volgende stappen kunnen bestaan uit het verkennen van andere functies van de Asp
 
 ## FAQ-sectie (H2)
 
-1. **Wat is het PostScript-formaat?** 
-   Een paginabeschrijvingstaal die wordt gebruikt in elektronische publicaties en desktop publishing.
+**Wat is het PostScript-formaat?**  
+Een paginabeschrijvingstaal die wordt gebruikt in elektronische publicaties en desktop publishing.
 
-2. **Hoe installeer ik Aspose.Words voor Python?**
-   Gebruik `pip install aspose-words` om het op uw systeem te installeren.
+**Hoe installeer ik Aspose.Words voor Python?**  
+Gebruik `pip install aspose-words` om het op uw systeem te installeren.
 
-3. **Kan ik dit gebruiken voor batchverwerking?**
-   Ja, u kunt het script aanpassen zodat het meerdere bestanden in een map verwerkt.
+**Kan ik dit gebruiken voor batchverwerking?**  
+Ja, u kunt het script aanpassen zodat het meerdere bestanden in een map verwerkt.
 
-4. **Wat zijn boekvouwinstellingen?**
-   Instellingen die documenten voorbereiden voor het afdrukken op grote vellen, gevouwen tot boekjes.
+**Wat zijn boekvouwinstellingen?**  
+Instellingen die documenten voorbereiden voor het afdrukken op grote vellen, gevouwen tot boekjes.
 
-5. **Is Aspose.Words gratis te gebruiken?**
-   Er is een proefversie beschikbaar. Voor commercieel gebruik moet u een licentie aanschaffen.
+**Is Aspose.Words gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor commercieel gebruik moet u een licentie aanschaffen.
 
 ## Bronnen
 

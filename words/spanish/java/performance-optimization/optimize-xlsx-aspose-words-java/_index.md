@@ -158,16 +158,21 @@ Para optimizar el rendimiento:
 Siguiendo esta guía, ha aprendido a comprimir y dividir documentos de Word usando **Aspose.Words para Java**Para que sus archivos de Excel sean más eficientes y organizados. Explore más integrando estas funciones en sistemas más grandes o experimentando con otras capacidades de Aspose. ¡Implemente estas soluciones en sus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Words para Java?**
-   - Es una biblioteca para gestionar documentos de Word mediante programación, incluida la conversión a formatos XLSX.
-2. **¿Cómo manejo archivos grandes con Aspose.Words?**
-   - Optimice el rendimiento ajustando la configuración de recursos y programando tareas durante períodos de bajo uso.
-3. **¿Puedo utilizar Aspose.Words sin realizar ninguna compra?**
-   - Sí, a través de licencias de prueba para fines de evaluación.
-4. **¿Cuáles son los beneficios de dividir documentos en varias hojas de trabajo?**
-   - Mejora la legibilidad y la organización, especialmente para documentos grandes o complejos.
-5. **¿Cómo funciona la detección automática de fecha y hora en la conversión XLSX?**
-   - Aspose.Words reconoce y formatea automáticamente las fechas y horas durante la conversión según el análisis de contenido.
+
+**¿Para qué se utiliza Aspose.Words para Java?**  
+Es una biblioteca para gestionar documentos de Word mediante programación, incluida la conversión a formatos XLSX.
+
+**¿Cómo manejo archivos grandes con Aspose.Words?**  
+Optimice el rendimiento ajustando la configuración de recursos y programando tareas durante períodos de bajo uso.
+
+**¿Puedo utilizar Aspose.Words sin realizar ninguna compra?**  
+Sí, a través de licencias de prueba para fines de evaluación.
+
+**¿Cuáles son los beneficios de dividir documentos en varias hojas de trabajo?**  
+Mejora la legibilidad y la organización, especialmente para documentos grandes o complejos.
+
+**¿Cómo funciona la detección automática de fecha y hora en la conversión XLSX?**  
+Aspose.Words reconoce y formatea automáticamente las fechas y horas durante la conversión según el análisis de contenido.
 
 ## Recursos
 - **Documentación:** [Documentación de Java de Aspose Words](https://reference.aspose.com/words/java/)

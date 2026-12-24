@@ -161,16 +161,20 @@ Ez az oktatóanyag bemutatta, hogyan távolíthatod el és szabhatod testre hat�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words Pythonhoz?**
-   - Egy hatékony függvénykönyvtár Word-dokumentumok kezeléséhez Python alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**
-   - Használat `pip install aspose-words` hogy hozzáadd a környezetedhez.
-3. **Csak a meglévő dokumentumok szegélyeit tudom testreszabni?**
-   - Igen, és új dokumentumokat is létrehozhat testreszabott szegélyekkel a semmiből.
-4. **Mit tegyek, ha a szegélyek nem jelennek meg a testreszabás után?**
-   - Ellenőrizd a stílus- és színbeállításokat; győződj meg róla, hogy helyesen alkalmaztad őket a cikluson belül.
-5. **Vannak-e költségek az Aspose.Words for Python használatának?**
-   - Ingyenes próbaverzióval kezdheted, de a hosszabb távú használathoz licenc szükséges.
+**Mi az Aspose.Words Pythonhoz?**  
+Egy hatékony függvénykönyvtár Word-dokumentumok kezeléséhez Python alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**  
+Használat `pip install aspose-words` hogy hozzáadd a környezetedhez.
+
+**Csak a meglévő dokumentumok szegélyeit tudom testreszabni?**  
+Igen, és új dokumentumokat is létrehozhat testreszabott szegélyekkel a semmiből.
+
+**Mit tegyek, ha a szegélyek nem jelennek meg a testreszabás után?**  
+Ellenőrizd a stílus- és színbeállításokat; győződj meg róla, hogy helyesen alkalmaztad őket a cikluson belül.
+
+**Vannak-e költségek az Aspose.Words for Python használatának?**  
+Ingyenes próbaverzióval kezdheted, de a hosszabb távú használathoz licenc szükséges.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Words Pythonhoz](https://reference.aspose.com/words/python-net/)

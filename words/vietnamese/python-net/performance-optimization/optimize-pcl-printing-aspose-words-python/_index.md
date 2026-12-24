@@ -155,20 +155,21 @@ Bằng cách làm chủ các tính năng này với Aspose.Words for Python, b�
 Khám phá thêm bằng cách tích hợp các khả năng này vào hệ thống quản lý tài liệu của bạn và thử nghiệm các cài đặt bổ sung để phù hợp với nhu cầu cụ thể của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Words?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để có được các loại giấy phép khác nhau, bao gồm cả giấy phép tạm thời.
 
-2. **Tôi có thể sử dụng Aspose.Words trong các dự án thương mại của mình không?**
-   - Có, bạn có thể sử dụng nó cho mục đích thương mại nếu có giấy phép hợp lệ.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Words?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để có được các loại giấy phép khác nhau, bao gồm cả giấy phép tạm thời.
 
-3. **Aspose.Words hỗ trợ những định dạng tệp nào để in PCL?**
-   - Nó hỗ trợ nhiều định dạng tài liệu như DOCX, PDF, v.v.
+**Tôi có thể sử dụng Aspose.Words trong các dự án thương mại của mình không?**  
+Có, bạn có thể sử dụng nó cho mục đích thương mại nếu có giấy phép hợp lệ.
 
-4. **Tôi phải xử lý vấn đề phông chữ trong khi in như thế nào?**
-   - Sử dụng phông chữ dự phòng hoặc phông chữ thay thế của máy in để quản lý phông chữ không khả dụng một cách hiệu quả.
+**Aspose.Words hỗ trợ những định dạng tệp nào để in PCL?**  
+Nó hỗ trợ nhiều định dạng tài liệu như DOCX, PDF, v.v.
 
-5. **Quá trình raster hóa có tốn nhiều tài nguyên không?**
-   - Mặc dù có thể tốn nhiều tài nguyên đối với các tài liệu phức tạp, việc tối ưu hóa độ phức tạp của thành phần sẽ giúp giảm thiểu vấn đề này.
+**Tôi phải xử lý vấn đề phông chữ trong khi in như thế nào?**  
+Sử dụng phông chữ dự phòng hoặc phông chữ thay thế của máy in để quản lý phông chữ không khả dụng một cách hiệu quả.
+
+**Quá trình raster hóa có tốn nhiều tài nguyên không?**  
+Mặc dù có thể tốn nhiều tài nguyên đối với các tài liệu phức tạp, việc tối ưu hóa độ phức tạp của thành phần sẽ giúp giảm thiểu vấn đề này.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Words](https://reference.aspose.com/words/python-net/)

@@ -157,16 +157,21 @@ Al trabajar con documentos grandes o procesamiento por lotes:
 Personalizar los colores y las fuentes del tema en Aspose.Words Java permite a los desarrolladores crear documentos visualmente consistentes y alineados con la marca sin esfuerzo. Siguiendo esta guía, ha aprendido a manipular temas programáticamente, mejorando tanto la estética como la funcionalidad. Los próximos pasos podrían incluir explorar funciones adicionales de Aspose.Words, como la conversión de documentos o los flujos de trabajo de automatización.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Words para Java?**
-   - Utilice la gestión de dependencias Maven o Gradle como se muestra arriba.
-2. **¿Puedo utilizar esta función en una aplicación comercial?**
-   - Sí, pero necesitarás comprar una licencia después del período de prueba.
-3. **¿Qué son las fuentes de escritura complejas?**
-   - Fuentes utilizadas para idiomas que requieren una representación de texto más compleja que los alfabetos latinos.
-4. **¿Es posible personalizar fuentes para diferentes scripts?**
-   - Si bien esta guía se centra en los alfabetos latinos, Aspose.Words admite otros alfabetos a través de las propiedades ComplexScript y EastAsian.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/words/10) para obtener ayuda de expertos de la comunidad.
+
+**¿Cómo instalo Aspose.Words para Java?**  
+Utilice la gestión de dependencias Maven o Gradle como se muestra arriba.
+
+**¿Puedo utilizar esta función en una aplicación comercial?**  
+Sí, pero necesitarás comprar una licencia después del período de prueba.
+
+**¿Qué son las fuentes de escritura complejas?**  
+Fuentes utilizadas para idiomas que requieren una representación de texto más compleja que los alfabetos latinos.
+
+**¿Es posible personalizar fuentes para diferentes scripts?**  
+Si bien esta guía se centra en los alfabetos latinos, Aspose.Words admite otros alfabetos a través de las propiedades ComplexScript y EastAsian.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/words/10) para obtener ayuda de expertos de la comunidad.
 
 ## Recursos
 - **Documentación:** Guías completas y referencias API en [Documentación de Aspose](https://reference.aspose.com/words/java/)

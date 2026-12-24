@@ -191,20 +191,20 @@ Möchten Sie Ihre Fähigkeiten erweitern? Tauchen Sie tiefer ein und erkunden Si
 
 ## FAQ-Bereich
 
-1. **Was ist vertikale Zellenzusammenführung in Aspose.Words?**
-   - Durch die vertikale Zellenzusammenführung werden mehrere Zeilen innerhalb einer Spalte kombiniert, sodass über diese Zeilen hinweg eine größere Zelle entsteht.
+**Was ist vertikale Zellenzusammenführung in Aspose.Words?**  
+Durch die vertikale Zellenzusammenführung werden mehrere Zeilen innerhalb einer Spalte kombiniert, sodass über diese Zeilen hinweg eine größere Zelle entsteht.
 
-2. **Wie lege ich mit Aspose.Words die Auffüllung für Tabellenzellen in Python fest?**
-   - Verwenden `builder.cell_format.set_paddings(left, top, right, bottom)` um Polsterungen in Punkten anzugeben.
+**Wie lege ich mit Aspose.Words die Auffüllung für Tabellenzellen in Python fest?**  
+Verwenden `builder.cell_format.set_paddings(left, top, right, bottom)` um Polsterungen in Punkten anzugeben.
 
-3. **Kann ich gleichzeitig horizontal und vertikal zusammenführen?**
-   - Ja, indem Sie die entsprechenden Zellenformateigenschaften für horizontale und vertikale Zusammenführungen nacheinander festlegen.
+**Kann ich gleichzeitig horizontal und vertikal zusammenführen?**  
+Ja, indem Sie die entsprechenden Zellenformateigenschaften für horizontale und vertikale Zusammenführungen nacheinander festlegen.
 
-4. **Welche Probleme treten häufig beim Zusammenführen von Tabellen auf?**
-   - Sorgen Sie für die ordnungsgemäße Zeilen- und Zellenterminierung (`end_row()`, `end_table()`), um unerwartetes Verhalten zu vermeiden.
+**Welche Probleme treten häufig beim Zusammenführen von Tabellen auf?**  
+Sorgen Sie für die ordnungsgemäße Zeilen- und Zellenterminierung (`end_row()`, `end_table()`), um unerwartetes Verhalten zu vermeiden.
 
-5. **Wie optimiere ich die Leistung bei der Verarbeitung großer Dokumente?**
-   - Profilieren Sie Ihre Anwendung, verwenden Sie effiziente Datenhandhabungstechniken und minimieren Sie unnötige Vorgänge.
+**Wie optimiere ich die Leistung bei der Verarbeitung großer Dokumente?**  
+Profilieren Sie Ihre Anwendung, verwenden Sie effiziente Datenhandhabungstechniken und minimieren Sie unnötige Vorgänge.
 
 ## Ressourcen
 - [Aspose.Words-Dokumentation](https://reference.aspose.com/words/python-net/)

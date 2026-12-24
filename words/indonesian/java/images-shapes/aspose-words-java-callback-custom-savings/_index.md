@@ -284,20 +284,20 @@ Cobalah menerapkan solusinya hari ini dan rasakan manfaat ekspor dokumen yang di
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Words untuk Java?**
-   - Pustaka yang memungkinkan pengembang untuk bekerja dengan dokumen Word dalam aplikasi Java, menawarkan fitur seperti konversi, pengeditan, dan rendering.
+**Apa itu Aspose.Words untuk Java?**  
+Pustaka yang memungkinkan pengembang untuk bekerja dengan dokumen Word dalam aplikasi Java, menawarkan fitur seperti konversi, pengeditan, dan rendering.
 
-2. **Bagaimana cara menangani dokumen besar secara efisien dengan Aspose.Words?**
-   - Gunakan pemrosesan batch dan optimalkan operasi I/O file untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani dokumen besar secara efisien dengan Aspose.Words?**  
+Gunakan pemrosesan batch dan optimalkan operasi I/O file untuk mengelola penggunaan memori secara efektif.
 
-3. **Dapatkah saya menyesuaikan nama file untuk elemen dokumen lain selain halaman dan gambar?**
-   - Ya, Anda dapat menggunakan panggilan balik untuk menyesuaikan nama file untuk berbagai bagian dokumen, termasuk bagian dan kolom.
+**Dapatkah saya menyesuaikan nama file untuk elemen dokumen lain selain halaman dan gambar?**  
+Ya, Anda dapat menggunakan panggilan balik untuk menyesuaikan nama file untuk berbagai bagian dokumen, termasuk bagian dan kolom.
 
-4. **Apa saja masalah umum saat menyiapkan Aspose.Words dalam proyek Maven?**
-   - Pastikan Anda `pom.xml` termasuk versi dependensi yang benar dan pengaturan repositori Anda mengizinkan akses ke pustaka Aspose.
+**Apa saja masalah umum saat menyiapkan Aspose.Words dalam proyek Maven?**  
+Pastikan Anda `pom.xml` termasuk versi dependensi yang benar dan pengaturan repositori Anda mengizinkan akses ke pustaka Aspose.
 
-5. **Bagaimana cara mengelola berkas CSS selama konversi HTML dengan Aspose.Words?**
-   - Terapkan `ICssSavingCallback` antarmuka untuk menyesuaikan cara file CSS diberi nama dan disimpan selama konversi dokumen.
+**Bagaimana cara mengelola berkas CSS selama konversi HTML dengan Aspose.Words?**  
+Terapkan `ICssSavingCallback` antarmuka untuk menyesuaikan cara file CSS diberi nama dan disimpan selama konversi dokumen.
 
 ## Sumber daya
 

@@ -134,9 +134,12 @@ Aspose.Words 在删除书签方面提供的灵活性使您可以根据需要定�
 - 探索将 Aspose.Words 集成到更大的应用程序中，以实现自动化文档工作流程。
 **号召性用语：** 在您的下一个项目中实施这些技术，亲身体验其好处！
 ## 常见问题解答部分
-1. **如何安装 Aspose.Words for Python？**
-   - 使用安装 `pip install aspose-words`。
-2. **书签可以与其他文档格式一起使用吗？**
-   - 是的，Aspose.Words 支持多种格式，包括 DOCX 和 PDF。
-3. **表格列书签有哪些限制？**
-   - 它们只能在具有明确定义的行和列的表格中使用。
+
+**如何安装 Aspose.Words for Python？**  
+使用安装 `pip install aspose-words`。
+
+**书签可以与其他文档格式一起使用吗？**  
+是的，Aspose.Words 支持多种格式，包括 DOCX 和 PDF。
+
+**表格列书签有哪些限制？**  
+它们只能在具有明确定义的行和列的表格中使用。

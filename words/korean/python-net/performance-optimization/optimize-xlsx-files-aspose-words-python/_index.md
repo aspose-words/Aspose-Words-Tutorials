@@ -156,16 +156,21 @@ Aspose.Words for Python을 활용하면 XLSX 문서 처리 방식을 크게 개�
 이러한 기능을 대규모 애플리케이션이나 시스템에 통합하여 더욱 탐구해 보고, 데이터 처리에서 새로운 가능성을 열어 보세요.
 
 ## FAQ 섹션
-1. **Python용 Aspose.Words란 무엇인가요?**
-   - XLSX 파일 조작을 지원하는 강력한 문서 처리 라이브러리입니다.
-2. **Aspose를 사용하여 Excel 파일을 압축하려면 어떻게 해야 하나요?**
-   - 설정하다 `compression_level` 에게 `MAXIMUM` 당신의 `XlsxSaveOptions`.
-3. **문서의 각 섹션을 별도의 워크시트로 저장할 수 있나요?**
-   - 네, 설정하여 `section_mode` 에게 `MULTIPLE_WORKSHEETS` ~에 `XlsxSaveOptions`.
-4. **날짜-시간 형식 자동 감지를 활성화하려면 어떻게 해야 하나요?**
-   - 사용하세요 `date_time_parsing_mode = AUTO` 저장 옵션에서.
-5. **Python용 Aspose.Words에 대한 더 많은 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 공식 문서](https://reference.aspose.com/words/python-net/) 그리고 그들의 [다운로드 페이지](https://releases.aspose.com/words/python/).
+
+**Python용 Aspose.Words란 무엇인가요?**  
+XLSX 파일 조작을 지원하는 강력한 문서 처리 라이브러리입니다.
+
+**Aspose를 사용하여 Excel 파일을 압축하려면 어떻게 해야 하나요?**  
+설정하다 `compression_level` 에게 `MAXIMUM` 당신의 `XlsxSaveOptions`.
+
+**문서의 각 섹션을 별도의 워크시트로 저장할 수 있나요?**  
+네, 설정하여 `section_mode` 에게 `MULTIPLE_WORKSHEETS` ~에 `XlsxSaveOptions`.
+
+**날짜-시간 형식 자동 감지를 활성화하려면 어떻게 해야 하나요?**  
+사용하세요 `date_time_parsing_mode = AUTO` 저장 옵션에서.
+
+**Python용 Aspose.Words에 대한 더 많은 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 공식 문서](https://reference.aspose.com/words/python-net/) 그리고 그들의 [다운로드 페이지](https://releases.aspose.com/words/python/).
 
 ## 자원
 - **선적 서류 비치**: [Aspose Words 문서](https://reference.aspose.com/words/python-net/)

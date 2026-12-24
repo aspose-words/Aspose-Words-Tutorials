@@ -157,16 +157,21 @@ doc.save("YOUR_OUTPUT_DIRECTORY/Themes.CustomColorsAndFonts.docx");
 在 Aspose.Words Java 中自訂主題顏色和字體可讓開發人員輕鬆建立視覺一致且與品牌一致的文件。透過遵循本指南，您將學會如何以程式設計方式操作主題，從而增強美觀性和功能性。下一步可能包括探索 Aspose.Words 的其他功能，例如文件轉換或自動化工作流程。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Words for Java？**
-   - 使用 Maven 或 Gradle 依賴管理，如上所示。
-2. **我可以在商業應用程式中使用此功能嗎？**
-   - 是的，但試用期結束後您需要購買許可證。
-3. **什麼是複雜腳本字體？**
-   - 用於需要比拉丁文字更複雜的文字渲染的語言的字體。
-4. **可以為不同的腳本定製字體嗎？**
-   - 雖然本指南重點介紹拉丁文字，但 Aspose.Words 透過 ComplexScript 和 EastAsian 屬性支援其他文字。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/words/10) 尋求社區專家的協助。
+
+**如何安裝 Aspose.Words for Java？**  
+使用 Maven 或 Gradle 依賴管理，如上所示。
+
+**我可以在商業應用程式中使用此功能嗎？**  
+是的，但試用期結束後您需要購買許可證。
+
+**什麼是複雜腳本字體？**  
+用於需要比拉丁文字更複雜的文字渲染的語言的字體。
+
+**可以為不同的腳本定製字體嗎？**  
+雖然本指南重點介紹拉丁文字，但 Aspose.Words 透過 ComplexScript 和 EastAsian 屬性支援其他文字。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/words/10) 尋求社區專家的協助。
 
 ## 資源
 - **文件:** 綜合指南和 API 參考 [Aspose 文檔](https://reference.aspose.com/words/java/)

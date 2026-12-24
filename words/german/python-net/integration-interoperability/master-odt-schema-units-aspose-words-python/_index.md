@@ -142,20 +142,20 @@ Durch die Beherrschung der ODT-Schemaeinstellungen und Maßeinheitenkonfiguratio
 
 ## FAQ-Bereich
 
-1. **Was ist ODT-Schema 1.1?**
-   - Es handelt sich um eine Version der OpenDocument-Spezifikation, die die Kompatibilität mit bestimmten Anwendungen und Standards gewährleistet.
-   
-2. **Wie wechsle ich in Aspose.Words zwischen metrischen und imperialen Einheiten?**
-   - Verwenden `OdtSaveOptions.measure_unit` , um die gewünschte Einheit einzustellen.
+**Was ist ODT-Schema 1.1?**  
+Es handelt sich um eine Version der OpenDocument-Spezifikation, die die Kompatibilität mit bestimmten Anwendungen und Standards gewährleistet.
 
-3. **Kann ich Dokumente verschlüsseln, ohne die Datenintegrität zu verlieren?**
-   - Ja, die Verwendung der Kennworteigenschaft gewährleistet die Verschlüsselung, ohne den Inhalt zu verändern.
+**Wie wechsle ich in Aspose.Words zwischen metrischen und imperialen Einheiten?**  
+Verwenden `OdtSaveOptions.measure_unit` , um die gewünschte Einheit einzustellen.
 
-4. **Welche Probleme treten häufig beim Speichern von ODT-Dateien mit Aspose.Words auf?**
-   - Stellen Sie sicher, dass die Schemaeinstellungen korrekt sind und dass die Maßeinheiten den Dokumentanforderungen entsprechen.
+**Kann ich Dokumente verschlüsseln, ohne die Datenintegrität zu verlieren?**  
+Ja, die Verwendung der Kennworteigenschaft gewährleistet die Verschlüsselung, ohne den Inhalt zu verändern.
 
-5. **Wie beantrage ich eine vorläufige Lizenz?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) bewerben.
+**Welche Probleme treten häufig beim Speichern von ODT-Dateien mit Aspose.Words auf?**  
+Stellen Sie sicher, dass die Schemaeinstellungen korrekt sind und dass die Maßeinheiten den Dokumentanforderungen entsprechen.
+
+**Wie beantrage ich eine vorläufige Lizenz?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) bewerben.
 
 ## Ressourcen
 

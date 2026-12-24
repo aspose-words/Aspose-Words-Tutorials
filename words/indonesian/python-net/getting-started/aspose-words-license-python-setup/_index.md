@@ -172,20 +172,20 @@ Sekarang, Anda seharusnya sudah siap untuk menyiapkan lisensi Aspose.Words mengg
 
 ## Bagian FAQ
 
-1. **Berapa lama masa berlaku lisensi sementara?**
-   - Lisensi sementara biasanya berlaku selama 30 hari, memberi Anda banyak waktu untuk pengujian.
-   
-2. **Dapatkah saya beralih antara metode lisensi file dan streaming?**
-   - Ya, kedua metode dapat dipertukarkan tergantung pada kebutuhan aplikasi Anda.
+**Berapa lama masa berlaku lisensi sementara?**  
+Lisensi sementara biasanya berlaku selama 30 hari, memberi Anda banyak waktu untuk pengujian.
 
-3. **Apa yang terjadi jika lisensi tidak diatur dengan benar?**
-   - Anda akan menghadapi keterbatasan dalam fungsionalitas hingga lisensi yang valid diterapkan.
+**Dapatkah saya beralih antara metode lisensi file dan streaming?**  
+Ya, kedua metode dapat dipertukarkan tergantung pada kebutuhan aplikasi Anda.
 
-4. **Apakah Aspose.Words tersedia untuk bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk berbagai bahasa termasuk .NET, Java, dan banyak lagi.
+**Apa yang terjadi jika lisensi tidak diatur dengan benar?**  
+Anda akan menghadapi keterbatasan dalam fungsionalitas hingga lisensi yang valid diterapkan.
 
-5. **Bagaimana cara membeli lisensi penuh?**
-   - Kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk menjelajahi pilihan dan mendapatkan lisensi Anda.
+**Apakah Aspose.Words tersedia untuk bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk berbagai bahasa termasuk .NET, Java, dan banyak lagi.
+
+**Bagaimana cara membeli lisensi penuh?**  
+Kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk menjelajahi pilihan dan mendapatkan lisensi Anda.
 
 ## Sumber daya
 

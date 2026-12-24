@@ -249,7 +249,8 @@ Sẵn sàng tạo các tài liệu phức tạp? Hãy bắt đầu bằng cách 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nguồn dữ liệu trộn thư tùy chỉnh là gì?**
-   - Đó là một sự thực hiện của `IMailMergeDataSource` cho phép bạn sử dụng các đối tượng Java tùy chỉnh để trộn thư trong Aspose.Words.
-2. **Tôi phải xử lý các cấu trúc dữ liệu lồng nhau trong thư trộn như thế nào?**
-   - Sử dụng `getChildDataSource` phương pháp trong các lớp nguồn dữ liệu của bạn để quản lý các mối quan hệ phân cấp một cách hiệu quả.
+**Nguồn dữ liệu trộn thư tùy chỉnh là gì?**  
+Đó là một sự thực hiện của `IMailMergeDataSource` cho phép bạn sử dụng các đối tượng Java tùy chỉnh để trộn thư trong Aspose.Words.
+
+**Tôi phải xử lý các cấu trúc dữ liệu lồng nhau trong thư trộn như thế nào?**  
+Sử dụng `getChildDataSource` phương pháp trong các lớp nguồn dữ liệu của bạn để quản lý các mối quan hệ phân cấp một cách hiệu quả.

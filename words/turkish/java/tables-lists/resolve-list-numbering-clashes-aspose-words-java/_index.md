@@ -121,20 +121,20 @@ Aspose.Words Java'nın şu özelliklerine hakim olarak: `ImportFormatOptions` Ve
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Words nedir?**
-   - Java uygulamalarında Word belgelerini programlı olarak oluşturmak ve düzenlemek için kapsamlı bir kütüphane.
+**Java için Aspose.Words nedir?**  
+Java uygulamalarında Word belgelerini programlı olarak oluşturmak ve düzenlemek için kapsamlı bir kütüphane.
 
-2. **Belgeleri birleştirirken liste numaralandırma çakışmalarını nasıl çözerim?**
-   - Kullanmak `ImportFormatOptions` ile `KeepSourceNumbering` Özel liste numaralarını korumak veya birleştirmek için bayrak.
+**Belgeleri birleştirirken liste numaralandırma çakışmalarını nasıl çözerim?**  
+Kullanmak `ImportFormatOptions` ile `KeepSourceNumbering` Özel liste numaralarını korumak veya birleştirmek için bayrak.
 
-3. **Aspose.Words bir belgeyi yer imleri gibi belirli konumlara ekleyebilir mi?**
-   - Evet, kullanabilirsiniz `NodeImporter` İçeriğin tam olarak ihtiyaç duyulan yere eklenmesi için yer imi referanslarıyla birlikte.
+**Aspose.Words bir belgeyi yer imleri gibi belirli konumlara ekleyebilir mi?**  
+Evet, kullanabilirsiniz `NodeImporter` İçeriğin tam olarak ihtiyaç duyulan yere eklenmesi için yer imi referanslarıyla birlikte.
 
-4. **Java için Aspose.Words kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın zorluklar arasında büyük dosyaların işlenmesi ve karmaşık işlemler sırasında belleğin verimli bir şekilde yönetilmesi yer alır.
+**Java için Aspose.Words kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında büyük dosyaların işlenmesi ve karmaşık işlemler sırasında belleğin verimli bir şekilde yönetilmesi yer alır.
 
-5. **Aspose.Words Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/words/java/) ve ek destek için topluluk forumlarını keşfedin.
+**Aspose.Words Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/words/java/) ve ek destek için topluluk forumlarını keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Words Referansı](https://reference.aspose.com/words/java/)

@@ -230,20 +230,20 @@ O Aspose.Words para Python oferece ferramentas poderosas para manipulação avan
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Considere otimizar as configurações de memória e usar o processamento em lote.
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Considere otimizar as configurações de memória e usar o processamento em lote.
 
-2. **O Aspose.Words pode converter PDFs com imagens?**
-   - Sim, ele suporta conversão enquanto retém imagens.
+**O Aspose.Words pode converter PDFs com imagens?**  
+Sim, ele suporta conversão enquanto retém imagens.
 
-3. **Quais são as limitações da versão de teste gratuita?**
-   - O teste gratuito pode ter marcas d'água de avaliação ou restrições de tamanho de documento.
+**Quais são as limitações da versão de teste gratuita?**  
+O teste gratuito pode ter marcas d'água de avaliação ou restrições de tamanho de documento.
 
-4. **Existe um limite para o número de páginas que posso processar de uma vez?**
-   - O desempenho depende dos recursos do sistema; documentos grandes podem exigir mais memória.
+**Existe um limite para o número de páginas que posso processar de uma vez?**  
+O desempenho depende dos recursos do sistema; documentos grandes podem exigir mais memória.
 
-5. **Como posso solucionar erros de conversão?**
-   - Verifique as mensagens de erro e certifique-se de que os PDFs não estejam corrompidos ou não sejam suportados.
+**Como posso solucionar erros de conversão?**  
+Verifique as mensagens de erro e certifique-se de que os PDFs não estejam corrompidos ou não sejam suportados.
 
 ## Recomendações de palavras-chave
 - "Manipulação Avançada de PDF"

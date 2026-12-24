@@ -139,19 +139,19 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách lặp lại v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Kiểu đường viền mặc định là gì?**
+**Kiểu đường viền mặc định là gì?**  
 Kiểu đường kẻ mặc định là `LineStyle.NONE`.
 
-2. **Làm thế nào để tôi có thể thay đổi màu của tất cả các đường viền trong một tài liệu?**
+**Làm thế nào để tôi có thể thay đổi màu của tất cả các đường viền trong một tài liệu?**  
 Lặp lại qua các đường viền của mỗi đoạn văn và sử dụng `border.setColor()` để thiết lập màu sắc mong muốn của bạn.
 
-3. **Có thể chỉ xóa các đường viền cụ thể (ví dụ: trái hoặc phải) khỏi đoạn văn không?**
+**Có thể chỉ xóa các đường viền cụ thể (ví dụ: trái hoặc phải) khỏi đoạn văn không?**  
 Có, truy cập vào từng đường biên giới bằng các phương pháp như `getLeftBorder()` trước khi áp dụng thay đổi.
 
-4. **Nếu tài liệu không được lưu đúng cách sau khi sửa đổi đường viền thì sao?**
+**Nếu tài liệu không được lưu đúng cách sau khi sửa đổi đường viền thì sao?**  
 Đảm bảo đường dẫn thư mục đầu ra là chính xác và bạn có quyền ghi vào đó.
 
-5. **Tôi có thể sử dụng Aspose.Words mà không cần giấy phép cho mục đích thương mại không?**
+**Tôi có thể sử dụng Aspose.Words mà không cần giấy phép cho mục đích thương mại không?**  
 Đối với mục đích thương mại, cần phải có giấy phép đầy đủ để tránh những hạn chế dùng thử.
 
 ## Tài nguyên

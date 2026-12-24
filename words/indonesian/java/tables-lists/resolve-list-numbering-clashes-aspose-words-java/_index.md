@@ -121,20 +121,20 @@ Dengan menguasai fitur-fitur Java Aspose.Words seperti `ImportFormatOptions` Dan
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Words untuk Java?**
-   - Pustaka lengkap untuk membuat dan memanipulasi dokumen Word secara terprogram dalam aplikasi Java.
+**Apa itu Aspose.Words untuk Java?**  
+Pustaka lengkap untuk membuat dan memanipulasi dokumen Word secara terprogram dalam aplikasi Java.
 
-2. **Bagaimana cara menangani bentrokan penomoran daftar saat menggabungkan dokumen?**
-   - Menggunakan `ImportFormatOptions` dengan `KeepSourceNumbering` bendera untuk mempertahankan atau menggabungkan nomor daftar kustom.
+**Bagaimana cara menangani bentrokan penomoran daftar saat menggabungkan dokumen?**  
+Menggunakan `ImportFormatOptions` dengan `KeepSourceNumbering` bendera untuk mempertahankan atau menggabungkan nomor daftar kustom.
 
-3. **Bisakah Aspose.Words menyisipkan dokumen di lokasi tertentu seperti penanda buku?**
-   - Ya, Anda bisa menggunakannya `NodeImporter` beserta referensi penanda untuk menyisipkan konten secara tepat di tempat yang dibutuhkan.
+**Bisakah Aspose.Words menyisipkan dokumen di lokasi tertentu seperti penanda buku?**  
+Ya, Anda bisa menggunakannya `NodeImporter` beserta referensi penanda untuk menyisipkan konten secara tepat di tempat yang dibutuhkan.
 
-4. **Apa saja masalah umum saat menggunakan Aspose.Words untuk Java?**
-   - Tantangan umum termasuk menangani file besar dan mengelola memori secara efisien selama operasi kompleks.
+**Apa saja masalah umum saat menggunakan Aspose.Words untuk Java?**  
+Tantangan umum termasuk menangani file besar dan mengelola memori secara efisien selama operasi kompleks.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/words/java/) dan menjelajahi forum komunitas untuk dukungan tambahan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/words/java/) dan menjelajahi forum komunitas untuk dukungan tambahan.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Words](https://reference.aspose.com/words/java/)

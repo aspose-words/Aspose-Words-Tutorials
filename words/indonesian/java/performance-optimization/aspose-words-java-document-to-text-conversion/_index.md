@@ -135,20 +135,20 @@ Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Words atau coba integras
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk menangani dokumen besar dengan Aspose.Words?**
-   - Pertimbangkan praktik hemat memori dan gunakan multi-threading untuk pemrosesan batch.
+**Apa cara terbaik untuk menangani dokumen besar dengan Aspose.Words?**  
+Pertimbangkan praktik hemat memori dan gunakan multi-threading untuk pemrosesan batch.
 
-2. **Bisakah saya mengekstrak teks dari dokumen yang dilindungi kata sandi?**
-   - Ya, Anda dapat memuat dokumen dengan kata sandi menggunakan `LoadOptions`.
+**Bisakah saya mengekstrak teks dari dokumen yang dilindungi kata sandi?**  
+Ya, Anda dapat memuat dokumen dengan kata sandi menggunakan `LoadOptions`.
 
-3. **Bagaimana cara mengganti elemen pemformatan lain selain tab?**
-   - Perluas pola pengunjung untuk menangani jenis simpul tambahan sesuai kebutuhan.
+**Bagaimana cara mengganti elemen pemformatan lain selain tab?**  
+Perluas pola pengunjung untuk menangani jenis simpul tambahan sesuai kebutuhan.
 
-4. **Apa sajakah pustaka alternatif untuk pemrosesan dokumen di Java?**
-   - Pustaka seperti Apache POI dan iText menawarkan fungsionalitas serupa tetapi mungkin tidak mendukung semua fitur Aspose.Words.
+**Apa sajakah pustaka alternatif untuk pemrosesan dokumen di Java?**  
+Pustaka seperti Apache POI dan iText menawarkan fungsionalitas serupa tetapi mungkin tidak mendukung semua fitur Aspose.Words.
 
-5. **Bagaimana saya dapat memberikan masukan atau saran untuk Aspose.Words?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/words/10) untuk berbagi wawasan dan terhubung dengan pengguna lain.
+**Bagaimana saya dapat memberikan masukan atau saran untuk Aspose.Words?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/words/10) untuk berbagi wawasan dan terhubung dengan pengguna lain.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/words/java/)

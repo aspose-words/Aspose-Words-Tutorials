@@ -144,19 +144,19 @@ By following this guide, you've learned to iterate and modify document borders u
 
 ## FAQ Section
 
-1. **What is the default line style for borders?**
+**What is the default line style for borders?**  
 The default line style is `LineStyle.NONE`.
 
-2. **How can I change the color of all borders in a document?**
+**How can I change the color of all borders in a document?**  
 Iterate over each paragraph’s borders and use `border.setColor()` to set your desired color.
 
-3. **Is it possible to remove only specific borders (e.g., left or right) from paragraphs?**
+**Is it possible to remove only specific borders (e.g., left or right) from paragraphs?**  
 Yes, access individual borders using methods like `getLeftBorder()` before applying changes.
 
-4. **What if the document doesn’t save correctly after border modifications?**
+**What if the document doesn’t save correctly after border modifications?**  
 Ensure the output directory path is correct and that you have write permissions for it.
 
-5. **Can I use Aspose.Words without a license for commercial purposes?**
+**Can I use Aspose.Words without a license for commercial purposes?**  
 For commercial use, acquiring a full license is necessary to avoid trial limitations.
 
 ## Resources

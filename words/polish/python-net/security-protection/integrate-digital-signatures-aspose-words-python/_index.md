@@ -158,21 +158,21 @@ Aby lepiej poznać możliwości pakietu Aspose.Words, warto zapoznać się z jeg
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązywać problemy z certyfikatami?**
-   - Upewnij się, że ścieżka do certyfikatu jest prawidłowa i dostępna.
-   - Sprawdź, czy podane hasło jest takie samo, jak hasło użyte do certyfikatu cyfrowego.
+**Jak rozwiązywać problemy z certyfikatami?**  
+Upewnij się, że ścieżka do certyfikatu jest prawidłowa i dostępna.
+- Sprawdź, czy podane hasło jest takie samo, jak hasło użyte do certyfikatu cyfrowego.
 
-2. **Czy Aspose.Words obsługuje wiele podpisów w jednym dokumencie?**
-   - Tak, możesz wstawić wiele wierszy podpisu, używając różnych `person_id` wartości pozwalające rozróżniać sygnatariuszy.
+**Czy Aspose.Words obsługuje wiele podpisów w jednym dokumencie?**  
+Tak, możesz wstawić wiele wierszy podpisu, używając różnych `person_id` wartości pozwalające rozróżniać sygnatariuszy.
 
-3. **Jakie są ograniczenia bezpłatnej wersji próbnej?**
-   - Wersja próbna może nakładać ograniczenia dotyczące rozmiaru dokumentu lub częstotliwości podpisywania.
+**Jakie są ograniczenia bezpłatnej wersji próbnej?**  
+Wersja próbna może nakładać ograniczenia dotyczące rozmiaru dokumentu lub częstotliwości podpisywania.
 
-4. **Jak mogę dostosować wygląd wiersza podpisu cyfrowego?**
-   - Użyj dodatkowych właściwości w `SignatureLineOptions` aby dostosować czcionki, kolory i inne elementy wizualne.
+**Jak mogę dostosować wygląd wiersza podpisu cyfrowego?**  
+Użyj dodatkowych właściwości w `SignatureLineOptions` aby dostosować czcionki, kolory i inne elementy wizualne.
 
-5. **Czy można unieważnić podpis cyfrowy?**
-   - Podpisy cyfrowe zaprojektowano tak, aby były niemożliwe do sfałszowania. Ich unieważnienie zazwyczaj wiąże się z utworzeniem nowej wersji dokumentu z zaktualizowaną treścią.
+**Czy można unieważnić podpis cyfrowy?**  
+Podpisy cyfrowe zaprojektowano tak, aby były niemożliwe do sfałszowania. Ich unieważnienie zazwyczaj wiąże się z utworzeniem nowej wersji dokumentu z zaktualizowaną treścią.
 
 ## Zasoby
 

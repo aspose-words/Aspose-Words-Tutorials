@@ -140,20 +140,21 @@ Most már rendelkezel egy komplett, termelés‑kész módszerrel a **convert CH
 Készen állsz a konvertálásra? Implementáld ezt a megoldást a következő projektedben, és egyszerűsítsd a dokumentációs csővezetékedet!
 
 ## GyIK szekció
-1. **Mi a különbség a CHM és a HTML fájlformátumok között?**  
-   - A CHM (Compiled HTML Help) bináris tároló a súgódokumentációhoz, míg a HTML egyszerű szöveges weboldalak, amelyeket a böngészők renderelnek.  
 
-2. **Hogyan kezeljem a törött hivatkozásokat a konvertálás után?**  
-   - Győződj meg róla, hogy a `ChmLoadOptions.setOriginalFileName` megegyezik az eredeti CHM fájlnévvel; ez megőrzi a hivatkozás-referenciákat.  
+**Mi a különbség a CHM és a HTML fájlformátumok között?**  
+A CHM (Compiled HTML Help) bináris tároló a súgódokumentációhoz, míg a HTML egyszerű szöveges weboldalak, amelyeket a böngészők renderelnek.  
 
-3. **Az Aspose.Words konvertál más fájlformátumokat is a CHM és HTML mellett?**  
-   - Igen, számos formátumot támogat, többek között DOCX, PDF és még sok más. Tekintsd meg a [Aspose.Words dokumentációt](https://reference.aspose.com/words/java/) a teljes listáért.  
+**Hogyan kezeljem a törött hivatkozásokat a konvertálás után?**  
+Győződj meg róla, hogy a `ChmLoadOptions.setOriginalFileName` megegyezik az eredeti CHM fájlnévvel; ez megőrzi a hivatkozás-referenciákat.  
 
-4. **Van korlátozás a dokumentumok méretére vonatkozóan, amelyet az Aspose.Words kezel?**  
-   - A könyvtár robusztus, de rendkívül nagy fájlok esetén további memória vagy szerver‑oldali feldolgozás lehet szükséges.  
+**Az Aspose.Words konvertál más fájlformátumokat is a CHM és HTML mellett?**  
+Igen, számos formátumot támogat, többek között DOCX, PDF és még sok más. Tekintsd meg a [Aspose.Words dokumentációt](https://reference.aspose.com/words/java/) a teljes listáért.  
 
-5. **Hogyan vásárolhatok licencet az Aspose.Words‑hez?**  
-   - Látogasd meg az [Aspose vásárlási oldalt](https://purchase.aspose.com/buy) a licencelési lehetőségek és árak megtekintéséhez.
+**Van korlátozás a dokumentumok méretére vonatkozóan, amelyet az Aspose.Words kezel?**  
+A könyvtár robusztus, de rendkívül nagy fájlok esetén további memória vagy szerver‑oldali feldolgozás lehet szükséges.  
+
+**Hogyan vásárolhatok licencet az Aspose.Words‑hez?**  
+Látogasd meg az [Aspose vásárlási oldalt](https://purchase.aspose.com/buy) a licencelési lehetőségek és árak megtekintéséhez.
 
 ## Források
 - **Dokumentáció**: További információk a [Aspose.Words Java Reference](https://reference.aspose.com/words/java/) oldalon  

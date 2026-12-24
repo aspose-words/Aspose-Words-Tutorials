@@ -115,16 +115,21 @@ Integrating Aspose.Words for Python into your application provides robust capabi
 - Explore integration with web services for enhanced automation.
 
 ## FAQ Section
-1. **How do I handle unsupported MIME types?**
-   - Use exception handling to manage cases where a MIME type cannot be converted.
-2. **Can Aspose.Words process encrypted documents?**
-   - Yes, it can detect and work with encrypted files using built-in encryption features.
-3. **Is there support for batch processing of images in Word documents?**
-   - Extracting and saving images is straightforward; loop through document shapes to handle batches efficiently.
-4. **What are some common issues when parsing MIME types?**
-   - Ensure you handle exceptions for unsupported or unrecognized content types gracefully.
-5. **How do I improve performance with large datasets?**
-   - Utilize asynchronous processing and optimize resource usage by processing documents in parts.
+
+**How do I handle unsupported MIME types?**  
+Use exception handling to manage cases where a MIME type cannot be converted.
+
+**Can Aspose.Words process encrypted documents?**  
+Yes, it can detect and work with encrypted files using built-in encryption features.
+
+**Is there support for batch processing of images in Word documents?**  
+Extracting and saving images is straightforward; loop through document shapes to handle batches efficiently.
+
+**What are some common issues when parsing MIME types?**  
+Ensure you handle exceptions for unsupported or unrecognized content types gracefully.
+
+**How do I improve performance with large datasets?**  
+Utilize asynchronous processing and optimize resource usage by processing documents in parts.
 
 ## Resources
 - **Documentation**: [Aspose.Words Python Documentation](https://reference.aspose.com/words/python-net/)

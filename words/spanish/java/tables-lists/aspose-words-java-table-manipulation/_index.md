@@ -182,20 +182,21 @@ En esta guía completa, ha aprendido a dominar la manipulación de tablas en doc
 Para mejorar tus habilidades, explora más funciones de Aspose.Words e integra estas técnicas en proyectos más grandes. ¿Listo para poner en práctica tus nuevos conocimientos? ¡Intenta implementar estas soluciones en tu próximo proyecto Java!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo documentos Word grandes con muchas tablas?**
-   - Optimice las operaciones mediante lotes, reduciendo la frecuencia con la que se guardan los documentos.
 
-2. **¿Puede Aspose.Words manipular otros elementos como imágenes o encabezados?**
-   - Sí, ofrece una funcionalidad integral para manipular varios componentes del documento.
+**¿Cómo manejo documentos Word grandes con muchas tablas?**  
+Optimice las operaciones mediante lotes, reduciendo la frecuencia con la que se guardan los documentos.
 
-3. **¿Qué pasa si necesito insertar varias columnas a la vez?**
-   - Realice un bucle a través de los índices de columna deseados y aplique `insertColumnBefore` iterativamente.
+**¿Puede Aspose.Words manipular otros elementos como imágenes o encabezados?**  
+Sí, ofrece una funcionalidad integral para manipular varios componentes del documento.
 
-4. **¿Hay soporte para diferentes formatos de archivos?**
-   - Aspose.Words admite múltiples formatos, incluidos DOCX, PDF, HTML y más.
+**¿Qué pasa si necesito insertar varias columnas a la vez?**  
+Realice un bucle a través de los índices de columna deseados y aplique `insertColumnBefore` iterativamente.
 
-5. **¿Cómo resuelvo problemas con el formato de las celdas de la tabla después de la manipulación?**
-   - Asegúrese de que cada celda esté formateada correctamente después de la manipulación volviendo a aplicar los estilos necesarios.
+**¿Hay soporte para diferentes formatos de archivos?**  
+Aspose.Words admite múltiples formatos, incluidos DOCX, PDF, HTML y más.
+
+**¿Cómo resuelvo problemas con el formato de las celdas de la tabla después de la manipulación?**  
+Asegúrese de que cada celda esté formateada correctamente después de la manipulación volviendo a aplicar los estilos necesarios.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/words/java/)

@@ -135,11 +135,21 @@ Lorsque vous travaillez avec des documents Word volumineux :
 Vous disposez désormais des outils nécessaires pour manipuler efficacement les tableaux Word grâce à Aspose.Words pour Python. Ces techniques simplifient vos tâches d'édition de documents, de la suppression des données inutiles à l'ajout de colonnes, en passant par l'extraction de texte. Envisagez d'explorer d'autres fonctionnalités de manipulation de tableaux ou d'intégrer cette fonctionnalité à des applications plus volumineuses qui automatisent la génération et le traitement des rapports.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Words pour Python ?** Une bibliothèque puissante pour automatiser la création et la manipulation de documents Word, y compris la gestion des tableaux.
-2. **Comment gérer efficacement des documents volumineux avec Aspose.Words ?** Lire à partir du [Documentation Aspose](https://reference.aspose.com/words/python-net/) sur les techniques d'optimisation des performances.
-3. **Puis-je modifier des tableaux dans plusieurs sections d’un document Word ?** Oui, parcourez chaque table en utilisant `doc.tables` et appliquer une logique similaire à celle indiquée ci-dessus.
-4. **Que faire si je rencontre des erreurs lors de la suppression de colonnes ?** Vérifiez l’indexation de base zéro lors du référencement des colonnes et assurez-vous que l’index spécifié existe dans votre table.
-5. **Comment démarrer avec Aspose.Words si mon document est protégé par mot de passe ?** Utiliser `doc.password` pour déverrouiller votre document avant d'apporter des modifications.
+
+**Qu'est-ce qu'Aspose.Words pour Python ?**  
+Une bibliothèque puissante pour automatiser la création et la manipulation de documents Word, y compris la gestion des tableaux.
+
+**Comment gérer efficacement des documents volumineux avec Aspose.Words ?**  
+Lire à partir du [Documentation Aspose](https://reference.aspose.com/words/python-net/) sur les techniques d'optimisation des performances.
+
+**Puis-je modifier des tableaux dans plusieurs sections d’un document Word ?**  
+Oui, parcourez chaque table en utilisant `doc.tables` et appliquer une logique similaire à celle indiquée ci-dessus.
+
+**Que faire si je rencontre des erreurs lors de la suppression de colonnes ?**  
+Vérifiez l’indexation de base zéro lors du référencement des colonnes et assurez-vous que l’index spécifié existe dans votre table.
+
+**Comment démarrer avec Aspose.Words si mon document est protégé par mot de passe ?**  
+Utiliser `doc.password` pour déverrouiller votre document avant d'apporter des modifications.
 
 ## Ressources
 Pour une exploration plus approfondie, reportez-vous à ces ressources :

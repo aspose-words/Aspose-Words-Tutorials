@@ -165,20 +165,20 @@ Gotowy na wdrożenie tych rozwiązań? Zanurz się w naszym [dokumentacja](https
 
 ## Sekcja FAQ
 
-1. **Czym jest lista trasowana w dokumentach Word?**
-   - List przewozowy śledzi proces zatwierdzania dokumentu poprzez rejestrowanie informacji o tym, kto go przejrzał lub zmodyfikował.
+**Czym jest lista trasowana w dokumentach Word?**  
+List przewozowy śledzi proces zatwierdzania dokumentu poprzez rejestrowanie informacji o tym, kto go przejrzał lub zmodyfikował.
 
-2. **Jak mogę mieć pewność, że ścieżka do folderu tymczasowego jest prawidłowa w Pythonie?**
-   - Używać `os.makedirs()` z `exist_ok=True` aby tworzyć katalogi, jeśli nie istnieją, zapewniając przy tym, że określona ścieżka jest zawsze prawidłowa.
+**Jak mogę mieć pewność, że ścieżka do folderu tymczasowego jest prawidłowa w Pythonie?**  
+Używać `os.makedirs()` z `exist_ok=True` aby tworzyć katalogi, jeśli nie istnieją, zapewniając przy tym, że określona ścieżka jest zawsze prawidłowa.
 
-3. **Czy mogę usunąć zabezpieczenie hasłem z dokumentu Word za pomocą Aspose.Words?**
-   - Tak, należy wczytać dokument z aktualnym hasłem, a następnie zapisać go bez ustawiania nowego.
+**Czy mogę usunąć zabezpieczenie hasłem z dokumentu Word za pomocą Aspose.Words?**  
+Tak, należy wczytać dokument z aktualnym hasłem, a następnie zapisać go bez ustawiania nowego.
 
-4. **Jakie są korzyści ze kompresji metaplików w dokumentach?**
-   - Kompresja metaplików zmniejsza rozmiar pliku, co może być korzystne ze względu na szybszą transmisję w sieciach i mniejsze zapotrzebowanie na przestrzeń dyskową.
+**Jakie są korzyści ze kompresji metaplików w dokumentach?**  
+Kompresja metaplików zmniejsza rozmiar pliku, co może być korzystne ze względu na szybszą transmisję w sieciach i mniejsze zapotrzebowanie na przestrzeń dyskową.
 
-5. **Jak skutecznie zarządzać licencjami Aspose.Words?**
-   - Regularnie sprawdzaj status swojej licencji w portalu Aspose i odnawiaj ją lub aktualizuj w razie potrzeby, aby zachować nieprzerwany dostęp do funkcji.
+**Jak skutecznie zarządzać licencjami Aspose.Words?**  
+Regularnie sprawdzaj status swojej licencji w portalu Aspose i odnawiaj ją lub aktualizuj w razie potrzeby, aby zachować nieprzerwany dostęp do funkcji.
 
 ## Zasoby
 

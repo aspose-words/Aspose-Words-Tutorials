@@ -143,16 +143,20 @@ Poznaj bardziej zaawansowane funkcje Aspose.Words lub zintegruj tę funkcjonalno
 
 ## Sekcja FAQ
 
-1. **Czym jest zakres edytowalny?**
-   - Zakres edytowalny pozwala na edycję konkretnych sekcji chronionego dokumentu.
-2. **Czy mogę utworzyć wiele zagnieżdżonych zakresów?**
-   - Tak, Aspose.Words obsługuje zagnieżdżanie zakresów na potrzeby złożonych scenariuszy edycji.
-3. **Jak obsługiwać wyjątki w zakresach edytowalnych?**
-   - Użyj mechanizmów obsługi wyjątków Pythona do zarządzania nieprawidłowymi strukturami.
-4. **Jakie są opcje licencjonowania Aspose.Words?**
-   - Dostępne opcje to bezpłatne wersje próbne, licencje tymczasowe i pełne licencje płatne.
-5. **Czy korzystanie z edytowalnych zakresów ma wpływ na wydajność?**
-   - Wydajność jest na ogół wysoka, jednak w przypadku dużych dokumentów należy zawsze monitorować wykorzystanie zasobów.
+**Czym jest zakres edytowalny?**  
+Zakres edytowalny pozwala na edycję konkretnych sekcji chronionego dokumentu.
+
+**Czy mogę utworzyć wiele zagnieżdżonych zakresów?**  
+Tak, Aspose.Words obsługuje zagnieżdżanie zakresów na potrzeby złożonych scenariuszy edycji.
+
+**Jak obsługiwać wyjątki w zakresach edytowalnych?**  
+Użyj mechanizmów obsługi wyjątków Pythona do zarządzania nieprawidłowymi strukturami.
+
+**Jakie są opcje licencjonowania Aspose.Words?**  
+Dostępne opcje to bezpłatne wersje próbne, licencje tymczasowe i pełne licencje płatne.
+
+**Czy korzystanie z edytowalnych zakresów ma wpływ na wydajność?**  
+Wydajność jest na ogół wysoka, jednak w przypadku dużych dokumentów należy zawsze monitorować wykorzystanie zasobów.
 
 ## Zasoby
 

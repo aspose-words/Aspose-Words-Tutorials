@@ -203,20 +203,20 @@ Du har nu utforskat hur du kan använda Aspose.Words för Java för att utföra 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Words för Java?**
-   - Det är ett bibliotek som erbjuder omfattande dokumentbehandlingsfunktioner i Java, inklusive dokumentkopplingsåtgärder.
-   
-2. **Hur kan jag infoga HTML i ett fält för koppling av dokument?**
-   - Använd `IFieldMergingCallback` gränssnitt för att hantera anpassad HTML-infogning under dokumentkopplingsprocessen.
+**Vad är Aspose.Words för Java?**  
+Det är ett bibliotek som erbjuder omfattande dokumentbehandlingsfunktioner i Java, inklusive dokumentkopplingsåtgärder.
 
-3. **Kan jag använda Aspose.Words gratis?**
-   - Ja, du kan komma igång med en gratis testlicens för utvärderingsändamål.
+**Hur kan jag infoga HTML i ett fält för koppling av dokument?**  
+Använd `IFieldMergingCallback` gränssnitt för att hantera anpassad HTML-infogning under dokumentkopplingsprocessen.
 
-4. **Hur infogar jag en bild från en URL i mitt dokument?**
-   - Använd `execute` metod för `MailMerge` klass, som tillhandahåller bildbyte som erhållits från en ström som motsvarar URL:en.
+**Kan jag använda Aspose.Words gratis?**  
+Ja, du kan komma igång med en gratis testlicens för utvärderingsändamål.
 
-5. **Vilka prestandaaspekter finns det att beakta när man använder Aspose.Words?**
-   - Hantera dokumentstorlek och datainläsning effektivt och hantera strömmar effektivt för optimal prestanda.
+**Hur infogar jag en bild från en URL i mitt dokument?**  
+Använd `execute` metod för `MailMerge` klass, som tillhandahåller bildbyte som erhållits från en ström som motsvarar URL:en.
+
+**Vilka prestandaaspekter finns det att beakta när man använder Aspose.Words?**  
+Hantera dokumentstorlek och datainläsning effektivt och hantera strömmar effektivt för optimal prestanda.
 
 ## Resurser
 

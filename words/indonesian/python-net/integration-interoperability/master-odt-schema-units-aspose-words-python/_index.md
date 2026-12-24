@@ -142,20 +142,20 @@ Dengan menguasai pengaturan skema ODT dan konfigurasi unit pengukuran dengan Asp
 
 ## Bagian FAQ
 
-1. **Apa itu skema ODT 1.1?**
-   - Ini adalah versi spesifikasi OpenDocument yang memastikan kompatibilitas dengan aplikasi dan standar tertentu.
-   
-2. **Bagaimana cara beralih antara satuan metrik dan imperial di Aspose.Words?**
-   - Menggunakan `OdtSaveOptions.measure_unit` untuk mengatur unit yang Anda inginkan.
+**Apa itu skema ODT 1.1?**  
+Ini adalah versi spesifikasi OpenDocument yang memastikan kompatibilitas dengan aplikasi dan standar tertentu.
 
-3. **Bisakah saya mengenkripsi dokumen tanpa kehilangan integritas data?**
-   - Ya, penggunaan properti kata sandi memastikan enkripsi tanpa mengubah konten.
+**Bagaimana cara beralih antara satuan metrik dan imperial di Aspose.Words?**  
+Menggunakan `OdtSaveOptions.measure_unit` untuk mengatur unit yang Anda inginkan.
 
-4. **Apa masalah umum saat menyimpan file ODT dengan Aspose.Words?**
-   - Pastikan pengaturan skema yang benar dan unit pengukuran sesuai dengan persyaratan dokumen.
+**Bisakah saya mengenkripsi dokumen tanpa kehilangan integritas data?**  
+Ya, penggunaan properti kata sandi memastikan enkripsi tanpa mengubah konten.
 
-5. **Bagaimana cara mengajukan permohonan lisensi sementara?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk melamar.
+**Apa masalah umum saat menyimpan file ODT dengan Aspose.Words?**  
+Pastikan pengaturan skema yang benar dan unit pengukuran sesuai dengan persyaratan dokumen.
+
+**Bagaimana cara mengajukan permohonan lisensi sementara?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk melamar.
 
 ## Sumber daya
 

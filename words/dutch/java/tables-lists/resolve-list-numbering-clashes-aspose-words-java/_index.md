@@ -121,20 +121,20 @@ Door Aspose.Words onder de knie te krijgen, kunt u de functies van Java gebruike
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Words voor Java?**
-   - Een uitgebreide bibliotheek voor het programmatisch maken en bewerken van Word-documenten in Java-toepassingen.
+**Wat is Aspose.Words voor Java?**  
+Een uitgebreide bibliotheek voor het programmatisch maken en bewerken van Word-documenten in Java-toepassingen.
 
-2. **Hoe ga ik om met conflicten in de lijstnummering bij het samenvoegen van documenten?**
-   - Gebruik `ImportFormatOptions` met de `KeepSourceNumbering` vlag om aangepaste lijstnummers te behouden of samen te voegen.
+**Hoe ga ik om met conflicten in de lijstnummering bij het samenvoegen van documenten?**  
+Gebruik `ImportFormatOptions` met de `KeepSourceNumbering` vlag om aangepaste lijstnummers te behouden of samen te voegen.
 
-3. **Kan Aspose.Words een document op specifieke locaties invoegen, bijvoorbeeld bij bladwijzers?**
-   - Ja, je kunt gebruiken `NodeImporter` samen met bladwijzerverwijzingen, zodat u inhoud precies daar kunt invoegen waar nodig.
+**Kan Aspose.Words een document op specifieke locaties invoegen, bijvoorbeeld bij bladwijzers?**  
+Ja, je kunt gebruiken `NodeImporter` samen met bladwijzerverwijzingen, zodat u inhoud precies daar kunt invoegen waar nodig.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Words voor Java?**
-   - Veelvoorkomende uitdagingen zijn onder meer het verwerken van grote bestanden en het efficiënt beheren van geheugen tijdens complexe bewerkingen.
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Words voor Java?**  
+Veelvoorkomende uitdagingen zijn onder meer het verwerken van grote bestanden en het efficiënt beheren van geheugen tijdens complexe bewerkingen.
 
-5. **Waar kan ik meer informatie vinden over Aspose.Words Java?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/words/java/) en verken communityforums voor extra ondersteuning.
+**Waar kan ik meer informatie vinden over Aspose.Words Java?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/words/java/) en verken communityforums voor extra ondersteuning.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Woordenreferentie](https://reference.aspose.com/words/java/)

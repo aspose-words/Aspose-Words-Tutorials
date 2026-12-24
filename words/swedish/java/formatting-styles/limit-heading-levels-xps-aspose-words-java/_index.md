@@ -177,16 +177,20 @@ Du har nu lärt dig hur du styr rubriknivåer när du exporterar Word-dokument s
 
 ## FAQ-sektion
 
-1. **Kan jag begränsa rubriknivåerna för PDF-konverteringar också?**
-   - Ja, liknande funktioner finns tillgängliga med `PdfSaveOptions`.
-2. **Vad händer om mitt dokument har fler än tre rubriknivåer?**
-   - Du kan ställa in valfritt antal nivåer du behöver med `setHeadingsOutlineLevels` metod.
-3. **Hur hanterar jag undantag under dokumentkonvertering?**
-   - Använd try-catch-block för att hantera undantag och se till att din applikation hanterar fel korrekt.
-4. **Finns det någon prestandapåverkan när man begränsar rubriknivåerna?**
-   - Generellt sett minskar det handläggningstiden genom att endast fokusera på specifika rubriker.
-5. **Kan jag använda den här funktionen vid batchbearbetning av flera dokument?**
-   - Ja, iterera över din dokumentsamling och tillämpa samma logik på varje fil.
+**Kan jag begränsa rubriknivåerna för PDF-konverteringar också?**  
+Ja, liknande funktioner finns tillgängliga med `PdfSaveOptions`.
+
+**Vad händer om mitt dokument har fler än tre rubriknivåer?**  
+Du kan ställa in valfritt antal nivåer du behöver med `setHeadingsOutlineLevels` metod.
+
+**Hur hanterar jag undantag under dokumentkonvertering?**  
+Använd try-catch-block för att hantera undantag och se till att din applikation hanterar fel korrekt.
+
+**Finns det någon prestandapåverkan när man begränsar rubriknivåerna?**  
+Generellt sett minskar det handläggningstiden genom att endast fokusera på specifika rubriker.
+
+**Kan jag använda den här funktionen vid batchbearbetning av flera dokument?**  
+Ja, iterera över din dokumentsamling och tillämpa samma logik på varje fil.
 
 ## Resurser
 

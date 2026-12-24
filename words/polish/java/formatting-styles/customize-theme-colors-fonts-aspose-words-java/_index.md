@@ -157,16 +157,21 @@ Podczas pracy z dużymi dokumentami lub przetwarzania wsadowego:
 Dostosowywanie kolorów i czcionek motywu w Aspose.Words Java pozwala programistom na łatwe tworzenie wizualnie spójnych i zgodnych z marką dokumentów. Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak programowo manipulować motywami, zwiększając zarówno estetykę, jak i funkcjonalność. Kolejne kroki mogą obejmować eksplorację dodatkowych funkcji Aspose.Words, takich jak konwersja dokumentów lub przepływy pracy automatyzacji.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Words dla Java?**
-   - Użyj zarządzania zależnościami Maven lub Gradle, jak pokazano powyżej.
-2. **Czy mogę używać tej funkcji w zastosowaniach komercyjnych?**
-   - Tak, ale po zakończeniu okresu próbnego będziesz musiał zakupić licencję.
-3. **Czym są złożone czcionki skryptowe?**
-   - Czcionki używane w językach, w których wymagane jest bardziej złożone renderowanie tekstu niż w przypadku skryptów łacińskich.
-4. **Czy można dostosować czcionki do różnych skryptów?**
-   - Chociaż niniejszy przewodnik skupia się na skryptach łacińskich, Aspose.Words obsługuje również inne skrypty dzięki właściwościom ComplexScript i EastAsian.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/words/10) aby uzyskać pomoc od ekspertów społeczności.
+
+**Jak zainstalować Aspose.Words dla Java?**  
+Użyj zarządzania zależnościami Maven lub Gradle, jak pokazano powyżej.
+
+**Czy mogę używać tej funkcji w zastosowaniach komercyjnych?**  
+Tak, ale po zakończeniu okresu próbnego będziesz musiał zakupić licencję.
+
+**Czym są złożone czcionki skryptowe?**  
+Czcionki używane w językach, w których wymagane jest bardziej złożone renderowanie tekstu niż w przypadku skryptów łacińskich.
+
+**Czy można dostosować czcionki do różnych skryptów?**  
+Chociaż niniejszy przewodnik skupia się na skryptach łacińskich, Aspose.Words obsługuje również inne skrypty dzięki właściwościom ComplexScript i EastAsian.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/words/10) aby uzyskać pomoc od ekspertów społeczności.
 
 ## Zasoby
 - **Dokumentacja:** Kompleksowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/words/java/)

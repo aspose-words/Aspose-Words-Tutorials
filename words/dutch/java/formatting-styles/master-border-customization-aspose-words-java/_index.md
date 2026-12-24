@@ -139,19 +139,19 @@ Door deze handleiding te volgen, hebt u geleerd hoe u documentranden kunt iterer
 
 ## FAQ-sectie
 
-1. **Wat is de standaardlijnstijl voor randen?**
+**Wat is de standaardlijnstijl voor randen?**  
 De standaardlijnstijl is `LineStyle.NONE`.
 
-2. **Hoe kan ik de kleur van alle randen in een document wijzigen?**
+**Hoe kan ik de kleur van alle randen in een document wijzigen?**  
 Herhaal de grenzen van elke alinea en gebruik `border.setColor()` om de gewenste kleur in te stellen.
 
-3. **Is het mogelijk om alleen bepaalde randen (bijvoorbeeld links of rechts) van alinea's te verwijderen?**
+**Is het mogelijk om alleen bepaalde randen (bijvoorbeeld links of rechts) van alinea's te verwijderen?**  
 Ja, u kunt toegang krijgen tot individuele grenzen met behulp van methoden zoals `getLeftBorder()` voordat u de wijzigingen toepast.
 
-4. **Wat moet ik doen als het document na het aanpassen van de rand niet goed wordt opgeslagen?**
+**Wat moet ik doen als het document na het aanpassen van de rand niet goed wordt opgeslagen?**  
 Controleer of het pad naar de uitvoermap juist is en of u schrijfrechten hebt.
 
-5. **Mag ik Aspose.Words zonder licentie gebruiken voor commerciële doeleinden?**
+**Mag ik Aspose.Words zonder licentie gebruiken voor commerciële doeleinden?**  
 Voor commercieel gebruik is het nodig om een volledige licentie aan te schaffen om beperkingen vanwege proefversies te vermijden.
 
 ## Bronnen

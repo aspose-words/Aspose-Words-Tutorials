@@ -284,20 +284,20 @@ Wypróbuj nasze rozwiązanie już dziś i przekonaj się na własnej skórze o z
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Words dla języka Java?**
-   - Biblioteka umożliwiająca programistom pracę z dokumentami Word w aplikacjach Java, oferująca funkcje takie jak konwersja, edycja i renderowanie.
+**Czym jest Aspose.Words dla języka Java?**  
+Biblioteka umożliwiająca programistom pracę z dokumentami Word w aplikacjach Java, oferująca funkcje takie jak konwersja, edycja i renderowanie.
 
-2. **Jak wydajnie obsługiwać duże dokumenty za pomocą Aspose.Words?**
-   - Korzystaj z przetwarzania wsadowego i optymalizuj operacje wejścia/wyjścia plików, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Jak wydajnie obsługiwać duże dokumenty za pomocą Aspose.Words?**  
+Korzystaj z przetwarzania wsadowego i optymalizuj operacje wejścia/wyjścia plików, aby efektywnie zarządzać wykorzystaniem pamięci.
 
-3. **Czy mogę dostosować nazwy plików innych elementów dokumentu oprócz stron i obrazów?**
-   - Tak, można używać wywołań zwrotnych w celu dostosowywania nazw plików dla różnych części dokumentu, w tym sekcji i kolumn.
+**Czy mogę dostosować nazwy plików innych elementów dokumentu oprócz stron i obrazów?**  
+Tak, można używać wywołań zwrotnych w celu dostosowywania nazw plików dla różnych części dokumentu, w tym sekcji i kolumn.
 
-4. **Jakie są najczęstsze problemy podczas konfigurowania Aspose.Words w projekcie Maven?**
-   - Upewnij się, że Twoje `pom.xml` zawiera poprawną wersję zależności i czy ustawienia repozytorium zezwalają na dostęp do bibliotek Aspose.
+**Jakie są najczęstsze problemy podczas konfigurowania Aspose.Words w projekcie Maven?**  
+Upewnij się, że Twoje `pom.xml` zawiera poprawną wersję zależności i czy ustawienia repozytorium zezwalają na dostęp do bibliotek Aspose.
 
-5. **Jak zarządzać plikami CSS podczas konwersji HTML za pomocą Aspose.Words?**
-   - Wdrożyć `ICssSavingCallback` Interfejs umożliwiający dostosowanie sposobu nazywania i przechowywania plików CSS podczas konwersji dokumentów.
+**Jak zarządzać plikami CSS podczas konwersji HTML za pomocą Aspose.Words?**  
+Wdrożyć `ICssSavingCallback` Interfejs umożliwiający dostosowanie sposobu nazywania i przechowywania plików CSS podczas konwersji dokumentów.
 
 ## Zasoby
 

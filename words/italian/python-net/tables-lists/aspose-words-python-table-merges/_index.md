@@ -191,20 +191,20 @@ Pronti a migliorare ulteriormente le vostre competenze? Approfondite la vostra c
 
 ## Sezione FAQ
 
-1. **Cos'è l'unione verticale delle celle in Aspose.Words?**
-   - L'unione verticale delle celle unisce più righe all'interno di una colonna, creando una cella più grande su tali righe.
+**Cos'è l'unione verticale delle celle in Aspose.Words?**  
+L'unione verticale delle celle unisce più righe all'interno di una colonna, creando una cella più grande su tali righe.
 
-2. **Come posso impostare la spaziatura interna per le celle di una tabella in Python utilizzando Aspose.Words?**
-   - Utilizzo `builder.cell_format.set_paddings(left, top, right, bottom)` per specificare le spaziature in punti.
+**Come posso impostare la spaziatura interna per le celle di una tabella in Python utilizzando Aspose.Words?**  
+Utilizzo `builder.cell_format.set_paddings(left, top, right, bottom)` per specificare le spaziature in punti.
 
-3. **Posso unire sia orizzontalmente che verticalmente contemporaneamente?**
-   - Sì, impostando le proprietà appropriate del formato cella per le unioni orizzontali e verticali in sequenza.
+**Posso unire sia orizzontalmente che verticalmente contemporaneamente?**  
+Sì, impostando le proprietà appropriate del formato cella per le unioni orizzontali e verticali in sequenza.
 
-4. **Quali sono alcuni problemi comuni con l'unione delle tabelle?**
-   - Assicurare la corretta terminazione di riga e cella (`end_row()`, `end_table()`) per evitare comportamenti inaspettati.
+**Quali sono alcuni problemi comuni con l'unione delle tabelle?**  
+Assicurare la corretta terminazione di riga e cella (`end_row()`, `end_table()`) per evitare comportamenti inaspettati.
 
-5. **Come posso ottimizzare le prestazioni durante l'elaborazione di documenti di grandi dimensioni?**
-   - Profila la tua applicazione, utilizza tecniche efficienti di gestione dei dati e riduci al minimo le operazioni non necessarie.
+**Come posso ottimizzare le prestazioni durante l'elaborazione di documenti di grandi dimensioni?**  
+Profila la tua applicazione, utilizza tecniche efficienti di gestione dei dati e riduci al minimo le operazioni non necessarie.
 
 ## Risorse
 - [Documentazione di Aspose.Words](https://reference.aspose.com/words/python-net/)

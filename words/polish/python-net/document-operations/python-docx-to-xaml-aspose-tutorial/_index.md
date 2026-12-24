@@ -138,16 +138,21 @@ Zbadaliśmy konwersję plików Word (DOCX) do formatu XAML o stałej formie przy
 **Następne kroki:** Eksperymentuj, konwertując różne typy dokumentów i zobacz, jak obsługę zasobów można dostosować do swoich potrzeb.
 
 ## Sekcja FAQ
-1. **Czym jest XAML?**
-   - XAML (Extensible Application Markup Language) to deklaratywny język oparty na XML, służący do inicjowania wartości strukturalnych i obiektów w aplikacjach .NET.
-2. **Czy Aspose.Words może wydajnie obsługiwać duże dokumenty?**
-   - Tak, Aspose.Words został zaprojektowany do zarządzania dużymi dokumentami przy zoptymalizowanej wydajności.
-3. **Jak rozwiązać błędy ścieżki podczas konwersji?**
-   - Sprawdź, czy wszystkie określone ścieżki są poprawne i dostępne w Twoim systemie.
-4. **Czy liczba zasobów zarządzanych przez wywołanie zwrotne jest ograniczona?**
-   - Funkcja wywołania zwrotnego może obsługiwać wiele zasobów, ale musi zapewnić wystarczającą ilość miejsca na dysku do przechowywania zasobów.
-5. **Jakie są najczęstsze problemy występujące przy zapisywaniu dokumentów w formacie XAML?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające uprawnienia; zawsze należy je sprawdzić przed uruchomieniem skryptu.
+
+**Czym jest XAML?**  
+XAML (Extensible Application Markup Language) to deklaratywny język oparty na XML, służący do inicjowania wartości strukturalnych i obiektów w aplikacjach .NET.
+
+**Czy Aspose.Words może wydajnie obsługiwać duże dokumenty?**  
+Tak, Aspose.Words został zaprojektowany do zarządzania dużymi dokumentami przy zoptymalizowanej wydajności.
+
+**Jak rozwiązać błędy ścieżki podczas konwersji?**  
+Sprawdź, czy wszystkie określone ścieżki są poprawne i dostępne w Twoim systemie.
+
+**Czy liczba zasobów zarządzanych przez wywołanie zwrotne jest ograniczona?**  
+Funkcja wywołania zwrotnego może obsługiwać wiele zasobów, ale musi zapewnić wystarczającą ilość miejsca na dysku do przechowywania zasobów.
+
+**Jakie są najczęstsze problemy występujące przy zapisywaniu dokumentów w formacie XAML?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające uprawnienia; zawsze należy je sprawdzić przed uruchomieniem skryptu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/words/python-net/)

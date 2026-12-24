@@ -139,20 +139,21 @@ Sie haben nun eine vollständige, produktionsbereite Methode, um **CHM in HTML z
 Bereit zu konvertieren? Implementieren Sie diese Lösung in Ihrem nächsten Projekt und optimieren Sie Ihre Dokumentationspipeline!
 
 ## FAQ‑Abschnitt
-1. **Was ist der Unterschied zwischen den Dateiformaten CHM und HTML?**  
-   - CHM (Compiled HTML Help)-Dateien sind binäre Container für Hilfedokumentation, während HTML‑Dateien einfache Text‑Webseiten sind, die von Browsern dargestellt werden.  
 
-2. **Wie gehe ich mit defekten Links nach der Konvertierung um?**  
-   - Stellen Sie sicher, dass `ChmLoadOptions.setOriginalFileName` dem ursprünglichen CHM‑Dateinamen entspricht; dadurch bleiben Link‑Referenzen erhalten.  
+**Was ist der Unterschied zwischen den Dateiformaten CHM und HTML?**  
+CHM (Compiled HTML Help)-Dateien sind binäre Container für Hilfedokumentation, während HTML‑Dateien einfache Text‑Webseiten sind, die von Browsern dargestellt werden.  
 
-3. **Kann Aspose.Words andere Dateiformate neben CHM und HTML konvertieren?**  
-   - Ja, es unterstützt viele Formate einschließlich DOCX, PDF und mehr. Siehe die [Aspose.Words‑Dokumentation](https://reference.aspose.com/words/java/) für die vollständige Liste.  
+**Wie gehe ich mit defekten Links nach der Konvertierung um?**  
+Stellen Sie sicher, dass `ChmLoadOptions.setOriginalFileName` dem ursprünglichen CHM‑Dateinamen entspricht; dadurch bleiben Link‑Referenzen erhalten.  
 
-4. **Gibt es ein Limit für die Größe der Dokumente, die Aspose.Words verarbeiten kann?**  
-   - Die Bibliothek ist robust, aber extrem große Dateien können zusätzlichen Speicher oder eine serverseitige Verarbeitung erfordern.  
+**Kann Aspose.Words andere Dateiformate neben CHM und HTML konvertieren?**  
+Ja, es unterstützt viele Formate einschließlich DOCX, PDF und mehr. Siehe die [Aspose.Words‑Dokumentation](https://reference.aspose.com/words/java/) für die vollständige Liste.  
 
-5. **Wie kaufe ich eine Lizenz für Aspose.Words?**  
-   - Besuchen Sie die [Kaufseite von Aspose](https://purchase.aspose.com/buy) für Lizenzoptionen und Preise.
+**Gibt es ein Limit für die Größe der Dokumente, die Aspose.Words verarbeiten kann?**  
+Die Bibliothek ist robust, aber extrem große Dateien können zusätzlichen Speicher oder eine serverseitige Verarbeitung erfordern.  
+
+**Wie kaufe ich eine Lizenz für Aspose.Words?**  
+Besuchen Sie die [Kaufseite von Aspose](https://purchase.aspose.com/buy) für Lizenzoptionen und Preise.
 
 ## Ressourcen
 - **Dokumentation**: Weitere Informationen finden Sie in der [Aspose.Words Java‑Referenz](https://reference.aspose.com/words/java/)

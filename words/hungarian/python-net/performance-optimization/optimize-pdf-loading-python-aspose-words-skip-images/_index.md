@@ -118,16 +118,21 @@ Fedezz fel többet az Aspose.Words-ből a következő ellenőrzéssel: [hivatalo
 **Cselekvésre ösztönzés**: Alkalmazd ezt a megoldást a következő projektedben, és tapasztald meg a különbséget!
 
 ## GYIK szekció
-1. **Mi az Aspose.Words?**
-   - Robusztus dokumentumkönyvtár, amely képes különféle formátumok, köztük PDF-ek kezelésére.
-2. **Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**
-   - Használat `pip install aspose-words` hogy hozzáadd a könyvtárat a projektedhez.
-3. **Kihagyhatom a képeket egy PDF összes oldalán?**
-   - Igen, konfigurálással `page_count` megfelelően és beállítással `skip_pdf_images=True`.
-4. **Mi van, ha az alkalmazásomnak később szövegre és képekre is szüksége lesz?**
-   - Töltsön be dokumentumokat képek átugrása nélkül, vagy töltse be újra őket szükség szerint.
-5. **Hogyan kezelhetek hatékonyan nagy mennyiségű PDF-et?**
-   - Kötegelt feldolgozási technikák alkalmazása és az Aspose.Words teljesítményoptimalizálási funkcióinak használata.
+
+**Mi az Aspose.Words?**  
+Robusztus dokumentumkönyvtár, amely képes különféle formátumok, köztük PDF-ek kezelésére.
+
+**Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**  
+Használat `pip install aspose-words` hogy hozzáadd a könyvtárat a projektedhez.
+
+**Kihagyhatom a képeket egy PDF összes oldalán?**  
+Igen, konfigurálással `page_count` megfelelően és beállítással `skip_pdf_images=True`.
+
+**Mi van, ha az alkalmazásomnak később szövegre és képekre is szüksége lesz?**  
+Töltsön be dokumentumokat képek átugrása nélkül, vagy töltse be újra őket szükség szerint.
+
+**Hogyan kezelhetek hatékonyan nagy mennyiségű PDF-et?**  
+Kötegelt feldolgozási technikák alkalmazása és az Aspose.Words teljesítményoptimalizálási funkcióinak használata.
 
 ## Erőforrás
 - [Aspose.Words dokumentáció](https://reference.aspose.com/words/python-net/)

@@ -134,9 +134,12 @@ A könyvjelzők beszúrásának, eltávolításának és kezelésének elsaját�
 - Fedezze fel az Aspose.Words integrálásának lehetőségeit nagyobb alkalmazásokba az automatizált dokumentum-munkafolyamatok érdekében.
 **Cselekvésre ösztönzés:** Alkalmazd ezeket a technikákat a következő projektedben, hogy első kézből tapasztald meg az előnyeit!
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**
-   - Telepítés a következővel: `pip install aspose-words`.
-2. **Használhatók a könyvjelzők más dokumentumformátumokkal?**
-   - Igen, az Aspose.Words több formátumot is támogat, beleértve a DOCX-et és a PDF-et.
-3. **Milyen korlátai vannak a táblázat oszlopaiban található könyvjelzőknek?**
-   - Csak olyan táblázatokban használhatók, amelyek egyértelműen definiált sorokkal és oszlopokkal rendelkeznek.
+
+**Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**  
+Telepítés a következővel: `pip install aspose-words`.
+
+**Használhatók a könyvjelzők más dokumentumformátumokkal?**  
+Igen, az Aspose.Words több formátumot is támogat, beleértve a DOCX-et és a PDF-et.
+
+**Milyen korlátai vannak a táblázat oszlopaiban található könyvjelzőknek?**  
+Csak olyan táblázatokban használhatók, amelyek egyértelműen definiált sorokkal és oszlopokkal rendelkeznek.

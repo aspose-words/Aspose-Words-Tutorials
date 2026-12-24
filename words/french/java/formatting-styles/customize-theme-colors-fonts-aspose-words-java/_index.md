@@ -157,16 +157,21 @@ Lorsque vous travaillez avec des documents volumineux ou un traitement par lots�
 Personnaliser les couleurs et les polices des thèmes dans Aspose.Words Java permet aux développeurs de créer facilement des documents visuellement cohérents et conformes à leur marque. En suivant ce guide, vous avez appris à manipuler les thèmes par programmation, améliorant ainsi l'esthétique et les fonctionnalités. Les prochaines étapes pourraient inclure l'exploration de fonctionnalités supplémentaires d'Aspose.Words, comme la conversion de documents ou l'automatisation des workflows.
 
 ## Section FAQ
-1. **Comment installer Aspose.Words pour Java ?**
-   - Utilisez la gestion des dépendances Maven ou Gradle comme indiqué ci-dessus.
-2. **Puis-je utiliser cette fonctionnalité dans une application commerciale ?**
-   - Oui, mais vous devrez acheter une licence après la période d'essai.
-3. **Que sont les polices d’écriture complexes ?**
-   - Polices utilisées pour les langues qui nécessitent un rendu de texte plus complexe que les écritures latines.
-4. **Est-il possible de personnaliser les polices pour différents scripts ?**
-   - Bien que ce guide se concentre sur les scripts latins, Aspose.Words prend en charge d'autres scripts via les propriétés ComplexScript et EastAsian.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/words/10) pour obtenir l’aide d’experts de la communauté.
+
+**Comment installer Aspose.Words pour Java ?**  
+Utilisez la gestion des dépendances Maven ou Gradle comme indiqué ci-dessus.
+
+**Puis-je utiliser cette fonctionnalité dans une application commerciale ?**  
+Oui, mais vous devrez acheter une licence après la période d'essai.
+
+**Que sont les polices d’écriture complexes ?**  
+Polices utilisées pour les langues qui nécessitent un rendu de texte plus complexe que les écritures latines.
+
+**Est-il possible de personnaliser les polices pour différents scripts ?**  
+Bien que ce guide se concentre sur les scripts latins, Aspose.Words prend en charge d'autres scripts via les propriétés ComplexScript et EastAsian.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/words/10) pour obtenir l’aide d’experts de la communauté.
 
 ## Ressources
 - **Documentation:** Guides complets et références API sur [Documentation Aspose](https://reference.aspose.com/words/java/)

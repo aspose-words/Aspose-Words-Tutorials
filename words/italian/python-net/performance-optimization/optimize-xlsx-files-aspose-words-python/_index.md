@@ -156,16 +156,21 @@ Sfruttando Aspose.Words per Python, puoi migliorare significativamente la gestio
 Esplora ulteriormente integrando queste funzionalità in applicazioni o sistemi più ampi per sbloccare nuove possibilità nell'elaborazione dei dati.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Words per Python?**
-   - Una potente libreria per l'elaborazione di documenti che include il supporto per la manipolazione di file XLSX.
-2. **Come posso comprimere un file Excel utilizzando Aspose?**
-   - Imposta il `compression_level` A `MAXIMUM` nel tuo `XlsxSaveOptions`.
-3. **È possibile salvare ogni sezione del mio documento come foglio di lavoro separato?**
-   - Sì, impostando il `section_mode` A `MULTIPLE_WORKSHEETS` In `XlsxSaveOptions`.
-4. **Come posso abilitare il rilevamento automatico del formato data-ora?**
-   - Utilizzare il `date_time_parsing_mode = AUTO` nelle opzioni di salvataggio.
-5. **Dove posso trovare altre risorse su Aspose.Words per Python?**
-   - Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/words/python-net/) e loro [pagina di download](https://releases.aspose.com/words/python/).
+
+**Che cos'è Aspose.Words per Python?**  
+Una potente libreria per l'elaborazione di documenti che include il supporto per la manipolazione di file XLSX.
+
+**Come posso comprimere un file Excel utilizzando Aspose?**  
+Imposta il `compression_level` A `MAXIMUM` nel tuo `XlsxSaveOptions`.
+
+**È possibile salvare ogni sezione del mio documento come foglio di lavoro separato?**  
+Sì, impostando il `section_mode` A `MULTIPLE_WORKSHEETS` In `XlsxSaveOptions`.
+
+**Come posso abilitare il rilevamento automatico del formato data-ora?**  
+Utilizzare il `date_time_parsing_mode = AUTO` nelle opzioni di salvataggio.
+
+**Dove posso trovare altre risorse su Aspose.Words per Python?**  
+Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/words/python-net/) e loro [pagina di download](https://releases.aspose.com/words/python/).
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Words](https://reference.aspose.com/words/python-net/)

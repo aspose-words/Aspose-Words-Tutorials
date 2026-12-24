@@ -142,20 +142,20 @@ Python'da Aspose.Words ile ODT şema ayarları ve ölçüm birimi yapılandırma
 
 ## SSS Bölümü
 
-1. **ODT şeması 1.1 nedir?**
-   - Belirli uygulamalar ve standartlarla uyumluluğu garantileyen bir OpenDocument spesifikasyonu sürümüdür.
-   
-2. **Aspose.Words'de metrik ve emperyal birimler arasında nasıl geçiş yapabilirim?**
-   - Kullanmak `OdtSaveOptions.measure_unit` İstediğiniz birimi ayarlamak için.
+**ODT şeması 1.1 nedir?**  
+Belirli uygulamalar ve standartlarla uyumluluğu garantileyen bir OpenDocument spesifikasyonu sürümüdür.
 
-3. **Veri bütünlüğünü kaybetmeden belgeleri şifreleyebilir miyim?**
-   - Evet, şifre özelliğinin kullanılması içeriği değiştirmeden şifrelemenin yapılmasını sağlar.
+**Aspose.Words'de metrik ve emperyal birimler arasında nasıl geçiş yapabilirim?**  
+Kullanmak `OdtSaveOptions.measure_unit` İstediğiniz birimi ayarlamak için.
 
-4. **Aspose.Words ile ODT dosyalarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru şema ayarlarının yapıldığından ve ölçüm birimlerinin belge gereksinimleriyle uyumlu olduğundan emin olun.
+**Veri bütünlüğünü kaybetmeden belgeleri şifreleyebilir miyim?**  
+Evet, şifre özelliğinin kullanılması içeriği değiştirmeden şifrelemenin yapılmasını sağlar.
 
-5. **Geçici lisans başvurusu nasıl yapılır?**
-   - Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
+**Aspose.Words ile ODT dosyalarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru şema ayarlarının yapıldığından ve ölçüm birimlerinin belge gereksinimleriyle uyumlu olduğundan emin olun.
+
+**Geçici lisans başvurusu nasıl yapılır?**  
+Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
 
 ## Kaynaklar
 

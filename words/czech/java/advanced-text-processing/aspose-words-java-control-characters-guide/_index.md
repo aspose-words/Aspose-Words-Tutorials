@@ -201,14 +201,15 @@ V tomto průvodci jsme prozkoumali, jak ovládnout **non breaking space java** a
 **Výzva k akci**: Vyzkoušejte implementaci těchto řešení ve vašem dalším Java projektu s využitím Aspose.Words pro vylepšenou kontrolu dokumentů!
 
 ## Sekce FAQ
-1. **Co je řídicí znak?**  
-   Řídicí znaky jsou speciální ne‑tisknutelné znaky používané k formátování textu, jako jsou tabulátory a zalomení stránky.
 
-2. **Jak začít s Aspose.Words pro Java?**  
-   Nastavte svůj projekt pomocí Maven nebo Gradle závislostí a v případě potřeby požádejte o bezplatnou zkušební licenci.
+**Co je řídicí znak?**  
+Řídicí znaky jsou speciální ne‑tisknutelné znaky používané k formátování textu, jako jsou tabulátory a zalomení stránky.
 
-3. **Mohou řídicí znaky zvládat vícesloupcové rozvržení?**  
-   Ano, můžete použít `ControlChar.COLUMN_BREAK` pro efektivní správu textu napříč více sloupci.
+**Jak začít s Aspose.Words pro Java?**  
+Nastavte svůj projekt pomocí Maven nebo Gradle závislostí a v případě potřeby požádejte o bezplatnou zkušební licenci.
+
+**Mohou řídicí znaky zvládat vícesloupcové rozvržení?**  
+Ano, můžete použít `ControlChar.COLUMN_BREAK` pro efektivní správu textu napříč více sloupci.
 
 ## Často kladené otázky
 

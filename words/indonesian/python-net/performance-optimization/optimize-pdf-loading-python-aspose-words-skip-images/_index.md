@@ -118,16 +118,21 @@ Jelajahi lebih lanjut Aspose.Words dengan memeriksa [dokumentasi resmi](https://
 **Ajakan untuk Bertindak**Terapkan solusi ini dalam proyek Anda berikutnya dan rasakan perbedaannya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Words?**
-   - Pustaka yang tangguh untuk pemrosesan dokumen, yang mampu menangani berbagai format termasuk PDF.
-2. **Bagaimana cara menginstal Aspose.Words untuk Python?**
-   - Menggunakan `pip install aspose-words` untuk menambahkan perpustakaan ke proyek Anda.
-3. **Bisakah saya melewatkan gambar di semua halaman PDF?**
-   - Ya, dengan mengkonfigurasi `page_count` sesuai dan pengaturan `skip_pdf_images=True`.
-4. **Bagaimana jika nanti aplikasi saya memerlukan teks dan gambar?**
-   - Muat dokumen tanpa melewatkan gambar pada awalnya atau muat ulang sesuai kebutuhan.
-5. **Bagaimana cara mengelola PDF bervolume besar secara efisien?**
-   - Terapkan teknik pemrosesan batch dan manfaatkan fitur pengoptimalan kinerja Aspose.Words.
+
+**Apa itu Aspose.Words?**  
+Pustaka yang tangguh untuk pemrosesan dokumen, yang mampu menangani berbagai format termasuk PDF.
+
+**Bagaimana cara menginstal Aspose.Words untuk Python?**  
+Menggunakan `pip install aspose-words` untuk menambahkan perpustakaan ke proyek Anda.
+
+**Bisakah saya melewatkan gambar di semua halaman PDF?**  
+Ya, dengan mengkonfigurasi `page_count` sesuai dan pengaturan `skip_pdf_images=True`.
+
+**Bagaimana jika nanti aplikasi saya memerlukan teks dan gambar?**  
+Muat dokumen tanpa melewatkan gambar pada awalnya atau muat ulang sesuai kebutuhan.
+
+**Bagaimana cara mengelola PDF bervolume besar secara efisien?**  
+Terapkan teknik pemrosesan batch dan manfaatkan fitur pengoptimalan kinerja Aspose.Words.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Words](https://reference.aspose.com/words/python-net/)

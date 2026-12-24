@@ -172,20 +172,20 @@ Khi làm việc với Aspose.Words trong Python:
 
 ## Phần Câu hỏi thường gặp
 
-1. **Giấy phép tạm thời có hiệu lực trong bao lâu?**
-   - Giấy phép tạm thời thường có hiệu lực trong 30 ngày, cho bạn đủ thời gian để thử nghiệm.
-   
-2. **Tôi có thể chuyển đổi giữa phương pháp cấp phép theo tệp và theo luồng không?**
-   - Có, cả hai phương pháp đều có thể thay thế cho nhau tùy thuộc vào nhu cầu ứng dụng của bạn.
+**Giấy phép tạm thời có hiệu lực trong bao lâu?**  
+Giấy phép tạm thời thường có hiệu lực trong 30 ngày, cho bạn đủ thời gian để thử nghiệm.
 
-3. **Điều gì xảy ra nếu giấy phép không được thiết lập đúng cách?**
-   - Bạn sẽ gặp phải những hạn chế về chức năng cho đến khi giấy phép hợp lệ được áp dụng.
+**Tôi có thể chuyển đổi giữa phương pháp cấp phép theo tệp và theo luồng không?**  
+Có, cả hai phương pháp đều có thể thay thế cho nhau tùy thuộc vào nhu cầu ứng dụng của bạn.
 
-4. **Aspose.Words có hỗ trợ các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện cho nhiều ngôn ngữ bao gồm .NET, Java, v.v.
+**Điều gì xảy ra nếu giấy phép không được thiết lập đúng cách?**  
+Bạn sẽ gặp phải những hạn chế về chức năng cho đến khi giấy phép hợp lệ được áp dụng.
 
-5. **Làm thế nào để mua được giấy phép đầy đủ?**
-   - Ghé thăm [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để khám phá các lựa chọn và xin giấy phép.
+**Aspose.Words có hỗ trợ các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho nhiều ngôn ngữ bao gồm .NET, Java, v.v.
+
+**Làm thế nào để mua được giấy phép đầy đủ?**  
+Ghé thăm [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để khám phá các lựa chọn và xin giấy phép.
 
 ## Tài nguyên
 

@@ -143,16 +143,20 @@ Jelajahi fitur Aspose.Words yang lebih canggih atau integrasikan fungsi ini ke d
 
 ## Bagian FAQ
 
-1. **Apa itu rentang yang dapat diedit?**
-   - Rentang yang dapat diedit memungkinkan bagian tertentu dalam dokumen yang dilindungi untuk diedit.
-2. **Bisakah saya membuat beberapa rentang bersarang?**
-   - Ya, Aspose.Words mendukung penyusunan rentang untuk skenario pengeditan yang rumit.
-3. **Bagaimana cara menangani pengecualian dalam rentang yang dapat diedit?**
-   - Gunakan mekanisme penanganan pengecualian Python untuk mengelola struktur yang salah.
-4. **Apa saja pilihan lisensi untuk Aspose.Words?**
-   - Pilihannya meliputi uji coba gratis, lisensi sementara, dan lisensi pembelian penuh.
-5. **Apakah ada dampak kinerja saat menggunakan rentang yang dapat diedit?**
-   - Kinerja secara umum efisien, tetapi selalu pantau penggunaan sumber daya dalam dokumen besar.
+**Apa itu rentang yang dapat diedit?**  
+Rentang yang dapat diedit memungkinkan bagian tertentu dalam dokumen yang dilindungi untuk diedit.
+
+**Bisakah saya membuat beberapa rentang bersarang?**  
+Ya, Aspose.Words mendukung penyusunan rentang untuk skenario pengeditan yang rumit.
+
+**Bagaimana cara menangani pengecualian dalam rentang yang dapat diedit?**  
+Gunakan mekanisme penanganan pengecualian Python untuk mengelola struktur yang salah.
+
+**Apa saja pilihan lisensi untuk Aspose.Words?**  
+Pilihannya meliputi uji coba gratis, lisensi sementara, dan lisensi pembelian penuh.
+
+**Apakah ada dampak kinerja saat menggunakan rentang yang dapat diedit?**  
+Kinerja secara umum efisien, tetapi selalu pantau penggunaan sumber daya dalam dokumen besar.
 
 ## Sumber daya
 

@@ -142,20 +142,20 @@ Opanowując ustawienia schematu ODT i konfiguracje jednostek miary za pomocą As
 
 ## Sekcja FAQ
 
-1. **Czym jest schemat ODT 1.1?**
-   - Jest to wersja specyfikacji OpenDocument zapewniająca zgodność z niektórymi aplikacjami i standardami.
-   
-2. **Jak przełączać się między jednostkami metrycznymi i imperialnymi w Aspose.Words?**
-   - Używać `OdtSaveOptions.measure_unit` aby ustawić żądaną jednostkę.
+**Czym jest schemat ODT 1.1?**  
+Jest to wersja specyfikacji OpenDocument zapewniająca zgodność z niektórymi aplikacjami i standardami.
 
-3. **Czy mogę szyfrować dokumenty bez utraty integralności danych?**
-   - Tak, użycie hasła zapewnia szyfrowanie bez zmiany zawartości.
+**Jak przełączać się między jednostkami metrycznymi i imperialnymi w Aspose.Words?**  
+Używać `OdtSaveOptions.measure_unit` aby ustawić żądaną jednostkę.
 
-4. **Jakie typowe problemy występują przy zapisywaniu plików ODT za pomocą Aspose.Words?**
-   - Upewnij się, że ustawienia schematu są prawidłowe i że jednostki miary odpowiadają wymaganiom dokumentu.
+**Czy mogę szyfrować dokumenty bez utraty integralności danych?**  
+Tak, użycie hasła zapewnia szyfrowanie bez zmiany zawartości.
 
-5. **Jak ubiegać się o tymczasową licencję?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) zastosować.
+**Jakie typowe problemy występują przy zapisywaniu plików ODT za pomocą Aspose.Words?**  
+Upewnij się, że ustawienia schematu są prawidłowe i że jednostki miary odpowiadają wymaganiom dokumentu.
+
+**Jak ubiegać się o tymczasową licencję?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) zastosować.
 
 ## Zasoby
 

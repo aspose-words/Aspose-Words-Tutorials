@@ -126,16 +126,20 @@ Terapkan solusi pencetakan khusus pada proyek Anda berikutnya dan saksikan trans
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani ukuran kertas yang berbeda?**
-   Menggunakan `printer_settings.paper_size` untuk menentukan ukuran tertentu seperti A4 atau Letter.
-2. **Bisakah saya mencetak hanya halaman tertentu dari suatu dokumen?**
-   Ya, atur `PrintRange.SOME_PAGES` dan tentukan nomor halaman dengan `from_page` Dan `to_page`.
-3. **Bagaimana jika printer saya tidak mendukung orientasi yang dipilih?**
-   Periksa kemampuan printer Anda dan sesuaikan pengaturan sebagaimana mestinya.
-4. **Apakah ada cara untuk melihat dulu sebelum mencetak?**
-   Ya, gunakan fitur pratinjau cetak Aspose.Words untuk meninjau tata letak dokumen.
-5. **Bagaimana cara memecahkan masalah kesalahan umum?**
-   Verifikasi semua konfigurasi dan pastikan kompatibilitas dengan driver printer yang terinstal.
+**Bagaimana cara menangani ukuran kertas yang berbeda?**  
+Menggunakan `printer_settings.paper_size` untuk menentukan ukuran tertentu seperti A4 atau Letter.
+
+**Bisakah saya mencetak hanya halaman tertentu dari suatu dokumen?**  
+Ya, atur `PrintRange.SOME_PAGES` dan tentukan nomor halaman dengan `from_page` Dan `to_page`.
+
+**Bagaimana jika printer saya tidak mendukung orientasi yang dipilih?**  
+Periksa kemampuan printer Anda dan sesuaikan pengaturan sebagaimana mestinya.
+
+**Apakah ada cara untuk melihat dulu sebelum mencetak?**  
+Ya, gunakan fitur pratinjau cetak Aspose.Words untuk meninjau tata letak dokumen.
+
+**Bagaimana cara memecahkan masalah kesalahan umum?**  
+Verifikasi semua konfigurasi dan pastikan kompatibilitas dengan driver printer yang terinstal.
 
 ## Sumber daya
 - [Dokumentasi Python Aspose.Words](https://reference.aspose.com/words/python-net/)

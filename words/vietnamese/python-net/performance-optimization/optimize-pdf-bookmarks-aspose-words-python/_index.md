@@ -155,20 +155,20 @@ Bạn đã sẵn sàng cải thiện PDF của mình chưa? Hãy bắt đầu á
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Words cho Python?**
-   - Sử dụng `pip install aspose-words` để thêm nó vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Words cho Python?**  
+Sử dụng `pip install aspose-words` để thêm nó vào dự án của bạn.
 
-2. **Tôi có thể sử dụng dấu trang ở các định dạng tài liệu khác với Aspose.Words không?**
-   - Có, Aspose.Words hỗ trợ nhiều định dạng như DOCX và RTF, nơi bạn cũng có thể quản lý dấu trang.
+**Tôi có thể sử dụng dấu trang ở các định dạng tài liệu khác với Aspose.Words không?**  
+Có, Aspose.Words hỗ trợ nhiều định dạng như DOCX và RTF, nơi bạn cũng có thể quản lý dấu trang.
 
-3. **Mức phác thảo trong dấu trang là gì?**
-   - Mức phác thảo xác định cấu trúc phân cấp của dấu trang khi hiển thị trong trình đọc PDF.
+**Mức phác thảo trong dấu trang là gì?**  
+Mức phác thảo xác định cấu trúc phân cấp của dấu trang khi hiển thị trong trình đọc PDF.
 
-4. **Làm thế nào để xóa tất cả các phác thảo dấu trang cùng một lúc?**
-   - Sử dụng `outline_levels.clear()` để thiết lập lại tất cả dấu trang về cài đặt mặc định.
+**Làm thế nào để xóa tất cả các phác thảo dấu trang cùng một lúc?**  
+Sử dụng `outline_levels.clear()` để thiết lập lại tất cả dấu trang về cài đặt mặc định.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Words ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/words/python-net/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Words ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/words/python-net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 

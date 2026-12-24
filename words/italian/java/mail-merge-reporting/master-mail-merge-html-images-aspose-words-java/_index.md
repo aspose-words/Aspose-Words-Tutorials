@@ -203,20 +203,20 @@ Hai ora scoperto come sfruttare Aspose.Words per Java per eseguire operazioni av
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Words per Java?**
-   - Si tratta di una libreria che offre ampie capacità di elaborazione dei documenti in Java, tra cui operazioni di unione di dati.
-   
-2. **Come posso inserire codice HTML in un campo di stampa unione?**
-   - Utilizzare il `IFieldMergingCallback` Interfaccia per gestire l'inserimento di codice HTML personalizzato durante il processo di unione dei dati.
+**Che cos'è Aspose.Words per Java?**  
+Si tratta di una libreria che offre ampie capacità di elaborazione dei documenti in Java, tra cui operazioni di unione di dati.
 
-3. **Posso usare Aspose.Words gratuitamente?**
-   - Sì, puoi iniziare con una licenza di prova gratuita a scopo di valutazione.
+**Come posso inserire codice HTML in un campo di stampa unione?**  
+Utilizzare il `IFieldMergingCallback` Interfaccia per gestire l'inserimento di codice HTML personalizzato durante il processo di unione dei dati.
 
-4. **Come faccio a inserire un'immagine da un URL nel mio documento?**
-   - Utilizzare il `execute` metodo del `MailMerge` classe, che fornisce i byte dell'immagine ottenuti da un flusso corrispondente all'URL.
+**Posso usare Aspose.Words gratuitamente?**  
+Sì, puoi iniziare con una licenza di prova gratuita a scopo di valutazione.
 
-5. **Quali sono alcune considerazioni sulle prestazioni quando si utilizza Aspose.Words?**
-   - Gestisci in modo efficace le dimensioni dei documenti e il caricamento dei dati e gestisci i flussi in modo efficiente per prestazioni ottimali.
+**Come faccio a inserire un'immagine da un URL nel mio documento?**  
+Utilizzare il `execute` metodo del `MailMerge` classe, che fornisce i byte dell'immagine ottenuti da un flusso corrispondente all'URL.
+
+**Quali sono alcune considerazioni sulle prestazioni quando si utilizza Aspose.Words?**  
+Gestisci in modo efficace le dimensioni dei documenti e il caricamento dei dati e gestisci i flussi in modo efficiente per prestazioni ottimali.
 
 ## Risorse
 

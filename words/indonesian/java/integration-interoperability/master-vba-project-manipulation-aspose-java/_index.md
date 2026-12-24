@@ -203,17 +203,17 @@ Anda telah mempelajari cara memanfaatkan API Java Aspose.Words untuk membuat, me
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Words?**
-   - Aspose.Words untuk Java adalah pustaka yang hebat untuk membuat, memanipulasi, dan mengonversi dokumen Word secara terprogram.
+**Apa itu Aspose.Words?**  
+Aspose.Words untuk Java adalah pustaka yang hebat untuk membuat, memanipulasi, dan mengonversi dokumen Word secara terprogram.
 
-2. **Bagaimana cara menangani proyek VBA besar secara efisien?**
-   - Gunakan kloning selektif dan manajemen referensi untuk mengoptimalkan kinerja.
+**Bagaimana cara menangani proyek VBA besar secara efisien?**  
+Gunakan kloning selektif dan manajemen referensi untuk mengoptimalkan kinerja.
 
-3. **Bisakah saya menggunakan Aspose.Words tanpa lisensi?**
-   - Ya, tetapi dengan beberapa keterbatasan dalam fungsionalitas. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk akses penuh.
+**Bisakah saya menggunakan Aspose.Words tanpa lisensi?**  
+Ya, tetapi dengan beberapa keterbatasan dalam fungsionalitas. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk akses penuh.
 
-4. **Bagaimana jika proyek VBA dilindungi kata sandi?**
-   - Gunakan `isProtected()` metode untuk memeriksa status perlindungan sebelum mencoba modifikasi.
+**Bagaimana jika proyek VBA dilindungi kata sandi?**  
+Gunakan `isProtected()` metode untuk memeriksa status perlindungan sebelum mencoba modifikasi.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://docs.aspose.com/words/java/) dan menjelajahi forum komunitas untuk dukungan tambahan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://docs.aspose.com/words/java/) dan menjelajahi forum komunitas untuk dukungan tambahan.

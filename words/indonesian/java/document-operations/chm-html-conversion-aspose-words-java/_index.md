@@ -140,20 +140,21 @@ Anda kini memiliki metode lengkap dan siap produksi untuk **mengonversi CHM ke H
 Siap mengonversi? Terapkan solusi ini dalam proyek berikutnya dan sederhanakan pipeline dokumentasi Anda!
 
 ## Bagian FAQ
-1. **Apa perbedaan antara format file CHM dan HTML?**  
-   - File CHM (Compiled HTML Help) adalah kontainer biner untuk dokumentasi bantuan, sedangkan file HTML adalah halaman web teks‑plain yang dirender oleh peramban.  
 
-2. **Bagaimana cara menangani tautan rusak setelah konversi?**  
-   - Pastikan `ChmLoadOptions.setOriginalFileName` cocok dengan nama file CHM asli; ini menjaga referensi tautan tetap utuh.  
+**Apa perbedaan antara format file CHM dan HTML?**  
+File CHM (Compiled HTML Help) adalah kontainer biner untuk dokumentasi bantuan, sedangkan file HTML adalah halaman web teks‑plain yang dirender oleh peramban.  
 
-3. **Apakah Aspose.Words dapat mengonversi format file lain selain CHM dan HTML?**  
-   - Ya, ia mendukung banyak format termasuk DOCX, PDF, dan lainnya. Periksa [dokumentasi Aspose.Words](https://reference.aspose.com/words/java/) untuk daftar lengkapnya.  
+**Bagaimana cara menangani tautan rusak setelah konversi?**  
+Pastikan `ChmLoadOptions.setOriginalFileName` cocok dengan nama file CHM asli; ini menjaga referensi tautan tetap utuh.  
 
-4. **Apakah ada batasan ukuran dokumen yang dapat ditangani Aspose.Words?**  
-   - Perpustakaan ini kuat, tetapi file yang sangat besar mungkin memerlukan memori tambahan atau pemrosesan di sisi server.  
+**Apakah Aspose.Words dapat mengonversi format file lain selain CHM dan HTML?**  
+Ya, ia mendukung banyak format termasuk DOCX, PDF, dan lainnya. Periksa [dokumentasi Aspose.Words](https://reference.aspose.com/words/java/) untuk daftar lengkapnya.  
 
-5. **Bagaimana cara membeli lisensi untuk Aspose.Words?**  
-   - Kunjungi [halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk opsi lisensi dan harga.
+**Apakah ada batasan ukuran dokumen yang dapat ditangani Aspose.Words?**  
+Perpustakaan ini kuat, tetapi file yang sangat besar mungkin memerlukan memori tambahan atau pemrosesan di sisi server.  
+
+**Bagaimana cara membeli lisensi untuk Aspose.Words?**  
+Kunjungi [halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk opsi lisensi dan harga.
 
 ## Sumber Daya
 - **Dokumentasi**: Jelajahi lebih lanjut di [Referensi Aspose.Words Java](https://reference.aspose.com/words/java/)

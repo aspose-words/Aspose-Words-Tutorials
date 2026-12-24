@@ -156,16 +156,21 @@ Az Aspose.Words for Python használatával jelentősen javíthatja az XLSX dokum
 Fedezze fel a további lehetőségeket ezen funkciók nagyobb alkalmazásokba vagy rendszerekbe való integrálásával, hogy új lehetőségeket tárjon fel az adatfeldolgozásban.
 
 ## GYIK szekció
-1. **Mi az Aspose.Words Pythonhoz?**
-   - Egy hatékony dokumentumfeldolgozó könyvtár, amely támogatja az XLSX fájlok kezelését.
-2. **Hogyan tömöríthetek egy Excel fájlt Aspose segítségével?**
-   - Állítsa be a `compression_level` hogy `MAXIMUM` a te `XlsxSaveOptions`.
-3. **Elmenthető a dokumentumom minden egyes része külön munkalapként?**
-   - Igen, a beállítással `section_mode` hogy `MULTIPLE_WORKSHEETS` ban `XlsxSaveOptions`.
-4. **Hogyan engedélyezhetem a dátum-idő formátum automatikus felismerését?**
-   - Használd a `date_time_parsing_mode = AUTO` a mentési lehetőségeid között.
-5. **Hol találok további forrásokat az Aspose.Words for Python témában?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/words/python-net/) és az ő [letöltési oldal](https://releases.aspose.com/words/python/).
+
+**Mi az Aspose.Words Pythonhoz?**  
+Egy hatékony dokumentumfeldolgozó könyvtár, amely támogatja az XLSX fájlok kezelését.
+
+**Hogyan tömöríthetek egy Excel fájlt Aspose segítségével?**  
+Állítsa be a `compression_level` hogy `MAXIMUM` a te `XlsxSaveOptions`.
+
+**Elmenthető a dokumentumom minden egyes része külön munkalapként?**  
+Igen, a beállítással `section_mode` hogy `MULTIPLE_WORKSHEETS` ban `XlsxSaveOptions`.
+
+**Hogyan engedélyezhetem a dátum-idő formátum automatikus felismerését?**  
+Használd a `date_time_parsing_mode = AUTO` a mentési lehetőségeid között.
+
+**Hol találok további forrásokat az Aspose.Words for Python témában?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/words/python-net/) és az ő [letöltési oldal](https://releases.aspose.com/words/python/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Words dokumentáció](https://reference.aspose.com/words/python-net/)

@@ -143,16 +143,20 @@ Explore recursos mais avançados do Aspose.Words ou integre essa funcionalidade 
 
 ## Seção de perguntas frequentes
 
-1. **O que é um intervalo editável?**
-   - Um intervalo editável permite que seções específicas dentro de um documento protegido sejam editadas.
-2. **Posso criar vários intervalos aninhados?**
-   - Sim, o Aspose.Words suporta aninhamento de intervalos para cenários de edição complexos.
-3. **Como lidar com exceções em intervalos editáveis?**
-   - Use os mecanismos de tratamento de exceções do Python para gerenciar estruturas incorretas.
-4. **Quais são as opções de licenciamento para o Aspose.Words?**
-   - As opções incluem testes gratuitos, licenças temporárias e licenças de compra completa.
-5. **Há impactos no desempenho ao usar intervalos editáveis?**
-   - O desempenho geralmente é eficiente, mas sempre monitore o uso de recursos em documentos grandes.
+**O que é um intervalo editável?**  
+Um intervalo editável permite que seções específicas dentro de um documento protegido sejam editadas.
+
+**Posso criar vários intervalos aninhados?**  
+Sim, o Aspose.Words suporta aninhamento de intervalos para cenários de edição complexos.
+
+**Como lidar com exceções em intervalos editáveis?**  
+Use os mecanismos de tratamento de exceções do Python para gerenciar estruturas incorretas.
+
+**Quais são as opções de licenciamento para o Aspose.Words?**  
+As opções incluem testes gratuitos, licenças temporárias e licenças de compra completa.
+
+**Há impactos no desempenho ao usar intervalos editáveis?**  
+O desempenho geralmente é eficiente, mas sempre monitore o uso de recursos em documentos grandes.
 
 ## Recursos
 

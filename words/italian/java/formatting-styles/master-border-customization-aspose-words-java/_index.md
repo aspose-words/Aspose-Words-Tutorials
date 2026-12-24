@@ -139,19 +139,19 @@ Seguendo questa guida, hai imparato a iterare e modificare i bordi dei documenti
 
 ## Sezione FAQ
 
-1. **Qual è lo stile di linea predefinito per i bordi?**
+**Qual è lo stile di linea predefinito per i bordi?**  
 Lo stile di linea predefinito è `LineStyle.NONE`.
 
-2. **Come posso cambiare il colore di tutti i bordi di un documento?**
+**Come posso cambiare il colore di tutti i bordi di un documento?**  
 Passa attraverso i bordi di ogni paragrafo e usa `border.setColor()` per impostare il colore desiderato.
 
-3. **È possibile rimuovere solo bordi specifici (ad esempio, sinistro o destro) dai paragrafi?**
+**È possibile rimuovere solo bordi specifici (ad esempio, sinistro o destro) dai paragrafi?**  
 Sì, accedi ai singoli confini utilizzando metodi come `getLeftBorder()` prima di applicare le modifiche.
 
-4. **Cosa succede se il documento non viene salvato correttamente dopo aver modificato il bordo?**
+**Cosa succede se il documento non viene salvato correttamente dopo aver modificato il bordo?**  
 Assicurati che il percorso della directory di output sia corretto e di disporre dei permessi di scrittura.
 
-5. **Posso utilizzare Aspose.Words senza licenza per scopi commerciali?**
+**Posso utilizzare Aspose.Words senza licenza per scopi commerciali?**  
 Per l'uso commerciale è necessario acquistare una licenza completa per evitare limitazioni relative alla versione di prova.
 
 ## Risorse

@@ -139,19 +139,19 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengulang dan memodifi
 
 ## Bagian FAQ
 
-1. **Apa gaya garis default untuk batas?**
+**Apa gaya garis default untuk batas?**  
 Gaya garis default adalah `LineStyle.NONE`.
 
-2. **Bagaimana cara mengubah warna semua batas dalam dokumen?**
+**Bagaimana cara mengubah warna semua batas dalam dokumen?**  
 Ulangi setiap batas paragraf dan gunakan `border.setColor()` untuk mengatur warna yang Anda inginkan.
 
-3. **Apakah mungkin untuk menghapus hanya batas tertentu (misalnya kiri atau kanan) dari paragraf?**
+**Apakah mungkin untuk menghapus hanya batas tertentu (misalnya kiri atau kanan) dari paragraf?**  
 Ya, akses perbatasan individu menggunakan metode seperti `getLeftBorder()` sebelum menerapkan perubahan.
 
-4. **Bagaimana jika dokumen tidak tersimpan dengan benar setelah modifikasi batas?**
+**Bagaimana jika dokumen tidak tersimpan dengan benar setelah modifikasi batas?**  
 Pastikan jalur direktori keluaran sudah benar dan Anda mempunyai izin menulis untuknya.
 
-5. **Dapatkah saya menggunakan Aspose.Words tanpa lisensi untuk tujuan komersial?**
+**Dapatkah saya menggunakan Aspose.Words tanpa lisensi untuk tujuan komersial?**  
 Untuk penggunaan komersial, memperoleh lisensi penuh diperlukan untuk menghindari batasan uji coba.
 
 ## Sumber daya

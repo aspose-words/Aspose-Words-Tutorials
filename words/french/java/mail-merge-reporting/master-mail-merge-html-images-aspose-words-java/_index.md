@@ -203,20 +203,20 @@ Vous avez maintenant découvert comment exploiter Aspose.Words pour Java pour ef
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Words pour Java ?**
-   - Il s'agit d'une bibliothèque qui fournit des capacités étendues de traitement de documents en Java, y compris des opérations de publipostage.
-   
-2. **Comment puis-je insérer du HTML dans un champ de publipostage ?**
-   - Utilisez le `IFieldMergingCallback` interface pour gérer l'insertion HTML personnalisée pendant le processus de publipostage.
+**Qu'est-ce qu'Aspose.Words pour Java ?**  
+Il s'agit d'une bibliothèque qui fournit des capacités étendues de traitement de documents en Java, y compris des opérations de publipostage.
 
-3. **Puis-je utiliser Aspose.Words gratuitement ?**
-   - Oui, vous pouvez commencer avec une licence d’essai gratuite à des fins d’évaluation.
+**Comment puis-je insérer du HTML dans un champ de publipostage ?**  
+Utilisez le `IFieldMergingCallback` interface pour gérer l'insertion HTML personnalisée pendant le processus de publipostage.
 
-4. **Comment insérer une image à partir d’une URL dans mon document ?**
-   - Utilisez le `execute` méthode de la `MailMerge` classe, fournissant les octets d'image obtenus à partir d'un flux correspondant à l'URL.
+**Puis-je utiliser Aspose.Words gratuitement ?**  
+Oui, vous pouvez commencer avec une licence d’essai gratuite à des fins d’évaluation.
 
-5. **Quelles sont les considérations de performances lors de l’utilisation d’Aspose.Words ?**
-   - Gérez efficacement la taille des documents et le chargement des données, et gérez les flux efficacement pour des performances optimales.
+**Comment insérer une image à partir d’une URL dans mon document ?**  
+Utilisez le `execute` méthode de la `MailMerge` classe, fournissant les octets d'image obtenus à partir d'un flux correspondant à l'URL.
+
+**Quelles sont les considérations de performances lors de l’utilisation d’Aspose.Words ?**  
+Gérez efficacement la taille des documents et le chargement des données, et gérez les flux efficacement pour des performances optimales.
 
 ## Ressources
 

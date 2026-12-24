@@ -126,16 +126,20 @@ Bir sonraki projenizde özel baskı çözümünü uygulayın ve belge işleme s�
 
 ## SSS Bölümü
 
-1. **Farklı kağıt boyutlarını nasıl işlerim?**
-   Kullanmak `printer_settings.paper_size` A4 veya Letter gibi belirli boyutları tanımlamak için.
-2. **Bir belgenin sadece belirli sayfalarını mı yazdırabilirim?**
-   Evet, ayarlayın `PrintRange.SOME_PAGES` ve sayfa numaralarını belirtin `from_page` Ve `to_page`.
-3. **Yazıcım seçilen yönü desteklemiyorsa ne yapmalıyım?**
-   Yazıcınızın yeteneklerini kontrol edin ve ayarlarını buna göre yapın.
-4. **Yazdırmadan önce önizleme yapmanın bir yolu var mı?**
-   Evet, belge düzenini incelemek için Aspose.Words'ün baskı önizleme özelliklerini kullanın.
-5. **Yaygın hataları nasıl giderebilirim?**
-   Tüm yapılandırmaları doğrulayın ve yüklü yazıcı sürücüleriyle uyumluluğu sağlayın.
+**Farklı kağıt boyutlarını nasıl işlerim?**  
+Kullanmak `printer_settings.paper_size` A4 veya Letter gibi belirli boyutları tanımlamak için.
+
+**Bir belgenin sadece belirli sayfalarını mı yazdırabilirim?**  
+Evet, ayarlayın `PrintRange.SOME_PAGES` ve sayfa numaralarını belirtin `from_page` Ve `to_page`.
+
+**Yazıcım seçilen yönü desteklemiyorsa ne yapmalıyım?**  
+Yazıcınızın yeteneklerini kontrol edin ve ayarlarını buna göre yapın.
+
+**Yazdırmadan önce önizleme yapmanın bir yolu var mı?**  
+Evet, belge düzenini incelemek için Aspose.Words'ün baskı önizleme özelliklerini kullanın.
+
+**Yaygın hataları nasıl giderebilirim?**  
+Tüm yapılandırmaları doğrulayın ve yüklü yazıcı sürücüleriyle uyumluluğu sağlayın.
 
 ## Kaynaklar
 - [Aspose.Words Python Belgeleri](https://reference.aspose.com/words/python-net/)

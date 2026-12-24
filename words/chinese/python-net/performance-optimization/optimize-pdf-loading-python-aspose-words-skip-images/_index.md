@@ -118,16 +118,21 @@ skip_pdf_images_demo()
 **行动呼吁**：在您的下一个项目中实施此解决方案并体验不同！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Words？**
-   - 一个强大的文档处理库，能够处理包括 PDF 在内的各种格式。
-2. **如何安装 Aspose.Words for Python？**
-   - 使用 `pip install aspose-words` 将库添加到您的项目中。
-3. **我可以跳过 PDF 所有页面中的图像吗？**
-   - 是的，通过配置 `page_count` 适当并设置 `skip_pdf_images=True`。
-4. **如果我的应用程序稍后需要文本和图像怎么办？**
-   - 最初加载文档时无需跳过图像，或者根据需要重新加载它们。
-5. **如何有效地管理大量 PDF？**
-   - 实施批处理技术并利用 Aspose.Words 的性能优化功能。
+
+**什么是 Aspose.Words？**  
+一个强大的文档处理库，能够处理包括 PDF 在内的各种格式。
+
+**如何安装 Aspose.Words for Python？**  
+使用 `pip install aspose-words` 将库添加到您的项目中。
+
+**我可以跳过 PDF 所有页面中的图像吗？**  
+是的，通过配置 `page_count` 适当并设置 `skip_pdf_images=True`。
+
+**如果我的应用程序稍后需要文本和图像怎么办？**  
+最初加载文档时无需跳过图像，或者根据需要重新加载它们。
+
+**如何有效地管理大量 PDF？**  
+实施批处理技术并利用 Aspose.Words 的性能优化功能。
 
 ## 资源
 - [Aspose.Words 文档](https://reference.aspose.com/words/python-net/)

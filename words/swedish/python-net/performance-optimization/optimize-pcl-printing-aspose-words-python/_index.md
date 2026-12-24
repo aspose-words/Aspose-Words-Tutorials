@@ -155,20 +155,21 @@ Genom att bemästra dessa funktioner med Aspose.Words för Python kan du avsevä
 Utforska vidare genom att integrera dessa funktioner i dina dokumenthanteringssystem och experimentera med ytterligare inställningar som passar dina specifika behov.
 
 ## FAQ-sektion
-1. **Hur får jag en licens för Aspose.Words?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) att förvärva olika typer av licenser, inklusive tillfälliga.
 
-2. **Kan jag använda Aspose.Words i mina kommersiella projekt?**
-   - Ja, du kan använda den kommersiellt med en giltig licens.
+**Hur får jag en licens för Aspose.Words?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) att förvärva olika typer av licenser, inklusive tillfälliga.
 
-3. **Vilka filformat stöder Aspose.Words för PCL-utskrift?**
-   - Den stöder flera dokumentformat som DOCX, PDF och mer.
+**Kan jag använda Aspose.Words i mina kommersiella projekt?**  
+Ja, du kan använda den kommersiellt med en giltig licens.
 
-4. **Hur hanterar jag problem med teckensnitt vid utskrift?**
-   - Använd reservteckensnitt eller skrivarteckensnittsersättning för att hantera otillgängliga teckensnitt effektivt.
+**Vilka filformat stöder Aspose.Words för PCL-utskrift?**  
+Den stöder flera dokumentformat som DOCX, PDF och mer.
 
-5. **Är rasterisering resurskrävande?**
-   - Även om det kan vara resurskrävande för komplexa dokument, hjälper optimering av elementkomplexitet till att mildra problemet.
+**Hur hanterar jag problem med teckensnitt vid utskrift?**  
+Använd reservteckensnitt eller skrivarteckensnittsersättning för att hantera otillgängliga teckensnitt effektivt.
+
+**Är rasterisering resurskrävande?**  
+Även om det kan vara resurskrävande för komplexa dokument, hjälper optimering av elementkomplexitet till att mildra problemet.
 
 ## Resurser
 - [Aspose.Words-dokumentation](https://reference.aspose.com/words/python-net/)

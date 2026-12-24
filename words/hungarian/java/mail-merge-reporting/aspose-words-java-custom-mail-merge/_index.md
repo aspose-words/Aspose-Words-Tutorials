@@ -249,7 +249,8 @@ Készen állsz kifinomult dokumentumok létrehozására? Kezdd el az Aspose.Word
 
 ## GYIK szekció
 
-1. **Mi az az egyéni körlevél adatforrás?**
-   - Ez egy megvalósítása `IMailMergeDataSource` lehetővé teszi egyéni Java objektumok használatát körlevelekhez az Aspose.Words-ben.
-2. **Hogyan kezelhetem a beágyazott adatszerkezeteket a körlevelekben?**
-   - Használd a `getChildDataSource` metódus az adatforrás-osztályokban a hierarchikus kapcsolatok hatékony kezeléséhez.
+**Mi az az egyéni körlevél adatforrás?**  
+Ez egy megvalósítása `IMailMergeDataSource` lehetővé teszi egyéni Java objektumok használatát körlevelekhez az Aspose.Words-ben.
+
+**Hogyan kezelhetem a beágyazott adatszerkezeteket a körlevelekben?**  
+Használd a `getChildDataSource` metódus az adatforrás-osztályokban a hierarchikus kapcsolatok hatékony kezeléséhez.

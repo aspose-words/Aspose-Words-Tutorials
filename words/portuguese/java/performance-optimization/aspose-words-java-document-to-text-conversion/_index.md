@@ -135,20 +135,20 @@ Explore mais recursos oferecidos pelo Aspose.Words ou tente integrar esta soluç
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de lidar com documentos grandes com o Aspose.Words?**
-   - Considere práticas de eficiência de memória e use multithreading para processamento em lote.
+**Qual é a melhor maneira de lidar com documentos grandes com o Aspose.Words?**  
+Considere práticas de eficiência de memória e use multithreading para processamento em lote.
 
-2. **Posso extrair texto de documentos protegidos por senha?**
-   - Sim, você pode carregar documentos com senhas usando `LoadOptions`.
+**Posso extrair texto de documentos protegidos por senha?**  
+Sim, você pode carregar documentos com senhas usando `LoadOptions`.
 
-3. **Como substituo outros elementos de formatação além das tabulações?**
-   - Estenda o padrão do visitante para lidar com tipos de nós adicionais, conforme necessário.
+**Como substituo outros elementos de formatação além das tabulações?**  
+Estenda o padrão do visitante para lidar com tipos de nós adicionais, conforme necessário.
 
-4. **Quais são algumas bibliotecas alternativas para processamento de documentos em Java?**
-   - Bibliotecas como Apache POI e iText oferecem funcionalidades semelhantes, mas podem não suportar todos os recursos do Aspose.Words.
+**Quais são algumas bibliotecas alternativas para processamento de documentos em Java?**  
+Bibliotecas como Apache POI e iText oferecem funcionalidades semelhantes, mas podem não suportar todos os recursos do Aspose.Words.
 
-5. **Como posso contribuir com feedback ou sugestões para o Aspose.Words?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/words/10) para compartilhar seus insights e se conectar com outros usuários.
+**Como posso contribuir com feedback ou sugestões para o Aspose.Words?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/words/10) para compartilhar seus insights e se conectar com outros usuários.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/words/java/)

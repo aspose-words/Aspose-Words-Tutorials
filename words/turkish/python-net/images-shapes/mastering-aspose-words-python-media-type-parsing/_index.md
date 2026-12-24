@@ -110,16 +110,21 @@ Aspose.Words for Python'ı uygulamanıza entegre etmek, medya türü ayrıştır
 - Gelişmiş otomasyon için web servisleriyle entegrasyonu keşfedin.
 
 ## SSS Bölümü
-1. **Desteklenmeyen MIME türlerini nasıl idare edebilirim?**
-   - MIME türünün dönüştürülemediği durumları yönetmek için istisna işlemeyi kullanın.
-2. **Aspose.Words şifrelenmiş belgeleri işleyebilir mi?**
-   - Evet, yerleşik şifreleme özelliklerini kullanarak şifrelenmiş dosyaları algılayabilir ve bunlarla çalışabilir.
-3. **Word belgelerinde resimlerin toplu işlenmesi için destek var mı?**
-   - Görüntüleri çıkarmak ve kaydetmek basittir; toplu işlemleri verimli bir şekilde yönetmek için belge şekilleri arasında geçiş yapın.
-4. **MIME türlerini ayrıştırırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Desteklenmeyen veya tanınmayan içerik türleri için istisnaları dikkatli bir şekilde ele aldığınızdan emin olun.
-5. **Büyük veri kümelerinde performansı nasıl artırabilirim?**
-   - Belgeleri parçalar halinde işleyerek asenkron işlemeyi kullanın ve kaynak kullanımını optimize edin.
+
+**Desteklenmeyen MIME türlerini nasıl idare edebilirim?**  
+MIME türünün dönüştürülemediği durumları yönetmek için istisna işlemeyi kullanın.
+
+**Aspose.Words şifrelenmiş belgeleri işleyebilir mi?**  
+Evet, yerleşik şifreleme özelliklerini kullanarak şifrelenmiş dosyaları algılayabilir ve bunlarla çalışabilir.
+
+**Word belgelerinde resimlerin toplu işlenmesi için destek var mı?**  
+Görüntüleri çıkarmak ve kaydetmek basittir; toplu işlemleri verimli bir şekilde yönetmek için belge şekilleri arasında geçiş yapın.
+
+**MIME türlerini ayrıştırırken karşılaşılan yaygın sorunlar nelerdir?**  
+Desteklenmeyen veya tanınmayan içerik türleri için istisnaları dikkatli bir şekilde ele aldığınızdan emin olun.
+
+**Büyük veri kümelerinde performansı nasıl artırabilirim?**  
+Belgeleri parçalar halinde işleyerek asenkron işlemeyi kullanın ve kaynak kullanımını optimize edin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Words Python Belgeleri](https://reference.aspose.com/words/python-net/)

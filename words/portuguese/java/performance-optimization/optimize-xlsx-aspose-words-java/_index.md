@@ -158,16 +158,21 @@ Para otimizar o desempenho:
 Seguindo este guia, você aprendeu como compactar e dividir documentos do Word usando **Aspose.Words para Java**, tornando seus arquivos do Excel mais eficientes e organizados. Explore mais integrando esses recursos em sistemas maiores ou experimentando outros recursos do Aspose. Implemente essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Words para Java?**
-   - É uma biblioteca para gerenciar documentos do Word programaticamente, incluindo conversão para formatos XLSX.
-2. **Como lidar com arquivos grandes com o Aspose.Words?**
-   - Otimize o desempenho ajustando as configurações de recursos e agendando tarefas durante períodos de baixo uso.
-3. **Posso usar o Aspose.Words sem fazer uma compra?**
-   - Sim, por meio de licenças de teste para fins de avaliação.
-4. **Quais são os benefícios de dividir documentos em várias planilhas?**
-   - Melhora a legibilidade e a organização, especialmente para documentos grandes ou complexos.
-5. **Como funciona a detecção automática de data/hora na conversão XLSX?**
-   - O Aspose.Words reconhece e formata automaticamente datas/horas durante a conversão com base na análise de conteúdo.
+
+**Para que é usado o Aspose.Words para Java?**  
+É uma biblioteca para gerenciar documentos do Word programaticamente, incluindo conversão para formatos XLSX.
+
+**Como lidar com arquivos grandes com o Aspose.Words?**  
+Otimize o desempenho ajustando as configurações de recursos e agendando tarefas durante períodos de baixo uso.
+
+**Posso usar o Aspose.Words sem fazer uma compra?**  
+Sim, por meio de licenças de teste para fins de avaliação.
+
+**Quais são os benefícios de dividir documentos em várias planilhas?**  
+Melhora a legibilidade e a organização, especialmente para documentos grandes ou complexos.
+
+**Como funciona a detecção automática de data/hora na conversão XLSX?**  
+O Aspose.Words reconhece e formata automaticamente datas/horas durante a conversão com base na análise de conteúdo.
 
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose Words](https://reference.aspose.com/words/java/)

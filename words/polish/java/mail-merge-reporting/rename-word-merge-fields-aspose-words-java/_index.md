@@ -189,20 +189,20 @@ Zmiana nazw pól scalania w dokumentach Word przy użyciu Aspose.Words for Java 
 
 ## Sekcja FAQ
 
-1. **Które wersje Javy są kompatybilne z Aspose.Words?**
-   - Zalecany jest JDK 8 lub nowszy.
-   
-2. **Czy mogę zmieniać nazwy pól w istniejącym dokumencie Word?**
-   - Tak, wykonaj podane czynności, aby załadować i zmodyfikować dowolny istniejący dokument.
+**Które wersje Javy są kompatybilne z Aspose.Words?**  
+Zalecany jest JDK 8 lub nowszy.
 
-3. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Zoptymalizuj wydajność, minimalizując przechodzenie między węzłami i wykorzystując opcje oszczędzające pamięć.
+**Czy mogę zmieniać nazwy pól w istniejącym dokumencie Word?**  
+Tak, wykonaj podane czynności, aby załadować i zmodyfikować dowolny istniejący dokument.
 
-4. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words?**
-   - Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/words/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Zoptymalizuj wydajność, minimalizując przechodzenie między węzłami i wykorzystując opcje oszczędzające pamięć.
 
-5. **Co się stanie, jeśli podczas wdrażania wystąpią błędy?**
-   - Sprawdź oficjalne fora na [Wsparcie Aspose](https://forum.aspose.com/c/words/10) lub zapoznaj się ze wskazówkami dotyczącymi rozwiązywania problemów zawartymi w tym przewodniku.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words?**  
+Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/words/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Co się stanie, jeśli podczas wdrażania wystąpią błędy?**  
+Sprawdź oficjalne fora na [Wsparcie Aspose](https://forum.aspose.com/c/words/10) lub zapoznaj się ze wskazówkami dotyczącymi rozwiązywania problemów zawartymi w tym przewodniku.
 
 ## Zasoby
 

@@ -249,7 +249,8 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
 
 ## 常見問題部分
 
-1. **什麼是自訂郵件合併資料來源？**
-   - 這是 `IMailMergeDataSource` 允許您在 Aspose.Words 中使用自訂 Java 物件進行郵件合併。
-2. **如何處理郵件合併中的巢狀資料結構？**
-   - 使用 `getChildDataSource` 方法來有效管理層次關係。
+**什麼是自訂郵件合併資料來源？**  
+這是 `IMailMergeDataSource` 允許您在 Aspose.Words 中使用自訂 Java 物件進行郵件合併。
+
+**如何處理郵件合併中的巢狀資料結構？**  
+使用 `getChildDataSource` 方法來有效管理層次關係。

@@ -210,20 +210,20 @@ You've now explored how to harness Aspose.Words for Java to perform advanced mai
 
 ## FAQ Section
 
-1. **What is Aspose.Words for Java?**
-   - It's a library that provides extensive document processing capabilities in Java, including mail merge operations.
-   
-2. **How can I insert HTML into a mail merge field?**
-   - Use the `IFieldMergingCallback` interface to handle custom HTML insertion during the mail merge process.
+**What is Aspose.Words for Java?**  
+It's a library that provides extensive document processing capabilities in Java, including mail merge operations.
 
-3. **Can I use Aspose.Words for free?**
-   - Yes, you can get started with a free trial license for evaluation purposes.
+**How can I insert HTML into a mail merge field?**  
+Use the `IFieldMergingCallback` interface to handle custom HTML insertion during the mail merge process.
 
-4. **How do I insert an image from a URL into my document?**
-   - Use the `execute` method of the `MailMerge` class, providing the image bytes obtained from a stream corresponding to the URL.
+**Can I use Aspose.Words for free?**  
+Yes, you can get started with a free trial license for evaluation purposes.
 
-5. **What are some performance considerations when using Aspose.Words?**
-   - Manage document size and data loading effectively, and handle streams efficiently for optimal performance.
+**How do I insert an image from a URL into my document?**  
+Use the `execute` method of the `MailMerge` class, providing the image bytes obtained from a stream corresponding to the URL.
+
+**What are some performance considerations when using Aspose.Words?**  
+Manage document size and data loading effectively, and handle streams efficiently for optimal performance.
 
 ## Resources
 

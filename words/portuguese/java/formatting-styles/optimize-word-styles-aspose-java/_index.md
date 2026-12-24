@@ -151,16 +151,21 @@ Seguindo este tutorial, você aprendeu a utilizar o Aspose.Words para Java para 
 **Próximos passos**: Experimente essas técnicas em seus projetos e explore toda a gama de recursos do Aspose.Words.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com documentos grandes de forma eficiente?**
-   - Considere dividir documentos grandes em seções menores para processamento.
-2. **E se meus estilos ainda aparecerem após a limpeza?**
-   - Garanta que todas as instâncias onde os estilos são aplicados sejam removidas ou marcadas corretamente como não utilizadas.
-3. **Essas técnicas podem ser usadas com outros formatos de documento?**
-   - O Aspose.Words suporta vários formatos; no entanto, o gerenciamento de estilo pode variar ligeiramente entre eles.
-4. **Há algum impacto no desempenho ao remover estilos e listas?**
-   - Embora o processo possa consumir recursos de documentos grandes, ele acaba resultando em tamanhos de arquivo menores.
-5. **Como posso garantir a segurança do thread durante a manipulação de documentos?**
-   - Use mecanismos de sincronização ou threads separados para lidar com o acesso simultâneo a `Document` objetos.
+
+**Como lidar com documentos grandes de forma eficiente?**  
+Considere dividir documentos grandes em seções menores para processamento.
+
+**E se meus estilos ainda aparecerem após a limpeza?**  
+Garanta que todas as instâncias onde os estilos são aplicados sejam removidas ou marcadas corretamente como não utilizadas.
+
+**Essas técnicas podem ser usadas com outros formatos de documento?**  
+O Aspose.Words suporta vários formatos; no entanto, o gerenciamento de estilo pode variar ligeiramente entre eles.
+
+**Há algum impacto no desempenho ao remover estilos e listas?**  
+Embora o processo possa consumir recursos de documentos grandes, ele acaba resultando em tamanhos de arquivo menores.
+
+**Como posso garantir a segurança do thread durante a manipulação de documentos?**  
+Use mecanismos de sincronização ou threads separados para lidar com o acesso simultâneo a `Document` objetos.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Words](https://reference.aspose.com/words/java/)

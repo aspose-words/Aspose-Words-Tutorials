@@ -139,19 +139,19 @@ In dieser Anleitung haben Sie gelernt, Dokumentränder mit Aspose.Words für Jav
 
 ## FAQ-Bereich
 
-1. **Was ist der Standardlinienstil für Rahmen?**
+**Was ist der Standardlinienstil für Rahmen?**  
 Der Standardlinienstil ist `LineStyle.NONE`.
 
-2. **Wie kann ich die Farbe aller Rahmen in einem Dokument ändern?**
+**Wie kann ich die Farbe aller Rahmen in einem Dokument ändern?**  
 Iterieren Sie über die Grenzen jedes Absatzes und verwenden Sie `border.setColor()` um die gewünschte Farbe einzustellen.
 
-3. **Ist es möglich, nur bestimmte Ränder (z. B. links oder rechts) von Absätzen zu entfernen?**
+**Ist es möglich, nur bestimmte Ränder (z. B. links oder rechts) von Absätzen zu entfernen?**  
 Ja, greifen Sie auf einzelne Grenzen zu, indem Sie Methoden wie `getLeftBorder()` bevor Sie Änderungen vornehmen.
 
-4. **Was passiert, wenn das Dokument nach Randänderungen nicht richtig gespeichert wird?**
+**Was passiert, wenn das Dokument nach Randänderungen nicht richtig gespeichert wird?**  
 Stellen Sie sicher, dass der Ausgabeverzeichnispfad korrekt ist und dass Sie über Schreibberechtigungen dafür verfügen.
 
-5. **Kann ich Aspose.Words ohne Lizenz für kommerzielle Zwecke verwenden?**
+**Kann ich Aspose.Words ohne Lizenz für kommerzielle Zwecke verwenden?**  
 Für die kommerzielle Nutzung ist der Erwerb einer Volllizenz erforderlich, um Testbeschränkungen zu vermeiden.
 
 ## Ressourcen

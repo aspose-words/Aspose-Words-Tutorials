@@ -191,20 +191,20 @@ Redo att ta dina kunskaper vidare? Fördjupa dig genom att utforska våra omfatt
 
 ## FAQ-sektion
 
-1. **Vad är vertikal cellsammanslagning i Aspose.Words?**
-   - Vertikal cellsammanslagning kombinerar flera rader i en kolumn och skapar en större cell över dessa rader.
+**Vad är vertikal cellsammanslagning i Aspose.Words?**  
+Vertikal cellsammanslagning kombinerar flera rader i en kolumn och skapar en större cell över dessa rader.
 
-2. **Hur ställer jag in utfyllnad för tabellceller i Python med hjälp av Aspose.Words?**
-   - Använda `builder.cell_format.set_paddings(left, top, right, bottom)` för att ange utfyllnader i punkter.
+**Hur ställer jag in utfyllnad för tabellceller i Python med hjälp av Aspose.Words?**  
+Använda `builder.cell_format.set_paddings(left, top, right, bottom)` för att ange utfyllnader i punkter.
 
-3. **Kan jag sammanfoga både horisontellt och vertikalt samtidigt?**
-   - Ja, genom att ställa in lämpliga cellformategenskaper för horisontella och vertikala sammanfogningar i ordning.
+**Kan jag sammanfoga både horisontellt och vertikalt samtidigt?**  
+Ja, genom att ställa in lämpliga cellformategenskaper för horisontella och vertikala sammanfogningar i ordning.
 
-4. **Vilka är några vanliga problem med tabellsammanslagning?**
-   - Säkerställ korrekt rad- och cellavslutning (`end_row()`, `end_table()`) för att undvika oväntat beteende.
+**Vilka är några vanliga problem med tabellsammanslagning?**  
+Säkerställ korrekt rad- och cellavslutning (`end_row()`, `end_table()`) för att undvika oväntat beteende.
 
-5. **Hur optimerar jag prestandan vid bearbetning av stora dokument?**
-   - Profilera din applikation, använd effektiva datahanteringstekniker och minimera onödiga operationer.
+**Hur optimerar jag prestandan vid bearbetning av stora dokument?**  
+Profilera din applikation, använd effektiva datahanteringstekniker och minimera onödiga operationer.
 
 ## Resurser
 - [Aspose.Words-dokumentation](https://reference.aspose.com/words/python-net/)

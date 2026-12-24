@@ -151,16 +151,21 @@ Door deze tutorial te volgen, heb je geleerd hoe je Aspose.Words voor Java kunt 
 **Volgende stappen**Experimenteer met deze technieken in uw projecten en ontdek het volledige scala aan mogelijkheden van Aspose.Words.
 
 ## FAQ-sectie
-1. **Hoe verwerk ik grote documenten efficiënt?**
-   - Overweeg om grote documenten voor verwerking op te delen in kleinere delen.
-2. **Wat als mijn stijlen na het opschonen nog steeds worden weergegeven?**
-   - Zorg ervoor dat alle instanties waar stijlen zijn toegepast, zijn verwijderd of correct zijn gemarkeerd als ongebruikt.
-3. **Kunnen deze technieken worden gebruikt met andere documentformaten?**
-   - Aspose.Words ondersteunt verschillende formaten; het stijlbeheer kan echter per formaat verschillen.
-4. **Heeft het verwijderen van stijlen en lijsten invloed op de prestaties?**
-   - Hoewel het proces bronnen kan verbruiken bij grote documenten, resulteert het uiteindelijk in kleinere bestandsgroottes.
-5. **Hoe kan ik de veiligheid van threads garanderen tijdens het bewerken van documenten?**
-   - Gebruik synchronisatiemechanismen of afzonderlijke threads om gelijktijdige toegang tot `Document` objecten.
+
+**Hoe verwerk ik grote documenten efficiënt?**  
+Overweeg om grote documenten voor verwerking op te delen in kleinere delen.
+
+**Wat als mijn stijlen na het opschonen nog steeds worden weergegeven?**  
+Zorg ervoor dat alle instanties waar stijlen zijn toegepast, zijn verwijderd of correct zijn gemarkeerd als ongebruikt.
+
+**Kunnen deze technieken worden gebruikt met andere documentformaten?**  
+Aspose.Words ondersteunt verschillende formaten; het stijlbeheer kan echter per formaat verschillen.
+
+**Heeft het verwijderen van stijlen en lijsten invloed op de prestaties?**  
+Hoewel het proces bronnen kan verbruiken bij grote documenten, resulteert het uiteindelijk in kleinere bestandsgroottes.
+
+**Hoe kan ik de veiligheid van threads garanderen tijdens het bewerken van documenten?**  
+Gebruik synchronisatiemechanismen of afzonderlijke threads om gelijktijdige toegang tot `Document` objecten.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Words Java-referentie](https://reference.aspose.com/words/java/)

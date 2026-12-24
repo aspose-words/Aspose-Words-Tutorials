@@ -164,16 +164,21 @@ Experimente con funcionalidades adicionales de Aspose.Words y explore las posibi
 **Llamada a la acción:** ¡Pruebe implementar las soluciones analizadas en esta guía en sus proyectos y vea cómo agilizan sus tareas de manejo de documentos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar documentos grandes de manera eficiente?**
-   - Utilice técnicas que hagan un uso eficiente de la memoria, como procesar las secciones de forma independiente.
-2. **¿Qué pasa si la numeración de mi fuente no coincide con el resultado esperado?**
-   - Verifique nuevamente la configuración del formato de importación y asegúrese de que las listas estén formateadas correctamente en los documentos de origen.
-3. **¿Puedo insertar varios marcadores a la vez?**
-   - Sí, itere sobre una lista de nombres de marcadores para insertar varias piezas de contenido.
-4. **¿Aspose.Words se puede utilizar de forma gratuita para proyectos comerciales?**
-   - Hay una licencia de prueba disponible, pero se requiere una compra para uso comercial sin limitaciones.
-5. **¿Cómo puedo solucionar errores de importación en listas?**
-   - Verifique que todos los nodos importados mantengan correctamente sus relaciones padre-hijo.
+
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Utilice técnicas que hagan un uso eficiente de la memoria, como procesar las secciones de forma independiente.
+
+**¿Qué pasa si la numeración de mi fuente no coincide con el resultado esperado?**  
+Verifique nuevamente la configuración del formato de importación y asegúrese de que las listas estén formateadas correctamente en los documentos de origen.
+
+**¿Puedo insertar varios marcadores a la vez?**  
+Sí, itere sobre una lista de nombres de marcadores para insertar varias piezas de contenido.
+
+**¿Aspose.Words se puede utilizar de forma gratuita para proyectos comerciales?**  
+Hay una licencia de prueba disponible, pero se requiere una compra para uso comercial sin limitaciones.
+
+**¿Cómo puedo solucionar errores de importación en listas?**  
+Verifique que todos los nodos importados mantengan correctamente sus relaciones padre-hijo.
 
 ## Recursos
 - [Documentación de Aspose.Words](https://reference.aspose.com/words/python-net/)

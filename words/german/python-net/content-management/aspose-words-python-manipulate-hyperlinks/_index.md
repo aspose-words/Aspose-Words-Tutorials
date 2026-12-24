@@ -256,20 +256,20 @@ Sie beherrschen nun die effiziente Bearbeitung von Word-Hyperlinks mit Aspose.Wo
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.Words für Python?**
-   - Es wird zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von Word-Dokumenten verwendet.
+**Was ist die Hauptverwendung von Aspose.Words für Python?**  
+Es wird zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von Word-Dokumenten verwendet.
 
-2. **Kann ich andere Feldtypen mit ähnlichen Methoden ändern?**
-   - Ja, Sie können diese Techniken anpassen, um verschiedene Feldtypen zu verarbeiten, indem Sie die Knotenauswahlkriterien anpassen.
+**Kann ich andere Feldtypen mit ähnlichen Methoden ändern?**  
+Ja, Sie können diese Techniken anpassen, um verschiedene Feldtypen zu verarbeiten, indem Sie die Knotenauswahlkriterien anpassen.
 
-3. **Wie verwalte ich große Dokumente mit Aspose.Words?**
-   - Gehen Sie bei der Datenverarbeitung effizient vor und verarbeiten Sie Dokumente bei Bedarf in kleineren Abschnitten.
+**Wie verwalte ich große Dokumente mit Aspose.Words?**  
+Gehen Sie bei der Datenverarbeitung effizient vor und verarbeiten Sie Dokumente bei Bedarf in kleineren Abschnitten.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Hyperlinks, die ich gleichzeitig bearbeiten kann?**
-   - Es gibt keine inhärente Begrenzung, aber die Leistung kann je nach Dokumentgröße und Systemressourcen variieren.
+**Gibt es eine Begrenzung für die Anzahl der Hyperlinks, die ich gleichzeitig bearbeiten kann?**  
+Es gibt keine inhärente Begrenzung, aber die Leistung kann je nach Dokumentgröße und Systemressourcen variieren.
 
-5. **Was soll ich tun, wenn meine Lizenz abläuft?**
-   - Erneuern Sie Ihre Lizenz über Aspose, um weiterhin uneingeschränkt auf alle Funktionen zugreifen zu können.
+**Was soll ich tun, wenn meine Lizenz abläuft?**  
+Erneuern Sie Ihre Lizenz über Aspose, um weiterhin uneingeschränkt auf alle Funktionen zugreifen zu können.
 
 ## Ressourcen
 

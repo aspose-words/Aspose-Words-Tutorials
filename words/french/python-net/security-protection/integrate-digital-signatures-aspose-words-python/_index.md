@@ -158,21 +158,21 @@ Pour explorer davantage les capacités d'Aspose.Words, envisagez de plonger plus
 
 ## Section FAQ
 
-1. **Comment résoudre les erreurs de certificat ?**
-   - Assurez-vous que le chemin de votre certificat est correct et accessible.
-   - Vérifiez que le mot de passe fourni correspond à celui utilisé pour le certificat numérique.
+**Comment résoudre les erreurs de certificat ?**  
+Assurez-vous que le chemin de votre certificat est correct et accessible.
+- Vérifiez que le mot de passe fourni correspond à celui utilisé pour le certificat numérique.
 
-2. **Aspose.Words peut-il gérer plusieurs signatures dans un document ?**
-   - Oui, vous pouvez insérer plusieurs lignes de signature en utilisant différents `person_id` valeurs pour différencier les signataires.
+**Aspose.Words peut-il gérer plusieurs signatures dans un document ?**  
+Oui, vous pouvez insérer plusieurs lignes de signature en utilisant différents `person_id` valeurs pour différencier les signataires.
 
-3. **Quelles sont les limites de la version d’essai gratuite ?**
-   - La version d'essai gratuite peut imposer des restrictions sur la taille du document ou la fréquence de signature.
+**Quelles sont les limites de la version d’essai gratuite ?**  
+La version d'essai gratuite peut imposer des restrictions sur la taille du document ou la fréquence de signature.
 
-4. **Comment personnaliser l’apparence d’une ligne de signature numérique ?**
-   - Utiliser des propriétés supplémentaires dans `SignatureLineOptions` pour ajuster les polices, les couleurs et d'autres éléments visuels.
+**Comment personnaliser l’apparence d’une ligne de signature numérique ?**  
+Utiliser des propriétés supplémentaires dans `SignatureLineOptions` pour ajuster les polices, les couleurs et d'autres éléments visuels.
 
-5. **Est-il possible de révoquer une signature numérique ?**
-   - Les signatures numériques sont conçues pour être inviolables ; leur révocation implique généralement la création d'une nouvelle version du document avec un contenu mis à jour.
+**Est-il possible de révoquer une signature numérique ?**  
+Les signatures numériques sont conçues pour être inviolables ; leur révocation implique généralement la création d'une nouvelle version du document avec un contenu mis à jour.
 
 ## Ressources
 

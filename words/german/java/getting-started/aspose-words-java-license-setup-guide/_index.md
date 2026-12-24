@@ -136,20 +136,21 @@ Durch die Beherrschung dieser Methoden können Sie die Einrichtung von Aspose.Wo
 Bereit für mehr? Entdecken Sie weitere Anwendungen, indem Sie Aspose.Words in andere Systeme integrieren und die Leistung für die Verarbeitung umfangreicher Dokumente optimieren.
 
 ## FAQ-Bereich
-1. **Was passiert, wenn ein Lizenzausnahmefehler auftritt?**
-   - Stellen Sie sicher, dass die Lizenzdatei korrekt in zugänglichen Verzeichnissen abgelegt oder korrekt über Streams übergeben wird.
-   
-2. **Kann ich mehrere Lizenzen in einem Projekt verwenden?**
-   - Ja, aber verwalten Sie sie sorgfältig, um Konflikte zu vermeiden und die Einhaltung der Aspose-Lizenzbedingungen sicherzustellen.
 
-3. **Wie gehe ich mit dem Ablauf einer vorübergehenden Lizenz um?**
-   - Erneuern Sie Ihre Lizenz vor Ablauf über die Aspose-Website, um die volle Funktionalität aufrechtzuerhalten.
+**Was passiert, wenn ein Lizenzausnahmefehler auftritt?**  
+Stellen Sie sicher, dass die Lizenzdatei korrekt in zugänglichen Verzeichnissen abgelegt oder korrekt über Streams übergeben wird.
 
-4. **Gibt es eine Möglichkeit, programmgesteuert zu überprüfen, ob eine Lizenz gültig ist?**
-   - Verwenden Sie die Ausnahmebehandlung um `setLicense` Methoden zum Erkennen und Beheben von Problemen.
+**Kann ich mehrere Lizenzen in einem Projekt verwenden?**  
+Ja, aber verwalten Sie sie sorgfältig, um Konflikte zu vermeiden und die Einhaltung der Aspose-Lizenzbedingungen sicherzustellen.
 
-5. **Kann ich Aspose.Words in Cloud-Dienste integrieren?**
-   - Absolut! Nutzen Sie die API-Flexibilität, um verschiedene Cloud-Plattformen für das Dokumentenmanagement zu verbinden.
+**Wie gehe ich mit dem Ablauf einer vorübergehenden Lizenz um?**  
+Erneuern Sie Ihre Lizenz vor Ablauf über die Aspose-Website, um die volle Funktionalität aufrechtzuerhalten.
+
+**Gibt es eine Möglichkeit, programmgesteuert zu überprüfen, ob eine Lizenz gültig ist?**  
+Verwenden Sie die Ausnahmebehandlung um `setLicense` Methoden zum Erkennen und Beheben von Problemen.
+
+**Kann ich Aspose.Words in Cloud-Dienste integrieren?**  
+Absolut! Nutzen Sie die API-Flexibilität, um verschiedene Cloud-Plattformen für das Dokumentenmanagement zu verbinden.
 
 ## Ressourcen
 - [Aspose.Words-Dokumentation](https://reference.aspose.com/words/java/)

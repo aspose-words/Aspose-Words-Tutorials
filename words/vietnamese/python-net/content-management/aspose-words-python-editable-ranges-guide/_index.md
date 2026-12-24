@@ -143,16 +143,20 @@ Khám phá các tính năng nâng cao hơn của Aspose.Words hoặc tích hợp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phạm vi có thể chỉnh sửa là gì?**
-   - Phạm vi có thể chỉnh sửa cho phép chỉnh sửa các phần cụ thể trong tài liệu được bảo vệ.
-2. **Tôi có thể tạo nhiều phạm vi lồng nhau không?**
-   - Có, Aspose.Words hỗ trợ lồng nhau các phạm vi cho các tình huống chỉnh sửa phức tạp.
-3. **Làm thế nào để xử lý các ngoại lệ trong phạm vi có thể chỉnh sửa?**
-   - Sử dụng cơ chế xử lý ngoại lệ của Python để quản lý các cấu trúc không chính xác.
-4. **Có những tùy chọn cấp phép nào cho Aspose.Words?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và giấy phép mua đầy đủ.
-5. **Có ảnh hưởng gì đến hiệu suất khi sử dụng phạm vi có thể chỉnh sửa không?**
-   - Hiệu suất nhìn chung là hiệu quả, nhưng hãy luôn theo dõi việc sử dụng tài nguyên trong các tài liệu lớn.
+**Phạm vi có thể chỉnh sửa là gì?**  
+Phạm vi có thể chỉnh sửa cho phép chỉnh sửa các phần cụ thể trong tài liệu được bảo vệ.
+
+**Tôi có thể tạo nhiều phạm vi lồng nhau không?**  
+Có, Aspose.Words hỗ trợ lồng nhau các phạm vi cho các tình huống chỉnh sửa phức tạp.
+
+**Làm thế nào để xử lý các ngoại lệ trong phạm vi có thể chỉnh sửa?**  
+Sử dụng cơ chế xử lý ngoại lệ của Python để quản lý các cấu trúc không chính xác.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Words?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và giấy phép mua đầy đủ.
+
+**Có ảnh hưởng gì đến hiệu suất khi sử dụng phạm vi có thể chỉnh sửa không?**  
+Hiệu suất nhìn chung là hiệu quả, nhưng hãy luôn theo dõi việc sử dụng tài nguyên trong các tài liệu lớn.
 
 ## Tài nguyên
 

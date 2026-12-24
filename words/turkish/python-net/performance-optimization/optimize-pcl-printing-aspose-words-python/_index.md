@@ -155,20 +155,21 @@ Bu özellikleri Aspose.Words for Python ile ustalaşarak PCL yazdırma süreçle
 Bu yetenekleri belge yönetim sistemlerinize entegre ederek ve özel ihtiyaçlarınıza uyacak şekilde ek ayarlar deneyerek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Words için lisans nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Geçici olanlar da dahil olmak üzere çeşitli lisanslar edinmek.
 
-2. **Aspose.Words'ü ticari projelerimde kullanabilir miyim?**
-   - Evet, geçerli bir lisansla ticari olarak kullanabilirsiniz.
+**Aspose.Words için lisans nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Geçici olanlar da dahil olmak üzere çeşitli lisanslar edinmek.
 
-3. **Aspose.Words PCL yazdırma için hangi dosya formatlarını destekler?**
-   - DOCX, PDF ve daha fazlası gibi birden fazla belge formatını destekler.
+**Aspose.Words'ü ticari projelerimde kullanabilir miyim?**  
+Evet, geçerli bir lisansla ticari olarak kullanabilirsiniz.
 
-4. **Yazdırma sırasında yazı tipi sorunlarını nasıl çözebilirim?**
-   - Kullanılamayan yazı tiplerini etkili bir şekilde yönetmek için yedek yazı tiplerini veya yazıcı yazı tipi ikamesini kullanın.
+**Aspose.Words PCL yazdırma için hangi dosya formatlarını destekler?**  
+DOCX, PDF ve daha fazlası gibi birden fazla belge formatını destekler.
 
-5. **Rasterleştirme kaynak yoğun bir işlem midir?**
-   - Karmaşık belgeler için kaynak yoğun olabilse de, öğe karmaşıklığını optimize etmek bu sorunun hafifletilmesine yardımcı olur.
+**Yazdırma sırasında yazı tipi sorunlarını nasıl çözebilirim?**  
+Kullanılamayan yazı tiplerini etkili bir şekilde yönetmek için yedek yazı tiplerini veya yazıcı yazı tipi ikamesini kullanın.
+
+**Rasterleştirme kaynak yoğun bir işlem midir?**  
+Karmaşık belgeler için kaynak yoğun olabilse de, öğe karmaşıklığını optimize etmek bu sorunun hafifletilmesine yardımcı olur.
 
 ## Kaynaklar
 - [Aspose.Words Belgeleri](https://reference.aspose.com/words/python-net/)

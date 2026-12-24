@@ -161,16 +161,20 @@ Este tutorial abordou como remover e personalizar bordas de parágrafos com efic
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Words para Python?**
-   - Uma biblioteca poderosa para gerenciar documentos do Word em aplicativos Python.
-2. **Como instalo o Aspose.Words para Python?**
-   - Usar `pip install aspose-words` para adicioná-lo ao seu ambiente.
-3. **Posso personalizar bordas somente em documentos existentes?**
-   - Sim, e você também pode criar novos documentos com bordas personalizadas do zero.
-4. **O que devo fazer se as bordas não aparecerem após a personalização?**
-   - Verifique novamente suas configurações de estilo e cor; certifique-se de que elas estejam aplicadas corretamente dentro do loop.
-5. **Existe algum custo associado ao uso do Aspose.Words para Python?**
-   - Você pode começar com um teste gratuito, mas uma licença é necessária para uso prolongado além desse período.
+**O que é Aspose.Words para Python?**  
+Uma biblioteca poderosa para gerenciar documentos do Word em aplicativos Python.
+
+**Como instalo o Aspose.Words para Python?**  
+Usar `pip install aspose-words` para adicioná-lo ao seu ambiente.
+
+**Posso personalizar bordas somente em documentos existentes?**  
+Sim, e você também pode criar novos documentos com bordas personalizadas do zero.
+
+**O que devo fazer se as bordas não aparecerem após a personalização?**  
+Verifique novamente suas configurações de estilo e cor; certifique-se de que elas estejam aplicadas corretamente dentro do loop.
+
+**Existe algum custo associado ao uso do Aspose.Words para Python?**  
+Você pode começar com um teste gratuito, mas uma licença é necessária para uso prolongado além desse período.
 
 ## Recursos
 - **Documentação**: [Aspose.Words para Python](https://reference.aspose.com/words/python-net/)

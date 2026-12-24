@@ -182,20 +182,21 @@ In deze uitgebreide handleiding heb je geleerd hoe je tabellen in Word-documente
 Om je vaardigheden verder te ontwikkelen, kun je meer functies van Aspose.Words verkennen en deze technieken integreren in grotere projecten. Klaar om je nieuwe kennis in de praktijk te brengen? Probeer deze oplossingen eens in je volgende Java-project!
 
 ## FAQ-sectie (H2)
-1. **Hoe ga ik om met grote Word-documenten met veel tabellen?**
-   - Optimaliseer door batchbewerkingen uit te voeren en verminder zo de frequentie van het opslaan van documenten.
 
-2. **Kan Aspose.Words andere elementen, zoals afbeeldingen of headers, manipuleren?**
-   - Ja, het biedt uitgebreide functionaliteit voor het bewerken van verschillende documentonderdelen.
+**Hoe ga ik om met grote Word-documenten met veel tabellen?**  
+Optimaliseer door batchbewerkingen uit te voeren en verminder zo de frequentie van het opslaan van documenten.
 
-3. **Wat als ik meerdere kolommen tegelijk moet invoegen?**
-   - Voer een lus uit door de gewenste kolomindices en pas deze toe `insertColumnBefore` iteratief.
+**Kan Aspose.Words andere elementen, zoals afbeeldingen of headers, manipuleren?**  
+Ja, het biedt uitgebreide functionaliteit voor het bewerken van verschillende documentonderdelen.
 
-4. **Is er ondersteuning voor verschillende bestandsformaten?**
-   - Aspose.Words ondersteunt meerdere formaten, waaronder DOCX, PDF, HTML en meer.
+**Wat als ik meerdere kolommen tegelijk moet invoegen?**  
+Voer een lus uit door de gewenste kolomindices en pas deze toe `insertColumnBefore` iteratief.
 
-5. **Hoe los ik problemen op met de opmaak van tabelcellen na bewerking?**
-   - Zorg ervoor dat elke cel na bewerking correct is opgemaakt door eventuele benodigde stijlen opnieuw toe te passen.
+**Is er ondersteuning voor verschillende bestandsformaten?**  
+Aspose.Words ondersteunt meerdere formaten, waaronder DOCX, PDF, HTML en meer.
+
+**Hoe los ik problemen op met de opmaak van tabelcellen na bewerking?**  
+Zorg ervoor dat elke cel na bewerking correct is opgemaakt door eventuele benodigde stijlen opnieuw toe te passen.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/words/java/)

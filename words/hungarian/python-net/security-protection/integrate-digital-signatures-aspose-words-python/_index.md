@@ -158,21 +158,21 @@ Az Aspose.Words képességeinek további felfedezéséhez érdemes mélyebben be
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg a tanúsítványhibákat?**
-   - Győződjön meg arról, hogy a tanúsítvány elérési útja helyes és elérhető.
-   - Ellenőrizze, hogy a megadott jelszó megegyezik-e a digitális tanúsítványhoz használt jelszóval.
+**Hogyan oldhatom meg a tanúsítványhibákat?**  
+Győződjön meg arról, hogy a tanúsítvány elérési útja helyes és elérhető.
+- Ellenőrizze, hogy a megadott jelszó megegyezik-e a digitális tanúsítványhoz használt jelszóval.
 
-2. **Az Aspose.Words képes több aláírást kezelni egy dokumentumban?**
-   - Igen, több aláírási sort is beszúrhat különböző `person_id` értékek az aláírók megkülönböztetésére.
+**Az Aspose.Words képes több aláírást kezelni egy dokumentumban?**  
+Igen, több aláírási sort is beszúrhat különböző `person_id` értékek az aláírók megkülönböztetésére.
 
-3. **Milyen korlátai vannak az ingyenes próbaverziónak?**
-   - Az ingyenes próbaverzió korlátozásokat tartalmazhat a dokumentum méretére vagy az aláírások gyakoriságára vonatkozóan.
+**Milyen korlátai vannak az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzió korlátozásokat tartalmazhat a dokumentum méretére vagy az aláírások gyakoriságára vonatkozóan.
 
-4. **Hogyan szabhatom testre a digitális aláírás sorának megjelenését?**
-   - További tulajdonságok használata belül `SignatureLineOptions` a betűtípusok, színek és egyéb vizuális elemek beállításához.
+**Hogyan szabhatom testre a digitális aláírás sorának megjelenését?**  
+További tulajdonságok használata belül `SignatureLineOptions` a betűtípusok, színek és egyéb vizuális elemek beállításához.
 
-5. **Lehetséges visszavonni egy digitális aláírást?**
-   - A digitális aláírások úgy vannak kialakítva, hogy a jogosulatlan beavatkozást biztosítsák; visszavonásuk jellemzően egy új, frissített tartalommal rendelkező dokumentumverzió létrehozását jelenti.
+**Lehetséges visszavonni egy digitális aláírást?**  
+A digitális aláírások úgy vannak kialakítva, hogy a jogosulatlan beavatkozást biztosítsák; visszavonásuk jellemzően egy új, frissített tartalommal rendelkező dokumentumverzió létrehozását jelenti.
 
 ## Erőforrás
 

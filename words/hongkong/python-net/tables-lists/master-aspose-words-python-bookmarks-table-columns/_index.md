@@ -134,9 +134,12 @@ Aspose.Words 在刪除書籤方面提供的靈活性可讓您根據需要定位�
 - 探索將 Aspose.Words 整合到更大的應用程式中，以實現自動化文件工作流程。
 **號召性用語：** 在您的下一個專案中實施這些技術，親身體驗其好處！
 ## 常見問題部分
-1. **如何安裝 Aspose.Words for Python？**
-   - 使用安裝 `pip install aspose-words`。
-2. **書籤可以與其他文件格式一起使用嗎？**
-   - 是的，Aspose.Words 支援多種格式，包括 DOCX 和 PDF。
-3. **表格列書籤有哪些限制？**
-   - 它們只能在具有明確定義的行和列的表格中使用。
+
+**如何安裝 Aspose.Words for Python？**  
+使用安裝 `pip install aspose-words`。
+
+**書籤可以與其他文件格式一起使用嗎？**  
+是的，Aspose.Words 支援多種格式，包括 DOCX 和 PDF。
+
+**表格列書籤有哪些限制？**  
+它們只能在具有明確定義的行和列的表格中使用。

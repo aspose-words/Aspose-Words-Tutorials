@@ -120,16 +120,20 @@ Farklı yapılandırmaları deneyin ve Aspose.Words'ün ek özelliklerini keşfe
 
 ## SSS Bölümü
 
-1. **Aspose.Words nedir?**
-   - Python da dahil olmak üzere çeşitli dillerde Word belgelerini programlı olarak yönetmeye yarayan bir kütüphane.
-2. **UTF-8 algılama metin yüklemeyi nasıl iyileştirir?**
-   - Değişken uzunluktaki kodlama şemalarını tanıyarak çok dilli ve özel karakterlerin doğru bir şekilde temsil edilmesini sağlar.
-3. **Aspose.Words'ü ücretsiz kullanabilir miyim?**
-   - Evet, deneme sürümü mevcuttur. Tam yetenekleri keşfetmek için geçici bir lisans başvurusunda bulunabilirsiniz.
-4. **Aspose.Words hangi dosya formatlarını destekler?**
-   - RTF'nin yanı sıra DOCX, PDF, HTML ve daha fazlasını destekler.
-5. **Belgelerimdeki kodlama sorunlarını nasıl giderebilirim?**
-   - Doğrulayın `recognize_utf8_text` Kodlama tanımayı etkileyebilecek özel karakterleri ayarlayın ve kontrol edin.
+**Aspose.Words nedir?**  
+Python da dahil olmak üzere çeşitli dillerde Word belgelerini programlı olarak yönetmeye yarayan bir kütüphane.
+
+**UTF-8 algılama metin yüklemeyi nasıl iyileştirir?**  
+Değişken uzunluktaki kodlama şemalarını tanıyarak çok dilli ve özel karakterlerin doğru bir şekilde temsil edilmesini sağlar.
+
+**Aspose.Words'ü ücretsiz kullanabilir miyim?**  
+Evet, deneme sürümü mevcuttur. Tam yetenekleri keşfetmek için geçici bir lisans başvurusunda bulunabilirsiniz.
+
+**Aspose.Words hangi dosya formatlarını destekler?**  
+RTF'nin yanı sıra DOCX, PDF, HTML ve daha fazlasını destekler.
+
+**Belgelerimdeki kodlama sorunlarını nasıl giderebilirim?**  
+Doğrulayın `recognize_utf8_text` Kodlama tanımayı etkileyebilecek özel karakterleri ayarlayın ve kontrol edin.
 
 ## Kaynaklar
 - [Aspose.Words Python Belgeleri](https://reference.aspose.com/words/python-net/)

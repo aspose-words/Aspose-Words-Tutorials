@@ -165,20 +165,20 @@ Pronto para implementar essas soluções? Mergulhe em nossas [documentação](ht
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma lista de roteamento em documentos do Word?**
-   - Uma lista de encaminhamento rastreia o processo de aprovação de um documento registrando quem o revisou ou modificou.
+**O que é uma lista de roteamento em documentos do Word?**  
+Uma lista de encaminhamento rastreia o processo de aprovação de um documento registrando quem o revisou ou modificou.
 
-2. **Como posso garantir que o caminho da minha pasta temporária seja válido em Python?**
-   - Usar `os.makedirs()` com `exist_ok=True` para criar diretórios caso eles não existam, garantindo que o caminho especificado seja sempre válido.
+**Como posso garantir que o caminho da minha pasta temporária seja válido em Python?**  
+Usar `os.makedirs()` com `exist_ok=True` para criar diretórios caso eles não existam, garantindo que o caminho especificado seja sempre válido.
 
-3. **Posso remover a proteção por senha de um documento do Word usando o Aspose.Words?**
-   - Sim, carregando o documento com sua senha atual e salvando-o sem definir uma nova.
+**Posso remover a proteção por senha de um documento do Word usando o Aspose.Words?**  
+Sim, carregando o documento com sua senha atual e salvando-o sem definir uma nova.
 
-4. **Quais são os benefícios de compactar metarquivos em documentos?**
-   - A compactação de metarquivos reduz o tamanho do arquivo, o que pode ser benéfico para uma transmissão mais rápida em redes e redução das necessidades de armazenamento.
+**Quais são os benefícios de compactar metarquivos em documentos?**  
+A compactação de metarquivos reduz o tamanho do arquivo, o que pode ser benéfico para uma transmissão mais rápida em redes e redução das necessidades de armazenamento.
 
-5. **Como gerenciar licenças para o Aspose.Words de forma eficaz?**
-   - Verifique regularmente o status da sua licença pelo portal Aspose e renove ou atualize conforme necessário para manter o acesso ininterrupto aos recursos.
+**Como gerenciar licenças para o Aspose.Words de forma eficaz?**  
+Verifique regularmente o status da sua licença pelo portal Aspose e renove ou atualize conforme necessário para manter o acesso ininterrupto aos recursos.
 
 ## Recursos
 

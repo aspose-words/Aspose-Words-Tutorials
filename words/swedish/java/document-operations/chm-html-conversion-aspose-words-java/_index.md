@@ -142,20 +142,21 @@ Du har nu en komplett, produktionsklar metod för att **konvertera CHM till HTML
 Redo att konvertera? Implementera den här lösningen i ditt nästa projekt och effektivisera din dokumentationsprocess!
 
 ## FAQ-avsnitt
-1. **Vad är skillnaden mellan CHM- och HTML-filformat?**
-- CHM-filer (Compiled HTML Help) är binära behållare för hjälpdokumentation, medan HTML-filer är webbsidor i vanlig text som renderas av webbläsare.
 
-2. **Hur hanterar jag trasiga länkar efter konvertering?**
-- Se till att `ChmLoadOptions.setOriginalFileName` matchar det ursprungliga CHM-filnamnet; detta håller länkreferenserna intakta.
+**Vad är skillnaden mellan CHM- och HTML-filformat?**  
+CHM-filer (Compiled HTML Help) är binära behållare för hjälpdokumentation, medan HTML-filer är webbsidor i vanlig text som renderas av webbläsare.
 
-3. **Kan Aspose.Words konvertera andra filformat förutom CHM och HTML?**
-- Ja, det stöder många format inklusive DOCX, PDF och mer. Se [Aspose.Words-dokumentationen](https://reference.aspose.com/words/java/) för en fullständig lista.
+**Hur hanterar jag trasiga länkar efter konvertering?**  
+Se till att `ChmLoadOptions.setOriginalFileName` matchar det ursprungliga CHM-filnamnet; detta håller länkreferenserna intakta.
 
-4. **Finns det en gräns för storleken på dokument som Aspose.Words kan hantera?**
-- Biblioteket är robust, men extremt stora filer kan kräva ytterligare minne eller serversidesbehandling.
+**Kan Aspose.Words konvertera andra filformat förutom CHM och HTML?**  
+Ja, det stöder många format inklusive DOCX, PDF och mer. Se [Aspose.Words-dokumentationen](https://reference.aspose.com/words/java/) för en fullständig lista.
 
-5. **Hur köper jag en licens för Aspose.Words?**
-- Besök [Asposes köpsida](https://purchase.aspose.com/buy) för licensalternativ och priser.
+**Finns det en gräns för storleken på dokument som Aspose.Words kan hantera?**  
+Biblioteket är robust, men extremt stora filer kan kräva ytterligare minne eller serversidesbehandling.
+
+**Hur köper jag en licens för Aspose.Words?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för licensalternativ och priser.
 
 ## Resurser
 - **Dokumentation**: Utforska vidare på [Aspose.Words Java Reference](https://reference.aspose.com/words/java/)

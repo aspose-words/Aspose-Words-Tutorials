@@ -158,21 +158,21 @@ Para explorar más a fondo las capacidades de Aspose.Words, considere profundiza
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar errores de certificado?**
-   - Asegúrese de que la ruta de su certificado sea correcta y accesible.
-   - Verifique que la contraseña proporcionada coincida con la utilizada para el certificado digital.
+**¿Cómo puedo solucionar errores de certificado?**  
+Asegúrese de que la ruta de su certificado sea correcta y accesible.
+- Verifique que la contraseña proporcionada coincida con la utilizada para el certificado digital.
 
-2. **¿Puede Aspose.Words manejar múltiples firmas en un documento?**
-   - Sí, puedes insertar varias líneas de firma usando diferentes `person_id` Valores para diferenciar entre firmantes.
+**¿Puede Aspose.Words manejar múltiples firmas en un documento?**  
+Sí, puedes insertar varias líneas de firma usando diferentes `person_id` Valores para diferenciar entre firmantes.
 
-3. **¿Cuáles son las limitaciones de la versión de prueba gratuita?**
-   - La versión de prueba gratuita puede imponer restricciones en el tamaño del documento o la frecuencia de firma.
+**¿Cuáles son las limitaciones de la versión de prueba gratuita?**  
+La versión de prueba gratuita puede imponer restricciones en el tamaño del documento o la frecuencia de firma.
 
-4. **¿Cómo personalizo la apariencia de una línea de firma digital?**
-   - Utilice propiedades adicionales dentro `SignatureLineOptions` para ajustar fuentes, colores y otros elementos visuales.
+**¿Cómo personalizo la apariencia de una línea de firma digital?**  
+Utilice propiedades adicionales dentro `SignatureLineOptions` para ajustar fuentes, colores y otros elementos visuales.
 
-5. **¿Es posible revocar una firma digital?**
-   - Las firmas digitales están diseñadas para ser a prueba de manipulaciones; revocarlas generalmente implica crear una nueva versión del documento con contenido actualizado.
+**¿Es posible revocar una firma digital?**  
+Las firmas digitales están diseñadas para ser a prueba de manipulaciones; revocarlas generalmente implica crear una nueva versión del documento con contenido actualizado.
 
 ## Recursos
 

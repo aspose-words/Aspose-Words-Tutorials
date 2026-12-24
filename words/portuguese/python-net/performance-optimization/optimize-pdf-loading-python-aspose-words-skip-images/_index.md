@@ -118,16 +118,21 @@ Explore mais do Aspose.Words verificando o [documentação oficial](https://refe
 **Chamada para ação**: Implemente esta solução em seu próximo projeto e sinta a diferença!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Words?**
-   - Uma biblioteca robusta para processamento de documentos, capaz de lidar com vários formatos, incluindo PDFs.
-2. **Como instalo o Aspose.Words para Python?**
-   - Usar `pip install aspose-words` para adicionar a biblioteca ao seu projeto.
-3. **Posso pular imagens em todas as páginas de um PDF?**
-   - Sim, configurando `page_count` apropriadamente e configuração `skip_pdf_images=True`.
-4. **E se meu aplicativo precisar de texto e imagens posteriormente?**
-   - Carregue documentos sem pular imagens inicialmente ou recarregue-os conforme necessário.
-5. **Como gerenciar grandes volumes de PDFs com eficiência?**
-   - Implemente técnicas de processamento em lote e utilize os recursos de otimização de desempenho do Aspose.Words.
+
+**O que é Aspose.Words?**  
+Uma biblioteca robusta para processamento de documentos, capaz de lidar com vários formatos, incluindo PDFs.
+
+**Como instalo o Aspose.Words para Python?**  
+Usar `pip install aspose-words` para adicionar a biblioteca ao seu projeto.
+
+**Posso pular imagens em todas as páginas de um PDF?**  
+Sim, configurando `page_count` apropriadamente e configuração `skip_pdf_images=True`.
+
+**E se meu aplicativo precisar de texto e imagens posteriormente?**  
+Carregue documentos sem pular imagens inicialmente ou recarregue-os conforme necessário.
+
+**Como gerenciar grandes volumes de PDFs com eficiência?**  
+Implemente técnicas de processamento em lote e utilize os recursos de otimização de desempenho do Aspose.Words.
 
 ## Recursos
 - [Documentação do Aspose.Words](https://reference.aspose.com/words/python-net/)

@@ -177,16 +177,20 @@ Je hebt nu geleerd hoe je kopniveaus kunt beheren bij het exporteren van Word-do
 
 ## FAQ-sectie
 
-1. **Kan ik ook de kopniveaus voor PDF-conversies beperken?**
-   - Ja, vergelijkbare functionaliteit is beschikbaar via `PdfSaveOptions`.
-2. **Wat als mijn document meer dan drie kopniveaus heeft?**
-   - Met de knop kunt u elk gewenst aantal niveaus instellen `setHeadingsOutlineLevels` methode.
-3. **Hoe ga ik om met uitzonderingen tijdens documentconversie?**
-   - Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat uw toepassing fouten op een correcte manier verwerkt.
-4. **Heeft het beperken van kopniveaus gevolgen voor de prestaties?**
-   - Over het algemeen wordt de verwerkingstijd verkort doordat de focus alleen op specifieke koppen ligt.
-5. **Kan ik deze functionaliteit gebruiken bij batchverwerking van meerdere documenten?**
-   - Ja, herhaal uw documentverzameling en pas dezelfde logica toe op elk bestand.
+**Kan ik ook de kopniveaus voor PDF-conversies beperken?**  
+Ja, vergelijkbare functionaliteit is beschikbaar via `PdfSaveOptions`.
+
+**Wat als mijn document meer dan drie kopniveaus heeft?**  
+Met de knop kunt u elk gewenst aantal niveaus instellen `setHeadingsOutlineLevels` methode.
+
+**Hoe ga ik om met uitzonderingen tijdens documentconversie?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat uw toepassing fouten op een correcte manier verwerkt.
+
+**Heeft het beperken van kopniveaus gevolgen voor de prestaties?**  
+Over het algemeen wordt de verwerkingstijd verkort doordat de focus alleen op specifieke koppen ligt.
+
+**Kan ik deze functionaliteit gebruiken bij batchverwerking van meerdere documenten?**  
+Ja, herhaal uw documentverzameling en pas dezelfde logica toe op elk bestand.
 
 ## Bronnen
 

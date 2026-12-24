@@ -134,9 +134,12 @@ Das Einfügen, Entfernen und Verwalten von Lesezeichen mit Aspose.Words in Pytho
 - Erkunden Sie die Integration von Aspose.Words in größere Anwendungen für automatisierte Dokumenten-Workflows.
 **Handlungsaufforderung:** Implementieren Sie diese Techniken in Ihrem nächsten Projekt, um die Vorteile aus erster Hand zu erleben!
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Words für Python?**
-   - Installieren Sie mit `pip install aspose-words`.
-2. **Können Lesezeichen mit anderen Dokumentformaten verwendet werden?**
-   - Ja, Aspose.Words unterstützt mehrere Formate, darunter DOCX und PDF.
-3. **Welche Einschränkungen gelten für Lesezeichen für Tabellenspalten?**
-   - Sie können nur in Tabellen verwendet werden, die klar definierte Zeilen und Spalten haben.
+
+**Wie installiere ich Aspose.Words für Python?**  
+Installieren Sie mit `pip install aspose-words`.
+
+**Können Lesezeichen mit anderen Dokumentformaten verwendet werden?**  
+Ja, Aspose.Words unterstützt mehrere Formate, darunter DOCX und PDF.
+
+**Welche Einschränkungen gelten für Lesezeichen für Tabellenspalten?**  
+Sie können nur in Tabellen verwendet werden, die klar definierte Zeilen und Spalten haben.

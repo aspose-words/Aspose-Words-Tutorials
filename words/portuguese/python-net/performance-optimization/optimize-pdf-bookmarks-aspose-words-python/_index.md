@@ -155,20 +155,20 @@ Pronto para aprimorar seus PDFs? Comece a implementar essas técnicas hoje mesmo
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Words para Python?**
-   - Usar `pip install aspose-words` para adicioná-lo ao seu projeto.
+**Como instalo o Aspose.Words para Python?**  
+Usar `pip install aspose-words` para adicioná-lo ao seu projeto.
 
-2. **Posso usar marcadores em outros formatos de documento com o Aspose.Words?**
-   - Sim, o Aspose.Words suporta vários formatos como DOCX e RTF, onde os favoritos também podem ser gerenciados.
+**Posso usar marcadores em outros formatos de documento com o Aspose.Words?**  
+Sim, o Aspose.Words suporta vários formatos como DOCX e RTF, onde os favoritos também podem ser gerenciados.
 
-3. **O que são níveis de estrutura em marcadores?**
-   - Os níveis de estrutura de tópicos definem a estrutura hierárquica dos marcadores quando exibidos em leitores de PDF.
+**O que são níveis de estrutura em marcadores?**  
+Os níveis de estrutura de tópicos definem a estrutura hierárquica dos marcadores quando exibidos em leitores de PDF.
 
-4. **Como faço para remover todos os contornos de marcadores de uma só vez?**
-   - Usar `outline_levels.clear()` para redefinir todos os favoritos para as configurações padrão.
+**Como faço para remover todos os contornos de marcadores de uma só vez?**  
+Usar `outline_levels.clear()` para redefinir todos os favoritos para as configurações padrão.
 
-5. **Onde posso encontrar mais recursos no Aspose.Words?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/words/python-net/) para guias e exemplos abrangentes.
+**Onde posso encontrar mais recursos no Aspose.Words?**  
+Visita [Documentação Aspose](https://reference.aspose.com/words/python-net/) para guias e exemplos abrangentes.
 
 ## Recursos
 

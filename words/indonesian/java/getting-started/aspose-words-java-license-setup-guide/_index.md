@@ -136,20 +136,21 @@ Dengan menguasai metode ini, Anda dapat menyederhanakan pengaturan lisensi Aspos
 Siap untuk lebih banyak lagi? Jelajahi aplikasi lebih lanjut dengan mengintegrasikan Aspose.Words dengan sistem lain dan mengoptimalkan kinerja untuk pemrosesan dokumen berskala besar.
 
 ## Bagian FAQ
-1. **Bagaimana jika saya menemui kesalahan pengecualian lisensi?**
-   - Pastikan berkas lisensi ditempatkan dengan benar di direktori yang dapat diakses atau diteruskan secara akurat melalui aliran.
-   
-2. **Bisakah saya menggunakan beberapa lisensi dalam satu proyek?**
-   - Ya, tetapi kelola dengan hati-hati untuk menghindari konflik dan memastikan kepatuhan terhadap ketentuan lisensi Aspose.
 
-3. **Bagaimana cara menangani habisnya lisensi sementara?**
-   - Perbarui lisensi Anda melalui situs web Aspose sebelum kedaluwarsa untuk mempertahankan fungsionalitas penuh.
+**Bagaimana jika saya menemui kesalahan pengecualian lisensi?**  
+Pastikan berkas lisensi ditempatkan dengan benar di direktori yang dapat diakses atau diteruskan secara akurat melalui aliran.
 
-4. **Apakah ada cara untuk memeriksa secara terprogram apakah suatu lisensi valid?**
-   - Gunakan penanganan pengecualian di sekitar `setLicense` metode untuk menangkap dan mengatasi masalah apa pun.
+**Bisakah saya menggunakan beberapa lisensi dalam satu proyek?**  
+Ya, tetapi kelola dengan hati-hati untuk menghindari konflik dan memastikan kepatuhan terhadap ketentuan lisensi Aspose.
 
-5. **Dapatkah saya mengintegrasikan Aspose.Words dengan layanan cloud?**
-   - Tentu saja! Manfaatkan fleksibilitas API untuk terhubung dengan berbagai platform cloud untuk manajemen dokumen.
+**Bagaimana cara menangani habisnya lisensi sementara?**  
+Perbarui lisensi Anda melalui situs web Aspose sebelum kedaluwarsa untuk mempertahankan fungsionalitas penuh.
+
+**Apakah ada cara untuk memeriksa secara terprogram apakah suatu lisensi valid?**  
+Gunakan penanganan pengecualian di sekitar `setLicense` metode untuk menangkap dan mengatasi masalah apa pun.
+
+**Dapatkah saya mengintegrasikan Aspose.Words dengan layanan cloud?**  
+Tentu saja! Manfaatkan fleksibilitas API untuk terhubung dengan berbagai platform cloud untuk manajemen dokumen.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Words](https://reference.aspose.com/words/java/)

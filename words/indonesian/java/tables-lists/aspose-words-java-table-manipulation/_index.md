@@ -182,20 +182,21 @@ Dalam panduan lengkap ini, Anda telah mempelajari cara menguasai manipulasi tabe
 Untuk mengembangkan keterampilan Anda lebih jauh, jelajahi lebih banyak fitur Aspose.Words dan integrasikan teknik-teknik ini ke dalam proyek-proyek yang lebih besar. Siap untuk menggunakan pengetahuan baru Anda? Cobalah menerapkan solusi-solusi ini dalam proyek Java Anda berikutnya!
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menangani dokumen Word yang besar dengan banyak tabel?**
-   - Optimalkan dengan operasi batch, kurangi frekuensi penyimpanan dokumen.
 
-2. **Bisakah Aspose.Words memanipulasi elemen lain seperti gambar atau header?**
-   - Ya, ia menawarkan fungsionalitas yang komprehensif untuk memanipulasi berbagai komponen dokumen.
+**Bagaimana cara menangani dokumen Word yang besar dengan banyak tabel?**  
+Optimalkan dengan operasi batch, kurangi frekuensi penyimpanan dokumen.
 
-3. **Bagaimana jika saya perlu menyisipkan beberapa kolom sekaligus?**
-   - Lakukan loop melalui indeks kolom yang Anda inginkan dan terapkan `insertColumnBefore` secara berulang.
+**Bisakah Aspose.Words memanipulasi elemen lain seperti gambar atau header?**  
+Ya, ia menawarkan fungsionalitas yang komprehensif untuk memanipulasi berbagai komponen dokumen.
 
-4. **Apakah ada dukungan untuk format file yang berbeda?**
-   - Aspose.Words mendukung berbagai format, termasuk DOCX, PDF, HTML, dan banyak lagi.
+**Bagaimana jika saya perlu menyisipkan beberapa kolom sekaligus?**  
+Lakukan loop melalui indeks kolom yang Anda inginkan dan terapkan `insertColumnBefore` secara berulang.
 
-5. **Bagaimana cara mengatasi masalah dengan pemformatan sel tabel setelah manipulasi?**
-   - Pastikan setiap sel diformat dengan benar setelah manipulasi dengan menerapkan kembali gaya yang diperlukan.
+**Apakah ada dukungan untuk format file yang berbeda?**  
+Aspose.Words mendukung berbagai format, termasuk DOCX, PDF, HTML, dan banyak lagi.
+
+**Bagaimana cara mengatasi masalah dengan pemformatan sel tabel setelah manipulasi?**  
+Pastikan setiap sel diformat dengan benar setelah manipulasi dengan menerapkan kembali gaya yang diperlukan.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/words/java/)

@@ -155,20 +155,20 @@ Bereit, Ihre PDFs zu verbessern? Beginnen Sie noch heute mit der Implementierung
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Words für Python?**
-   - Verwenden `pip install aspose-words` um es Ihrem Projekt hinzuzufügen.
+**Wie installiere ich Aspose.Words für Python?**  
+Verwenden `pip install aspose-words` um es Ihrem Projekt hinzuzufügen.
 
-2. **Kann ich mit Aspose.Words Lesezeichen in anderen Dokumentformaten verwenden?**
-   - Ja, Aspose.Words unterstützt verschiedene Formate wie DOCX und RTF, in denen auch Lesezeichen verwaltet werden können.
+**Kann ich mit Aspose.Words Lesezeichen in anderen Dokumentformaten verwenden?**  
+Ja, Aspose.Words unterstützt verschiedene Formate wie DOCX und RTF, in denen auch Lesezeichen verwaltet werden können.
 
-3. **Was sind Gliederungsebenen in Lesezeichen?**
-   - Gliederungsebenen definieren die hierarchische Struktur von Lesezeichen bei der Anzeige in PDF-Readern.
+**Was sind Gliederungsebenen in Lesezeichen?**  
+Gliederungsebenen definieren die hierarchische Struktur von Lesezeichen bei der Anzeige in PDF-Readern.
 
-4. **Wie entferne ich alle Lesezeichenumrisse auf einmal?**
-   - Verwenden `outline_levels.clear()` um alle Lesezeichen auf die Standardeinstellungen zurückzusetzen.
+**Wie entferne ich alle Lesezeichenumrisse auf einmal?**  
+Verwenden `outline_levels.clear()` um alle Lesezeichen auf die Standardeinstellungen zurückzusetzen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Words?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/words/python-net/) für umfassende Anleitungen und Beispiele.
+**Wo finde ich weitere Ressourcen zu Aspose.Words?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/words/python-net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 

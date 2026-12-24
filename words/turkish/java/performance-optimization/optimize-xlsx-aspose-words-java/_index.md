@@ -158,16 +158,21 @@ Performansı optimize etmek için:
 Bu kılavuzu izleyerek Word belgelerini nasıl sıkıştıracağınızı ve böleceğinizi öğrendiniz. **Java için Aspose.Words**Excel dosyalarınızı daha verimli ve düzenli hale getirerek. Bu özellikleri daha büyük sistemlere entegre ederek veya diğer Aspose yeteneklerini deneyerek daha fazlasını keşfedin. Bu çözümleri bugün projelerinizde uygulayın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Words ne için kullanılır?**
-   - Word belgelerini programlı olarak yönetmek ve XLSX formatlarına dönüştürmek için bir kütüphanedir.
-2. **Aspose.Words ile büyük dosyaları nasıl işlerim?**
-   - Kaynak ayarlarını düzenleyerek ve görevleri düşük kullanım dönemlerinde planlayarak performansı optimize edin.
-3. **Aspose.Words'ü satın alma yapmadan kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı deneme lisansları aracılığıyla.
-4. **Belgeleri birden fazla çalışma sayfasına bölmenin faydaları nelerdir?**
-   - Özellikle büyük veya karmaşık belgelerde okunabilirliği ve organizasyonu iyileştirir.
-5. **XLSX dönüşümünde tarih/saat otomatik algılama nasıl çalışır?**
-   - Aspose.Words, içerik analizine dayanarak dönüştürme sırasında tarihleri/saatleri otomatik olarak tanır ve biçimlendirir.
+
+**Java için Aspose.Words ne için kullanılır?**  
+Word belgelerini programlı olarak yönetmek ve XLSX formatlarına dönüştürmek için bir kütüphanedir.
+
+**Aspose.Words ile büyük dosyaları nasıl işlerim?**  
+Kaynak ayarlarını düzenleyerek ve görevleri düşük kullanım dönemlerinde planlayarak performansı optimize edin.
+
+**Aspose.Words'ü satın alma yapmadan kullanabilir miyim?**  
+Evet, değerlendirme amaçlı deneme lisansları aracılığıyla.
+
+**Belgeleri birden fazla çalışma sayfasına bölmenin faydaları nelerdir?**  
+Özellikle büyük veya karmaşık belgelerde okunabilirliği ve organizasyonu iyileştirir.
+
+**XLSX dönüşümünde tarih/saat otomatik algılama nasıl çalışır?**  
+Aspose.Words, içerik analizine dayanarak dönüştürme sırasında tarihleri/saatleri otomatik olarak tanır ve biçimlendirir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Words Java Belgeleri](https://reference.aspose.com/words/java/)

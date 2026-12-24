@@ -158,16 +158,21 @@ Những tính năng này có thể được tích hợp với các hệ thống 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách nén và chia nhỏ các tài liệu Word bằng cách sử dụng **Aspose.Words cho Java**, giúp các tệp Excel của bạn hiệu quả và có tổ chức hơn. Khám phá thêm bằng cách tích hợp các tính năng này vào các hệ thống lớn hơn hoặc thử nghiệm các khả năng khác của Aspose. Triển khai các giải pháp này vào các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Words for Java được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý tài liệu Word theo chương trình, bao gồm chuyển đổi sang định dạng XLSX.
-2. **Làm thế nào để xử lý các tệp lớn bằng Aspose.Words?**
-   - Tối ưu hóa hiệu suất bằng cách điều chỉnh cài đặt tài nguyên và lên lịch tác vụ trong thời gian ít sử dụng.
-3. **Tôi có thể sử dụng Aspose.Words mà không cần mua hàng không?**
-   - Có, thông qua giấy phép dùng thử để đánh giá.
-4. **Lợi ích của việc chia tài liệu thành nhiều bảng tính là gì?**
-   - Nó cải thiện khả năng đọc và sắp xếp, đặc biệt là đối với các tài liệu lớn hoặc phức tạp.
-5. **Tính năng tự động phát hiện ngày/giờ trong chuyển đổi XLSX hoạt động như thế nào?**
-   - Aspose.Words tự động nhận dạng và định dạng ngày/giờ trong quá trình chuyển đổi dựa trên phân tích nội dung.
+
+**Aspose.Words for Java được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý tài liệu Word theo chương trình, bao gồm chuyển đổi sang định dạng XLSX.
+
+**Làm thế nào để xử lý các tệp lớn bằng Aspose.Words?**  
+Tối ưu hóa hiệu suất bằng cách điều chỉnh cài đặt tài nguyên và lên lịch tác vụ trong thời gian ít sử dụng.
+
+**Tôi có thể sử dụng Aspose.Words mà không cần mua hàng không?**  
+Có, thông qua giấy phép dùng thử để đánh giá.
+
+**Lợi ích của việc chia tài liệu thành nhiều bảng tính là gì?**  
+Nó cải thiện khả năng đọc và sắp xếp, đặc biệt là đối với các tài liệu lớn hoặc phức tạp.
+
+**Tính năng tự động phát hiện ngày/giờ trong chuyển đổi XLSX hoạt động như thế nào?**  
+Aspose.Words tự động nhận dạng và định dạng ngày/giờ trong quá trình chuyển đổi dựa trên phân tích nội dung.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose Words](https://reference.aspose.com/words/java/)

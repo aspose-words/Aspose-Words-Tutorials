@@ -177,16 +177,20 @@ Most már megtanultad, hogyan szabályozhatod a címsorszinteket Word-dokumentum
 
 ## GYIK szekció
 
-1. **PDF konverzióknál is korlátozhatom a címsorszinteket?**
-   - Igen, hasonló funkciók érhetők el a következő használatával: `PdfSaveOptions`.
-2. **Mi van, ha a dokumentumomnak háromnál több címsorszintje van?**
-   - A kívánt számú szintet beállíthatja a `setHeadingsOutlineLevels` módszer.
-3. **Hogyan kezeljem a kivételeket a dokumentumkonvertálás során?**
-   - Használj try-catch blokkokat a kivételek kezelésére, és biztosítsd, hogy az alkalmazásod szabályosan kezelje a hibákat.
-4. **Van-e teljesítménybeli hatása a címsorszintek korlátozásának?**
-   - Általában csökkenti a feldolgozási időt azáltal, hogy csak a megadott címsorokra összpontosít.
-5. **Alkalmazhatom ezt a funkciót több dokumentum kötegelt feldolgozásakor?**
-   - Igen, menj végig a dokumentumgyűjteményeden, és alkalmazd ugyanazt a logikát minden fájlra.
+**PDF konverzióknál is korlátozhatom a címsorszinteket?**  
+Igen, hasonló funkciók érhetők el a következő használatával: `PdfSaveOptions`.
+
+**Mi van, ha a dokumentumomnak háromnál több címsorszintje van?**  
+A kívánt számú szintet beállíthatja a `setHeadingsOutlineLevels` módszer.
+
+**Hogyan kezeljem a kivételeket a dokumentumkonvertálás során?**  
+Használj try-catch blokkokat a kivételek kezelésére, és biztosítsd, hogy az alkalmazásod szabályosan kezelje a hibákat.
+
+**Van-e teljesítménybeli hatása a címsorszintek korlátozásának?**  
+Általában csökkenti a feldolgozási időt azáltal, hogy csak a megadott címsorokra összpontosít.
+
+**Alkalmazhatom ezt a funkciót több dokumentum kötegelt feldolgozásakor?**  
+Igen, menj végig a dokumentumgyűjteményeden, és alkalmazd ugyanazt a logikát minden fájlra.
 
 ## Erőforrás
 

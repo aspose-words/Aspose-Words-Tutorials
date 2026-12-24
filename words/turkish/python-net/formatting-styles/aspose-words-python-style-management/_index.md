@@ -171,16 +171,21 @@ Aspose.Words for Python kullanarak kullanılmayan ve yinelenen stilleri kaldırm
 Belge işleme yeteneklerinizi geliştirmek için Aspose.Words'ün diğer özelliklerini keşfedin. Belirli ihtiyaçlarınıza uyacak şekilde farklı temizleme seçenekleri ve yapılandırmaları deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Words için lisans nasıl alabilirim?**
-   - Geçici veya tam lisansı şu şekilde edinin: [satın alma sayfası](https://purchase.aspose.com/buy).
-2. **Bu özellikleri bulut ortamında kullanabilir miyim?**
-   - Evet, Aspose.Words birçok bulut platformuyla uyumludur.
-3. **Stilleri kaldırırken yapılan yaygın hatalar nelerdir?**
-   - Tüm temizleme seçeneklerinin doğru şekilde ayarlandığından emin olun ve kaldırmadan önce stil bağımlılıklarını kontrol edin.
-4. **Kullanılmayan stilleri kaldırmak belge boyutunu nasıl etkiler?**
-   - Gereksiz verileri ortadan kaldırarak dosya boyutunu önemli ölçüde azaltabilir.
-5. **Aspose.Words'ü kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut, ancak tüm özellikleri kullanabilmek için lisansa ihtiyacınız var.
+
+**Aspose.Words için lisans nasıl alabilirim?**  
+Geçici veya tam lisansı şu şekilde edinin: [satın alma sayfası](https://purchase.aspose.com/buy).
+
+**Bu özellikleri bulut ortamında kullanabilir miyim?**  
+Evet, Aspose.Words birçok bulut platformuyla uyumludur.
+
+**Stilleri kaldırırken yapılan yaygın hatalar nelerdir?**  
+Tüm temizleme seçeneklerinin doğru şekilde ayarlandığından emin olun ve kaldırmadan önce stil bağımlılıklarını kontrol edin.
+
+**Kullanılmayan stilleri kaldırmak belge boyutunu nasıl etkiler?**  
+Gereksiz verileri ortadan kaldırarak dosya boyutunu önemli ölçüde azaltabilir.
+
+**Aspose.Words'ü kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak tüm özellikleri kullanabilmek için lisansa ihtiyacınız var.
 
 ## Kaynaklar
 - [Aspose.Words Belgeleri](https://reference.aspose.com/words/python-net/)

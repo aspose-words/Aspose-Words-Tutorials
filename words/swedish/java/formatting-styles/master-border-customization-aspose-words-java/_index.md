@@ -139,19 +139,19 @@ Genom att följa den här guiden har du lärt dig att iterera och ändra dokumen
 
 ## FAQ-sektion
 
-1. **Vilken är standardlinjestilen för kantlinjer?**
+**Vilken är standardlinjestilen för kantlinjer?**  
 Standardlinjestilen är `LineStyle.NONE`.
 
-2. **Hur kan jag ändra färgen på alla ramar i ett dokument?**
+**Hur kan jag ändra färgen på alla ramar i ett dokument?**  
 Iterera över varje styckes kantlinjer och använd `border.setColor()` för att ställa in önskad färg.
 
-3. **Är det möjligt att bara ta bort specifika ramar (t.ex. vänster eller höger) från stycken?**
+**Är det möjligt att bara ta bort specifika ramar (t.ex. vänster eller höger) från stycken?**  
 Ja, få åtkomst till enskilda gränser med metoder som `getLeftBorder()` innan ändringarna tillämpas.
 
-4. **Vad händer om dokumentet inte sparas korrekt efter ändringar av kantlinjer?**
+**Vad händer om dokumentet inte sparas korrekt efter ändringar av kantlinjer?**  
 Se till att sökvägen till utdatakatalogen är korrekt och att du har skrivbehörighet till den.
 
-5. **Kan jag använda Aspose.Words utan licens för kommersiella ändamål?**
+**Kan jag använda Aspose.Words utan licens för kommersiella ändamål?**  
 För kommersiellt bruk är det nödvändigt att skaffa en fullständig licens för att undvika begränsningar i testperioden.
 
 ## Resurser

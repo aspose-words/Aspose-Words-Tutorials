@@ -284,20 +284,20 @@ En este tutorial, aprendiste a implementar el guardado personalizado de páginas
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Words para Java?**
-   - Una biblioteca que permite a los desarrolladores trabajar con documentos de Word en aplicaciones Java, ofreciendo funciones como conversión, edición y renderizado.
+**¿Qué es Aspose.Words para Java?**  
+Una biblioteca que permite a los desarrolladores trabajar con documentos de Word en aplicaciones Java, ofreciendo funciones como conversión, edición y renderizado.
 
-2. **¿Cómo puedo manejar documentos grandes de manera eficiente con Aspose.Words?**
-   - Utilice el procesamiento por lotes y optimice las operaciones de E/S de archivos para administrar el uso de la memoria de manera eficaz.
+**¿Cómo puedo manejar documentos grandes de manera eficiente con Aspose.Words?**  
+Utilice el procesamiento por lotes y optimice las operaciones de E/S de archivos para administrar el uso de la memoria de manera eficaz.
 
-3. **¿Puedo personalizar los nombres de archivo de otros elementos del documento además de páginas e imágenes?**
-   - Sí, puede utilizar devoluciones de llamadas para personalizar los nombres de archivos de varias partes del documento, incluidas secciones y columnas.
+**¿Puedo personalizar los nombres de archivo de otros elementos del documento además de páginas e imágenes?**  
+Sí, puede utilizar devoluciones de llamadas para personalizar los nombres de archivos de varias partes del documento, incluidas secciones y columnas.
 
-4. **¿Cuáles son los problemas comunes al configurar Aspose.Words en un proyecto Maven?**
-   - Asegúrese de que su `pom.xml` incluye la versión de dependencia correcta y que la configuración de su repositorio permita el acceso a las bibliotecas de Aspose.
+**¿Cuáles son los problemas comunes al configurar Aspose.Words en un proyecto Maven?**  
+Asegúrese de que su `pom.xml` incluye la versión de dependencia correcta y que la configuración de su repositorio permita el acceso a las bibliotecas de Aspose.
 
-5. **¿Cómo administro los archivos CSS durante la conversión HTML con Aspose.Words?**
-   - Implementar el `ICssSavingCallback` Interfaz para personalizar cómo se nombran y almacenan los archivos CSS durante la conversión de documentos.
+**¿Cómo administro los archivos CSS durante la conversión HTML con Aspose.Words?**  
+Implementar el `ICssSavingCallback` Interfaz para personalizar cómo se nombran y almacenan los archivos CSS durante la conversión de documentos.
 
 ## Recursos
 

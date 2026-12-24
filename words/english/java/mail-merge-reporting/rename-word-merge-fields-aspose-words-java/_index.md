@@ -196,20 +196,20 @@ Renaming merge fields in Word documents using Aspose.Words for Java is a powerfu
 
 ## FAQ Section
 
-1. **What versions of Java are compatible with Aspose.Words?**
-   - JDK 8 or higher is recommended.
-   
-2. **Can I rename fields in an existing Word document?**
-   - Yes, use the provided steps to load and modify any existing document.
+**What versions of Java are compatible with Aspose.Words?**  
+JDK 8 or higher is recommended.
 
-3. **How do I handle large documents efficiently?**
-   - Optimize performance by minimizing node traversal and using memory-efficient options.
+**Can I rename fields in an existing Word document?**  
+Yes, use the provided steps to load and modify any existing document.
 
-4. **Where can I find more resources on Aspose.Words?**
-   - Visit [Aspose's documentation](https://reference.aspose.com/words/java/) for comprehensive guides and examples.
+**How do I handle large documents efficiently?**  
+Optimize performance by minimizing node traversal and using memory-efficient options.
 
-5. **What if I encounter errors during implementation?**
-   - Check the official forums at [Aspose Support](https://forum.aspose.com/c/words/10) or consult the troubleshooting tips provided in this guide.
+**Where can I find more resources on Aspose.Words?**  
+Visit [Aspose's documentation](https://reference.aspose.com/words/java/) for comprehensive guides and examples.
+
+**What if I encounter errors during implementation?**  
+Check the official forums at [Aspose Support](https://forum.aspose.com/c/words/10) or consult the troubleshooting tips provided in this guide.
 
 ## Resources
 

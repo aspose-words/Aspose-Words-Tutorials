@@ -249,7 +249,8 @@ Gotowy do tworzenia wyrafinowanych dokumentów? Zacznij od zintegrowania Aspose.
 
 ## Sekcja FAQ
 
-1. **Czym jest niestandardowe źródło danych korespondencji seryjnej?**
-   - To jest implementacja `IMailMergeDataSource` umożliwiając korzystanie z niestandardowych obiektów Java do korespondencji seryjnej w Aspose.Words.
-2. **Jak radzić sobie z zagnieżdżonymi strukturami danych w korespondencji seryjnej?**
-   - Użyj `getChildDataSource` metodę w klasach źródeł danych, aby skutecznie zarządzać relacjami hierarchicznymi.
+**Czym jest niestandardowe źródło danych korespondencji seryjnej?**  
+To jest implementacja `IMailMergeDataSource` umożliwiając korzystanie z niestandardowych obiektów Java do korespondencji seryjnej w Aspose.Words.
+
+**Jak radzić sobie z zagnieżdżonymi strukturami danych w korespondencji seryjnej?**  
+Użyj `getChildDataSource` metodę w klasach źródeł danych, aby skutecznie zarządzać relacjami hierarchicznymi.

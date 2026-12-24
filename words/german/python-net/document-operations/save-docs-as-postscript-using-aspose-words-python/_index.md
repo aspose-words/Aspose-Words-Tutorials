@@ -138,20 +138,20 @@ Die nächsten Schritte könnten das Erkunden anderer Funktionen der Aspose.Words
 
 ## FAQ-Bereich (H2)
 
-1. **Was ist das PostScript-Format?** 
-   Eine Seitenbeschreibungssprache, die im elektronischen und Desktop-Publishing verwendet wird.
+**Was ist das PostScript-Format?**  
+Eine Seitenbeschreibungssprache, die im elektronischen und Desktop-Publishing verwendet wird.
 
-2. **Wie installiere ich Aspose.Words für Python?**
-   Verwenden `pip install aspose-words` um es auf Ihrem System einzurichten.
+**Wie installiere ich Aspose.Words für Python?**  
+Verwenden `pip install aspose-words` um es auf Ihrem System einzurichten.
 
-3. **Kann ich dies für die Stapelverarbeitung verwenden?**
-   Ja, ändern Sie das Skript, um mehrere Dateien in einem Verzeichnis zu verarbeiten.
+**Kann ich dies für die Stapelverarbeitung verwenden?**  
+Ja, ändern Sie das Skript, um mehrere Dateien in einem Verzeichnis zu verarbeiten.
 
-4. **Was sind Buchfalzeinstellungen?**
-   Einstellungen, die Dokumente für den Druck auf großen, zu Broschüren gefalteten Blättern vorbereiten.
+**Was sind Buchfalzeinstellungen?**  
+Einstellungen, die Dokumente für den Druck auf großen, zu Broschüren gefalteten Blättern vorbereiten.
 
-5. **Ist die Nutzung von Aspose.Words kostenlos?**
-   Eine Testversion ist verfügbar. Für die kommerzielle Nutzung ist der Erwerb einer Lizenz erforderlich.
+**Ist die Nutzung von Aspose.Words kostenlos?**  
+Eine Testversion ist verfügbar. Für die kommerzielle Nutzung ist der Erwerb einer Lizenz erforderlich.
 
 ## Ressourcen
 

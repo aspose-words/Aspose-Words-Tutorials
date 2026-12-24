@@ -136,20 +136,21 @@ Ao dominar esses métodos, você pode agilizar a configuração de licenças do 
 Pronto para mais? Explore outras aplicações integrando o Aspose.Words com outros sistemas e otimizando o desempenho para processamento de documentos em larga escala.
 
 ## Seção de perguntas frequentes
-1. **O que acontece se eu encontrar um erro de exceção de licença?**
-   - Certifique-se de que o arquivo de licença esteja corretamente colocado em diretórios acessíveis ou passado com precisão por meio de fluxos.
-   
-2. **Posso usar várias licenças em um projeto?**
-   - Sim, mas gerencie-os com cuidado para evitar conflitos e garantir a conformidade com os termos de licenciamento da Aspose.
 
-3. **Como lidar com a expiração temporária da licença?**
-   - Renove sua licença pelo site da Aspose antes que ela expire para manter a funcionalidade completa.
+**O que acontece se eu encontrar um erro de exceção de licença?**  
+Certifique-se de que o arquivo de licença esteja corretamente colocado em diretórios acessíveis ou passado com precisão por meio de fluxos.
 
-4. **Existe uma maneira de verificar programaticamente se uma licença é válida?**
-   - Use o tratamento de exceções em torno de `setLicense` métodos para detectar e resolver quaisquer problemas.
+**Posso usar várias licenças em um projeto?**  
+Sim, mas gerencie-os com cuidado para evitar conflitos e garantir a conformidade com os termos de licenciamento da Aspose.
 
-5. **Posso integrar o Aspose.Words com serviços de nuvem?**
-   - Com certeza! Aproveite a flexibilidade da API para se conectar a diversas plataformas de nuvem para gerenciamento de documentos.
+**Como lidar com a expiração temporária da licença?**  
+Renove sua licença pelo site da Aspose antes que ela expire para manter a funcionalidade completa.
+
+**Existe uma maneira de verificar programaticamente se uma licença é válida?**  
+Use o tratamento de exceções em torno de `setLicense` métodos para detectar e resolver quaisquer problemas.
+
+**Posso integrar o Aspose.Words com serviços de nuvem?**  
+Com certeza! Aproveite a flexibilidade da API para se conectar a diversas plataformas de nuvem para gerenciamento de documentos.
 
 ## Recursos
 - [Documentação do Aspose.Words](https://reference.aspose.com/words/java/)

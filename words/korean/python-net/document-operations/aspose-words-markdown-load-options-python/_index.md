@@ -145,16 +145,21 @@ Aspose.Words를 사용할 때 최적의 성능을 보장하려면:
 문서 처리 역량을 강화할 준비가 되셨나요? 지금 바로 이 솔루션을 구현하여 워크플로를 간소화하세요!
 
 ## FAQ 섹션
-1. **Aspose.Words의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 방문하세요 [Aspose 웹사이트](https://releases.aspose.com/words/python/) 임시 라이센스를 다운로드하세요.
-2. **Aspose.Words를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 .NET, Java 등에 대한 라이브러리를 제공합니다.
-3. **마크다운 파일을 로딩할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 마크다운 구문이 올바른지 확인하십시오. 필요한 모든 옵션을 확인하십시오. `MarkdownLoadOptions`.
-4. **Aspose.Words는 대규모 문서 처리에 적합합니까?**
-   - 물론입니다! 방대한 문서 작업을 효율적으로 처리하도록 설계되었습니다.
-5. **Aspose.Words 기능에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 탐색하다 [Aspose Words 문서](https://reference.aspose.com/words/python-net/) 포괄적인 가이드와 참고 자료를 확인하세요.
+
+**Aspose.Words의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 웹사이트](https://releases.aspose.com/words/python/) 임시 라이센스를 다운로드하세요.
+
+**Aspose.Words를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 .NET, Java 등에 대한 라이브러리를 제공합니다.
+
+**마크다운 파일을 로딩할 때 흔히 발생하는 문제는 무엇입니까?**  
+마크다운 구문이 올바른지 확인하십시오. 필요한 모든 옵션을 확인하십시오. `MarkdownLoadOptions`.
+
+**Aspose.Words는 대규모 문서 처리에 적합합니까?**  
+물론입니다! 방대한 문서 작업을 효율적으로 처리하도록 설계되었습니다.
+
+**Aspose.Words 기능에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+탐색하다 [Aspose Words 문서](https://reference.aspose.com/words/python-net/) 포괄적인 가이드와 참고 자료를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Words Python 참조](https://reference.aspose.com/words/python-net/)

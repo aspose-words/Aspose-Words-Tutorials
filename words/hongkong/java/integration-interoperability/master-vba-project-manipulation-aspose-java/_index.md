@@ -203,17 +203,17 @@ System.out.println("Is VBA Project Protected? " + isProtected);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Words？**
-   - Aspose.Words for Java 是一個功能強大的程式庫，用於以程式設計方式建立、操作和轉換 Word 文件。
+**什麼是 Aspose.Words？**  
+Aspose.Words for Java 是一個功能強大的程式庫，用於以程式設計方式建立、操作和轉換 Word 文件。
 
-2. **如何有效處理大型 VBA 專案？**
-   - 使用選擇性克隆和參考管理來優化效能。
+**如何有效處理大型 VBA 專案？**  
+使用選擇性克隆和參考管理來優化效能。
 
-3. **我可以在沒有授權的情況下使用 Aspose.Words 嗎？**
-   - 是的，但功能上有一些限制。考慮取得臨時或完整許可證以獲得完全存取權限。
+**我可以在沒有授權的情況下使用 Aspose.Words 嗎？**  
+是的，但功能上有一些限制。考慮取得臨時或完整許可證以獲得完全存取權限。
 
-4. **如果 VBA 專案受密碼保護怎麼辦？**
-   - 使用 `isProtected()` 在嘗試修改之前檢查保護狀態的方法。
+**如果 VBA 專案受密碼保護怎麼辦？**  
+使用 `isProtected()` 在嘗試修改之前檢查保護狀態的方法。
 
-5. **在哪裡可以找到更多有關 Aspose.Words for Java 的資源？**
-   - 訪問 [Aspose 文檔](https://docs.aspose.com/words/java/) 並探索社區論壇以獲得更多支援。
+**在哪裡可以找到更多有關 Aspose.Words for Java 的資源？**  
+訪問 [Aspose 文檔](https://docs.aspose.com/words/java/) 並探索社區論壇以獲得更多支援。

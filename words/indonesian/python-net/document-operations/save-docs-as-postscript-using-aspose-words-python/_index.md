@@ -138,20 +138,20 @@ Langkah selanjutnya dapat melibatkan penjelajahan fitur lain dari pustaka Aspose
 
 ## Bagian FAQ (H2)
 
-1. **Apa itu format PostScript?** 
-   Bahasa deskripsi halaman yang digunakan dalam penerbitan elektronik dan desktop.
+**Apa itu format PostScript?**  
+Bahasa deskripsi halaman yang digunakan dalam penerbitan elektronik dan desktop.
 
-2. **Bagaimana cara menginstal Aspose.Words untuk Python?**
-   Menggunakan `pip install aspose-words` untuk mengaturnya pada sistem Anda.
+**Bagaimana cara menginstal Aspose.Words untuk Python?**  
+Menggunakan `pip install aspose-words` untuk mengaturnya pada sistem Anda.
 
-3. **Bisakah saya menggunakan ini untuk pemrosesan batch?**
-   Ya, modifikasi skrip untuk menangani beberapa berkas dalam satu direktori.
+**Bisakah saya menggunakan ini untuk pemrosesan batch?**  
+Ya, modifikasi skrip untuk menangani beberapa berkas dalam satu direktori.
 
-4. **Apa pengaturan lipatan buku?**
-   Pengaturan yang mempersiapkan dokumen untuk dicetak pada lembaran besar yang dilipat menjadi buklet.
+**Apa pengaturan lipatan buku?**  
+Pengaturan yang mempersiapkan dokumen untuk dicetak pada lembaran besar yang dilipat menjadi buklet.
 
-5. **Apakah Aspose.Words gratis untuk digunakan?**
-   Versi uji coba tersedia; penggunaan komersial memerlukan pembelian lisensi.
+**Apakah Aspose.Words gratis untuk digunakan?**  
+Versi uji coba tersedia; penggunaan komersial memerlukan pembelian lisensi.
 
 ## Sumber daya
 

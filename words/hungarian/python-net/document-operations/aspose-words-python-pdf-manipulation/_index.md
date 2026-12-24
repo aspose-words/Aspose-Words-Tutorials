@@ -230,20 +230,20 @@ Az Aspose.Words for Python hatékony eszközöket kínál a PDF-fájlok speciál
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Fontolja meg a memóriabeállítások optimalizálását és a kötegelt feldolgozás használatát.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Fontolja meg a memóriabeállítások optimalizálását és a kötegelt feldolgozás használatát.
 
-2. **Az Aspose.Words képes képekkel ellátott PDF-fájlokat konvertálni?**
-   - Igen, támogatja a konverziót a képek megőrzése mellett.
+**Az Aspose.Words képes képekkel ellátott PDF-fájlokat konvertálni?**  
+Igen, támogatja a konverziót a képek megőrzése mellett.
 
-3. **Milyen korlátai vannak az ingyenes próbaverziónak?**
-   - Az ingyenes próbaverzióhoz tartozhatnak értékelési vízjelek vagy dokumentumméret-korlátozások.
+**Milyen korlátai vannak az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzióhoz tartozhatnak értékelési vízjelek vagy dokumentumméret-korlátozások.
 
-4. **Van-e korlátja annak, hogy egyszerre hány oldalt tudok feldolgozni?**
-   - A teljesítmény a rendszer erőforrásaitól függ; a nagy dokumentumok több memóriát igényelhetnek.
+**Van-e korlátja annak, hogy egyszerre hány oldalt tudok feldolgozni?**  
+A teljesítmény a rendszer erőforrásaitól függ; a nagy dokumentumok több memóriát igényelhetnek.
 
-5. **Hogyan javíthatom ki a konverziós hibákat?**
-   - Ellenőrizze a hibaüzeneteket, és győződjön meg arról, hogy a PDF-ek nem sérültek vagy nem támogatottak.
+**Hogyan javíthatom ki a konverziós hibákat?**  
+Ellenőrizze a hibaüzeneteket, és győződjön meg arról, hogy a PDF-ek nem sérültek vagy nem támogatottak.
 
 ## Kulcsszóajánlások
 - "Speciális PDF-manipuláció"

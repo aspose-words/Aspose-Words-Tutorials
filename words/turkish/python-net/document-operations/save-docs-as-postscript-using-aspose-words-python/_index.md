@@ -138,20 +138,20 @@ Sonraki adımlar Aspose.Words kütüphanesinin diğer özelliklerini keşfetmek 
 
 ## SSS Bölümü (H2)
 
-1. **PostScript formatı nedir?** 
-   Elektronik ve masaüstü yayıncılıkta kullanılan bir sayfa tanımlama dili.
+**PostScript formatı nedir?**  
+Elektronik ve masaüstü yayıncılıkta kullanılan bir sayfa tanımlama dili.
 
-2. **Python için Aspose.Words'ü nasıl kurarım?**
-   Kullanmak `pip install aspose-words` Sisteminize kurmak için.
+**Python için Aspose.Words'ü nasıl kurarım?**  
+Kullanmak `pip install aspose-words` Sisteminize kurmak için.
 
-3. **Bunu toplu işlem için kullanabilir miyim?**
-   Evet, betiği bir dizindeki birden fazla dosyayı işleyecek şekilde değiştirin.
+**Bunu toplu işlem için kullanabilir miyim?**  
+Evet, betiği bir dizindeki birden fazla dosyayı işleyecek şekilde değiştirin.
 
-4. **Kitap katlama ayarları nelerdir?**
-   Büyük sayfalara katlanmış kitapçıklar halinde basılmak üzere belgeleri hazırlayan ayarlar.
+**Kitap katlama ayarları nelerdir?**  
+Büyük sayfalara katlanmış kitapçıklar halinde basılmak üzere belgeleri hazırlayan ayarlar.
 
-5. **Aspose.Words'ü kullanmak ücretsiz mi?**
-   Deneme sürümü mevcuttur; ticari kullanım için lisans satın alınması gerekir.
+**Aspose.Words'ü kullanmak ücretsiz mi?**  
+Deneme sürümü mevcuttur; ticari kullanım için lisans satın alınması gerekir.
 
 ## Kaynaklar
 

@@ -157,16 +157,21 @@ Büyük belgelerle çalışırken veya toplu işlem yaparken:
 Aspose.Words Java'da tema renklerini ve yazı tiplerini özelleştirmek, geliştiricilerin görsel olarak tutarlı ve marka uyumlu belgeleri zahmetsizce oluşturmasını sağlar. Bu kılavuzu takip ederek, temaları programatik olarak nasıl işleyeceğinizi, hem estetiği hem de işlevselliği nasıl geliştireceğinizi öğrendiniz. Sonraki adımlar, Aspose.Words'ün belge dönüştürme veya otomasyon iş akışları gibi ek özelliklerini keşfetmeyi içerebilir.
 
 ## SSS Bölümü
-1. **Java için Aspose.Words'ü nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle bağımlılık yönetimini kullanın.
-2. **Bu özelliği ticari bir uygulamada kullanabilir miyim?**
-   - Evet, ancak deneme süresinin ardından bir lisans satın almanız gerekecektir.
-3. **Karmaşık yazı tipleri nelerdir?**
-   - Latin alfabesinden daha karmaşık metin gösterimi gerektiren diller için kullanılan yazı tipleri.
-4. **Farklı scriptler için fontları özelleştirmek mümkün mü?**
-   - Bu kılavuz Latin alfabesine odaklanmış olsa da, Aspose.Words, ComplexScript ve EastAsian özellikleri aracılığıyla diğer alfabeleri de destekler.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/words/10) Topluluk uzmanlarından yardım isteyin.
+
+**Java için Aspose.Words'ü nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılık yönetimini kullanın.
+
+**Bu özelliği ticari bir uygulamada kullanabilir miyim?**  
+Evet, ancak deneme süresinin ardından bir lisans satın almanız gerekecektir.
+
+**Karmaşık yazı tipleri nelerdir?**  
+Latin alfabesinden daha karmaşık metin gösterimi gerektiren diller için kullanılan yazı tipleri.
+
+**Farklı scriptler için fontları özelleştirmek mümkün mü?**  
+Bu kılavuz Latin alfabesine odaklanmış olsa da, Aspose.Words, ComplexScript ve EastAsian özellikleri aracılığıyla diğer alfabeleri de destekler.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/words/10) Topluluk uzmanlarından yardım isteyin.
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı kılavuzlar ve API referansları [Aspose Belgeleri](https://reference.aspose.com/words/java/)

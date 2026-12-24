@@ -171,16 +171,21 @@ Az Aspose.Words for Python segítségével a nem használt és ismétlődő stí
 Fedezze fel az Aspose.Words további funkcióit, hogy javítsa dokumentumfeldolgozási képességeit. Kísérletezzen a különböző tisztítási lehetőségekkel és konfigurációkkal az Ön igényeinek megfelelően.
 
 ## GYIK szekció
-1. **Hogyan szerezhetek licencet az Aspose.Words-höz?**
-   - Szerezzen be ideiglenes vagy teljes jogosítványt a [vásárlási oldal](https://purchase.aspose.com/buy).
-2. **Használhatom ezeket a funkciókat felhőalapú környezetben?**
-   - Igen, az Aspose.Words kompatibilis a különféle felhőplatformokkal.
-3. **Milyen gyakori hibákat követhet el a stílusok eltávolításakor?**
-   - Eltávolítás előtt győződjön meg arról, hogy az összes tisztítási beállítás megfelelően van beállítva, és ellenőrizze a stílusfüggőségeket.
-4. **Hogyan befolyásolja a dokumentum méretét a nem használt stílusok eltávolítása?**
-   - Jelentősen csökkentheti a fájlméretet a felesleges adatok eltávolításával.
-5. **Ingyenesen használható az Aspose.Words?**
-   - Ingyenes próbaverzió érhető el, de a teljes funkciók használatához licenc szükséges.
+
+**Hogyan szerezhetek licencet az Aspose.Words-höz?**  
+Szerezzen be ideiglenes vagy teljes jogosítványt a [vásárlási oldal](https://purchase.aspose.com/buy).
+
+**Használhatom ezeket a funkciókat felhőalapú környezetben?**  
+Igen, az Aspose.Words kompatibilis a különféle felhőplatformokkal.
+
+**Milyen gyakori hibákat követhet el a stílusok eltávolításakor?**  
+Eltávolítás előtt győződjön meg arról, hogy az összes tisztítási beállítás megfelelően van beállítva, és ellenőrizze a stílusfüggőségeket.
+
+**Hogyan befolyásolja a dokumentum méretét a nem használt stílusok eltávolítása?**  
+Jelentősen csökkentheti a fájlméretet a felesleges adatok eltávolításával.
+
+**Ingyenesen használható az Aspose.Words?**  
+Ingyenes próbaverzió érhető el, de a teljes funkciók használatához licenc szükséges.
 
 ## Erőforrás
 - [Aspose.Words dokumentáció](https://reference.aspose.com/words/python-net/)

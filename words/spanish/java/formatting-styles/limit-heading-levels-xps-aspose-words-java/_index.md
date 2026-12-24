@@ -177,16 +177,20 @@ Ya aprendió a controlar los niveles de encabezado al exportar documentos de Wor
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo limitar también los niveles de encabezado para las conversiones de PDF?**
-   - Sí, hay una funcionalidad similar disponible usando `PdfSaveOptions`.
-2. **¿Qué pasa si mi documento tiene más de tres niveles de encabezado?**
-   - Puede configurar cualquier número de niveles que necesite con el `setHeadingsOutlineLevels` método.
-3. **¿Cómo manejo las excepciones durante la conversión de documentos?**
-   - Utilice bloques try-catch para administrar excepciones y garantizar que su aplicación maneje los errores correctamente.
-4. **¿Existe un impacto en el rendimiento al limitar los niveles de encabezado?**
-   - Generalmente, reduce el tiempo de procesamiento al centrarse únicamente en encabezados específicos.
-5. **¿Puedo aplicar esta función en el procesamiento por lotes de varios documentos?**
-   - Sí, itere sobre su colección de documentos y aplique la misma lógica a cada archivo.
+**¿Puedo limitar también los niveles de encabezado para las conversiones de PDF?**  
+Sí, hay una funcionalidad similar disponible usando `PdfSaveOptions`.
+
+**¿Qué pasa si mi documento tiene más de tres niveles de encabezado?**  
+Puede configurar cualquier número de niveles que necesite con el `setHeadingsOutlineLevels` método.
+
+**¿Cómo manejo las excepciones durante la conversión de documentos?**  
+Utilice bloques try-catch para administrar excepciones y garantizar que su aplicación maneje los errores correctamente.
+
+**¿Existe un impacto en el rendimiento al limitar los niveles de encabezado?**  
+Generalmente, reduce el tiempo de procesamiento al centrarse únicamente en encabezados específicos.
+
+**¿Puedo aplicar esta función en el procesamiento por lotes de varios documentos?**  
+Sí, itere sobre su colección de documentos y aplique la misma lógica a cada archivo.
 
 ## Recursos
 

@@ -203,20 +203,20 @@ Most már felfedezted, hogyan használhatod az Aspose.Words for Java-t fejlett k
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words Java-hoz?**
-   - Ez egy olyan könyvtár, amely kiterjedt dokumentumfeldolgozási képességeket biztosít Java nyelven, beleértve a körlevelezési műveleteket is.
-   
-2. **Hogyan tudok HTML-t beszúrni egy körzetmezőbe?**
-   - Használd a `IFieldMergingCallback` felület az egyéni HTML-beszúrás kezeléséhez a körlevelezési folyamat során.
+**Mi az Aspose.Words Java-hoz?**  
+Ez egy olyan könyvtár, amely kiterjedt dokumentumfeldolgozási képességeket biztosít Java nyelven, beleértve a körlevelezési műveleteket is.
 
-3. **Ingyenesen használhatom az Aspose.Words-öt?**
-   - Igen, ingyenes próbalicenccel is elkezdheti a használatát értékelési célokra.
+**Hogyan tudok HTML-t beszúrni egy körzetmezőbe?**  
+Használd a `IFieldMergingCallback` felület az egyéni HTML-beszúrás kezeléséhez a körlevelezési folyamat során.
 
-4. **Hogyan tudok egy URL-ből származó képet beszúrni a dokumentumomba?**
-   - Használd a `execute` a módszer `MailMerge` osztály, amely az URL-nek megfelelő adatfolyamból származó képbájtokat biztosítja.
+**Ingyenesen használhatom az Aspose.Words-öt?**  
+Igen, ingyenes próbalicenccel is elkezdheti a használatát értékelési célokra.
 
-5. **Milyen teljesítménybeli szempontokat kell figyelembe venni az Aspose.Words használatakor?**
-   - Hatékonyan kezelheti a dokumentumok méretét és az adatbetöltést, valamint az adatfolyamokat az optimális teljesítmény érdekében.
+**Hogyan tudok egy URL-ből származó képet beszúrni a dokumentumomba?**  
+Használd a `execute` a módszer `MailMerge` osztály, amely az URL-nek megfelelő adatfolyamból származó képbájtokat biztosítja.
+
+**Milyen teljesítménybeli szempontokat kell figyelembe venni az Aspose.Words használatakor?**  
+Hatékonyan kezelheti a dokumentumok méretét és az adatbetöltést, valamint az adatfolyamokat az optimális teljesítmény érdekében.
 
 ## Erőforrás
 

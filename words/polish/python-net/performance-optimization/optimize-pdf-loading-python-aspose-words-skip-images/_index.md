@@ -118,16 +118,21 @@ Odkryj więcej Aspose.Words, sprawdzając [oficjalna dokumentacja](https://refer
 **Wezwanie do działania**:Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz różnicę!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Words?**
-   - Solidna biblioteka do przetwarzania dokumentów, obsługująca różne formaty, w tym PDF.
-2. **Jak zainstalować Aspose.Words dla języka Python?**
-   - Używać `pip install aspose-words` aby dodać bibliotekę do projektu.
-3. **Czy mogę pominąć obrazy na wszystkich stronach pliku PDF?**
-   - Tak, poprzez konfigurację `page_count` odpowiednio i ustawienie `skip_pdf_images=True`.
-4. **A co jeśli moja aplikacja będzie później potrzebować zarówno tekstu, jak i obrazów?**
-   - Załaduj dokumenty, nie pomijając początkowo obrazów, lub załaduj je ponownie w razie potrzeby.
-5. **Jak wydajnie zarządzać dużą liczbą plików PDF?**
-   - Wdrażaj techniki przetwarzania wsadowego i wykorzystuj funkcje optymalizacji wydajności Aspose.Words.
+
+**Czym jest Aspose.Words?**  
+Solidna biblioteka do przetwarzania dokumentów, obsługująca różne formaty, w tym PDF.
+
+**Jak zainstalować Aspose.Words dla języka Python?**  
+Używać `pip install aspose-words` aby dodać bibliotekę do projektu.
+
+**Czy mogę pominąć obrazy na wszystkich stronach pliku PDF?**  
+Tak, poprzez konfigurację `page_count` odpowiednio i ustawienie `skip_pdf_images=True`.
+
+**A co jeśli moja aplikacja będzie później potrzebować zarówno tekstu, jak i obrazów?**  
+Załaduj dokumenty, nie pomijając początkowo obrazów, lub załaduj je ponownie w razie potrzeby.
+
+**Jak wydajnie zarządzać dużą liczbą plików PDF?**  
+Wdrażaj techniki przetwarzania wsadowego i wykorzystuj funkcje optymalizacji wydajności Aspose.Words.
 
 ## Zasoby
 - [Dokumentacja Aspose.Words](https://reference.aspose.com/words/python-net/)

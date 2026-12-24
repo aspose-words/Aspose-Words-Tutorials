@@ -158,21 +158,21 @@ Para explorar mais os recursos do Aspose.Words, considere se aprofundar em sua e
 
 ## Seção de perguntas frequentes
 
-1. **Como soluciono erros de certificado?**
-   - Certifique-se de que o caminho do seu certificado esteja correto e acessível.
-   - Verifique se a senha fornecida corresponde à usada para o certificado digital.
+**Como soluciono erros de certificado?**  
+Certifique-se de que o caminho do seu certificado esteja correto e acessível.
+- Verifique se a senha fornecida corresponde à usada para o certificado digital.
 
-2. **O Aspose.Words pode manipular várias assinaturas em um documento?**
-   - Sim, você pode inserir várias linhas de assinatura usando diferentes `person_id` valores para diferenciar entre signatários.
+**O Aspose.Words pode manipular várias assinaturas em um documento?**  
+Sim, você pode inserir várias linhas de assinatura usando diferentes `person_id` valores para diferenciar entre signatários.
 
-3. **Quais são as limitações da versão de teste gratuita?**
-   - A versão de teste gratuita pode impor restrições quanto ao tamanho do documento ou à frequência de assinatura.
+**Quais são as limitações da versão de teste gratuita?**  
+A versão de teste gratuita pode impor restrições quanto ao tamanho do documento ou à frequência de assinatura.
 
-4. **Como posso personalizar a aparência de uma linha de assinatura digital?**
-   - Use propriedades adicionais dentro `SignatureLineOptions` para ajustar fontes, cores e outros elementos visuais.
+**Como posso personalizar a aparência de uma linha de assinatura digital?**  
+Use propriedades adicionais dentro `SignatureLineOptions` para ajustar fontes, cores e outros elementos visuais.
 
-5. **É possível revogar uma assinatura digital?**
-   - As assinaturas digitais são projetadas para serem à prova de violação; revogá-las normalmente envolve a criação de uma nova versão do documento com conteúdo atualizado.
+**É possível revogar uma assinatura digital?**  
+As assinaturas digitais são projetadas para serem à prova de violação; revogá-las normalmente envolve a criação de uma nova versão do documento com conteúdo atualizado.
 
 ## Recursos
 

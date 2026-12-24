@@ -135,20 +135,20 @@ system.out.println(extractedText);  // 輸出處理後的文字
 
 ## 常見問題部分
 
-1. **使用 Aspose.Words 處理大型文件的最佳方法是什麼？**
-   - 考慮記憶體高效的做法並使用多執行緒進行批次處理。
+**使用 Aspose.Words 處理大型文件的最佳方法是什麼？**  
+考慮記憶體高效的做法並使用多執行緒進行批次處理。
 
-2. **我可以從受密碼保護的文件中提取文字嗎？**
-   - 是的，您可以使用 `LoadOptions`。
+**我可以從受密碼保護的文件中提取文字嗎？**  
+是的，您可以使用 `LoadOptions`。
 
-3. **如何替換製表符以外的其他格式元素？**
-   - 擴展訪客模式以根據需要處理其他節點類型。
+**如何替換製表符以外的其他格式元素？**  
+擴展訪客模式以根據需要處理其他節點類型。
 
-4. **Java 中有哪些用於文件處理的替代庫？**
-   - Apache POI 和 iText 等函式庫提供類似的功能，但可能不支援 Aspose.Words 的所有功能。
+**Java 中有哪些用於文件處理的替代庫？**  
+Apache POI 和 iText 等函式庫提供類似的功能，但可能不支援 Aspose.Words 的所有功能。
 
-5. **我如何為 Aspose.Words 提供回饋或建議？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/words/10) 分享您的見解並與其他用戶聯繫。
+**我如何為 Aspose.Words 提供回饋或建議？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/words/10) 分享您的見解並與其他用戶聯繫。
 
 ## 資源
 - [文件](https://reference.aspose.com/words/java/)

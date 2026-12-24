@@ -139,19 +139,19 @@ Siguiendo esta guía, ha aprendido a iterar y modificar los bordes de documentos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el estilo de línea predeterminado para los bordes?**
+**¿Cuál es el estilo de línea predeterminado para los bordes?**  
 El estilo de línea predeterminado es `LineStyle.NONE`.
 
-2. **¿Cómo puedo cambiar el color de todos los bordes de un documento?**
+**¿Cómo puedo cambiar el color de todos los bordes de un documento?**  
 Itera sobre los bordes de cada párrafo y usa `border.setColor()` para establecer el color deseado.
 
-3. **¿Es posible eliminar sólo bordes específicos (por ejemplo, izquierdo o derecho) de los párrafos?**
+**¿Es posible eliminar sólo bordes específicos (por ejemplo, izquierdo o derecho) de los párrafos?**  
 Sí, acceda a las fronteras individuales utilizando métodos como `getLeftBorder()` antes de aplicar los cambios.
 
-4. **¿Qué pasa si el documento no se guarda correctamente después de modificar los bordes?**
+**¿Qué pasa si el documento no se guarda correctamente después de modificar los bordes?**  
 Asegúrese de que la ruta del directorio de salida sea correcta y que tenga permisos de escritura para ella.
 
-5. **¿Puedo utilizar Aspose.Words sin licencia para fines comerciales?**
+**¿Puedo utilizar Aspose.Words sin licencia para fines comerciales?**  
 Para uso comercial es necesario adquirir una licencia completa para evitar limitaciones de prueba.
 
 ## Recursos

@@ -126,16 +126,20 @@ doc.print(printer_settings)
 
 ## 常見問題部分
 
-1. **如何處理不同尺寸的紙張？**
-   使用 `printer_settings.paper_size` 定義特定尺寸，如 A4 或 Letter。
-2. **我可以只列印文件的某些頁面嗎？**
-   是的，設定 `PrintRange.SOME_PAGES` 並使用指定頁碼 `from_page` 和 `to_page`。
-3. **如果我的印表機不支援所選的方向怎麼辦？**
-   檢查印表機的功能並相應調整設定。
-4. **有沒有辦法在列印之前預覽？**
-   是的，使用 Aspose.Words 的列印預覽功能來檢視文件佈局。
-5. **如何解決常見錯誤？**
-   驗證所有配置並確保與已安裝的印表機驅動程式相容。
+**如何處理不同尺寸的紙張？**  
+使用 `printer_settings.paper_size` 定義特定尺寸，如 A4 或 Letter。
+
+**我可以只列印文件的某些頁面嗎？**  
+是的，設定 `PrintRange.SOME_PAGES` 並使用指定頁碼 `from_page` 和 `to_page`。
+
+**如果我的印表機不支援所選的方向怎麼辦？**  
+檢查印表機的功能並相應調整設定。
+
+**有沒有辦法在列印之前預覽？**  
+是的，使用 Aspose.Words 的列印預覽功能來檢視文件佈局。
+
+**如何解決常見錯誤？**  
+驗證所有配置並確保與已安裝的印表機驅動程式相容。
 
 ## 資源
 - [Aspose.Words Python文檔](https://reference.aspose.com/words/python-net/)

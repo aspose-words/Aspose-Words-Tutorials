@@ -162,16 +162,21 @@ When working with large documents or batch processing:
 Customizing theme colors and fonts in Aspose.Words Java allows developers to create visually consistent and brand-aligned documents effortlessly. By following this guide, you've learned how to manipulate themes programmatically, enhancing both aesthetics and functionality. Next steps could include exploring additional features of Aspose.Words like document conversion or automation workflows.
 
 ## FAQ Section
-1. **How do I install Aspose.Words for Java?**
-   - Use Maven or Gradle dependency management as shown above.
-2. **Can I use this feature in a commercial application?**
-   - Yes, but you'll need to purchase a license after the trial period.
-3. **What are complex script fonts?**
-   - Fonts used for languages that require more intricate text rendering than Latin scripts.
-4. **Is it possible to customize fonts for different scripts?**
-   - While this guide focuses on Latin scripts, Aspose.Words supports other scripts through ComplexScript and EastAsian properties.
-5. **Where can I find support if I encounter issues?**
-   - Visit the [Aspose Forum](https://forum.aspose.com/c/words/10) for assistance from community experts.
+
+**How do I install Aspose.Words for Java?**  
+Use Maven or Gradle dependency management as shown above.
+
+**Can I use this feature in a commercial application?**  
+Yes, but you'll need to purchase a license after the trial period.
+
+**What are complex script fonts?**  
+Fonts used for languages that require more intricate text rendering than Latin scripts.
+
+**Is it possible to customize fonts for different scripts?**  
+While this guide focuses on Latin scripts, Aspose.Words supports other scripts through ComplexScript and EastAsian properties.
+
+**Where can I find support if I encounter issues?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/words/10) for assistance from community experts.
 
 ## Resources
 - **Documentation:** Comprehensive guides and API references at [Aspose Documentation](https://reference.aspose.com/words/java/)

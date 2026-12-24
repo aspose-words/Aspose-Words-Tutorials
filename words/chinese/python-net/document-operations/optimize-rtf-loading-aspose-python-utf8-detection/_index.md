@@ -120,16 +120,20 @@ doc = aw.Document("UTF-8 characters.rtf", load_options)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Words？**
-   - 一个使用多种语言（包括 Python）以编程方式管理 Word 文档的库。
-2. **UTF-8 检测如何改善文本加载？**
-   - 它通过识别可变长度编码方案来确保准确表示多语言和特殊字符。
-3. **我可以免费使用 Aspose.Words 吗？**
-   - 是的，我们提供试用版。您可以申请临时许可证来探索所有功能。
-4. **Aspose.Words 支持哪些文件格式？**
-   - 除了 RTF，它还支持 DOCX、PDF、HTML 等。
-5. **如何解决文档中的编码问题？**
-   - 验证 `recognize_utf8_text` 设置并检查可能影响编码识别的特殊字符。
+**什么是 Aspose.Words？**  
+一个使用多种语言（包括 Python）以编程方式管理 Word 文档的库。
+
+**UTF-8 检测如何改善文本加载？**  
+它通过识别可变长度编码方案来确保准确表示多语言和特殊字符。
+
+**我可以免费使用 Aspose.Words 吗？**  
+是的，我们提供试用版。您可以申请临时许可证来探索所有功能。
+
+**Aspose.Words 支持哪些文件格式？**  
+除了 RTF，它还支持 DOCX、PDF、HTML 等。
+
+**如何解决文档中的编码问题？**  
+验证 `recognize_utf8_text` 设置并检查可能影响编码识别的特殊字符。
 
 ## 资源
 - [Aspose.Words Python文档](https://reference.aspose.com/words/python-net/)

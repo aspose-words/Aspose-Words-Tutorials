@@ -142,20 +142,20 @@ En maîtrisant les paramètres de schéma ODT et la configuration des unités de
 
 ## Section FAQ
 
-1. **Qu'est-ce que le schéma ODT 1.1 ?**
-   - Il s'agit d'une version de la spécification OpenDocument qui assure la compatibilité avec certaines applications et normes.
-   
-2. **Comment basculer entre les unités métriques et impériales dans Aspose.Words ?**
-   - Utiliser `OdtSaveOptions.measure_unit` pour définir l'unité souhaitée.
+**Qu'est-ce que le schéma ODT 1.1 ?**  
+Il s'agit d'une version de la spécification OpenDocument qui assure la compatibilité avec certaines applications et normes.
 
-3. **Puis-je crypter des documents sans perdre l’intégrité des données ?**
-   - Oui, l’utilisation de la propriété de mot de passe garantit le cryptage sans altérer le contenu.
+**Comment basculer entre les unités métriques et impériales dans Aspose.Words ?**  
+Utiliser `OdtSaveOptions.measure_unit` pour définir l'unité souhaitée.
 
-4. **Quels sont les problèmes courants lors de l’enregistrement de fichiers ODT avec Aspose.Words ?**
-   - Assurez-vous que les paramètres de schéma sont corrects et que les unités de mesure correspondent aux exigences du document.
+**Puis-je crypter des documents sans perdre l’intégrité des données ?**  
+Oui, l’utilisation de la propriété de mot de passe garantit le cryptage sans altérer le contenu.
 
-5. **Comment puis-je demander un permis temporaire ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) postuler.
+**Quels sont les problèmes courants lors de l’enregistrement de fichiers ODT avec Aspose.Words ?**  
+Assurez-vous que les paramètres de schéma sont corrects et que les unités de mesure correspondent aux exigences du document.
+
+**Comment puis-je demander un permis temporaire ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) postuler.
 
 ## Ressources
 

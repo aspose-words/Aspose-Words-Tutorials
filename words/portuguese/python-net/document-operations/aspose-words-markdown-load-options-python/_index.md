@@ -145,16 +145,21 @@ Neste tutorial, exploramos o poderoso `MarkdownLoadOptions` do Aspose.Words para
 Pronto para aprimorar seus recursos de processamento de documentos? Implemente essas soluções hoje mesmo e simplifique seus fluxos de trabalho!
 
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença de teste gratuita para o Aspose.Words?**
-   - Visite o [Site Aspose](https://releases.aspose.com/words/python/) para baixar uma licença temporária.
-2. **Posso usar o Aspose.Words com outras linguagens de programação?**
-   - Sim, o Aspose oferece bibliotecas para .NET, Java e muito mais.
-3. **Quais são alguns problemas comuns ao carregar arquivos markdown?**
-   - Certifique-se de que a sintaxe do markdown esteja correta; verifique todas as opções necessárias em `MarkdownLoadOptions`.
-4. **O Aspose.Words é adequado para processamento de documentos em larga escala?**
-   - Com certeza! Ele foi projetado para lidar com operações extensas de documentos com eficiência.
-5. **Onde posso encontrar documentação mais detalhada sobre os recursos do Aspose.Words?**
-   - Explorar o [Documentação do Aspose Words](https://reference.aspose.com/words/python-net/) para guias e referências abrangentes.
+
+**Como obtenho uma licença de teste gratuita para o Aspose.Words?**  
+Visite o [Site Aspose](https://releases.aspose.com/words/python/) para baixar uma licença temporária.
+
+**Posso usar o Aspose.Words com outras linguagens de programação?**  
+Sim, o Aspose oferece bibliotecas para .NET, Java e muito mais.
+
+**Quais são alguns problemas comuns ao carregar arquivos markdown?**  
+Certifique-se de que a sintaxe do markdown esteja correta; verifique todas as opções necessárias em `MarkdownLoadOptions`.
+
+**O Aspose.Words é adequado para processamento de documentos em larga escala?**  
+Com certeza! Ele foi projetado para lidar com operações extensas de documentos com eficiência.
+
+**Onde posso encontrar documentação mais detalhada sobre os recursos do Aspose.Words?**  
+Explorar o [Documentação do Aspose Words](https://reference.aspose.com/words/python-net/) para guias e referências abrangentes.
 
 ## Recursos
 - **Documentação**: [Referência do Aspose Words Python](https://reference.aspose.com/words/python-net/)

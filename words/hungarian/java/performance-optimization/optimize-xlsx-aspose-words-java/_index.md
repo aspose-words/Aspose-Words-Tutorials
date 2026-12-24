@@ -158,16 +158,21 @@ A teljesítmény optimalizálása érdekében:
 Az útmutató követésével megtanultad, hogyan tömörítheted és oszthatod fel a Word dokumentumokat a következő használatával: **Aspose.Words Java-hoz**, így Excel-fájljai hatékonyabbak és szervezettebbek lesznek. Fedezze fel tovább ezeket a funkciókat nagyobb rendszerekbe integrálva, vagy kísérletezzen más Aspose-képességekkel. Alkalmazza ezeket a megoldásokat projektjeiben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Words for Java-t?**
-   - Ez egy olyan könyvtár, amely Word-dokumentumok programozott kezeléséhez használható, beleértve az XLSX formátumba konvertálást is.
-2. **Hogyan kezelhetek nagy fájlokat az Aspose.Words segítségével?**
-   - Optimalizálja a teljesítményt az erőforrás-beállítások módosításával és a feladatok ütemezésével a kevésbé használt időszakokra.
-3. **Használhatom az Aspose.Words-öt vásárlás nélkül?**
-   - Igen, próbalicenceken keresztül értékelési célokra.
-4. **Milyen előnyei vannak a dokumentumok több munkalapra való felosztásának?**
-   - Javítja az olvashatóságot és a szervezettséget, különösen nagy vagy összetett dokumentumok esetén.
-5. **Hogyan működik a dátum/idő automatikus felismerése az XLSX konverzióban?**
-   - Az Aspose.Words automatikusan felismeri és formázza a dátumokat/időpontokat a konvertálás során a tartalomelemzés alapján.
+
+**Mire használják az Aspose.Words for Java-t?**  
+Ez egy olyan könyvtár, amely Word-dokumentumok programozott kezeléséhez használható, beleértve az XLSX formátumba konvertálást is.
+
+**Hogyan kezelhetek nagy fájlokat az Aspose.Words segítségével?**  
+Optimalizálja a teljesítményt az erőforrás-beállítások módosításával és a feladatok ütemezésével a kevésbé használt időszakokra.
+
+**Használhatom az Aspose.Words-öt vásárlás nélkül?**  
+Igen, próbalicenceken keresztül értékelési célokra.
+
+**Milyen előnyei vannak a dokumentumok több munkalapra való felosztásának?**  
+Javítja az olvashatóságot és a szervezettséget, különösen nagy vagy összetett dokumentumok esetén.
+
+**Hogyan működik a dátum/idő automatikus felismerése az XLSX konverzióban?**  
+Az Aspose.Words automatikusan felismeri és formázza a dátumokat/időpontokat a konvertálás során a tartalomelemzés alapján.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Words Java dokumentáció](https://reference.aspose.com/words/java/)

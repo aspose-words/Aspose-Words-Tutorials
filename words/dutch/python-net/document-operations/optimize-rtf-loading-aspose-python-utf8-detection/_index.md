@@ -120,16 +120,20 @@ Experimenteer met verschillende configuraties en ontdek extra functies van Aspos
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Words?**
-   - Een bibliotheek om Word-documenten programmatisch te beheren in verschillende talen, waaronder Python.
-2. **Hoe verbetert UTF-8-detectie het laden van tekst?**
-   - Het zorgt voor een nauwkeurige weergave van meertalige en speciale tekens door de herkenning van coderingsschema's met variabele lengte.
-3. **Kan ik Aspose.Words gratis gebruiken?**
-   - Ja, er is een proefversie beschikbaar. U kunt een tijdelijke licentie aanvragen om alle mogelijkheden te verkennen.
-4. **Welke bestandsformaten ondersteunt Aspose.Words?**
-   - Naast RTF ondersteunt het DOCX, PDF, HTML en meer.
-5. **Hoe los ik coderingsproblemen in mijn documenten op?**
-   - Controleer de `recognize_utf8_text` instelling en controle op speciale tekens die de herkenning van de codering kunnen beïnvloeden.
+**Wat is Aspose.Words?**  
+Een bibliotheek om Word-documenten programmatisch te beheren in verschillende talen, waaronder Python.
+
+**Hoe verbetert UTF-8-detectie het laden van tekst?**  
+Het zorgt voor een nauwkeurige weergave van meertalige en speciale tekens door de herkenning van coderingsschema's met variabele lengte.
+
+**Kan ik Aspose.Words gratis gebruiken?**  
+Ja, er is een proefversie beschikbaar. U kunt een tijdelijke licentie aanvragen om alle mogelijkheden te verkennen.
+
+**Welke bestandsformaten ondersteunt Aspose.Words?**  
+Naast RTF ondersteunt het DOCX, PDF, HTML en meer.
+
+**Hoe los ik coderingsproblemen in mijn documenten op?**  
+Controleer de `recognize_utf8_text` instelling en controle op speciale tekens die de herkenning van de codering kunnen beïnvloeden.
 
 ## Bronnen
 - [Aspose.Words Python-documentatie](https://reference.aspose.com/words/python-net/)

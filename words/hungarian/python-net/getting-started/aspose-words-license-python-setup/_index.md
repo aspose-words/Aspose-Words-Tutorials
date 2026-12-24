@@ -172,20 +172,20 @@ Mostanra már rendelkezned kell a szükséges tudással ahhoz, hogy Aspose.Words
 
 ## GYIK szekció
 
-1. **Meddig érvényes egy ideiglenes jogosítvány?**
-   - Az ideiglenes engedélyek általában 30 napig érvényesek, így elegendő időt biztosítanak a tesztelésre.
-   
-2. **Válthatok a fájl- és a streamlicencelési módszerek között?**
-   - Igen, a két módszer felcserélhető az alkalmazás igényeitől függően.
+**Meddig érvényes egy ideiglenes jogosítvány?**  
+Az ideiglenes engedélyek általában 30 napig érvényesek, így elegendő időt biztosítanak a tesztelésre.
 
-3. **Mi történik, ha a licenc nincs megfelelően beállítva?**
-   - Amíg érvényes licencet nem alkalmaz, korlátozott funkciókkal fog találkozni.
+**Válthatok a fájl- és a streamlicencelési módszerek között?**  
+Igen, a két módszer felcserélhető az alkalmazás igényeitől függően.
 
-4. **Az Aspose.Words elérhető más programozási nyelvekhez is?**
-   - Igen, az Aspose több nyelvhez biztosít könyvtárakat, beleértve a .NET-et, a Java-t és egyebeket.
+**Mi történik, ha a licenc nincs megfelelően beállítva?**  
+Amíg érvényes licencet nem alkalmaz, korlátozott funkciókkal fog találkozni.
 
-5. **Hogyan vásárolhatok teljes licencet?**
-   - Látogassa meg a [Aspose Vásárlási oldal](https://purchase.aspose.com/buy) hogy felfedezd a lehetőségeket és megszerezd a jogosítványodat.
+**Az Aspose.Words elérhető más programozási nyelvekhez is?**  
+Igen, az Aspose több nyelvhez biztosít könyvtárakat, beleértve a .NET-et, a Java-t és egyebeket.
+
+**Hogyan vásárolhatok teljes licencet?**  
+Látogassa meg a [Aspose Vásárlási oldal](https://purchase.aspose.com/buy) hogy felfedezd a lehetőségeket és megszerezd a jogosítványodat.
 
 ## Erőforrás
 

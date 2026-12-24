@@ -155,20 +155,20 @@ outline_levels.clear()
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Words for Python？**
-   - 使用 `pip install aspose-words` 將其添加到您的項目中。
+**如何安裝 Aspose.Words for Python？**  
+使用 `pip install aspose-words` 將其添加到您的項目中。
 
-2. **我可以使用 Aspose.Words 中的其他文件格式的書籤嗎？**
-   - 是的，Aspose.Words 支援各種格式，如 DOCX 和 RTF，其中也可以管理書籤。
+**我可以使用 Aspose.Words 中的其他文件格式的書籤嗎？**  
+是的，Aspose.Words 支援各種格式，如 DOCX 和 RTF，其中也可以管理書籤。
 
-3. **書籤中的大綱等級是什麼？**
-   - 大綱層級定義了書籤在 PDF 閱讀器中顯示時的層次結構。
+**書籤中的大綱等級是什麼？**  
+大綱層級定義了書籤在 PDF 閱讀器中顯示時的層次結構。
 
-4. **如何一次刪除所有書籤輪廓？**
-   - 使用 `outline_levels.clear()` 將所有書籤重設為預設值。
+**如何一次刪除所有書籤輪廓？**  
+使用 `outline_levels.clear()` 將所有書籤重設為預設值。
 
-5. **在哪裡可以找到有關 Aspose.Words 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/words/python-net/) 以獲得全面的指南和範例。
+**在哪裡可以找到有關 Aspose.Words 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/words/python-net/) 以獲得全面的指南和範例。
 
 ## 資源
 

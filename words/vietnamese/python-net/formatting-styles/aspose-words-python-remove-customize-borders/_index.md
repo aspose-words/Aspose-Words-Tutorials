@@ -161,16 +161,20 @@ Hướng dẫn này đề cập đến cách xóa và tùy chỉnh đường vi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Words dành cho Python là gì?**
-   - Một thư viện mạnh mẽ để quản lý tài liệu Word trong các ứng dụng Python.
-2. **Làm thế nào để cài đặt Aspose.Words cho Python?**
-   - Sử dụng `pip install aspose-words` để thêm nó vào môi trường của bạn.
-3. **Tôi chỉ có thể tùy chỉnh đường viền trên các tài liệu hiện có được không?**
-   - Có, và bạn cũng có thể tạo tài liệu mới với đường viền tùy chỉnh từ đầu.
-4. **Tôi phải làm gì nếu đường viền không xuất hiện sau khi tùy chỉnh?**
-   - Kiểm tra lại cài đặt kiểu dáng và màu sắc của bạn; đảm bảo chúng được áp dụng chính xác trong vòng lặp.
-5. **Có mất phí khi sử dụng Aspose.Words cho Python không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng lâu dài sau thời gian đó.
+**Aspose.Words dành cho Python là gì?**  
+Một thư viện mạnh mẽ để quản lý tài liệu Word trong các ứng dụng Python.
+
+**Làm thế nào để cài đặt Aspose.Words cho Python?**  
+Sử dụng `pip install aspose-words` để thêm nó vào môi trường của bạn.
+
+**Tôi chỉ có thể tùy chỉnh đường viền trên các tài liệu hiện có được không?**  
+Có, và bạn cũng có thể tạo tài liệu mới với đường viền tùy chỉnh từ đầu.
+
+**Tôi phải làm gì nếu đường viền không xuất hiện sau khi tùy chỉnh?**  
+Kiểm tra lại cài đặt kiểu dáng và màu sắc của bạn; đảm bảo chúng được áp dụng chính xác trong vòng lặp.
+
+**Có mất phí khi sử dụng Aspose.Words cho Python không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng lâu dài sau thời gian đó.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Words cho Python](https://reference.aspose.com/words/python-net/)

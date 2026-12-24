@@ -174,16 +174,20 @@ print(f"Subject Name: {subject_name}")
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Words란 무엇인가요?**
-   - Python을 사용하여 다양한 형식의 Word 문서를 조작할 수 있는 라이브러리입니다.
-2. **Aspose.Words 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 구매](https://purchase.aspose.com/buy) 구매하거나 임시 라이센스를 받으려면 [임시 면허](https://purchase.aspose.com/temporary-license/).
-3. **이 프로세스가 모든 유형의 디지털 서명을 처리할 수 있나요?**
-   - DOCX 파일의 표준 디지털 서명을 처리합니다. 특정 형식에는 추가 단계가 필요할 수 있습니다.
-4. **서명 로딩 중에 오류가 발생하면 어떻게 해야 하나요?**
-   - 문서 경로가 올바른지, 파일에 유효한 디지털 서명이 포함되어 있는지 확인하세요.
-5. **Python용 Aspose.Words에 대한 더 많은 리소스는 어디에서 찾을 수 있나요?**
-   - 체크 아웃 [Aspose 문서](https://reference.aspose.com/words/python-net/) 또는 지원을 받으려면 포럼을 방문하세요.
+**Python용 Aspose.Words란 무엇인가요?**  
+Python을 사용하여 다양한 형식의 Word 문서를 조작할 수 있는 라이브러리입니다.
+
+**Aspose.Words 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 구매](https://purchase.aspose.com/buy) 구매하거나 임시 라이센스를 받으려면 [임시 면허](https://purchase.aspose.com/temporary-license/).
+
+**이 프로세스가 모든 유형의 디지털 서명을 처리할 수 있나요?**  
+DOCX 파일의 표준 디지털 서명을 처리합니다. 특정 형식에는 추가 단계가 필요할 수 있습니다.
+
+**서명 로딩 중에 오류가 발생하면 어떻게 해야 하나요?**  
+문서 경로가 올바른지, 파일에 유효한 디지털 서명이 포함되어 있는지 확인하세요.
+
+**Python용 Aspose.Words에 대한 더 많은 리소스는 어디에서 찾을 수 있나요?**  
+체크 아웃 [Aspose 문서](https://reference.aspose.com/words/python-net/) 또는 지원을 받으려면 포럼을 방문하세요.
 
 ## 자원
 - **선적 서류 비치**: https://reference.aspose.com/words/python-net/

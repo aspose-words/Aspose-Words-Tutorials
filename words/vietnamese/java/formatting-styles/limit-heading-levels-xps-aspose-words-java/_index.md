@@ -177,16 +177,20 @@ Bây giờ bạn đã biết cách kiểm soát mức tiêu đề khi xuất tà
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể giới hạn mức tiêu đề khi chuyển đổi PDF không?**
-   - Có, chức năng tương tự có sẵn bằng cách sử dụng `PdfSaveOptions`.
-2. **Nếu tài liệu của tôi có nhiều hơn ba cấp tiêu đề thì sao?**
-   - Bạn có thể thiết lập bất kỳ số lượng cấp độ nào bạn cần với `setHeadingsOutlineLevels` phương pháp.
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi tài liệu như thế nào?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ và đảm bảo ứng dụng của bạn xử lý lỗi một cách trơn tru.
-4. **Có ảnh hưởng gì đến hiệu suất khi giới hạn mức tiêu đề không?**
-   - Nhìn chung, nó làm giảm thời gian xử lý bằng cách chỉ tập trung vào các tiêu đề cụ thể.
-5. **Tôi có thể áp dụng tính năng này khi xử lý hàng loạt nhiều tài liệu không?**
-   - Có, hãy lặp lại bộ sưu tập tài liệu của bạn và áp dụng cùng một logic cho từng tệp.
+**Tôi có thể giới hạn mức tiêu đề khi chuyển đổi PDF không?**  
+Có, chức năng tương tự có sẵn bằng cách sử dụng `PdfSaveOptions`.
+
+**Nếu tài liệu của tôi có nhiều hơn ba cấp tiêu đề thì sao?**  
+Bạn có thể thiết lập bất kỳ số lượng cấp độ nào bạn cần với `setHeadingsOutlineLevels` phương pháp.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi tài liệu như thế nào?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ và đảm bảo ứng dụng của bạn xử lý lỗi một cách trơn tru.
+
+**Có ảnh hưởng gì đến hiệu suất khi giới hạn mức tiêu đề không?**  
+Nhìn chung, nó làm giảm thời gian xử lý bằng cách chỉ tập trung vào các tiêu đề cụ thể.
+
+**Tôi có thể áp dụng tính năng này khi xử lý hàng loạt nhiều tài liệu không?**  
+Có, hãy lặp lại bộ sưu tập tài liệu của bạn và áp dụng cùng một logic cho từng tệp.
 
 ## Tài nguyên
 

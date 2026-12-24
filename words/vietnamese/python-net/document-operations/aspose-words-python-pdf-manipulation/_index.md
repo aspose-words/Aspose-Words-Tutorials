@@ -230,20 +230,20 @@ Aspose.Words for Python cung cấp các công cụ mạnh mẽ để thao tác P
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc tối ưu hóa cài đặt bộ nhớ và sử dụng xử lý hàng loạt.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa cài đặt bộ nhớ và sử dụng xử lý hàng loạt.
 
-2. **Aspose.Words có thể chuyển đổi PDF có hình ảnh không?**
-   - Có, nó hỗ trợ chuyển đổi trong khi vẫn giữ nguyên hình ảnh.
+**Aspose.Words có thể chuyển đổi PDF có hình ảnh không?**  
+Có, nó hỗ trợ chuyển đổi trong khi vẫn giữ nguyên hình ảnh.
 
-3. **Phiên bản dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí có thể có hình mờ đánh giá hoặc giới hạn kích thước tài liệu.
+**Phiên bản dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí có thể có hình mờ đánh giá hoặc giới hạn kích thước tài liệu.
 
-4. **Có giới hạn số trang tôi có thể xử lý cùng một lúc không?**
-   - Hiệu suất phụ thuộc vào tài nguyên hệ thống; các tài liệu lớn có thể cần nhiều bộ nhớ hơn.
+**Có giới hạn số trang tôi có thể xử lý cùng một lúc không?**  
+Hiệu suất phụ thuộc vào tài nguyên hệ thống; các tài liệu lớn có thể cần nhiều bộ nhớ hơn.
 
-5. **Làm thế nào để khắc phục lỗi chuyển đổi?**
-   - Kiểm tra thông báo lỗi và đảm bảo tệp PDF không bị hỏng hoặc không được hỗ trợ.
+**Làm thế nào để khắc phục lỗi chuyển đổi?**  
+Kiểm tra thông báo lỗi và đảm bảo tệp PDF không bị hỏng hoặc không được hỗ trợ.
 
 ## Khuyến nghị từ khóa
 - "Xử lý PDF nâng cao"

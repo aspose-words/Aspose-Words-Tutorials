@@ -110,16 +110,21 @@ Tích hợp Aspose.Words for Python vào ứng dụng của bạn cung cấp kh�
 - Khám phá khả năng tích hợp với các dịch vụ web để tăng cường tự động hóa.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các loại MIME không được hỗ trợ như thế nào?**
-   - Sử dụng xử lý ngoại lệ để quản lý các trường hợp không thể chuyển đổi loại MIME.
-2. **Aspose.Words có thể xử lý các tài liệu được mã hóa không?**
-   - Có, nó có thể phát hiện và hoạt động với các tập tin được mã hóa bằng các tính năng mã hóa tích hợp.
-3. **Có hỗ trợ xử lý hàng loạt hình ảnh trong tài liệu Word không?**
-   - Trích xuất và lưu hình ảnh rất đơn giản; lặp qua các hình dạng tài liệu để xử lý hàng loạt hiệu quả.
-4. **Một số vấn đề phổ biến khi phân tích cú pháp kiểu MIME là gì?**
-   - Đảm bảo bạn xử lý các ngoại lệ đối với các loại nội dung không được hỗ trợ hoặc không được nhận dạng một cách khéo léo.
-5. **Làm thế nào để cải thiện hiệu suất với các tập dữ liệu lớn?**
-   - Sử dụng xử lý không đồng bộ và tối ưu hóa việc sử dụng tài nguyên bằng cách xử lý tài liệu theo từng phần.
+
+**Tôi phải xử lý các loại MIME không được hỗ trợ như thế nào?**  
+Sử dụng xử lý ngoại lệ để quản lý các trường hợp không thể chuyển đổi loại MIME.
+
+**Aspose.Words có thể xử lý các tài liệu được mã hóa không?**  
+Có, nó có thể phát hiện và hoạt động với các tập tin được mã hóa bằng các tính năng mã hóa tích hợp.
+
+**Có hỗ trợ xử lý hàng loạt hình ảnh trong tài liệu Word không?**  
+Trích xuất và lưu hình ảnh rất đơn giản; lặp qua các hình dạng tài liệu để xử lý hàng loạt hiệu quả.
+
+**Một số vấn đề phổ biến khi phân tích cú pháp kiểu MIME là gì?**  
+Đảm bảo bạn xử lý các ngoại lệ đối với các loại nội dung không được hỗ trợ hoặc không được nhận dạng một cách khéo léo.
+
+**Làm thế nào để cải thiện hiệu suất với các tập dữ liệu lớn?**  
+Sử dụng xử lý không đồng bộ và tối ưu hóa việc sử dụng tài nguyên bằng cách xử lý tài liệu theo từng phần.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Words](https://reference.aspose.com/words/python-net/)

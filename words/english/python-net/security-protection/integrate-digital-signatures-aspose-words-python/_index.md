@@ -163,21 +163,21 @@ To further explore the capabilities of Aspose.Words, consider diving deeper into
 
 ## FAQ Section
 
-1. **How do I troubleshoot certificate errors?**
-   - Ensure your certificate path is correct and accessible.
-   - Verify that the password provided matches the one used for the digital certificate.
+**How do I troubleshoot certificate errors?**  
+Ensure your certificate path is correct and accessible.
+- Verify that the password provided matches the one used for the digital certificate.
 
-2. **Can Aspose.Words handle multiple signatures in a document?**
-   - Yes, you can insert multiple signature lines using different `person_id` values to differentiate between signers.
+**Can Aspose.Words handle multiple signatures in a document?**  
+Yes, you can insert multiple signature lines using different `person_id` values to differentiate between signers.
 
-3. **What are the limitations of the free trial version?**
-   - The free trial version may impose restrictions on document size or signing frequency.
+**What are the limitations of the free trial version?**  
+The free trial version may impose restrictions on document size or signing frequency.
 
-4. **How do I customize the appearance of a digital signature line?**
-   - Use additional properties within `SignatureLineOptions` to adjust fonts, colors, and other visual elements.
+**How do I customize the appearance of a digital signature line?**  
+Use additional properties within `SignatureLineOptions` to adjust fonts, colors, and other visual elements.
 
-5. **Is it possible to revoke a digital signature?**
-   - Digital signatures are designed to be tamper-evident; revoking them typically involves creating a new document version with updated content.
+**Is it possible to revoke a digital signature?**  
+Digital signatures are designed to be tamper-evident; revoking them typically involves creating a new document version with updated content.
 
 ## Resources
 

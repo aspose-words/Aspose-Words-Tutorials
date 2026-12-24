@@ -203,20 +203,20 @@ Je hebt nu ontdekt hoe je Aspose.Words voor Java kunt gebruiken voor geavanceerd
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Words voor Java?**
-   - Het is een bibliotheek die uitgebreide mogelijkheden biedt voor documentverwerking in Java, waaronder samenvoegbewerkingen.
-   
-2. **Hoe kan ik HTML in een samenvoegveld invoegen?**
-   - Gebruik de `IFieldMergingCallback` interface voor het verwerken van aangepaste HTML-invoeging tijdens het samenvoegproces.
+**Wat is Aspose.Words voor Java?**  
+Het is een bibliotheek die uitgebreide mogelijkheden biedt voor documentverwerking in Java, waaronder samenvoegbewerkingen.
 
-3. **Kan ik Aspose.Words gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proeflicentie voor evaluatiedoeleinden.
+**Hoe kan ik HTML in een samenvoegveld invoegen?**  
+Gebruik de `IFieldMergingCallback` interface voor het verwerken van aangepaste HTML-invoeging tijdens het samenvoegproces.
 
-4. **Hoe voeg ik een afbeelding vanaf een URL in mijn document in?**
-   - Gebruik de `execute` methode van de `MailMerge` klasse, die de afbeeldingsbytes levert die zijn verkregen uit een stream die overeenkomt met de URL.
+**Kan ik Aspose.Words gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proeflicentie voor evaluatiedoeleinden.
 
-5. **Wat zijn enkele prestatieoverwegingen bij het gebruik van Aspose.Words?**
-   - Beheer de documentgrootte en het laden van gegevens effectief en verwerk stromen efficiënt voor optimale prestaties.
+**Hoe voeg ik een afbeelding vanaf een URL in mijn document in?**  
+Gebruik de `execute` methode van de `MailMerge` klasse, die de afbeeldingsbytes levert die zijn verkregen uit een stream die overeenkomt met de URL.
+
+**Wat zijn enkele prestatieoverwegingen bij het gebruik van Aspose.Words?**  
+Beheer de documentgrootte en het laden van gegevens effectief en verwerk stromen efficiënt voor optimale prestaties.
 
 ## Bronnen
 

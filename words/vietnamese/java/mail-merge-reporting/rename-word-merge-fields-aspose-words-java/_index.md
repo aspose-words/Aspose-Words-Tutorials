@@ -189,20 +189,20 @@ Khi làm việc với các tài liệu Word lớn, hãy cân nhắc các mẹo s
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java nào tương thích với Aspose.Words?**
-   - Khuyến khích sử dụng JDK 8 trở lên.
-   
-2. **Tôi có thể đổi tên các trường trong tài liệu Word hiện có không?**
-   - Có, hãy sử dụng các bước được cung cấp để tải và sửa đổi bất kỳ tài liệu hiện có nào.
+**Phiên bản Java nào tương thích với Aspose.Words?**  
+Khuyến khích sử dụng JDK 8 trở lên.
 
-3. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Tối ưu hóa hiệu suất bằng cách giảm thiểu việc duyệt nút và sử dụng các tùy chọn tiết kiệm bộ nhớ.
+**Tôi có thể đổi tên các trường trong tài liệu Word hiện có không?**  
+Có, hãy sử dụng các bước được cung cấp để tải và sửa đổi bất kỳ tài liệu hiện có nào.
 
-4. **Tôi có thể tìm thêm tài nguyên về Aspose.Words ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/words/java/) để có hướng dẫn và ví dụ toàn diện.
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Tối ưu hóa hiệu suất bằng cách giảm thiểu việc duyệt nút và sử dụng các tùy chọn tiết kiệm bộ nhớ.
 
-5. **Tôi phải làm sao nếu gặp lỗi trong quá trình triển khai?**
-   - Kiểm tra diễn đàn chính thức tại [Hỗ trợ Aspose](https://forum.aspose.com/c/words/10) hoặc tham khảo các mẹo khắc phục sự cố được cung cấp trong hướng dẫn này.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Words ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/words/java/) để có hướng dẫn và ví dụ toàn diện.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình triển khai?**  
+Kiểm tra diễn đàn chính thức tại [Hỗ trợ Aspose](https://forum.aspose.com/c/words/10) hoặc tham khảo các mẹo khắc phục sự cố được cung cấp trong hướng dẫn này.
 
 ## Tài nguyên
 

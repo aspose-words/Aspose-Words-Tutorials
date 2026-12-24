@@ -142,20 +142,20 @@ doc.save('path/to/encrypted_output.odt', save_options)
 
 ## 常见问题解答部分
 
-1. **什么是 ODT 模式 1.1？**
-   - 它是 OpenDocument 规范的一个版本，可确保与某些应用程序和标准的兼容性。
-   
-2. **如何在 Aspose.Words 中切换公制和英制单位？**
-   - 使用 `OdtSaveOptions.measure_unit` 设置您想要的单位。
+**什么是 ODT 模式 1.1？**  
+它是 OpenDocument 规范的一个版本，可确保与某些应用程序和标准的兼容性。
 
-3. **我可以加密文档而不丢失数据完整性吗？**
-   - 是的，使用密码属性可确保加密而不改变内容。
+**如何在 Aspose.Words 中切换公制和英制单位？**  
+使用 `OdtSaveOptions.measure_unit` 设置您想要的单位。
 
-4. **使用 Aspose.Words 保存 ODT 文件时常见问题有哪些？**
-   - 确保模式设置正确并且测量单位符合文档要求。
+**我可以加密文档而不丢失数据完整性吗？**  
+是的，使用密码属性可确保加密而不改变内容。
 
-5. **如何申请临时驾照？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请。
+**使用 Aspose.Words 保存 ODT 文件时常见问题有哪些？**  
+确保模式设置正确并且测量单位符合文档要求。
+
+**如何申请临时驾照？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请。
 
 ## 资源
 

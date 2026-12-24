@@ -138,16 +138,21 @@ Hemos explorado la conversión de archivos Word (DOCX) a formato XAML fijo con A
 **Próximos pasos:** Experimente convirtiendo diferentes tipos de documentos y vea cómo se puede personalizar el manejo de recursos para adaptarlo a sus necesidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es XAML?**
-   - XAML (Extensible Application Markup Language) es un lenguaje declarativo basado en XML que se utiliza para inicializar valores y objetos estructurados en aplicaciones .NET.
-2. **¿Puede Aspose.Words manejar documentos grandes de manera eficiente?**
-   - Sí, Aspose.Words está diseñado para administrar documentos de gran tamaño con un rendimiento optimizado.
-3. **¿Cómo resuelvo errores de ruta durante la conversión?**
-   - Asegúrese de que todas las rutas especificadas sean correctas y accesibles en su sistema.
-4. **¿Existe un límite en la cantidad de recursos administrados por la devolución de llamada?**
-   - La devolución de llamada puede manejar múltiples recursos, pero garantiza suficiente espacio en disco para el almacenamiento de recursos.
-5. **¿Cuáles son algunos problemas comunes al guardar documentos como XAML?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y permisos insuficientes; siempre verifique estos puntos antes de ejecutar su script.
+
+**¿Qué es XAML?**  
+XAML (Extensible Application Markup Language) es un lenguaje declarativo basado en XML que se utiliza para inicializar valores y objetos estructurados en aplicaciones .NET.
+
+**¿Puede Aspose.Words manejar documentos grandes de manera eficiente?**  
+Sí, Aspose.Words está diseñado para administrar documentos de gran tamaño con un rendimiento optimizado.
+
+**¿Cómo resuelvo errores de ruta durante la conversión?**  
+Asegúrese de que todas las rutas especificadas sean correctas y accesibles en su sistema.
+
+**¿Existe un límite en la cantidad de recursos administrados por la devolución de llamada?**  
+La devolución de llamada puede manejar múltiples recursos, pero garantiza suficiente espacio en disco para el almacenamiento de recursos.
+
+**¿Cuáles son algunos problemas comunes al guardar documentos como XAML?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y permisos insuficientes; siempre verifique estos puntos antes de ejecutar su script.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/words/python-net/)

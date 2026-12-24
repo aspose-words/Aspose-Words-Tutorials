@@ -174,16 +174,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Words dla języka Python?**
-   - Biblioteka umożliwiająca manipulowanie dokumentami Word w różnych formatach za pomocą języka Python.
-2. **Jak uzyskać licencję na Aspose.Words?**
-   - Odwiedzać [Zakup Aspose](https://purchase.aspose.com/buy) w celu zakupu lub uzyskania tymczasowej licencji [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-3. **Czy proces ten obsługuje wszystkie rodzaje podpisów cyfrowych?**
-   - Obsługuje standardowe podpisy cyfrowe w plikach DOCX; w przypadku niektórych formatów mogą być wymagane dodatkowe czynności.
-4. **Co zrobić, jeśli wystąpią błędy podczas ładowania podpisu?**
-   - Sprawdź, czy ścieżka do dokumentu jest prawidłowa i czy plik zawiera prawidłowe podpisy cyfrowe.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words dla języka Python?**
-   - Wymeldować się [Dokumentacja Aspose](https://reference.aspose.com/words/python-net/) lub odwiedź ich fora, aby uzyskać wsparcie.
+**Czym jest Aspose.Words dla języka Python?**  
+Biblioteka umożliwiająca manipulowanie dokumentami Word w różnych formatach za pomocą języka Python.
+
+**Jak uzyskać licencję na Aspose.Words?**  
+Odwiedzać [Zakup Aspose](https://purchase.aspose.com/buy) w celu zakupu lub uzyskania tymczasowej licencji [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
+
+**Czy proces ten obsługuje wszystkie rodzaje podpisów cyfrowych?**  
+Obsługuje standardowe podpisy cyfrowe w plikach DOCX; w przypadku niektórych formatów mogą być wymagane dodatkowe czynności.
+
+**Co zrobić, jeśli wystąpią błędy podczas ładowania podpisu?**  
+Sprawdź, czy ścieżka do dokumentu jest prawidłowa i czy plik zawiera prawidłowe podpisy cyfrowe.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words dla języka Python?**  
+Wymeldować się [Dokumentacja Aspose](https://reference.aspose.com/words/python-net/) lub odwiedź ich fora, aby uzyskać wsparcie.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/words/python-net/

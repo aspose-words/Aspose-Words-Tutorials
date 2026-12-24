@@ -120,16 +120,20 @@ Thử nghiệm với các cấu hình khác nhau và khám phá các tính năng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Words là gì?**
-   - Một thư viện để quản lý các tài liệu Word theo chương trình ở nhiều ngôn ngữ khác nhau, bao gồm cả Python.
-2. **Phát hiện UTF-8 cải thiện việc tải văn bản như thế nào?**
-   - Nó đảm bảo hiển thị chính xác các ký tự đa ngôn ngữ và ký tự đặc biệt bằng cách nhận dạng các lược đồ mã hóa có độ dài thay đổi.
-3. **Tôi có thể sử dụng Aspose.Words miễn phí không?**
-   - Có, phiên bản dùng thử có sẵn. Bạn có thể đăng ký giấy phép tạm thời để khám phá đầy đủ các tính năng.
-4. **Aspose.Words hỗ trợ những định dạng tệp nào?**
-   - Ngoài RTF, nó còn hỗ trợ DOCX, PDF, HTML và nhiều định dạng khác.
-5. **Làm thế nào để khắc phục sự cố mã hóa trong tài liệu của tôi?**
-   - Xác minh `recognize_utf8_text` thiết lập và kiểm tra các ký tự đặc biệt có thể ảnh hưởng đến việc nhận dạng mã hóa.
+**Aspose.Words là gì?**  
+Một thư viện để quản lý các tài liệu Word theo chương trình ở nhiều ngôn ngữ khác nhau, bao gồm cả Python.
+
+**Phát hiện UTF-8 cải thiện việc tải văn bản như thế nào?**  
+Nó đảm bảo hiển thị chính xác các ký tự đa ngôn ngữ và ký tự đặc biệt bằng cách nhận dạng các lược đồ mã hóa có độ dài thay đổi.
+
+**Tôi có thể sử dụng Aspose.Words miễn phí không?**  
+Có, phiên bản dùng thử có sẵn. Bạn có thể đăng ký giấy phép tạm thời để khám phá đầy đủ các tính năng.
+
+**Aspose.Words hỗ trợ những định dạng tệp nào?**  
+Ngoài RTF, nó còn hỗ trợ DOCX, PDF, HTML và nhiều định dạng khác.
+
+**Làm thế nào để khắc phục sự cố mã hóa trong tài liệu của tôi?**  
+Xác minh `recognize_utf8_text` thiết lập và kiểm tra các ký tự đặc biệt có thể ảnh hưởng đến việc nhận dạng mã hóa.
 
 ## Tài nguyên
 - [Tài liệu Python Aspose.Words](https://reference.aspose.com/words/python-net/)

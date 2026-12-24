@@ -110,16 +110,21 @@ L'integrazione di Aspose.Words per Python nella tua applicazione offre solide fu
 - Esplora l'integrazione con i servizi web per una maggiore automazione.
 
 ## Sezione FAQ
-1. **Come gestire i tipi MIME non supportati?**
-   - Utilizzare la gestione delle eccezioni per gestire i casi in cui un tipo MIME non può essere convertito.
-2. **Aspose.Words può elaborare documenti crittografati?**
-   - Sì, può rilevare e lavorare con file crittografati utilizzando le funzionalità di crittografia integrate.
-3. **Esiste il supporto per l'elaborazione batch delle immagini nei documenti Word?**
-   - L'estrazione e il salvataggio delle immagini sono semplici; è possibile scorrere le forme dei documenti per gestire i batch in modo efficiente.
-4. **Quali sono alcuni problemi comuni durante l'analisi dei tipi MIME?**
-   - Assicuratevi di gestire con garbo le eccezioni per i tipi di contenuto non supportati o non riconosciuti.
-5. **Come posso migliorare le prestazioni con set di dati di grandi dimensioni?**
-   - Utilizzare l'elaborazione asincrona e ottimizzare l'uso delle risorse elaborando i documenti in più fasi.
+
+**Come gestire i tipi MIME non supportati?**  
+Utilizzare la gestione delle eccezioni per gestire i casi in cui un tipo MIME non può essere convertito.
+
+**Aspose.Words può elaborare documenti crittografati?**  
+Sì, può rilevare e lavorare con file crittografati utilizzando le funzionalità di crittografia integrate.
+
+**Esiste il supporto per l'elaborazione batch delle immagini nei documenti Word?**  
+L'estrazione e il salvataggio delle immagini sono semplici; è possibile scorrere le forme dei documenti per gestire i batch in modo efficiente.
+
+**Quali sono alcuni problemi comuni durante l'analisi dei tipi MIME?**  
+Assicuratevi di gestire con garbo le eccezioni per i tipi di contenuto non supportati o non riconosciuti.
+
+**Come posso migliorare le prestazioni con set di dati di grandi dimensioni?**  
+Utilizzare l'elaborazione asincrona e ottimizzare l'uso delle risorse elaborando i documenti in più fasi.
 
 ## Risorse
 - **Documentazione**: [Documentazione Python di Aspose.Words](https://reference.aspose.com/words/python-net/)

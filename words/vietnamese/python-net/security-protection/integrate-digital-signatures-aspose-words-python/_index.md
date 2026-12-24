@@ -158,21 +158,21 @@ Việc tích hợp chữ ký số vào tài liệu Word của bạn bằng Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để khắc phục lỗi chứng chỉ?**
-   - Đảm bảo đường dẫn chứng chỉ của bạn chính xác và có thể truy cập được.
-   - Xác minh rằng mật khẩu được cung cấp trùng khớp với mật khẩu được sử dụng cho chứng chỉ số.
+**Làm thế nào để khắc phục lỗi chứng chỉ?**  
+Đảm bảo đường dẫn chứng chỉ của bạn chính xác và có thể truy cập được.
+- Xác minh rằng mật khẩu được cung cấp trùng khớp với mật khẩu được sử dụng cho chứng chỉ số.
 
-2. **Aspose.Words có thể xử lý nhiều chữ ký trong một tài liệu không?**
-   - Có, bạn có thể chèn nhiều dòng chữ ký bằng cách sử dụng các `person_id` giá trị để phân biệt giữa những người ký tên.
+**Aspose.Words có thể xử lý nhiều chữ ký trong một tài liệu không?**  
+Có, bạn có thể chèn nhiều dòng chữ ký bằng cách sử dụng các `person_id` giá trị để phân biệt giữa những người ký tên.
 
-3. **Phiên bản dùng thử miễn phí có những hạn chế gì?**
-   - Phiên bản dùng thử miễn phí có thể áp dụng các hạn chế về kích thước tài liệu hoặc tần suất ký.
+**Phiên bản dùng thử miễn phí có những hạn chế gì?**  
+Phiên bản dùng thử miễn phí có thể áp dụng các hạn chế về kích thước tài liệu hoặc tần suất ký.
 
-4. **Làm thế nào để tùy chỉnh giao diện của dòng chữ ký số?**
-   - Sử dụng các thuộc tính bổ sung trong `SignatureLineOptions` để điều chỉnh phông chữ, màu sắc và các yếu tố trực quan khác.
+**Làm thế nào để tùy chỉnh giao diện của dòng chữ ký số?**  
+Sử dụng các thuộc tính bổ sung trong `SignatureLineOptions` để điều chỉnh phông chữ, màu sắc và các yếu tố trực quan khác.
 
-5. **Có thể thu hồi chữ ký số được không?**
-   - Chữ ký số được thiết kế để chống giả mạo; việc thu hồi chúng thường liên quan đến việc tạo phiên bản tài liệu mới với nội dung được cập nhật.
+**Có thể thu hồi chữ ký số được không?**  
+Chữ ký số được thiết kế để chống giả mạo; việc thu hồi chúng thường liên quan đến việc tạo phiên bản tài liệu mới với nội dung được cập nhật.
 
 ## Tài nguyên
 

@@ -155,20 +155,21 @@ Ao dominar esses recursos com o Aspose.Words para Python, você pode aprimorar s
 Explore mais integrando esses recursos aos seus sistemas de gerenciamento de documentos e experimentando configurações adicionais para atender às suas necessidades específicas.
 
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença para o Aspose.Words?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para adquirir diferentes tipos de licenças, inclusive temporárias.
 
-2. **Posso usar o Aspose.Words em meus projetos comerciais?**
-   - Sim, você pode utilizá-lo comercialmente com uma licença válida.
+**Como obtenho uma licença para o Aspose.Words?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para adquirir diferentes tipos de licenças, inclusive temporárias.
 
-3. **Quais formatos de arquivo o Aspose.Words suporta para impressão PCL?**
-   - Ele suporta vários formatos de documentos, como DOCX, PDF e muito mais.
+**Posso usar o Aspose.Words em meus projetos comerciais?**  
+Sim, você pode utilizá-lo comercialmente com uma licença válida.
 
-4. **Como lidar com problemas de fonte durante a impressão?**
-   - Use fontes alternativas ou substituição de fontes da impressora para gerenciar fontes indisponíveis de forma eficaz.
+**Quais formatos de arquivo o Aspose.Words suporta para impressão PCL?**  
+Ele suporta vários formatos de documentos, como DOCX, PDF e muito mais.
 
-5. **rasterização exige muitos recursos?**
-   - Embora documentos complexos possam exigir muitos recursos, otimizar a complexidade dos elementos ajuda a mitigar esse problema.
+**Como lidar com problemas de fonte durante a impressão?**  
+Use fontes alternativas ou substituição de fontes da impressora para gerenciar fontes indisponíveis de forma eficaz.
+
+**rasterização exige muitos recursos?**  
+Embora documentos complexos possam exigir muitos recursos, otimizar a complexidade dos elementos ajuda a mitigar esse problema.
 
 ## Recursos
 - [Documentação do Aspose.Words](https://reference.aspose.com/words/python-net/)

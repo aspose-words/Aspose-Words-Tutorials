@@ -157,16 +157,21 @@ Ao trabalhar com documentos grandes ou processamento em lote:
 Personalizar as cores e fontes do tema no Aspose.Words Java permite que desenvolvedores criem documentos visualmente consistentes e alinhados à marca sem esforço. Seguindo este guia, você aprendeu a manipular temas programaticamente, aprimorando tanto a estética quanto a funcionalidade. Os próximos passos podem incluir explorar recursos adicionais do Aspose.Words, como conversão de documentos ou fluxos de trabalho de automação.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Words para Java?**
-   - Use o gerenciamento de dependências Maven ou Gradle, conforme mostrado acima.
-2. **Posso usar esse recurso em um aplicativo comercial?**
-   - Sim, mas você precisará comprar uma licença após o período de teste.
-3. **O que são fontes de script complexas?**
-   - Fontes usadas para idiomas que exigem renderização de texto mais complexa do que os scripts latinos.
-4. **É possível personalizar fontes para diferentes scripts?**
-   - Embora este guia se concentre em scripts latinos, o Aspose.Words oferece suporte a outros scripts por meio das propriedades ComplexScript e EastAsian.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/words/10) para assistência de especialistas da comunidade.
+
+**Como instalo o Aspose.Words para Java?**  
+Use o gerenciamento de dependências Maven ou Gradle, conforme mostrado acima.
+
+**Posso usar esse recurso em um aplicativo comercial?**  
+Sim, mas você precisará comprar uma licença após o período de teste.
+
+**O que são fontes de script complexas?**  
+Fontes usadas para idiomas que exigem renderização de texto mais complexa do que os scripts latinos.
+
+**É possível personalizar fontes para diferentes scripts?**  
+Embora este guia se concentre em scripts latinos, o Aspose.Words oferece suporte a outros scripts por meio das propriedades ComplexScript e EastAsian.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/words/10) para assistência de especialistas da comunidade.
 
 ## Recursos
 - **Documentação:** Guias abrangentes e referências de API em [Documentação Aspose](https://reference.aspose.com/words/java/)

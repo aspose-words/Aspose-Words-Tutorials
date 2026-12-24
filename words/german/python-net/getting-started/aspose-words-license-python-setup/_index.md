@@ -172,20 +172,20 @@ Sie sollten nun in der Lage sein, eine Aspose.Words-Lizenz mit Dateipfaden und S
 
 ## FAQ-Bereich
 
-1. **Wie lange ist eine vorläufige Fahrerlaubnis gültig?**
-   - Temporäre Lizenzen sind normalerweise 30 Tage gültig, sodass Sie ausreichend Zeit zum Testen haben.
-   
-2. **Kann ich zwischen Datei- und Stream-Lizenzierungsmethoden wechseln?**
-   - Ja, beide Methoden sind je nach den Anforderungen Ihrer Anwendung austauschbar.
+**Wie lange ist eine vorläufige Fahrerlaubnis gültig?**  
+Temporäre Lizenzen sind normalerweise 30 Tage gültig, sodass Sie ausreichend Zeit zum Testen haben.
 
-3. **Was passiert, wenn die Lizenz nicht richtig eingestellt ist?**
-   - Bis zur Anwendung einer gültigen Lizenz treten Funktionseinschränkungen auf.
+**Kann ich zwischen Datei- und Stream-Lizenzierungsmethoden wechseln?**  
+Ja, beide Methoden sind je nach den Anforderungen Ihrer Anwendung austauschbar.
 
-4. **Ist Aspose.Words für andere Programmiersprachen verfügbar?**
-   - Ja, Aspose bietet Bibliotheken für mehrere Sprachen, darunter .NET, Java und mehr.
+**Was passiert, wenn die Lizenz nicht richtig eingestellt ist?**  
+Bis zur Anwendung einer gültigen Lizenz treten Funktionseinschränkungen auf.
 
-5. **Wie erwerbe ich eine Volllizenz?**
-   - Besuchen Sie die [Aspose-Kaufseite](https://purchase.aspose.com/buy) um Optionen zu erkunden und Ihre Lizenz zu erhalten.
+**Ist Aspose.Words für andere Programmiersprachen verfügbar?**  
+Ja, Aspose bietet Bibliotheken für mehrere Sprachen, darunter .NET, Java und mehr.
+
+**Wie erwerbe ich eine Volllizenz?**  
+Besuchen Sie die [Aspose-Kaufseite](https://purchase.aspose.com/buy) um Optionen zu erkunden und Ihre Lizenz zu erhalten.
 
 ## Ressourcen
 

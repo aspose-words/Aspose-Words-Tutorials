@@ -249,7 +249,8 @@ Karmaşık belgeler oluşturmaya hazır mısınız? Aspose.Words'ü projeleriniz
 
 ## SSS Bölümü
 
-1. **Özel posta birleştirme veri kaynağı nedir?**
-   - Bu bir uygulamadır `IMailMergeDataSource` Aspose.Words'de posta birleştirme için özel Java nesneleri kullanmanıza olanak tanır.
-2. **Posta birleştirmelerinde iç içe geçmiş veri yapılarını nasıl işlerim?**
-   - Kullanın `getChildDataSource` Hiyerarşik ilişkileri etkin bir şekilde yönetmek için veri kaynağı sınıflarınızdaki yöntemi kullanın.
+**Özel posta birleştirme veri kaynağı nedir?**  
+Bu bir uygulamadır `IMailMergeDataSource` Aspose.Words'de posta birleştirme için özel Java nesneleri kullanmanıza olanak tanır.
+
+**Posta birleştirmelerinde iç içe geçmiş veri yapılarını nasıl işlerim?**  
+Kullanın `getChildDataSource` Hiyerarşik ilişkileri etkin bir şekilde yönetmek için veri kaynağı sınıflarınızdaki yöntemi kullanın.

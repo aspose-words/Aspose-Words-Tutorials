@@ -161,16 +161,20 @@ In deze tutorial leer je hoe je alinearanden efficiënt verwijdert en aanpast me
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Words voor Python?**
-   - Een krachtige bibliotheek voor het beheren van Word-documenten in Python-toepassingen.
-2. **Hoe installeer ik Aspose.Words voor Python?**
-   - Gebruik `pip install aspose-words` om het aan uw omgeving toe te voegen.
-3. **Kan ik alleen randen van bestaande documenten aanpassen?**
-   - Ja, u kunt ook nieuwe documenten met aangepaste randen helemaal zelf maken.
-4. **Wat moet ik doen als er na aanpassing geen randen verschijnen?**
-   - Controleer uw stijl- en kleurinstellingen nogmaals en zorg dat deze correct binnen de lus worden toegepast.
-5. **Zijn er kosten verbonden aan het gebruik van Aspose.Words voor Python?**
-   - U kunt beginnen met een gratis proefperiode, maar voor langer gebruik is een licentie vereist.
+**Wat is Aspose.Words voor Python?**  
+Een krachtige bibliotheek voor het beheren van Word-documenten in Python-toepassingen.
+
+**Hoe installeer ik Aspose.Words voor Python?**  
+Gebruik `pip install aspose-words` om het aan uw omgeving toe te voegen.
+
+**Kan ik alleen randen van bestaande documenten aanpassen?**  
+Ja, u kunt ook nieuwe documenten met aangepaste randen helemaal zelf maken.
+
+**Wat moet ik doen als er na aanpassing geen randen verschijnen?**  
+Controleer uw stijl- en kleurinstellingen nogmaals en zorg dat deze correct binnen de lus worden toegepast.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Words voor Python?**  
+U kunt beginnen met een gratis proefperiode, maar voor langer gebruik is een licentie vereist.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Words voor Python](https://reference.aspose.com/words/python-net/)

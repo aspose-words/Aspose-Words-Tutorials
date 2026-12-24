@@ -163,16 +163,21 @@ To optimize performance:
 By following this guide, you've learned how to compress and split Word documents using **Aspose.Words for Java**, making your Excel files more efficient and organized. Explore further by integrating these features into larger systems or experimenting with other Aspose capabilities. Implement these solutions in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.Words for Java used for?**
-   - It’s a library for managing Word documents programmatically, including conversion to XLSX formats.
-2. **How do I handle large files with Aspose.Words?**
-   - Optimize performance by adjusting resource settings and scheduling tasks during low-usage periods.
-3. **Can I use Aspose.Words without a purchase?**
-   - Yes, through trial licenses for evaluation purposes.
-4. **What are the benefits of splitting documents into multiple worksheets?**
-   - It improves readability and organization, especially for large or complex documents.
-5. **How does date/time autodetection work in XLSX conversion?**
-   - Aspose.Words automatically recognizes and formats dates/times during conversion based on content analysis.
+
+**What is Aspose.Words for Java used for?**  
+It’s a library for managing Word documents programmatically, including conversion to XLSX formats.
+
+**How do I handle large files with Aspose.Words?**  
+Optimize performance by adjusting resource settings and scheduling tasks during low-usage periods.
+
+**Can I use Aspose.Words without a purchase?**  
+Yes, through trial licenses for evaluation purposes.
+
+**What are the benefits of splitting documents into multiple worksheets?**  
+It improves readability and organization, especially for large or complex documents.
+
+**How does date/time autodetection work in XLSX conversion?**  
+Aspose.Words automatically recognizes and formats dates/times during conversion based on content analysis.
 
 ## Resources
 - **Documentation:** [Aspose Words Java Documentation](https://reference.aspose.com/words/java/)

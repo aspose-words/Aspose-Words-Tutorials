@@ -156,16 +156,21 @@ Mit Aspose.Words für Python können Sie den Umgang mit XLSX-Dokumenten deutlich
 Gehen Sie noch weiter, indem Sie diese Funktionen in größere Anwendungen oder Systeme integrieren, um neue Möglichkeiten der Datenverarbeitung zu erschließen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Words für Python?**
-   - Eine leistungsstarke Bibliothek zur Dokumentverarbeitung, die die Bearbeitung von XLSX-Dateien unterstützt.
-2. **Wie komprimiere ich eine Excel-Datei mit Aspose?**
-   - Legen Sie die `compression_level` Zu `MAXIMUM` in Ihrem `XlsxSaveOptions`.
-3. **Kann jeder Abschnitt meines Dokuments als separates Arbeitsblatt gespeichert werden?**
-   - Ja, durch die Einstellung der `section_mode` Zu `MULTIPLE_WORKSHEETS` In `XlsxSaveOptions`.
-4. **Wie aktiviere ich die automatische Erkennung des Datums-/Uhrzeitformats?**
-   - Verwenden Sie die `date_time_parsing_mode = AUTO` in Ihren Speicheroptionen.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Words für Python?**
-   - Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/words/python-net/) und ihre [Download-Seite](https://releases.aspose.com/words/python/).
+
+**Was ist Aspose.Words für Python?**  
+Eine leistungsstarke Bibliothek zur Dokumentverarbeitung, die die Bearbeitung von XLSX-Dateien unterstützt.
+
+**Wie komprimiere ich eine Excel-Datei mit Aspose?**  
+Legen Sie die `compression_level` Zu `MAXIMUM` in Ihrem `XlsxSaveOptions`.
+
+**Kann jeder Abschnitt meines Dokuments als separates Arbeitsblatt gespeichert werden?**  
+Ja, durch die Einstellung der `section_mode` Zu `MULTIPLE_WORKSHEETS` In `XlsxSaveOptions`.
+
+**Wie aktiviere ich die automatische Erkennung des Datums-/Uhrzeitformats?**  
+Verwenden Sie die `date_time_parsing_mode = AUTO` in Ihren Speicheroptionen.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Words für Python?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/words/python-net/) und ihre [Download-Seite](https://releases.aspose.com/words/python/).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Words-Dokumentation](https://reference.aspose.com/words/python-net/)

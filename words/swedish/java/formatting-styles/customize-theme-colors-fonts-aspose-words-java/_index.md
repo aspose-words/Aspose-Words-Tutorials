@@ -157,16 +157,21 @@ När du arbetar med stora dokument eller batchbearbetning:
 Genom att anpassa temafärger och teckensnitt i Aspose.Words Java kan utvecklare enkelt skapa visuellt konsekventa och varumärkesanpassade dokument. Genom att följa den här guiden har du lärt dig hur du manipulerar teman programmatiskt, vilket förbättrar både estetik och funktionalitet. Nästa steg kan inkludera att utforska ytterligare funktioner i Aspose.Words, som dokumentkonvertering eller automatiseringsarbetsflöden.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Words för Java?**
-   - Använd beroendehantering för Maven eller Gradle som visas ovan.
-2. **Kan jag använda den här funktionen i ett kommersiellt program?**
-   - Ja, men du måste köpa en licens efter provperioden.
-3. **Vad är komplexa skriptfonter?**
-   - Typsnitt som används för språk som kräver mer komplicerad textrendering än latinska skrifttyper.
-4. **Är det möjligt att anpassa teckensnitt för olika skript?**
-   - Även om den här guiden fokuserar på latinska skrifttyper, stöder Aspose.Words andra skrifttyper genom ComplexScript och EastAsian-egenskaper.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/words/10) för hjälp från samhällsexperter.
+
+**Hur installerar jag Aspose.Words för Java?**  
+Använd beroendehantering för Maven eller Gradle som visas ovan.
+
+**Kan jag använda den här funktionen i ett kommersiellt program?**  
+Ja, men du måste köpa en licens efter provperioden.
+
+**Vad är komplexa skriptfonter?**  
+Typsnitt som används för språk som kräver mer komplicerad textrendering än latinska skrifttyper.
+
+**Är det möjligt att anpassa teckensnitt för olika skript?**  
+Även om den här guiden fokuserar på latinska skrifttyper, stöder Aspose.Words andra skrifttyper genom ComplexScript och EastAsian-egenskaper.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/words/10) för hjälp från samhällsexperter.
 
 ## Resurser
 - **Dokumentation:** Omfattande guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/words/java/)

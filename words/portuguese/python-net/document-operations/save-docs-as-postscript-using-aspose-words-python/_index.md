@@ -138,20 +138,20 @@ Os próximos passos podem envolver explorar outros recursos da biblioteca Aspose
 
 ## Seção de perguntas frequentes (H2)
 
-1. **que é o formato PostScript?** 
-   Uma linguagem de descrição de página usada em editoração eletrônica e eletrônica.
+**que é o formato PostScript?**  
+Uma linguagem de descrição de página usada em editoração eletrônica e eletrônica.
 
-2. **Como instalo o Aspose.Words para Python?**
-   Usar `pip install aspose-words` para configurá-lo em seu sistema.
+**Como instalo o Aspose.Words para Python?**  
+Usar `pip install aspose-words` para configurá-lo em seu sistema.
 
-3. **Posso usar isso para processamento em lote?**
-   Sim, modifique o script para manipular vários arquivos em um diretório.
+**Posso usar isso para processamento em lote?**  
+Sim, modifique o script para manipular vários arquivos em um diretório.
 
-4. **O que são configurações de dobra de livro?**
-   Configurações que preparam documentos para impressão em folhas grandes dobradas em livretos.
+**O que são configurações de dobra de livro?**  
+Configurações que preparam documentos para impressão em folhas grandes dobradas em livretos.
 
-5. **Aspose.Words é gratuito?**
-   Uma versão de teste está disponível; o uso comercial requer a compra de uma licença.
+**Aspose.Words é gratuito?**  
+Uma versão de teste está disponível; o uso comercial requer a compra de uma licença.
 
 ## Recursos
 

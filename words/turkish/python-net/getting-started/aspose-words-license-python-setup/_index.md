@@ -172,20 +172,20 @@ Artık Python'da hem dosya yollarını hem de akışları kullanarak bir Aspose.
 
 ## SSS Bölümü
 
-1. **Geçici ehliyet ne kadar süre geçerlidir?**
-   - Geçici lisanslar genellikle 30 gün geçerlidir ve bu da size test için bolca zaman tanır.
-   
-2. **Dosya ve akış lisanslama yöntemleri arasında geçiş yapabilir miyim?**
-   - Evet, her iki yöntem de uygulamanızın ihtiyaçlarına bağlı olarak birbirinin yerine kullanılabilir.
+**Geçici ehliyet ne kadar süre geçerlidir?**  
+Geçici lisanslar genellikle 30 gün geçerlidir ve bu da size test için bolca zaman tanır.
 
-3. **Lisans doğru ayarlanmazsa ne olur?**
-   - Geçerli bir lisans uygulanana kadar işlevsellikte sınırlamalarla karşılaşacaksınız.
+**Dosya ve akış lisanslama yöntemleri arasında geçiş yapabilir miyim?**  
+Evet, her iki yöntem de uygulamanızın ihtiyaçlarına bağlı olarak birbirinin yerine kullanılabilir.
 
-4. **Aspose.Words diğer programlama dilleri için de mevcut mu?**
-   - Evet, Aspose .NET, Java ve daha fazlası dahil olmak üzere birden fazla dil için kütüphaneler sağlar.
+**Lisans doğru ayarlanmazsa ne olur?**  
+Geçerli bir lisans uygulanana kadar işlevsellikte sınırlamalarla karşılaşacaksınız.
 
-5. **Tam lisansı nasıl satın alabilirim?**
-   - Ziyaret edin [Aspose Satınalma sayfası](https://purchase.aspose.com/buy) Seçenekleri keşfetmek ve lisansınızı almak için.
+**Aspose.Words diğer programlama dilleri için de mevcut mu?**  
+Evet, Aspose .NET, Java ve daha fazlası dahil olmak üzere birden fazla dil için kütüphaneler sağlar.
+
+**Tam lisansı nasıl satın alabilirim?**  
+Ziyaret edin [Aspose Satınalma sayfası](https://purchase.aspose.com/buy) Seçenekleri keşfetmek ve lisansınızı almak için.
 
 ## Kaynaklar
 

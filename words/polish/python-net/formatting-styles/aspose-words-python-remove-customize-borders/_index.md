@@ -161,16 +161,20 @@ W tym samouczku opisano, jak skutecznie usuwać i dostosowywać obramowania akap
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Words dla języka Python?**
-   - Potężna biblioteka do zarządzania dokumentami Word w aplikacjach Python.
-2. **Jak zainstalować Aspose.Words dla języka Python?**
-   - Używać `pip install aspose-words` aby dodać go do swojego środowiska.
-3. **Czy mogę dostosować obramowania tylko w istniejących dokumentach?**
-   - Tak, możesz także tworzyć nowe dokumenty z niestandardowymi obramowaniami od podstaw.
-4. **Co mam zrobić, jeśli po dostosowaniu nie pojawią się obramowania?**
-   - Sprawdź dokładnie ustawienia stylu i kolorów; upewnij się, że są prawidłowo zastosowane w pętli.
-5. **Czy korzystanie z Aspose.Words dla języka Python wiąże się z jakimiś kosztami?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, ale do dłuższego korzystania po jego upływie wymagana jest licencja.
+**Czym jest Aspose.Words dla języka Python?**  
+Potężna biblioteka do zarządzania dokumentami Word w aplikacjach Python.
+
+**Jak zainstalować Aspose.Words dla języka Python?**  
+Używać `pip install aspose-words` aby dodać go do swojego środowiska.
+
+**Czy mogę dostosować obramowania tylko w istniejących dokumentach?**  
+Tak, możesz także tworzyć nowe dokumenty z niestandardowymi obramowaniami od podstaw.
+
+**Co mam zrobić, jeśli po dostosowaniu nie pojawią się obramowania?**  
+Sprawdź dokładnie ustawienia stylu i kolorów; upewnij się, że są prawidłowo zastosowane w pętli.
+
+**Czy korzystanie z Aspose.Words dla języka Python wiąże się z jakimiś kosztami?**  
+Możesz zacząć od bezpłatnego okresu próbnego, ale do dłuższego korzystania po jego upływie wymagana jest licencja.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Words dla Pythona](https://reference.aspose.com/words/python-net/)

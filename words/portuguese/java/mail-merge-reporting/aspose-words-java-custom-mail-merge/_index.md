@@ -249,7 +249,8 @@ Pronto para criar documentos sofisticados? Comece integrando o Aspose.Words aos 
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma fonte de dados de mala direta personalizada?**
-   - É uma implementação de `IMailMergeDataSource` permitindo que você use objetos Java personalizados para mala direta no Aspose.Words.
-2. **Como lidar com estruturas de dados aninhadas em mala direta?**
-   - Use o `getChildDataSource` método em suas classes de fonte de dados para gerenciar relacionamentos hierárquicos de forma eficaz.
+**O que é uma fonte de dados de mala direta personalizada?**  
+É uma implementação de `IMailMergeDataSource` permitindo que você use objetos Java personalizados para mala direta no Aspose.Words.
+
+**Como lidar com estruturas de dados aninhadas em mala direta?**  
+Use o `getChildDataSource` método em suas classes de fonte de dados para gerenciar relacionamentos hierárquicos de forma eficaz.

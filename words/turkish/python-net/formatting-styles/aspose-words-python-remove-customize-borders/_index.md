@@ -161,16 +161,20 @@ Bu eğitim, Python için Aspose.Words kullanarak paragraf kenarlıklarının nas
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Words nedir?**
-   - Python uygulamalarında Word belgelerini yönetmek için güçlü bir kütüphane.
-2. **Python için Aspose.Words'ü nasıl kurarım?**
-   - Kullanmak `pip install aspose-words` onu çevrenize eklemek için.
-3. **Yalnızca mevcut belgelerdeki sınırları özelleştirebilir miyim?**
-   - Evet, ayrıca sıfırdan özelleştirilmiş kenarlıklara sahip yeni belgeler de oluşturabilirsiniz.
-4. **Özelleştirmeden sonra kenarlıklar görünmüyorsa ne yapmalıyım?**
-   - Stil ve renk ayarlarınızı iki kez kontrol edin; bunların döngü içerisinde doğru şekilde uygulandığından emin olun.
-5. **Python için Aspose.Words'ü kullanmanın bir maliyeti var mı?**
-   - Ücretsiz denemeyle başlayabilirsiniz ancak bu sürenin ötesinde uzun süreli kullanım için lisans gereklidir.
+**Python için Aspose.Words nedir?**  
+Python uygulamalarında Word belgelerini yönetmek için güçlü bir kütüphane.
+
+**Python için Aspose.Words'ü nasıl kurarım?**  
+Kullanmak `pip install aspose-words` onu çevrenize eklemek için.
+
+**Yalnızca mevcut belgelerdeki sınırları özelleştirebilir miyim?**  
+Evet, ayrıca sıfırdan özelleştirilmiş kenarlıklara sahip yeni belgeler de oluşturabilirsiniz.
+
+**Özelleştirmeden sonra kenarlıklar görünmüyorsa ne yapmalıyım?**  
+Stil ve renk ayarlarınızı iki kez kontrol edin; bunların döngü içerisinde doğru şekilde uygulandığından emin olun.
+
+**Python için Aspose.Words'ü kullanmanın bir maliyeti var mı?**  
+Ücretsiz denemeyle başlayabilirsiniz ancak bu sürenin ötesinde uzun süreli kullanım için lisans gereklidir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Python için Kelimeler](https://reference.aspose.com/words/python-net/)

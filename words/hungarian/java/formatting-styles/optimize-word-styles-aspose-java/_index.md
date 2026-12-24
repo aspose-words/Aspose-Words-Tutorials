@@ -151,16 +151,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod az Aspose.Words for J
 **Következő lépések**Kísérletezz ezekkel a technikákkal a projektjeidben, és fedezd fel az Aspose.Words képességeinek teljes skáláját.
 
 ## GYIK szekció
-1. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Fontolja meg a nagy dokumentumok kisebb részekre bontását a feldolgozáshoz.
-2. **Mi van, ha a stílusaim a tisztítás után is látszanak?**
-   - Győződjön meg arról, hogy minden olyan eset, ahol stílusokat alkalmazott, eltávolításra került, vagy helyesen megjelölésre került nem használtként.
-3. **Használhatók ezek a technikák más dokumentumformátumokkal is?**
-   - Az Aspose.Words számos formátumot támogat; azonban a stíluskezelés kissé eltérhet közöttük.
-4. **Van-e teljesítménybeli hatása a stílusok és listák eltávolításának?**
-   - Bár a folyamat nagy dokumentumok esetén erőforrásokat fogyaszthat, végső soron kisebb fájlméreteket eredményez.
-5. **Hogyan biztosíthatom a szálak biztonságát a dokumentumkezelés során?**
-   - Szinkronizációs mechanizmusok vagy külön szálak használata az egyidejű hozzáférések kezeléséhez `Document` tárgyak.
+
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Fontolja meg a nagy dokumentumok kisebb részekre bontását a feldolgozáshoz.
+
+**Mi van, ha a stílusaim a tisztítás után is látszanak?**  
+Győződjön meg arról, hogy minden olyan eset, ahol stílusokat alkalmazott, eltávolításra került, vagy helyesen megjelölésre került nem használtként.
+
+**Használhatók ezek a technikák más dokumentumformátumokkal is?**  
+Az Aspose.Words számos formátumot támogat; azonban a stíluskezelés kissé eltérhet közöttük.
+
+**Van-e teljesítménybeli hatása a stílusok és listák eltávolításának?**  
+Bár a folyamat nagy dokumentumok esetén erőforrásokat fogyaszthat, végső soron kisebb fájlméreteket eredményez.
+
+**Hogyan biztosíthatom a szálak biztonságát a dokumentumkezelés során?**  
+Szinkronizációs mechanizmusok vagy külön szálak használata az egyidejű hozzáférések kezeléséhez `Document` tárgyak.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Words Java referencia](https://reference.aspose.com/words/java/)

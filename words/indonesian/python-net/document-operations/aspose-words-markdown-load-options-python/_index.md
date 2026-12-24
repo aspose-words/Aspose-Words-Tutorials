@@ -145,16 +145,21 @@ Dalam tutorial ini, kami menjelajahi kekuatan `MarkdownLoadOptions` Aspose.Words
 Siap untuk meningkatkan kemampuan pemrosesan dokumen Anda? Terapkan solusi ini hari ini dan sederhanakan alur kerja Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Words?**
-   - Kunjungi [Situs web Aspose](https://releases.aspose.com/words/python/) untuk mengunduh lisensi sementara.
-2. **Bisakah saya menggunakan Aspose.Words dengan bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka untuk .NET, Java, dan banyak lagi.
-3. **Apa saja masalah umum saat memuat file penurunan harga?**
-   - Pastikan sintaks penurunan harga Anda benar; verifikasi semua opsi yang diperlukan di `MarkdownLoadOptions`.
-4. **Apakah Aspose.Words cocok untuk pemrosesan dokumen berskala besar?**
-   - Tentu saja! Dirancang untuk menangani operasi dokumen yang ekstensif secara efisien.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang fitur Aspose.Words?**
-   - Jelajahi [Dokumentasi Aspose Words](https://reference.aspose.com/words/python-net/) untuk panduan dan referensi yang lengkap.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Words?**  
+Kunjungi [Situs web Aspose](https://releases.aspose.com/words/python/) untuk mengunduh lisensi sementara.
+
+**Bisakah saya menggunakan Aspose.Words dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka untuk .NET, Java, dan banyak lagi.
+
+**Apa saja masalah umum saat memuat file penurunan harga?**  
+Pastikan sintaks penurunan harga Anda benar; verifikasi semua opsi yang diperlukan di `MarkdownLoadOptions`.
+
+**Apakah Aspose.Words cocok untuk pemrosesan dokumen berskala besar?**  
+Tentu saja! Dirancang untuk menangani operasi dokumen yang ekstensif secara efisien.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang fitur Aspose.Words?**  
+Jelajahi [Dokumentasi Aspose Words](https://reference.aspose.com/words/python-net/) untuk panduan dan referensi yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Python Aspose Words](https://reference.aspose.com/words/python-net/)

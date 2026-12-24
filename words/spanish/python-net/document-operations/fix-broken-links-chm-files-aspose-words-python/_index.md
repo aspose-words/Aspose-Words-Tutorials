@@ -128,16 +128,20 @@ Explore más funcionalidades de Aspose.Words, como la conversión de documentos 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo .chm y por qué son importantes los enlaces?**
-   - Un archivo .chm (Ayuda HTML compilada) es un paquete que contiene páginas HTML, imágenes y otros recursos utilizados en la documentación de software.
-2. **¿Puedo usar Aspose.Words para Python con otros formatos de documentos?**
-   - Sí, Aspose.Words admite varios formatos, incluidos DOCX, PDF y más.
-3. **¿Cómo manejo la expiración de la licencia con Aspose.Words?**
-   - Renueve o compre una nueva licencia según sea necesario desde el sitio web oficial de Aspose.
-4. **¿Qué debo hacer si encuentro errores durante el procesamiento de archivos CHM?**
-   - Verifique las rutas de archivos, asegúrese de que las dependencias estén instaladas correctamente y consulte la documentación para obtener sugerencias para la solución de problemas.
-5. **¿Es posible automatizar este proceso para múltiples archivos .chm?**
-   - ¡Por supuesto! Puedes escribir un script para recorrer varios archivos .chm y aplicar esta configuración programáticamente.
+**¿Qué es un archivo .chm y por qué son importantes los enlaces?**  
+Un archivo .chm (Ayuda HTML compilada) es un paquete que contiene páginas HTML, imágenes y otros recursos utilizados en la documentación de software.
+
+**¿Puedo usar Aspose.Words para Python con otros formatos de documentos?**  
+Sí, Aspose.Words admite varios formatos, incluidos DOCX, PDF y más.
+
+**¿Cómo manejo la expiración de la licencia con Aspose.Words?**  
+Renueve o compre una nueva licencia según sea necesario desde el sitio web oficial de Aspose.
+
+**¿Qué debo hacer si encuentro errores durante el procesamiento de archivos CHM?**  
+Verifique las rutas de archivos, asegúrese de que las dependencias estén instaladas correctamente y consulte la documentación para obtener sugerencias para la solución de problemas.
+
+**¿Es posible automatizar este proceso para múltiples archivos .chm?**  
+¡Por supuesto! Puedes escribir un script para recorrer varios archivos .chm y aplicar esta configuración programáticamente.
 
 ## Recursos
 Para obtener más ayuda y exploración:

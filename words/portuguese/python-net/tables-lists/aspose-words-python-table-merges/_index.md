@@ -191,20 +191,20 @@ Pronto para aprimorar suas habilidades? Explore nossos recursos e documentação
 
 ## Seção de perguntas frequentes
 
-1. **O que é mesclagem vertical de células no Aspose.Words?**
-   - A mesclagem vertical de células combina várias linhas dentro de uma coluna, criando uma célula maior entre essas linhas.
+**O que é mesclagem vertical de células no Aspose.Words?**  
+A mesclagem vertical de células combina várias linhas dentro de uma coluna, criando uma célula maior entre essas linhas.
 
-2. **Como defino o preenchimento para células de tabela em Python usando Aspose.Words?**
-   - Usar `builder.cell_format.set_paddings(left, top, right, bottom)` para especificar preenchimentos em pontos.
+**Como defino o preenchimento para células de tabela em Python usando Aspose.Words?**  
+Usar `builder.cell_format.set_paddings(left, top, right, bottom)` para especificar preenchimentos em pontos.
 
-3. **Posso mesclar horizontalmente e verticalmente ao mesmo tempo?**
-   - Sim, definindo as propriedades de formato de célula apropriadas para mesclagens horizontais e verticais em sequência.
+**Posso mesclar horizontalmente e verticalmente ao mesmo tempo?**  
+Sim, definindo as propriedades de formato de célula apropriadas para mesclagens horizontais e verticais em sequência.
 
-4. **Quais são alguns problemas comuns com a mesclagem de tabelas?**
-   - Garantir a terminação adequada de linhas e células (`end_row()`, `end_table()`) para evitar comportamentos inesperados.
+**Quais são alguns problemas comuns com a mesclagem de tabelas?**  
+Garantir a terminação adequada de linhas e células (`end_row()`, `end_table()`) para evitar comportamentos inesperados.
 
-5. **Como otimizar o desempenho ao processar documentos grandes?**
-   - Crie um perfil do seu aplicativo, use técnicas eficientes de tratamento de dados e minimize operações desnecessárias.
+**Como otimizar o desempenho ao processar documentos grandes?**  
+Crie um perfil do seu aplicativo, use técnicas eficientes de tratamento de dados e minimize operações desnecessárias.
 
 ## Recursos
 - [Documentação do Aspose.Words](https://reference.aspose.com/words/python-net/)

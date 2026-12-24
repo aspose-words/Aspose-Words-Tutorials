@@ -126,16 +126,20 @@ Alkalmazza egyedi nyomtatási megoldásunkat a következő projektjében, és le
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a különböző papírméreteket?**
-   Használat `printer_settings.paper_size` adott méretek, például A4 vagy Letter meghatározásához.
-2. **Kinyomtathatom a dokumentumnak csak bizonyos oldalait?**
-   Igen, állítsa be a `PrintRange.SOME_PAGES` és adja meg az oldalszámokat a `from_page` és `to_page`.
-3. **Mi van, ha a nyomtatóm nem támogatja a kiválasztott tájolást?**
-   Ellenőrizd a nyomtatód képességeit, és ennek megfelelően módosítsd a beállításokat.
-4. **Van mód a nyomtatás előtti előnézet megtekintésére?**
-   Igen, használd az Aspose.Words nyomtatási előnézeti funkcióit a dokumentum elrendezésének áttekintéséhez.
-5. **Hogyan javíthatom ki a gyakori hibákat?**
-   Ellenőrizze az összes konfigurációt, és győződjön meg arról, hogy kompatibilisek a telepített nyomtatóillesztőkkel.
+**Hogyan kezeljem a különböző papírméreteket?**  
+Használat `printer_settings.paper_size` adott méretek, például A4 vagy Letter meghatározásához.
+
+**Kinyomtathatom a dokumentumnak csak bizonyos oldalait?**  
+Igen, állítsa be a `PrintRange.SOME_PAGES` és adja meg az oldalszámokat a `from_page` és `to_page`.
+
+**Mi van, ha a nyomtatóm nem támogatja a kiválasztott tájolást?**  
+Ellenőrizd a nyomtatód képességeit, és ennek megfelelően módosítsd a beállításokat.
+
+**Van mód a nyomtatás előtti előnézet megtekintésére?**  
+Igen, használd az Aspose.Words nyomtatási előnézeti funkcióit a dokumentum elrendezésének áttekintéséhez.
+
+**Hogyan javíthatom ki a gyakori hibákat?**  
+Ellenőrizze az összes konfigurációt, és győződjön meg arról, hogy kompatibilisek a telepített nyomtatóillesztőkkel.
 
 ## Erőforrás
 - [Aspose.Words Python dokumentáció](https://reference.aspose.com/words/python-net/)

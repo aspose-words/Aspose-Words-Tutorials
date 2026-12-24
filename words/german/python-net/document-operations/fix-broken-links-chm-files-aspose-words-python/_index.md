@@ -128,16 +128,20 @@ Sind Sie bereit, Ihre CHM-Links zu optimieren? Tauchen Sie noch heute mit Aspose
 
 ## FAQ-Bereich
 
-1. **Was ist eine CHM-Datei und warum sind Links wichtig?**
-   - Eine .chm-Datei (Compiled HTML Help) ist ein Paket, das HTML-Seiten, Bilder und andere in der Softwaredokumentation verwendete Elemente enthält.
-2. **Kann ich Aspose.Words für Python mit anderen Dokumentformaten verwenden?**
-   - Ja, Aspose.Words unterstützt verschiedene Formate, darunter DOCX, PDF und mehr.
-3. **Wie gehe ich mit dem Ablauf der Lizenz bei Aspose.Words um?**
-   - Erneuern oder erwerben Sie bei Bedarf eine neue Lizenz auf der offiziellen Aspose-Website.
-4. **Was soll ich tun, wenn bei der Verarbeitung der CHM-Datei Fehler auftreten?**
-   - Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die Abhängigkeiten richtig installiert sind, und lesen Sie die Dokumentation, um Tipps zur Fehlerbehebung zu erhalten.
-5. **Ist es möglich, diesen Vorgang für mehrere CHM-Dateien zu automatisieren?**
-   - Absolut! Sie können ein Skript schreiben, das mehrere CHM-Dateien durchläuft und diese Einstellungen programmgesteuert anwendet.
+**Was ist eine CHM-Datei und warum sind Links wichtig?**  
+Eine .chm-Datei (Compiled HTML Help) ist ein Paket, das HTML-Seiten, Bilder und andere in der Softwaredokumentation verwendete Elemente enthält.
+
+**Kann ich Aspose.Words für Python mit anderen Dokumentformaten verwenden?**  
+Ja, Aspose.Words unterstützt verschiedene Formate, darunter DOCX, PDF und mehr.
+
+**Wie gehe ich mit dem Ablauf der Lizenz bei Aspose.Words um?**  
+Erneuern oder erwerben Sie bei Bedarf eine neue Lizenz auf der offiziellen Aspose-Website.
+
+**Was soll ich tun, wenn bei der Verarbeitung der CHM-Datei Fehler auftreten?**  
+Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die Abhängigkeiten richtig installiert sind, und lesen Sie die Dokumentation, um Tipps zur Fehlerbehebung zu erhalten.
+
+**Ist es möglich, diesen Vorgang für mehrere CHM-Dateien zu automatisieren?**  
+Absolut! Sie können ein Skript schreiben, das mehrere CHM-Dateien durchläuft und diese Einstellungen programmgesteuert anwendet.
 
 ## Ressourcen
 Für weitere Unterstützung und Erkundung:

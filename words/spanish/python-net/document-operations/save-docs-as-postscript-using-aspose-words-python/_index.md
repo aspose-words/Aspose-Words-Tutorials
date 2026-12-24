@@ -138,20 +138,20 @@ Los próximos pasos podrían incluir explorar otras características de la bibli
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué es el formato PostScript?** 
-   Un lenguaje de descripción de páginas utilizado en publicaciones electrónicas y de escritorio.
+**¿Qué es el formato PostScript?**  
+Un lenguaje de descripción de páginas utilizado en publicaciones electrónicas y de escritorio.
 
-2. **¿Cómo instalo Aspose.Words para Python?**
-   Usar `pip install aspose-words` para configurarlo en su sistema.
+**¿Cómo instalo Aspose.Words para Python?**  
+Usar `pip install aspose-words` para configurarlo en su sistema.
 
-3. **¿Puedo usar esto para el procesamiento por lotes?**
-   Sí, modifique el script para manejar varios archivos en un directorio.
+**¿Puedo usar esto para el procesamiento por lotes?**  
+Sí, modifique el script para manejar varios archivos en un directorio.
 
-4. **¿Qué son las configuraciones de plegado de libros?**
-   Configuraciones que preparan documentos para imprimirlos en hojas grandes dobladas en folletos.
+**¿Qué son las configuraciones de plegado de libros?**  
+Configuraciones que preparan documentos para imprimirlos en hojas grandes dobladas en folletos.
 
-5. **¿Aspose.Words es de uso gratuito?**
-   Hay una versión de prueba disponible; para su uso comercial es necesario adquirir una licencia.
+**¿Aspose.Words es de uso gratuito?**  
+Hay una versión de prueba disponible; para su uso comercial es necesario adquirir una licencia.
 
 ## Recursos
 

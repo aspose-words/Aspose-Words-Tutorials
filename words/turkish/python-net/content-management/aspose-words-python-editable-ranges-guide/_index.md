@@ -143,16 +143,20 @@ Aspose.Words'ün daha gelişmiş özelliklerini keşfedin veya bu işlevselliği
 
 ## SSS Bölümü
 
-1. **Düzenlenebilir aralık nedir?**
-   - Düzenlenebilir aralık, korunan bir belgedeki belirli bölümlerin düzenlenmesine olanak tanır.
-2. **Birden fazla iç içe aralık oluşturabilir miyim?**
-   - Evet, Aspose.Words karmaşık düzenleme senaryoları için aralıkların iç içe yerleştirilmesini destekler.
-3. **Düzenlenebilir aralıklardaki istisnaları nasıl işlerim?**
-   - Hatalı yapıları yönetmek için Python'un istisna işleme mekanizmalarını kullanın.
-4. **Aspose.Words için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz denemeler, geçici lisanslar ve tam satın alma lisansları yer almaktadır.
-5. **Düzenlenebilir aralıklar kullanıldığında performansta bir etki olur mu?**
-   - Performans genellikle verimlidir, ancak büyük belgelerde kaynak kullanımını her zaman izleyin.
+**Düzenlenebilir aralık nedir?**  
+Düzenlenebilir aralık, korunan bir belgedeki belirli bölümlerin düzenlenmesine olanak tanır.
+
+**Birden fazla iç içe aralık oluşturabilir miyim?**  
+Evet, Aspose.Words karmaşık düzenleme senaryoları için aralıkların iç içe yerleştirilmesini destekler.
+
+**Düzenlenebilir aralıklardaki istisnaları nasıl işlerim?**  
+Hatalı yapıları yönetmek için Python'un istisna işleme mekanizmalarını kullanın.
+
+**Aspose.Words için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz denemeler, geçici lisanslar ve tam satın alma lisansları yer almaktadır.
+
+**Düzenlenebilir aralıklar kullanıldığında performansta bir etki olur mu?**  
+Performans genellikle verimlidir, ancak büyük belgelerde kaynak kullanımını her zaman izleyin.
 
 ## Kaynaklar
 

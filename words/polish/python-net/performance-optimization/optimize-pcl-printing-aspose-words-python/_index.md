@@ -155,20 +155,21 @@ Opanowując te funkcje za pomocą Aspose.Words for Python, możesz znacznie ulep
 Zbadaj tę funkcjonalność jeszcze dokładniej, integrując ją ze swoimi systemami zarządzania dokumentami i eksperymentując z dodatkowymi ustawieniami, aby dopasować ją do swoich potrzeb.
 
 ## Sekcja FAQ
-1. **Jak uzyskać licencję na Aspose.Words?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) nabywania różnych rodzajów licencji, w tym licencji czasowych.
 
-2. **Czy mogę używać Aspose.Words w moich projektach komercyjnych?**
-   - Tak, można go wykorzystywać komercyjnie po uzyskaniu ważnej licencji.
+**Jak uzyskać licencję na Aspose.Words?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) nabywania różnych rodzajów licencji, w tym licencji czasowych.
 
-3. **Jakie formaty plików obsługuje Aspose.Words w przypadku drukowania PCL?**
-   - Obsługuje wiele formatów dokumentów, takich jak DOCX, PDF i inne.
+**Czy mogę używać Aspose.Words w moich projektach komercyjnych?**  
+Tak, można go wykorzystywać komercyjnie po uzyskaniu ważnej licencji.
 
-4. **Jak rozwiązać problemy z czcionkami podczas drukowania?**
-   - Aby skutecznie zarządzać niedostępnymi czcionkami, należy stosować czcionki zapasowe lub zastępcze czcionki drukarki.
+**Jakie formaty plików obsługuje Aspose.Words w przypadku drukowania PCL?**  
+Obsługuje wiele formatów dokumentów, takich jak DOCX, PDF i inne.
 
-5. **Czy rasteryzacja wymaga dużych zasobów?**
-   - Choć w przypadku złożonych dokumentów może to wiązać się z dużym zapotrzebowaniem na zasoby, optymalizacja złożoności elementów pomaga złagodzić ten problem.
+**Jak rozwiązać problemy z czcionkami podczas drukowania?**  
+Aby skutecznie zarządzać niedostępnymi czcionkami, należy stosować czcionki zapasowe lub zastępcze czcionki drukarki.
+
+**Czy rasteryzacja wymaga dużych zasobów?**  
+Choć w przypadku złożonych dokumentów może to wiązać się z dużym zapotrzebowaniem na zasoby, optymalizacja złożoności elementów pomaga złagodzić ten problem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Words](https://reference.aspose.com/words/python-net/)

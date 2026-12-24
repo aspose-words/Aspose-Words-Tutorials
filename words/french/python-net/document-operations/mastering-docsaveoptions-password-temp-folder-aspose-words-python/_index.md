@@ -165,20 +165,20 @@ Prêt à mettre en œuvre ces solutions ? Découvrez notre [documentation](http
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un bordereau d'acheminement dans les documents Word ?**
-   - Un bordereau d'acheminement suit le processus d'approbation d'un document en enregistrant qui l'a examiné ou modifié.
+**Qu'est-ce qu'un bordereau d'acheminement dans les documents Word ?**  
+Un bordereau d'acheminement suit le processus d'approbation d'un document en enregistrant qui l'a examiné ou modifié.
 
-2. **Comment puis-je m'assurer que le chemin de mon dossier temporaire est valide en Python ?**
-   - Utiliser `os.makedirs()` avec `exist_ok=True` pour créer des répertoires s'ils n'existent pas, en vous assurant que le chemin spécifié est toujours valide.
+**Comment puis-je m'assurer que le chemin de mon dossier temporaire est valide en Python ?**  
+Utiliser `os.makedirs()` avec `exist_ok=True` pour créer des répertoires s'ils n'existent pas, en vous assurant que le chemin spécifié est toujours valide.
 
-3. **Puis-je supprimer la protection par mot de passe d'un document Word à l'aide d'Aspose.Words ?**
-   - Oui, en chargeant le document avec son mot de passe actuel, puis en l'enregistrant sans en définir un nouveau.
+**Puis-je supprimer la protection par mot de passe d'un document Word à l'aide d'Aspose.Words ?**  
+Oui, en chargeant le document avec son mot de passe actuel, puis en l'enregistrant sans en définir un nouveau.
 
-4. **Quels sont les avantages de la compression des métafichiers dans les documents ?**
-   - La compression des métafichiers réduit la taille des fichiers, ce qui peut être bénéfique pour une transmission plus rapide sur les réseaux et des besoins de stockage réduits.
+**Quels sont les avantages de la compression des métafichiers dans les documents ?**  
+La compression des métafichiers réduit la taille des fichiers, ce qui peut être bénéfique pour une transmission plus rapide sur les réseaux et des besoins de stockage réduits.
 
-5. **Comment gérer efficacement les licences pour Aspose.Words ?**
-   - Vérifiez régulièrement l'état de votre licence via le portail Aspose et renouvelez-la ou mettez-la à jour si nécessaire pour maintenir un accès ininterrompu aux fonctionnalités.
+**Comment gérer efficacement les licences pour Aspose.Words ?**  
+Vérifiez régulièrement l'état de votre licence via le portail Aspose et renouvelez-la ou mettez-la à jour si nécessaire pour maintenir un accès ininterrompu aux fonctionnalités.
 
 ## Ressources
 

@@ -128,16 +128,20 @@ Siap mencoba mengoptimalkan tautan CHM Anda? Terjunlah ke dunia manajemen file .
 
 ## Bagian FAQ
 
-1. **Apa itu file .chm dan mengapa tautan penting?**
-   - File .chm (Compiled HTML Help) adalah paket yang berisi halaman HTML, gambar, dan aset lain yang digunakan dalam dokumentasi perangkat lunak.
-2. **Dapatkah saya menggunakan Aspose.Words untuk Python dengan format dokumen lain?**
-   - Ya, Aspose.Words mendukung berbagai format termasuk DOCX, PDF, dan banyak lagi.
-3. **Bagaimana cara menangani kedaluwarsa lisensi dengan Aspose.Words?**
-   - Perbarui atau beli lisensi baru sebagaimana diharuskan dari situs web resmi Aspose.
-4. **Apa yang harus saya lakukan jika saya menemukan kesalahan selama pemrosesan file CHM?**
-   - Periksa jalur berkas, pastikan dependensi terinstal dengan benar, dan lihat dokumentasi untuk kiat pemecahan masalah.
-5. **Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa file .chm?**
-   - Tentu saja! Anda dapat menulis skrip untuk mengulang beberapa file .chm dan menerapkan pengaturan ini secara terprogram.
+**Apa itu file .chm dan mengapa tautan penting?**  
+File .chm (Compiled HTML Help) adalah paket yang berisi halaman HTML, gambar, dan aset lain yang digunakan dalam dokumentasi perangkat lunak.
+
+**Dapatkah saya menggunakan Aspose.Words untuk Python dengan format dokumen lain?**  
+Ya, Aspose.Words mendukung berbagai format termasuk DOCX, PDF, dan banyak lagi.
+
+**Bagaimana cara menangani kedaluwarsa lisensi dengan Aspose.Words?**  
+Perbarui atau beli lisensi baru sebagaimana diharuskan dari situs web resmi Aspose.
+
+**Apa yang harus saya lakukan jika saya menemukan kesalahan selama pemrosesan file CHM?**  
+Periksa jalur berkas, pastikan dependensi terinstal dengan benar, dan lihat dokumentasi untuk kiat pemecahan masalah.
+
+**Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa file .chm?**  
+Tentu saja! Anda dapat menulis skrip untuk mengulang beberapa file .chm dan menerapkan pengaturan ini secara terprogram.
 
 ## Sumber daya
 Untuk bantuan dan eksplorasi lebih lanjut:

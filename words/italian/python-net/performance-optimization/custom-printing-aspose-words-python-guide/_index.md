@@ -126,16 +126,20 @@ Implementa la soluzione di stampa personalizzata nel tuo prossimo progetto e ass
 
 ## Sezione FAQ
 
-1. **Come si gestiscono diversi formati di carta?**
-   Utilizzo `printer_settings.paper_size` per definire dimensioni specifiche come A4 o Lettera.
-2. **Posso stampare solo alcune pagine di un documento?**
-   Sì, imposta il `PrintRange.SOME_PAGES` e specificare i numeri di pagina con `from_page` E `to_page`.
-3. **Cosa succede se la mia stampante non supporta l'orientamento scelto?**
-   Controlla le capacità della tua stampante e regola di conseguenza le impostazioni.
-4. **C'è un modo per visualizzare l'anteprima prima di stampare?**
-   Sì, utilizza le funzionalità di anteprima di stampa di Aspose.Words per rivedere il layout del documento.
-5. **Come posso risolvere gli errori più comuni?**
-   Verificare tutte le configurazioni e garantire la compatibilità con i driver della stampante installati.
+**Come si gestiscono diversi formati di carta?**  
+Utilizzo `printer_settings.paper_size` per definire dimensioni specifiche come A4 o Lettera.
+
+**Posso stampare solo alcune pagine di un documento?**  
+Sì, imposta il `PrintRange.SOME_PAGES` e specificare i numeri di pagina con `from_page` E `to_page`.
+
+**Cosa succede se la mia stampante non supporta l'orientamento scelto?**  
+Controlla le capacità della tua stampante e regola di conseguenza le impostazioni.
+
+**C'è un modo per visualizzare l'anteprima prima di stampare?**  
+Sì, utilizza le funzionalità di anteprima di stampa di Aspose.Words per rivedere il layout del documento.
+
+**Come posso risolvere gli errori più comuni?**  
+Verificare tutte le configurazioni e garantire la compatibilità con i driver della stampante installati.
 
 ## Risorse
 - [Documentazione Python di Aspose.Words](https://reference.aspose.com/words/python-net/)

@@ -140,16 +140,20 @@ Miért ne próbálnád ki még ma ezeket a megoldásokat, és tapasztalnád meg 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words?**
-   - Egy könyvtár dokumentumok létrehozásához, módosításához és konvertálásához Microsoft Word nélkül.
-2. **Hogyan kezdjem el a dokumentumváltozókkal dolgozni?**
-   - Telepítsd az Aspose.Words-öt pip-en keresztül, hozz létre egy Document objektumot, és használd a `variables` adatgyűjtés az adataid kezelésére.
-3. **Eltávolíthatok bizonyos változókat egy dokumentumból?**
-   - Igen, akár a nevük, akár az indexük használatával a változógyűjteményen belül.
-4. **Milyen gyakorlati felhasználási módjai vannak a dokumentumváltozóknak?**
-   - Testreszabható sablonok, automatizált jelentéskészítés és dinamikus tartalombeszúrás.
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű dokumentumok kezelésekor?**
-   - Használjon hatékony erőforrás-gazdálkodási gyakorlatokat és kötegelt feldolgozást, ahol lehetséges.
+**Mi az Aspose.Words?**  
+Egy könyvtár dokumentumok létrehozásához, módosításához és konvertálásához Microsoft Word nélkül.
+
+**Hogyan kezdjem el a dokumentumváltozókkal dolgozni?**  
+Telepítsd az Aspose.Words-öt pip-en keresztül, hozz létre egy Document objektumot, és használd a `variables` adatgyűjtés az adataid kezelésére.
+
+**Eltávolíthatok bizonyos változókat egy dokumentumból?**  
+Igen, akár a nevük, akár az indexük használatával a változógyűjteményen belül.
+
+**Milyen gyakorlati felhasználási módjai vannak a dokumentumváltozóknak?**  
+Testreszabható sablonok, automatizált jelentéskészítés és dinamikus tartalombeszúrás.
+
+**Hogyan optimalizálhatom a teljesítményt nagyméretű dokumentumok kezelésekor?**  
+Használjon hatékony erőforrás-gazdálkodási gyakorlatokat és kötegelt feldolgozást, ahol lehetséges.
 
 ## Erőforrás
 

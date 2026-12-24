@@ -189,20 +189,20 @@ Renomear campos de mesclagem em documentos do Word usando o Aspose.Words para Ja
 
 ## Seção de perguntas frequentes
 
-1. **Quais versões do Java são compatíveis com o Aspose.Words?**
-   - Recomenda-se o JDK 8 ou superior.
-   
-2. **Posso renomear campos em um documento do Word existente?**
-   - Sim, use as etapas fornecidas para carregar e modificar qualquer documento existente.
+**Quais versões do Java são compatíveis com o Aspose.Words?**  
+Recomenda-se o JDK 8 ou superior.
 
-3. **Como lidar com documentos grandes de forma eficiente?**
-   - Otimize o desempenho minimizando a travessia de nós e usando opções com eficiência de memória.
+**Posso renomear campos em um documento do Word existente?**  
+Sim, use as etapas fornecidas para carregar e modificar qualquer documento existente.
 
-4. **Onde posso encontrar mais recursos no Aspose.Words?**
-   - Visita [Documentação do Aspose](https://reference.aspose.com/words/java/) para guias e exemplos abrangentes.
+**Como lidar com documentos grandes de forma eficiente?**  
+Otimize o desempenho minimizando a travessia de nós e usando opções com eficiência de memória.
 
-5. **E se eu encontrar erros durante a implementação?**
-   - Verifique os fóruns oficiais em [Suporte Aspose](https://forum.aspose.com/c/words/10) ou consulte as dicas de solução de problemas fornecidas neste guia.
+**Onde posso encontrar mais recursos no Aspose.Words?**  
+Visita [Documentação do Aspose](https://reference.aspose.com/words/java/) para guias e exemplos abrangentes.
+
+**E se eu encontrar erros durante a implementação?**  
+Verifique os fóruns oficiais em [Suporte Aspose](https://forum.aspose.com/c/words/10) ou consulte as dicas de solução de problemas fornecidas neste guia.
 
 ## Recursos
 

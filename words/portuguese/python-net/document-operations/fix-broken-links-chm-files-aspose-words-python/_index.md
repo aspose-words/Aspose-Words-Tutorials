@@ -128,16 +128,20 @@ Pronto para tentar otimizar seus links CHM? Mergulhe no mundo do gerenciamento e
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo .chm e por que os links são importantes?**
-   - Um arquivo .chm (Ajuda HTML Compilada) é um pacote que contém páginas HTML, imagens e outros ativos usados na documentação de software.
-2. **Posso usar o Aspose.Words para Python com outros formatos de documento?**
-   - Sim, o Aspose.Words suporta vários formatos, incluindo DOCX, PDF e mais.
-3. **Como lidar com a expiração da licença com o Aspose.Words?**
-   - Renove ou compre uma nova licença conforme necessário no site oficial da Aspose.
-4. **O que devo fazer se encontrar erros durante o processamento do arquivo CHM?**
-   - Verifique os caminhos dos arquivos, certifique-se de que as dependências estejam instaladas corretamente e consulte a documentação para obter dicas de solução de problemas.
-5. **É possível automatizar esse processo para vários arquivos .chm?**
-   - Com certeza! Você pode escrever um script para percorrer vários arquivos .chm e aplicar essas configurações programaticamente.
+**O que é um arquivo .chm e por que os links são importantes?**  
+Um arquivo .chm (Ajuda HTML Compilada) é um pacote que contém páginas HTML, imagens e outros ativos usados na documentação de software.
+
+**Posso usar o Aspose.Words para Python com outros formatos de documento?**  
+Sim, o Aspose.Words suporta vários formatos, incluindo DOCX, PDF e mais.
+
+**Como lidar com a expiração da licença com o Aspose.Words?**  
+Renove ou compre uma nova licença conforme necessário no site oficial da Aspose.
+
+**O que devo fazer se encontrar erros durante o processamento do arquivo CHM?**  
+Verifique os caminhos dos arquivos, certifique-se de que as dependências estejam instaladas corretamente e consulte a documentação para obter dicas de solução de problemas.
+
+**É possível automatizar esse processo para vários arquivos .chm?**  
+Com certeza! Você pode escrever um script para percorrer vários arquivos .chm e aplicar essas configurações programaticamente.
 
 ## Recursos
 Para mais assistência e exploração:

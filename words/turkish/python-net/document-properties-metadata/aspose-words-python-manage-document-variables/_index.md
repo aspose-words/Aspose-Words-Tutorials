@@ -140,16 +140,20 @@ Bu çözümleri bugün uygulamaya çalışıp iş akışlarınızdaki farkı gö
 
 ## SSS Bölümü
 
-1. **Aspose.Words nedir?**
-   - Microsoft Word'e ihtiyaç duymadan belge oluşturma, değiştirme ve dönüştürmeye yarayan bir kütüphane.
-2. **Belge değişkenlerini kullanmaya nasıl başlarım?**
-   - Aspose.Words'ü pip aracılığıyla yükleyin, bir Belge nesnesi oluşturun ve şunu kullanın: `variables` Verilerinizi yönetmek için koleksiyon.
-3. **Belirli değişkenleri bir belgeden kaldırabilir miyim?**
-   - Evet, değişken koleksiyonunda isimlerini veya indekslerini kullanarak.
-4. **Belge değişkenlerinin pratik kullanımları nelerdir?**
-   - Özelleştirilebilir şablonlar, otomatik rapor oluşturma ve dinamik içerik ekleme.
-5. **Büyük belgeleri işlerken performansı nasıl optimize edebilirim?**
-   - Mümkün olan durumlarda verimli kaynak yönetimi uygulamalarını ve toplu işlemeyi kullanın.
+**Aspose.Words nedir?**  
+Microsoft Word'e ihtiyaç duymadan belge oluşturma, değiştirme ve dönüştürmeye yarayan bir kütüphane.
+
+**Belge değişkenlerini kullanmaya nasıl başlarım?**  
+Aspose.Words'ü pip aracılığıyla yükleyin, bir Belge nesnesi oluşturun ve şunu kullanın: `variables` Verilerinizi yönetmek için koleksiyon.
+
+**Belirli değişkenleri bir belgeden kaldırabilir miyim?**  
+Evet, değişken koleksiyonunda isimlerini veya indekslerini kullanarak.
+
+**Belge değişkenlerinin pratik kullanımları nelerdir?**  
+Özelleştirilebilir şablonlar, otomatik rapor oluşturma ve dinamik içerik ekleme.
+
+**Büyük belgeleri işlerken performansı nasıl optimize edebilirim?**  
+Mümkün olan durumlarda verimli kaynak yönetimi uygulamalarını ve toplu işlemeyi kullanın.
 
 ## Kaynaklar
 

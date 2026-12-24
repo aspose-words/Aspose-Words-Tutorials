@@ -249,7 +249,8 @@ Prêt à créer des documents sophistiqués ? Commencez dès aujourd'hui à int
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une source de données de publipostage personnalisée ?**
-   - C'est une implémentation de `IMailMergeDataSource` vous permettant d'utiliser des objets Java personnalisés pour les fusions de courrier dans Aspose.Words.
-2. **Comment gérer les structures de données imbriquées dans les publipostages ?**
-   - Utilisez le `getChildDataSource` méthode dans vos classes de source de données pour gérer efficacement les relations hiérarchiques.
+**Qu'est-ce qu'une source de données de publipostage personnalisée ?**  
+C'est une implémentation de `IMailMergeDataSource` vous permettant d'utiliser des objets Java personnalisés pour les fusions de courrier dans Aspose.Words.
+
+**Comment gérer les structures de données imbriquées dans les publipostages ?**  
+Utilisez le `getChildDataSource` méthode dans vos classes de source de données pour gérer efficacement les relations hiérarchiques.

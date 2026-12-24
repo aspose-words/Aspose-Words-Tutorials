@@ -172,20 +172,20 @@ Teraz powinieneś być przygotowany do skonfigurowania licencji Aspose.Words prz
 
 ## Sekcja FAQ
 
-1. **Jak długo ważne jest tymczasowe prawo jazdy?**
-   - Licencje tymczasowe są zazwyczaj ważne przez 30 dni, co daje Ci wystarczająco dużo czasu na testowanie.
-   
-2. **Czy mogę przełączać się między metodami licencjonowania plików i transmisji strumieniowych?**
-   - Tak, obie metody można stosować zamiennie w zależności od potrzeb danej aplikacji.
+**Jak długo ważne jest tymczasowe prawo jazdy?**  
+Licencje tymczasowe są zazwyczaj ważne przez 30 dni, co daje Ci wystarczająco dużo czasu na testowanie.
 
-3. **Co się stanie, jeśli licencja nie zostanie ustawiona prawidłowo?**
-   - Dopóki nie zastosujesz ważnej licencji, funkcjonalność będzie ograniczona.
+**Czy mogę przełączać się między metodami licencjonowania plików i transmisji strumieniowych?**  
+Tak, obie metody można stosować zamiennie w zależności od potrzeb danej aplikacji.
 
-4. **Czy Aspose.Words jest dostępny dla innych języków programowania?**
-   - Tak, Aspose udostępnia biblioteki dla wielu języków, w tym .NET, Java i innych.
+**Co się stanie, jeśli licencja nie zostanie ustawiona prawidłowo?**  
+Dopóki nie zastosujesz ważnej licencji, funkcjonalność będzie ograniczona.
 
-5. **Jak zakupić pełną licencję?**
-   - Odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby zbadać opcje i uzyskać licencję.
+**Czy Aspose.Words jest dostępny dla innych języków programowania?**  
+Tak, Aspose udostępnia biblioteki dla wielu języków, w tym .NET, Java i innych.
+
+**Jak zakupić pełną licencję?**  
+Odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby zbadać opcje i uzyskać licencję.
 
 ## Zasoby
 

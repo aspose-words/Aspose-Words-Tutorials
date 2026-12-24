@@ -177,16 +177,20 @@ Agora você aprendeu a controlar os níveis de título ao exportar documentos do
 
 ## Seção de perguntas frequentes
 
-1. **Posso limitar os níveis de título também para conversões de PDF?**
-   - Sim, uma funcionalidade semelhante está disponível usando `PdfSaveOptions`.
-2. **E se meu documento tiver mais de três níveis de título?**
-   - Você pode definir qualquer número de níveis que precisar com o `setHeadingsOutlineLevels` método.
-3. **Como lidar com exceções durante a conversão de documentos?**
-   - Use blocos try-catch para gerenciar exceções e garantir que seu aplicativo trate erros com elegância.
-4. **Há algum impacto no desempenho ao limitar os níveis de direção?**
-   - Geralmente, ele reduz o tempo de processamento ao focar apenas em títulos específicos.
-5. **Posso aplicar esse recurso no processamento em lote de vários documentos?**
-   - Sim, itere sobre sua coleção de documentos e aplique a mesma lógica a cada arquivo.
+**Posso limitar os níveis de título também para conversões de PDF?**  
+Sim, uma funcionalidade semelhante está disponível usando `PdfSaveOptions`.
+
+**E se meu documento tiver mais de três níveis de título?**  
+Você pode definir qualquer número de níveis que precisar com o `setHeadingsOutlineLevels` método.
+
+**Como lidar com exceções durante a conversão de documentos?**  
+Use blocos try-catch para gerenciar exceções e garantir que seu aplicativo trate erros com elegância.
+
+**Há algum impacto no desempenho ao limitar os níveis de direção?**  
+Geralmente, ele reduz o tempo de processamento ao focar apenas em títulos específicos.
+
+**Posso aplicar esse recurso no processamento em lote de vários documentos?**  
+Sim, itere sobre sua coleção de documentos e aplique a mesma lógica a cada arquivo.
 
 ## Recursos
 

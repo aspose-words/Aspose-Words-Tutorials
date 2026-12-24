@@ -174,16 +174,20 @@ Daha fazla araştırma için Aspose.Words'ün diğer işlevlerini daha derinleme
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Words nedir?**
-   - Python kullanarak çeşitli formatlardaki Word belgelerinin düzenlenmesine olanak sağlayan bir kütüphane.
-2. **Aspose.Words için lisans nasıl alabilirim?**
-   - Ziyaret etmek [Aspose Satın Alma](https://purchase.aspose.com/buy) satın almak veya geçici lisans almak için [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
-3. **Bu süreç her türlü dijital imzayı işleyebilir mi?**
-   - DOCX dosyalarındaki standart dijital imzaları işler; belirli formatlar ek adımlar gerektirebilir.
-4. **İmza yüklemede hatalarla karşılaşırsam ne olur?**
-   - Belge yolunun doğru olduğundan ve dosyanın geçerli dijital imzalar içerdiğinden emin olun.
-5. **Aspose.Words for Python hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Çıkış yapmak [Aspose Belgeleri](https://reference.aspose.com/words/python-net/) veya destek için forumlarını ziyaret edin.
+**Python için Aspose.Words nedir?**  
+Python kullanarak çeşitli formatlardaki Word belgelerinin düzenlenmesine olanak sağlayan bir kütüphane.
+
+**Aspose.Words için lisans nasıl alabilirim?**  
+Ziyaret etmek [Aspose Satın Alma](https://purchase.aspose.com/buy) satın almak veya geçici lisans almak için [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
+
+**Bu süreç her türlü dijital imzayı işleyebilir mi?**  
+DOCX dosyalarındaki standart dijital imzaları işler; belirli formatlar ek adımlar gerektirebilir.
+
+**İmza yüklemede hatalarla karşılaşırsam ne olur?**  
+Belge yolunun doğru olduğundan ve dosyanın geçerli dijital imzalar içerdiğinden emin olun.
+
+**Aspose.Words for Python hakkında daha fazla kaynağı nerede bulabilirim?**  
+Çıkış yapmak [Aspose Belgeleri](https://reference.aspose.com/words/python-net/) veya destek için forumlarını ziyaret edin.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/words/python-net/

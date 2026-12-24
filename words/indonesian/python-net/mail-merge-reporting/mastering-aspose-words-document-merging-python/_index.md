@@ -164,16 +164,21 @@ Bereksperimenlah dengan fungsionalitas Aspose.Words tambahan dan jelajahi kemung
 **Ajakan Bertindak:** Cobalah menerapkan solusi yang dibahas dalam panduan ini dalam proyek Anda dan lihat bagaimana solusi tersebut menyederhanakan tugas penanganan dokumen Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Gunakan teknik yang menghemat memori, seperti memproses bagian-bagian secara independen.
-2. **Bagaimana jika penomoran sumber saya tidak sesuai dengan keluaran yang diharapkan?**
-   - Periksa ulang pengaturan format impor dan pastikan daftar diformat dengan benar dalam dokumen sumber.
-3. **Bisakah saya memasukkan beberapa penanda sekaligus?**
-   - Ya, ulangi daftar nama penanda untuk menyisipkan berbagai konten.
-4. **Apakah Aspose.Words gratis digunakan untuk proyek komersial?**
-   - Lisensi uji coba tersedia, tetapi pembelian diperlukan untuk penggunaan komersial tanpa batasan.
-5. **Bagaimana cara memecahkan masalah kesalahan impor dalam daftar?**
-   - Verifikasi bahwa semua node yang diimpor mempertahankan hubungan induk-anak dengan benar.
+
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Gunakan teknik yang menghemat memori, seperti memproses bagian-bagian secara independen.
+
+**Bagaimana jika penomoran sumber saya tidak sesuai dengan keluaran yang diharapkan?**  
+Periksa ulang pengaturan format impor dan pastikan daftar diformat dengan benar dalam dokumen sumber.
+
+**Bisakah saya memasukkan beberapa penanda sekaligus?**  
+Ya, ulangi daftar nama penanda untuk menyisipkan berbagai konten.
+
+**Apakah Aspose.Words gratis digunakan untuk proyek komersial?**  
+Lisensi uji coba tersedia, tetapi pembelian diperlukan untuk penggunaan komersial tanpa batasan.
+
+**Bagaimana cara memecahkan masalah kesalahan impor dalam daftar?**  
+Verifikasi bahwa semua node yang diimpor mempertahankan hubungan induk-anak dengan benar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Words](https://reference.aspose.com/words/python-net/)

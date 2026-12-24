@@ -171,16 +171,21 @@ Genom att bemästra borttagningen av oanvända och duplicerade stilar med Aspose
 Utforska ytterligare funktioner i Aspose.Words för att förbättra dina dokumentbehandlingsmöjligheter. Experimentera med olika rensningsalternativ och konfigurationer som passar dina specifika behov.
 
 ## FAQ-sektion
-1. **Hur får jag en licens för Aspose.Words?**
-   - Skaffa en tillfällig eller fullständig licens via [köpsida](https://purchase.aspose.com/buy).
-2. **Kan jag använda dessa funktioner i en molnmiljö?**
-   - Ja, Aspose.Words är kompatibelt med olika molnplattformar.
-3. **Vilka är några vanliga fel när man tar bort stilar?**
-   - Se till att alla rensningsalternativ är korrekt inställda och kontrollera om det finns stilberoenden innan du tar bort dem.
-4. **Hur påverkar borttagning av oanvända stilar dokumentstorleken?**
-   - Det kan minska filstorleken avsevärt genom att eliminera onödig data.
-5. **Är Aspose.Words gratis att använda?**
-   - Det finns en gratis provperiod tillgänglig, men alla funktioner kräver en licens.
+
+**Hur får jag en licens för Aspose.Words?**  
+Skaffa en tillfällig eller fullständig licens via [köpsida](https://purchase.aspose.com/buy).
+
+**Kan jag använda dessa funktioner i en molnmiljö?**  
+Ja, Aspose.Words är kompatibelt med olika molnplattformar.
+
+**Vilka är några vanliga fel när man tar bort stilar?**  
+Se till att alla rensningsalternativ är korrekt inställda och kontrollera om det finns stilberoenden innan du tar bort dem.
+
+**Hur påverkar borttagning av oanvända stilar dokumentstorleken?**  
+Det kan minska filstorleken avsevärt genom att eliminera onödig data.
+
+**Är Aspose.Words gratis att använda?**  
+Det finns en gratis provperiod tillgänglig, men alla funktioner kräver en licens.
 
 ## Resurser
 - [Aspose.Words-dokumentation](https://reference.aspose.com/words/python-net/)

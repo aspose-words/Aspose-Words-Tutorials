@@ -110,16 +110,21 @@ Integratie van Aspose.Words voor Python in uw applicatie biedt robuuste mogelijk
 - Ontdek integratie met webservices voor verbeterde automatisering.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met niet-ondersteunde MIME-typen?**
-   - Gebruik uitzonderingsverwerking om gevallen te beheren waarin een MIME-type niet kan worden geconverteerd.
-2. **Kan Aspose.Words versleutelde documenten verwerken?**
-   - Ja, het kan versleutelde bestanden detecteren en ermee werken dankzij de ingebouwde versleutelingsfuncties.
-3. **Wordt batchverwerking van afbeeldingen in Word-documenten ondersteund?**
-   - Het extraheren en opslaan van afbeeldingen is eenvoudig; loop door documentvormen om batches efficiënt te verwerken.
-4. **Wat zijn enkele veelvoorkomende problemen bij het parseren van MIME-typen?**
-   - Zorg ervoor dat u uitzonderingen voor niet-ondersteunde of niet-herkende inhoudstypen correct verwerkt.
-5. **Hoe verbeter ik de prestaties bij grote datasets?**
-   - Maak gebruik van asynchrone verwerking en optimaliseer het gebruik van bronnen door documenten in delen te verwerken.
+
+**Hoe ga ik om met niet-ondersteunde MIME-typen?**  
+Gebruik uitzonderingsverwerking om gevallen te beheren waarin een MIME-type niet kan worden geconverteerd.
+
+**Kan Aspose.Words versleutelde documenten verwerken?**  
+Ja, het kan versleutelde bestanden detecteren en ermee werken dankzij de ingebouwde versleutelingsfuncties.
+
+**Wordt batchverwerking van afbeeldingen in Word-documenten ondersteund?**  
+Het extraheren en opslaan van afbeeldingen is eenvoudig; loop door documentvormen om batches efficiënt te verwerken.
+
+**Wat zijn enkele veelvoorkomende problemen bij het parseren van MIME-typen?**  
+Zorg ervoor dat u uitzonderingen voor niet-ondersteunde of niet-herkende inhoudstypen correct verwerkt.
+
+**Hoe verbeter ik de prestaties bij grote datasets?**  
+Maak gebruik van asynchrone verwerking en optimaliseer het gebruik van bronnen door documenten in delen te verwerken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Words Python-documentatie](https://reference.aspose.com/words/python-net/)

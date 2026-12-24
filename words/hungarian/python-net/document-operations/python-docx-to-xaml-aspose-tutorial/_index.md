@@ -138,16 +138,21 @@ Megvizsgáltuk a Word (DOCX) fájlok rögzített formátumú XAML formátumba ko
 **Következő lépések:** Kísérletezzen különböző típusú dokumentumok konvertálásával, és nézze meg, hogyan testreszabható az erőforrás-kezelés az Ön igényeinek megfelelően.
 
 ## GYIK szekció
-1. **Mi az a XAML?**
-   - Az XAML (Extensible Application Markup Language) egy deklaratív, XML-alapú nyelv, amelyet .NET alkalmazásokban strukturált értékek és objektumok inicializálására használnak.
-2. **Az Aspose.Words hatékonyan tudja kezelni a nagyméretű dokumentumokat?**
-   - Igen, az Aspose.Words nagyméretű dokumentumok kezelésére lett tervezve optimalizált teljesítménnyel.
-3. **Hogyan oldhatom meg az elérési út hibáit a konvertálás során?**
-   - Győződjön meg arról, hogy az összes megadott elérési út helyes és elérhető a rendszeren.
-4. **Van-e korlátozás a visszahívás által kezelt erőforrások számára?**
-   - A visszahívás több erőforrást is képes kezelni, de elegendő lemezterületet kell biztosítani az erőforrások tárolásához.
-5. **Milyen gyakori problémák merülnek fel a dokumentumok XAML formátumban történő mentésekor?**
-   - Gyakori problémák a helytelen fájlelérési utak és a nem megfelelő jogosultságok; ezeket mindig ellenőrizze a szkript futtatása előtt.
+
+**Mi az a XAML?**  
+Az XAML (Extensible Application Markup Language) egy deklaratív, XML-alapú nyelv, amelyet .NET alkalmazásokban strukturált értékek és objektumok inicializálására használnak.
+
+**Az Aspose.Words hatékonyan tudja kezelni a nagyméretű dokumentumokat?**  
+Igen, az Aspose.Words nagyméretű dokumentumok kezelésére lett tervezve optimalizált teljesítménnyel.
+
+**Hogyan oldhatom meg az elérési út hibáit a konvertálás során?**  
+Győződjön meg arról, hogy az összes megadott elérési út helyes és elérhető a rendszeren.
+
+**Van-e korlátozás a visszahívás által kezelt erőforrások számára?**  
+A visszahívás több erőforrást is képes kezelni, de elegendő lemezterületet kell biztosítani az erőforrások tárolásához.
+
+**Milyen gyakori problémák merülnek fel a dokumentumok XAML formátumban történő mentésekor?**  
+Gyakori problémák a helytelen fájlelérési utak és a nem megfelelő jogosultságok; ezeket mindig ellenőrizze a szkript futtatása előtt.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/words/python-net/)

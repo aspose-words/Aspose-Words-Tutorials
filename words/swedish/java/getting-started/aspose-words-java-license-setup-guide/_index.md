@@ -136,20 +136,21 @@ Genom att bemästra dessa metoder kan du effektivisera installationen av Aspose.
 Redo för mer? Utforska fler applikationer genom att integrera Aspose.Words med andra system och optimera prestanda för storskalig dokumenthantering.
 
 ## FAQ-sektion
-1. **Vad händer om jag stöter på ett licensundantagsfel?**
-   - Säkerställ att licensfilen är korrekt placerad i tillgängliga kataloger eller skickas korrekt via strömmar.
-   
-2. **Kan jag använda flera licenser i ett projekt?**
-   - Ja, men hantera dem noggrant för att undvika konflikter och säkerställa att Asposes licensvillkor följs.
 
-3. **Hur hanterar jag utgången av tillfälliga licenser?**
-   - Förnya din licens via Asposes webbplats innan den löper ut för att bibehålla full funktionalitet.
+**Vad händer om jag stöter på ett licensundantagsfel?**  
+Säkerställ att licensfilen är korrekt placerad i tillgängliga kataloger eller skickas korrekt via strömmar.
 
-4. **Finns det något sätt att programmatiskt kontrollera om en licens är giltig?**
-   - Använd undantagshantering runt `setLicense` metoder för att upptäcka och åtgärda eventuella problem.
+**Kan jag använda flera licenser i ett projekt?**  
+Ja, men hantera dem noggrant för att undvika konflikter och säkerställa att Asposes licensvillkor följs.
 
-5. **Kan jag integrera Aspose.Words med molntjänster?**
-   - Absolut! Utnyttja dess API-flexibilitet för att ansluta till olika molnplattformar för dokumenthantering.
+**Hur hanterar jag utgången av tillfälliga licenser?**  
+Förnya din licens via Asposes webbplats innan den löper ut för att bibehålla full funktionalitet.
+
+**Finns det något sätt att programmatiskt kontrollera om en licens är giltig?**  
+Använd undantagshantering runt `setLicense` metoder för att upptäcka och åtgärda eventuella problem.
+
+**Kan jag integrera Aspose.Words med molntjänster?**  
+Absolut! Utnyttja dess API-flexibilitet för att ansluta till olika molnplattformar för dokumenthantering.
 
 ## Resurser
 - [Aspose.Words-dokumentation](https://reference.aspose.com/words/java/)

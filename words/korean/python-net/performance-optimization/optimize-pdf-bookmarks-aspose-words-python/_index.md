@@ -155,20 +155,20 @@ PDF를 더욱 향상할 준비가 되셨나요? 지금 바로 이 기술들을 �
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Words를 어떻게 설치하나요?**
-   - 사용 `pip install aspose-words` 프로젝트에 추가하세요.
+**Python에 Aspose.Words를 어떻게 설치하나요?**  
+사용 `pip install aspose-words` 프로젝트에 추가하세요.
 
-2. **Aspose.Words에서 다른 문서 형식의 북마크를 사용할 수 있나요?**
-   - 네, Aspose.Words는 DOCX, RTF 등 다양한 형식을 지원하며, 북마크도 관리할 수 있습니다.
+**Aspose.Words에서 다른 문서 형식의 북마크를 사용할 수 있나요?**  
+네, Aspose.Words는 DOCX, RTF 등 다양한 형식을 지원하며, 북마크도 관리할 수 있습니다.
 
-3. **북마크의 개요 수준이란 무엇인가요?**
-   - 개요 수준은 PDF 리더에 표시될 때 책갈피의 계층 구조를 정의합니다.
+**북마크의 개요 수준이란 무엇인가요?**  
+개요 수준은 PDF 리더에 표시될 때 책갈피의 계층 구조를 정의합니다.
 
-4. **북마크 윤곽선을 한꺼번에 모두 제거하려면 어떻게 해야 하나요?**
-   - 사용 `outline_levels.clear()` 모든 북마크를 기본 설정으로 재설정합니다.
+**북마크 윤곽선을 한꺼번에 모두 제거하려면 어떻게 해야 하나요?**  
+사용 `outline_levels.clear()` 모든 북마크를 기본 설정으로 재설정합니다.
 
-5. **Aspose.Words에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/words/python-net/) 포괄적인 가이드와 예시를 확인하세요.
+**Aspose.Words에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/words/python-net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 

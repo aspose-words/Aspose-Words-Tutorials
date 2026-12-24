@@ -164,16 +164,21 @@ Ek Aspose.Words işlevlerini deneyin ve veritabanları veya web uygulamaları gi
 **Harekete Geçme Çağrısı:** Bu kılavuzda tartışılan çözümleri projelerinizde uygulamaya çalışın ve belge işleme görevlerinizi ne kadar kolaylaştırdıklarını görün!
 
 ## SSS Bölümü
-1. **Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - Bölümleri bağımsız olarak işlemek gibi hafızayı verimli kullanan teknikler kullanın.
-2. **Kaynak numaralandırmam beklenen çıktıyla uyuşmazsa ne olur?**
-   - İçe aktarma biçimi ayarlarını iki kez kontrol edin ve listelerin kaynak belgelerde doğru biçimde biçimlendirildiğinden emin olun.
-3. **Birden fazla yer imi ekleyebilir miyim?**
-   - Evet, çeşitli içerik parçaları eklemek için yer imi adları listesini yineleyin.
-4. **Aspose.Words ticari projelerde ücretsiz olarak kullanılabilir mi?**
-   - Deneme lisansı mevcuttur ancak ticari kullanım için herhangi bir sınırlama olmaksızın satın alma gerekmektedir.
-5. **Listelerdeki içe aktarma hatalarını nasıl giderebilirim?**
-   - İçeri aktarılan tüm düğümlerin ebeveyn-çocuk ilişkilerini düzgün bir şekilde koruduğunu doğrulayın.
+
+**Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Bölümleri bağımsız olarak işlemek gibi hafızayı verimli kullanan teknikler kullanın.
+
+**Kaynak numaralandırmam beklenen çıktıyla uyuşmazsa ne olur?**  
+İçe aktarma biçimi ayarlarını iki kez kontrol edin ve listelerin kaynak belgelerde doğru biçimde biçimlendirildiğinden emin olun.
+
+**Birden fazla yer imi ekleyebilir miyim?**  
+Evet, çeşitli içerik parçaları eklemek için yer imi adları listesini yineleyin.
+
+**Aspose.Words ticari projelerde ücretsiz olarak kullanılabilir mi?**  
+Deneme lisansı mevcuttur ancak ticari kullanım için herhangi bir sınırlama olmaksızın satın alma gerekmektedir.
+
+**Listelerdeki içe aktarma hatalarını nasıl giderebilirim?**  
+İçeri aktarılan tüm düğümlerin ebeveyn-çocuk ilişkilerini düzgün bir şekilde koruduğunu doğrulayın.
 
 ## Kaynaklar
 - [Aspose.Words Belgeleri](https://reference.aspose.com/words/python-net/)

@@ -256,20 +256,20 @@ Agora você domina como manipular hiperlinks do Word com eficiência usando o As
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal do Aspose.Words para Python?**
-   - Ele é usado para criar, manipular e converter documentos do Word programaticamente.
+**Qual é o uso principal do Aspose.Words para Python?**  
+Ele é usado para criar, manipular e converter documentos do Word programaticamente.
 
-2. **Posso modificar outros tipos de campo usando métodos semelhantes?**
-   - Sim, você pode adaptar essas técnicas para lidar com diferentes tipos de campos ajustando os critérios de seleção de nós.
+**Posso modificar outros tipos de campo usando métodos semelhantes?**  
+Sim, você pode adaptar essas técnicas para lidar com diferentes tipos de campos ajustando os critérios de seleção de nós.
 
-3. **Como gerencio documentos grandes com o Aspose.Words?**
-   - Use práticas eficientes de tratamento de dados e considere processar documentos em partes menores, se necessário.
+**Como gerencio documentos grandes com o Aspose.Words?**  
+Use práticas eficientes de tratamento de dados e considere processar documentos em partes menores, se necessário.
 
-4. **Existe um limite para o número de hiperlinks que posso manipular ao mesmo tempo?**
-   - Não há limite inerente, mas o desempenho pode variar dependendo do tamanho do documento e dos recursos do sistema.
+**Existe um limite para o número de hiperlinks que posso manipular ao mesmo tempo?**  
+Não há limite inerente, mas o desempenho pode variar dependendo do tamanho do documento e dos recursos do sistema.
 
-5. **O que devo fazer se minha licença expirar?**
-   - Renove sua licença pelo Aspose para continuar acessando todos os recursos sem limitações.
+**O que devo fazer se minha licença expirar?**  
+Renove sua licença pelo Aspose para continuar acessando todos os recursos sem limitações.
 
 ## Recursos
 

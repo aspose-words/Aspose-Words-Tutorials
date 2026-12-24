@@ -256,20 +256,20 @@ Artık Python için Aspose.Words kullanarak Word köprü metinlerini etkili bir 
 
 ## SSS Bölümü
 
-1. **Aspose.Words'ün Python için birincil kullanımı nedir?**
-   - Word belgelerini programlı olarak oluşturmak, düzenlemek ve dönüştürmek için kullanılır.
+**Aspose.Words'ün Python için birincil kullanımı nedir?**  
+Word belgelerini programlı olarak oluşturmak, düzenlemek ve dönüştürmek için kullanılır.
 
-2. **Benzer yöntemleri kullanarak diğer alan türlerini değiştirebilir miyim?**
-   - Evet, düğüm seçimi ölçütlerini ayarlayarak bu teknikleri farklı alan türlerini ele alacak şekilde uyarlayabilirsiniz.
+**Benzer yöntemleri kullanarak diğer alan türlerini değiştirebilir miyim?**  
+Evet, düğüm seçimi ölçütlerini ayarlayarak bu teknikleri farklı alan türlerini ele alacak şekilde uyarlayabilirsiniz.
 
-3. **Aspose.Words ile büyük belgeleri nasıl yönetebilirim?**
-   - Verimli veri işleme uygulamalarını kullanın ve gerekirse belgeleri daha küçük parçalar halinde işlemeyi değerlendirin.
+**Aspose.Words ile büyük belgeleri nasıl yönetebilirim?**  
+Verimli veri işleme uygulamalarını kullanın ve gerekirse belgeleri daha küçük parçalar halinde işlemeyi değerlendirin.
 
-4. **Aynı anda işleyebileceğim köprü metni sayısında bir sınırlama var mı?**
-   - Doğal bir sınır yoktur, ancak performans belge boyutuna ve sistem kaynaklarına bağlı olarak değişebilir.
+**Aynı anda işleyebileceğim köprü metni sayısında bir sınırlama var mı?**  
+Doğal bir sınır yoktur, ancak performans belge boyutuna ve sistem kaynaklarına bağlı olarak değişebilir.
 
-5. **Lisansımın süresi dolarsa ne yapmalıyım?**
-   - Sınırlama olmaksızın tüm özelliklere erişmeye devam etmek için lisansınızı Aspose üzerinden yenileyin.
+**Lisansımın süresi dolarsa ne yapmalıyım?**  
+Sınırlama olmaksızın tüm özelliklere erişmeye devam etmek için lisansınızı Aspose üzerinden yenileyin.
 
 ## Kaynaklar
 

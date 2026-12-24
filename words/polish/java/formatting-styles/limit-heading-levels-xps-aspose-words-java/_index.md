@@ -177,16 +177,20 @@ Teraz nauczyłeś się, jak kontrolować poziomy nagłówków podczas eksportowa
 
 ## Sekcja FAQ
 
-1. **Czy mogę ograniczyć poziomy nagłówków również w przypadku konwersji PDF?**
-   - Tak, podobna funkcjonalność jest dostępna za pomocą `PdfSaveOptions`.
-2. **Co zrobić, jeśli mój dokument ma więcej niż trzy poziomy nagłówków?**
-   - Możesz ustawić dowolną liczbę poziomów, których potrzebujesz za pomocą `setHeadingsOutlineLevels` metoda.
-3. **Jak radzić sobie z wyjątkami podczas konwersji dokumentu?**
-   - Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że Twoja aplikacja prawidłowo obsługuje błędy.
-4. **Czy ograniczenie poziomów nagłówków ma wpływ na wydajność?**
-   - Ogólnie rzecz biorąc, skraca czas przetwarzania, ponieważ koncentruje się tylko na określonych nagłówkach.
-5. **Czy mogę zastosować tę funkcję podczas przetwarzania wsadowego wielu dokumentów?**
-   - Tak, przejrzyj kolekcję dokumentów i zastosuj tę samą logikę do każdego pliku.
+**Czy mogę ograniczyć poziomy nagłówków również w przypadku konwersji PDF?**  
+Tak, podobna funkcjonalność jest dostępna za pomocą `PdfSaveOptions`.
+
+**Co zrobić, jeśli mój dokument ma więcej niż trzy poziomy nagłówków?**  
+Możesz ustawić dowolną liczbę poziomów, których potrzebujesz za pomocą `setHeadingsOutlineLevels` metoda.
+
+**Jak radzić sobie z wyjątkami podczas konwersji dokumentu?**  
+Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że Twoja aplikacja prawidłowo obsługuje błędy.
+
+**Czy ograniczenie poziomów nagłówków ma wpływ na wydajność?**  
+Ogólnie rzecz biorąc, skraca czas przetwarzania, ponieważ koncentruje się tylko na określonych nagłówkach.
+
+**Czy mogę zastosować tę funkcję podczas przetwarzania wsadowego wielu dokumentów?**  
+Tak, przejrzyj kolekcję dokumentów i zastosuj tę samą logikę do każdego pliku.
 
 ## Zasoby
 

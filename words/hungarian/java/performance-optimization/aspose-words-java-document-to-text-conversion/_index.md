@@ -135,20 +135,20 @@ Fedezze fel az Aspose.Words által kínált további funkciókat, vagy próbálj
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a nagy dokumentumok kezelésének az Aspose.Words segítségével?**
-   - Fontolja meg a memóriahatékony gyakorlatokat, és használjon többszálú feldolgozást a kötegelt feldolgozáshoz.
+**Mi a legjobb módja a nagy dokumentumok kezelésének az Aspose.Words segítségével?**  
+Fontolja meg a memóriahatékony gyakorlatokat, és használjon többszálú feldolgozást a kötegelt feldolgozáshoz.
 
-2. **Ki tudok nyerni szöveget jelszóval védett dokumentumokból?**
-   - Igen, jelszóval védett dokumentumokat tölthet be a következő használatával: `LoadOptions`.
+**Ki tudok nyerni szöveget jelszóval védett dokumentumokból?**  
+Igen, jelszóval védett dokumentumokat tölthet be a következő használatával: `LoadOptions`.
 
-3. **Hogyan cserélhetek le más formázási elemeket a tabulátorokon kívül?**
-   - Bővítse ki a látogatói mintát további csomóponttípusok kezeléséhez, szükség szerint.
+**Hogyan cserélhetek le más formázási elemeket a tabulátorokon kívül?**  
+Bővítse ki a látogatói mintát további csomóponttípusok kezeléséhez, szükség szerint.
 
-4. **Milyen alternatív könyvtárak vannak a Java dokumentumfeldolgozáshoz?**
-   - Az olyan könyvtárak, mint az Apache POI és az iText, hasonló funkciókat kínálnak, de nem biztos, hogy támogatják az Aspose.Words összes funkcióját.
+**Milyen alternatív könyvtárak vannak a Java dokumentumfeldolgozáshoz?**  
+Az olyan könyvtárak, mint az Apache POI és az iText, hasonló funkciókat kínálnak, de nem biztos, hogy támogatják az Aspose.Words összes funkcióját.
 
-5. **Hogyan tudok visszajelzést vagy javaslatokat küldeni az Aspose.Words-höz?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/words/10) hogy megossza meg meglátásait és kapcsolatba lépjen más felhasználókkal.
+**Hogyan tudok visszajelzést vagy javaslatokat küldeni az Aspose.Words-höz?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/words/10) hogy megossza meg meglátásait és kapcsolatba lépjen más felhasználókkal.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/words/java/)

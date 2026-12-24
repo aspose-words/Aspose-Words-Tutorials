@@ -203,20 +203,20 @@ Bây giờ bạn đã khám phá cách khai thác Aspose.Words for Java để th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Words dành cho Java là gì?**
-   - Đây là thư viện cung cấp khả năng xử lý tài liệu mở rộng trong Java, bao gồm các hoạt động trộn thư.
-   
-2. **Làm thế nào tôi có thể chèn HTML vào trường trộn thư?**
-   - Sử dụng `IFieldMergingCallback` giao diện để xử lý việc chèn HTML tùy chỉnh trong quá trình trộn thư.
+**Aspose.Words dành cho Java là gì?**  
+Đây là thư viện cung cấp khả năng xử lý tài liệu mở rộng trong Java, bao gồm các hoạt động trộn thư.
 
-3. **Tôi có thể sử dụng Aspose.Words miễn phí không?**
-   - Có, bạn có thể bắt đầu với giấy phép dùng thử miễn phí để đánh giá.
+**Làm thế nào tôi có thể chèn HTML vào trường trộn thư?**  
+Sử dụng `IFieldMergingCallback` giao diện để xử lý việc chèn HTML tùy chỉnh trong quá trình trộn thư.
 
-4. **Làm thế nào để chèn hình ảnh từ URL vào tài liệu của tôi?**
-   - Sử dụng `execute` phương pháp của `MailMerge` lớp, cung cấp các byte hình ảnh thu được từ luồng tương ứng với URL.
+**Tôi có thể sử dụng Aspose.Words miễn phí không?**  
+Có, bạn có thể bắt đầu với giấy phép dùng thử miễn phí để đánh giá.
 
-5. **Một số cân nhắc về hiệu suất khi sử dụng Aspose.Words là gì?**
-   - Quản lý kích thước tài liệu và tải dữ liệu hiệu quả, xử lý luồng hiệu quả để có hiệu suất tối ưu.
+**Làm thế nào để chèn hình ảnh từ URL vào tài liệu của tôi?**  
+Sử dụng `execute` phương pháp của `MailMerge` lớp, cung cấp các byte hình ảnh thu được từ luồng tương ứng với URL.
+
+**Một số cân nhắc về hiệu suất khi sử dụng Aspose.Words là gì?**  
+Quản lý kích thước tài liệu và tải dữ liệu hiệu quả, xử lý luồng hiệu quả để có hiệu suất tối ưu.
 
 ## Tài nguyên
 

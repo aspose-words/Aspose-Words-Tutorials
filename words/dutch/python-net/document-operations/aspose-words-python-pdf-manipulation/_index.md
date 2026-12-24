@@ -230,20 +230,20 @@ Aspose.Words voor Python biedt krachtige tools voor geavanceerde PDF-bewerking, 
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Overweeg om de geheugeninstellingen te optimaliseren en batchverwerking te gebruiken.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Overweeg om de geheugeninstellingen te optimaliseren en batchverwerking te gebruiken.
 
-2. **Kan Aspose.Words PDF's met afbeeldingen converteren?**
-   - Ja, conversie is mogelijk met behoud van afbeeldingen.
+**Kan Aspose.Words PDF's met afbeeldingen converteren?**  
+Ja, conversie is mogelijk met behoud van afbeeldingen.
 
-3. **Wat zijn de beperkingen van de gratis proefversie?**
-   - Bij de gratis proefversie kunnen er evaluatiewatermerken of beperkingen voor de documentgrootte gelden.
+**Wat zijn de beperkingen van de gratis proefversie?**  
+Bij de gratis proefversie kunnen er evaluatiewatermerken of beperkingen voor de documentgrootte gelden.
 
-4. **Zit er een limiet aan het aantal pagina's dat ik tegelijkertijd kan verwerken?**
-   - De prestaties zijn afhankelijk van de systeembronnen. Grote documenten vereisen mogelijk meer geheugen.
+**Zit er een limiet aan het aantal pagina's dat ik tegelijkertijd kan verwerken?**  
+De prestaties zijn afhankelijk van de systeembronnen. Grote documenten vereisen mogelijk meer geheugen.
 
-5. **Hoe los ik conversiefouten op?**
-   - Controleer de foutmeldingen en zorg ervoor dat PDF's niet beschadigd of niet-ondersteund zijn.
+**Hoe los ik conversiefouten op?**  
+Controleer de foutmeldingen en zorg ervoor dat PDF's niet beschadigd of niet-ondersteund zijn.
 
 ## Aanbevelingen voor trefwoorden
 - "Geavanceerde PDF-manipulatie"

@@ -128,16 +128,20 @@ Gotowy, aby spróbować zoptymalizować swoje linki CHM? Zanurz się w świecie 
 
 ## Sekcja FAQ
 
-1. **Czym jest plik .chm i dlaczego linki są ważne?**
-   - Plik .chm (skompilowana pomoc HTML) to pakiet zawierający strony HTML, obrazy i inne zasoby używane w dokumentacji oprogramowania.
-2. **Czy mogę używać Aspose.Words dla języka Python z innymi formatami dokumentów?**
-   - Tak, Aspose.Words obsługuje różne formaty, w tym DOCX, PDF i inne.
-3. **Jak poradzić sobie z wygaśnięciem licencji w Aspose.Words?**
-   - Odnów lub zakup nową licencję zgodnie z wymaganiami na oficjalnej stronie Aspose.
-4. **Co powinienem zrobić, jeśli podczas przetwarzania pliku CHM napotkam błędy?**
-   - Sprawdź ścieżki plików, upewnij się, że zależności zostały zainstalowane prawidłowo i zapoznaj się z dokumentacją, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
-5. **Czy można zautomatyzować ten proces dla wielu plików .chm?**
-   - Oczywiście! Możesz napisać skrypt, który przejdzie przez wiele plików .chm i zastosuje te ustawienia programowo.
+**Czym jest plik .chm i dlaczego linki są ważne?**  
+Plik .chm (skompilowana pomoc HTML) to pakiet zawierający strony HTML, obrazy i inne zasoby używane w dokumentacji oprogramowania.
+
+**Czy mogę używać Aspose.Words dla języka Python z innymi formatami dokumentów?**  
+Tak, Aspose.Words obsługuje różne formaty, w tym DOCX, PDF i inne.
+
+**Jak poradzić sobie z wygaśnięciem licencji w Aspose.Words?**  
+Odnów lub zakup nową licencję zgodnie z wymaganiami na oficjalnej stronie Aspose.
+
+**Co powinienem zrobić, jeśli podczas przetwarzania pliku CHM napotkam błędy?**  
+Sprawdź ścieżki plików, upewnij się, że zależności zostały zainstalowane prawidłowo i zapoznaj się z dokumentacją, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+
+**Czy można zautomatyzować ten proces dla wielu plików .chm?**  
+Oczywiście! Możesz napisać skrypt, który przejdzie przez wiele plików .chm i zastosuje te ustawienia programowo.
 
 ## Zasoby
 Aby uzyskać dalszą pomoc i informacje:

@@ -143,16 +143,20 @@ Entdecken Sie erweiterte Funktionen von Aspose.Words oder integrieren Sie diese 
 
 ## FAQ-Bereich
 
-1. **Was ist ein bearbeitbarer Bereich?**
-   - Ein bearbeitbarer Bereich ermöglicht die Bearbeitung bestimmter Abschnitte innerhalb eines geschützten Dokuments.
-2. **Kann ich mehrere verschachtelte Bereiche erstellen?**
-   - Ja, Aspose.Words unterstützt die Verschachtelung von Bereichen für komplexe Bearbeitungsszenarien.
-3. **Wie gehe ich mit Ausnahmen in bearbeitbaren Bereichen um?**
-   - Verwenden Sie die Ausnahmebehandlungsmechanismen von Python, um fehlerhafte Strukturen zu verwalten.
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Words?**
-   - Zu den Optionen gehören kostenlose Testversionen, temporäre Lizenzen und Volllizenzen zum Kauf.
-5. **Gibt es Leistungseinbußen bei der Verwendung bearbeitbarer Bereiche?**
-   - Die Leistung ist im Allgemeinen effizient, aber überwachen Sie bei großen Dokumenten immer die Ressourcennutzung.
+**Was ist ein bearbeitbarer Bereich?**  
+Ein bearbeitbarer Bereich ermöglicht die Bearbeitung bestimmter Abschnitte innerhalb eines geschützten Dokuments.
+
+**Kann ich mehrere verschachtelte Bereiche erstellen?**  
+Ja, Aspose.Words unterstützt die Verschachtelung von Bereichen für komplexe Bearbeitungsszenarien.
+
+**Wie gehe ich mit Ausnahmen in bearbeitbaren Bereichen um?**  
+Verwenden Sie die Ausnahmebehandlungsmechanismen von Python, um fehlerhafte Strukturen zu verwalten.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Words?**  
+Zu den Optionen gehören kostenlose Testversionen, temporäre Lizenzen und Volllizenzen zum Kauf.
+
+**Gibt es Leistungseinbußen bei der Verwendung bearbeitbarer Bereiche?**  
+Die Leistung ist im Allgemeinen effizient, aber überwachen Sie bei großen Dokumenten immer die Ressourcennutzung.
 
 ## Ressourcen
 

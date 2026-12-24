@@ -172,20 +172,20 @@ Agora, você já deve estar preparado para configurar uma licença do Aspose.Wor
 
 ## Seção de perguntas frequentes
 
-1. **Por quanto tempo uma licença temporária é válida?**
-   - As licenças temporárias geralmente são válidas por 30 dias, o que lhe dá tempo suficiente para testes.
-   
-2. **Posso alternar entre os métodos de licenciamento de arquivo e fluxo?**
-   - Sim, ambos os métodos são intercambiáveis, dependendo das necessidades da sua aplicação.
+**Por quanto tempo uma licença temporária é válida?**  
+As licenças temporárias geralmente são válidas por 30 dias, o que lhe dá tempo suficiente para testes.
 
-3. **O que acontece se a licença não estiver definida corretamente?**
-   - Você encontrará limitações na funcionalidade até que uma licença válida seja aplicada.
+**Posso alternar entre os métodos de licenciamento de arquivo e fluxo?**  
+Sim, ambos os métodos são intercambiáveis, dependendo das necessidades da sua aplicação.
 
-4. **Aspose.Words está disponível para outras linguagens de programação?**
-   - Sim, o Aspose fornece bibliotecas para diversas linguagens, incluindo .NET, Java e muito mais.
+**O que acontece se a licença não estiver definida corretamente?**  
+Você encontrará limitações na funcionalidade até que uma licença válida seja aplicada.
 
-5. **Como faço para comprar uma licença completa?**
-   - Visite o [Página de compra do Aspose](https://purchase.aspose.com/buy) para explorar opções e obter sua licença.
+**Aspose.Words está disponível para outras linguagens de programação?**  
+Sim, o Aspose fornece bibliotecas para diversas linguagens, incluindo .NET, Java e muito mais.
+
+**Como faço para comprar uma licença completa?**  
+Visite o [Página de compra do Aspose](https://purchase.aspose.com/buy) para explorar opções e obter sua licença.
 
 ## Recursos
 

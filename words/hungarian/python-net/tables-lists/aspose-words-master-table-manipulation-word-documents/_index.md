@@ -135,11 +135,21 @@ Nagyméretű Word dokumentumokkal való munka során:
 Most már rendelkezik azokkal az eszközökkel, amelyekkel hatékonyan kezelheti a Word-táblázatokat az Aspose.Words for Python segítségével. Ezek a technikák leegyszerűsítik a dokumentumszerkesztési feladatokat, a felesleges adatok eltávolításától és az új oszlopok hozzáadásától kezdve a szöveg kinyeréséig. Fontolja meg más táblázatkezelési funkciók feltárását, vagy integrálja ezt a funkciót nagyobb alkalmazásokba, amelyek automatizálják a jelentéskészítést és -feldolgozást.
 
 ## GYIK szekció
-1. **Mi az Aspose.Words Pythonhoz?** Egy hatékony függvénykönyvtár a Word-dokumentumok létrehozásának és kezelésének automatizálásához, beleértve a táblázatkezelést is.
-2. **Hogyan kezelhetek nagyméretű dokumentumokat hatékonyan az Aspose.Words segítségével?** Olvassa el a [Aspose dokumentáció](https://reference.aspose.com/words/python-net/) a teljesítményoptimalizálási technikákról.
-3. **Módosíthatom a táblázatokat egy Word dokumentum több szakaszában?** Igen, ismételje át az egyes táblázatokat a következővel: `doc.tables` és alkalmazza a fent bemutatotthoz hasonló logikát.
-4. **Mi van, ha hibákba ütközöm oszlopok eltávolítása közben?** Oszlopokra való hivatkozáskor ellenőrizze a nulla alapú indexelést, és győződjön meg arról, hogy a megadott index létezik a táblázatban.
-5. **Hogyan kezdhetem el az Aspose.Words használatát, ha a dokumentumom jelszóval védett?** Használat `doc.password` a dokumentum feloldásához a módosítások elvégzése előtt.
+
+**Mi az Aspose.Words Pythonhoz?**  
+Egy hatékony függvénykönyvtár a Word-dokumentumok létrehozásának és kezelésének automatizálásához, beleértve a táblázatkezelést is.
+
+**Hogyan kezelhetek nagyméretű dokumentumokat hatékonyan az Aspose.Words segítségével?**  
+Olvassa el a [Aspose dokumentáció](https://reference.aspose.com/words/python-net/) a teljesítményoptimalizálási technikákról.
+
+**Módosíthatom a táblázatokat egy Word dokumentum több szakaszában?**  
+Igen, ismételje át az egyes táblázatokat a következővel: `doc.tables` és alkalmazza a fent bemutatotthoz hasonló logikát.
+
+**Mi van, ha hibákba ütközöm oszlopok eltávolítása közben?**  
+Oszlopokra való hivatkozáskor ellenőrizze a nulla alapú indexelést, és győződjön meg arról, hogy a megadott index létezik a táblázatban.
+
+**Hogyan kezdhetem el az Aspose.Words használatát, ha a dokumentumom jelszóval védett?**  
+Használat `doc.password` a dokumentum feloldásához a módosítások elvégzése előtt.
 
 ## Erőforrás
 További információkért tekintse meg ezeket a forrásokat:

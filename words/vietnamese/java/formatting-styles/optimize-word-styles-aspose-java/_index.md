@@ -151,16 +151,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 **Các bước tiếp theo**:Thử nghiệm các kỹ thuật này trong các dự án của bạn và khám phá toàn bộ khả năng của Aspose.Words.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc chia nhỏ các tài liệu lớn thành các phần nhỏ hơn để xử lý.
-2. **Nếu kiểu dáng của tôi vẫn xuất hiện sau khi dọn dẹp thì sao?**
-   - Đảm bảo tất cả các trường hợp áp dụng kiểu đều bị xóa hoặc được đánh dấu chính xác là không sử dụng.
-3. **Những kỹ thuật này có thể sử dụng với các định dạng tài liệu khác không?**
-   - Aspose.Words hỗ trợ nhiều định dạng khác nhau; tuy nhiên, cách quản lý kiểu dáng có thể khác nhau đôi chút giữa các định dạng.
-4. **Có ảnh hưởng gì đến hiệu suất khi xóa kiểu và danh sách không?**
-   - Mặc dù quá trình này có thể tiêu tốn tài nguyên đối với các tài liệu lớn, nhưng cuối cùng sẽ tạo ra kích thước tệp nhỏ hơn.
-5. **Làm thế nào để đảm bảo tính an toàn của luồng trong quá trình xử lý tài liệu?**
-   - Sử dụng cơ chế đồng bộ hóa hoặc các luồng riêng biệt để xử lý truy cập đồng thời vào `Document` đồ vật.
+
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Hãy cân nhắc việc chia nhỏ các tài liệu lớn thành các phần nhỏ hơn để xử lý.
+
+**Nếu kiểu dáng của tôi vẫn xuất hiện sau khi dọn dẹp thì sao?**  
+Đảm bảo tất cả các trường hợp áp dụng kiểu đều bị xóa hoặc được đánh dấu chính xác là không sử dụng.
+
+**Những kỹ thuật này có thể sử dụng với các định dạng tài liệu khác không?**  
+Aspose.Words hỗ trợ nhiều định dạng khác nhau; tuy nhiên, cách quản lý kiểu dáng có thể khác nhau đôi chút giữa các định dạng.
+
+**Có ảnh hưởng gì đến hiệu suất khi xóa kiểu và danh sách không?**  
+Mặc dù quá trình này có thể tiêu tốn tài nguyên đối với các tài liệu lớn, nhưng cuối cùng sẽ tạo ra kích thước tệp nhỏ hơn.
+
+**Làm thế nào để đảm bảo tính an toàn của luồng trong quá trình xử lý tài liệu?**  
+Sử dụng cơ chế đồng bộ hóa hoặc các luồng riêng biệt để xử lý truy cập đồng thời vào `Document` đồ vật.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Words](https://reference.aspose.com/words/java/)

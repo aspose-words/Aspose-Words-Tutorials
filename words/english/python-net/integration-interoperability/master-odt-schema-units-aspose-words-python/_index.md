@@ -149,20 +149,20 @@ By mastering ODT schema settings and measurement unit configurations with Aspose
 
 ## FAQ Section
 
-1. **What is ODT schema 1.1?**
-   - It's a version of the OpenDocument specification that ensures compatibility with certain applications and standards.
-   
-2. **How do I switch between metric and imperial units in Aspose.Words?**
-   - Use `OdtSaveOptions.measure_unit` to set your desired unit.
+**What is ODT schema 1.1?**  
+It's a version of the OpenDocument specification that ensures compatibility with certain applications and standards.
 
-3. **Can I encrypt documents without losing data integrity?**
-   - Yes, using the password property ensures encryption without altering content.
+**How do I switch between metric and imperial units in Aspose.Words?**  
+Use `OdtSaveOptions.measure_unit` to set your desired unit.
 
-4. **What are common issues when saving ODT files with Aspose.Words?**
-   - Ensure correct schema settings and that measurement units match document requirements.
+**Can I encrypt documents without losing data integrity?**  
+Yes, using the password property ensures encryption without altering content.
 
-5. **How do I apply for a temporary license?**
-   - Visit [Aspose's Temporary License Page](https://purchase.aspose.com/temporary-license/) to apply.
+**What are common issues when saving ODT files with Aspose.Words?**  
+Ensure correct schema settings and that measurement units match document requirements.
+
+**How do I apply for a temporary license?**  
+Visit [Aspose's Temporary License Page](https://purchase.aspose.com/temporary-license/) to apply.
 
 ## Resources
 

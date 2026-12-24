@@ -156,16 +156,21 @@ Wykorzystując Aspose.Words dla Pythona, możesz znacznie usprawnić obsługę d
 Zbadaj tę możliwość dokładniej, integrując te funkcje z większymi aplikacjami lub systemami, aby odblokować nowe możliwości przetwarzania danych.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Words dla języka Python?**
-   - Potężna biblioteka do przetwarzania dokumentów, która obsługuje również manipulację plikami XLSX.
-2. **Jak skompresować plik Excela za pomocą Aspose?**
-   - Ustaw `compression_level` Do `MAXIMUM` w twoim `XlsxSaveOptions`.
-3. **Czy każdą sekcję mojego dokumentu można zapisać jako oddzielny arkusz kalkulacyjny?**
-   - Tak, ustawiając `section_mode` Do `MULTIPLE_WORKSHEETS` W `XlsxSaveOptions`.
-4. **Jak włączyć automatyczne wykrywanie formatu daty i godziny?**
-   - Użyj `date_time_parsing_mode = AUTO` w opcjach zapisu.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words dla języka Python?**
-   - Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/words/python-net/) i ich [strona do pobrania](https://releases.aspose.com/words/python/).
+
+**Czym jest Aspose.Words dla języka Python?**  
+Potężna biblioteka do przetwarzania dokumentów, która obsługuje również manipulację plikami XLSX.
+
+**Jak skompresować plik Excela za pomocą Aspose?**  
+Ustaw `compression_level` Do `MAXIMUM` w twoim `XlsxSaveOptions`.
+
+**Czy każdą sekcję mojego dokumentu można zapisać jako oddzielny arkusz kalkulacyjny?**  
+Tak, ustawiając `section_mode` Do `MULTIPLE_WORKSHEETS` W `XlsxSaveOptions`.
+
+**Jak włączyć automatyczne wykrywanie formatu daty i godziny?**  
+Użyj `date_time_parsing_mode = AUTO` w opcjach zapisu.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words dla języka Python?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/words/python-net/) i ich [strona do pobrania](https://releases.aspose.com/words/python/).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Words](https://reference.aspose.com/words/python-net/)

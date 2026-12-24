@@ -158,16 +158,21 @@ doc.save("YOUR_OUTPUT_DIRECTORY/XlsxSaveOptions.DateTimeParsingMode.xlsx", saveO
 透過遵循本指南，您已經學會如何使用 **Aspose.Words for Java**，使您的Excel檔案更加有效率和有序。透過將這些功能整合到更大的系統中或試驗其他 Aspose 功能來進一步探索。今天就在您的專案中實施這些解決方案！
 
 ## 常見問題部分
-1. **Aspose.Words for Java 用於什麼？**
-   - 它是一個以程式設計方式管理 Word 文件的函式庫，包括轉換為 XLSX 格式。
-2. **如何使用 Aspose.Words 處理大檔案？**
-   - 透過調整資源設定和在使用率低的時期安排任務來優化效能。
-3. **我可以不購買就使用 Aspose.Words 嗎？**
-   - 是的，透過試用許可證進行評估。
-4. **將文件拆分成多個工作表有什麼好處？**
-   - 它提高了可讀性和組織性，特別是對於大型或複雜的文檔。
-5. **日期/時間自動偵測在 XLSX 轉換中如何運作？**
-   - Aspose.Words 根據內容分析在轉換過程中自動辨識和格式化日期/時間。
+
+**Aspose.Words for Java 用於什麼？**  
+它是一個以程式設計方式管理 Word 文件的函式庫，包括轉換為 XLSX 格式。
+
+**如何使用 Aspose.Words 處理大檔案？**  
+透過調整資源設定和在使用率低的時期安排任務來優化效能。
+
+**我可以不購買就使用 Aspose.Words 嗎？**  
+是的，透過試用許可證進行評估。
+
+**將文件拆分成多個工作表有什麼好處？**  
+它提高了可讀性和組織性，特別是對於大型或複雜的文檔。
+
+**日期/時間自動偵測在 XLSX 轉換中如何運作？**  
+Aspose.Words 根據內容分析在轉換過程中自動辨識和格式化日期/時間。
 
 ## 資源
 - **文件:** [Aspose Words Java 文件](https://reference.aspose.com/words/java/)

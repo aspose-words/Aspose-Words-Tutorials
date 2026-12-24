@@ -203,20 +203,20 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Words untuk Java guna menja
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Words untuk Java?**
-   - Ini adalah pustaka yang menyediakan kemampuan pemrosesan dokumen ekstensif dalam Java, termasuk operasi gabungan surat.
-   
-2. **Bagaimana cara memasukkan HTML ke dalam kolom gabungan surat?**
-   - Gunakan `IFieldMergingCallback` antarmuka untuk menangani penyisipan HTML khusus selama proses gabungan surat.
+**Apa itu Aspose.Words untuk Java?**  
+Ini adalah pustaka yang menyediakan kemampuan pemrosesan dokumen ekstensif dalam Java, termasuk operasi gabungan surat.
 
-3. **Bisakah saya menggunakan Aspose.Words secara gratis?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk tujuan evaluasi.
+**Bagaimana cara memasukkan HTML ke dalam kolom gabungan surat?**  
+Gunakan `IFieldMergingCallback` antarmuka untuk menangani penyisipan HTML khusus selama proses gabungan surat.
 
-4. **Bagaimana cara menyisipkan gambar dari URL ke dokumen saya?**
-   - Gunakan `execute` metode dari `MailMerge` kelas, menyediakan byte gambar yang diperoleh dari aliran yang sesuai dengan URL.
+**Bisakah saya menggunakan Aspose.Words secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk tujuan evaluasi.
 
-5. **Apa saja pertimbangan kinerja saat menggunakan Aspose.Words?**
-   - Kelola ukuran dokumen dan pemuatan data secara efektif, serta tangani aliran secara efisien untuk kinerja optimal.
+**Bagaimana cara menyisipkan gambar dari URL ke dokumen saya?**  
+Gunakan `execute` metode dari `MailMerge` kelas, menyediakan byte gambar yang diperoleh dari aliran yang sesuai dengan URL.
+
+**Apa saja pertimbangan kinerja saat menggunakan Aspose.Words?**  
+Kelola ukuran dokumen dan pemuatan data secara efektif, serta tangani aliran secara efisien untuk kinerja optimal.
 
 ## Sumber daya
 

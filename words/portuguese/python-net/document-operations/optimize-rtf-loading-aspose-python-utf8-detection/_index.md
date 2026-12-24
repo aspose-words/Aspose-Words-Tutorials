@@ -120,16 +120,20 @@ Experimente diferentes configurações e explore recursos adicionais do Aspose.W
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Words?**
-   - Uma biblioteca para gerenciar documentos do Word programaticamente em várias linguagens, incluindo Python.
-2. **Como a detecção de UTF-8 melhora o carregamento de texto?**
-   - Ele garante a representação precisa de caracteres multilíngues e especiais ao reconhecer esquemas de codificação de comprimento variável.
-3. **Posso usar o Aspose.Words gratuitamente?**
-   - Sim, uma versão de teste está disponível. Você pode solicitar uma licença temporária para explorar todos os recursos.
-4. **Quais formatos de arquivo o Aspose.Words suporta?**
-   - Além de RTF, ele suporta DOCX, PDF, HTML e muito mais.
-5. **Como soluciono problemas de codificação em meus documentos?**
-   - Verifique o `recognize_utf8_text` configuração e verificação de caracteres especiais que podem afetar o reconhecimento da codificação.
+**O que é Aspose.Words?**  
+Uma biblioteca para gerenciar documentos do Word programaticamente em várias linguagens, incluindo Python.
+
+**Como a detecção de UTF-8 melhora o carregamento de texto?**  
+Ele garante a representação precisa de caracteres multilíngues e especiais ao reconhecer esquemas de codificação de comprimento variável.
+
+**Posso usar o Aspose.Words gratuitamente?**  
+Sim, uma versão de teste está disponível. Você pode solicitar uma licença temporária para explorar todos os recursos.
+
+**Quais formatos de arquivo o Aspose.Words suporta?**  
+Além de RTF, ele suporta DOCX, PDF, HTML e muito mais.
+
+**Como soluciono problemas de codificação em meus documentos?**  
+Verifique o `recognize_utf8_text` configuração e verificação de caracteres especiais que podem afetar o reconhecimento da codificação.
 
 ## Recursos
 - [Documentação do Aspose.Words em Python](https://reference.aspose.com/words/python-net/)

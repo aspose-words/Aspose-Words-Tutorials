@@ -155,20 +155,21 @@ Az Aspose.Words for Python ezen funkcióinak elsajátításával jelentősen jav
 Fedezze fel a lehetőségeket a dokumentumkezelő rendszereibe integrálva, és kísérletezzen további beállításokkal, hogy megfeleljenek az Ön egyedi igényeinek.
 
 ## GYIK szekció
-1. **Hogyan szerezhetek licencet az Aspose.Words-höz?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) különféle típusú engedélyek beszerzése, beleértve az ideigleneseket is.
 
-2. **Használhatom az Aspose.Words-öt a kereskedelmi projektjeimben?**
-   - Igen, érvényes engedéllyel kereskedelmi célú felhasználásra is használható.
+**Hogyan szerezhetek licencet az Aspose.Words-höz?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) különféle típusú engedélyek beszerzése, beleértve az ideigleneseket is.
 
-3. **Milyen fájlformátumokat támogat az Aspose.Words PCL nyomtatáshoz?**
-   - Több dokumentumformátumot támogat, például a DOCX-et, PDF-et és egyebeket.
+**Használhatom az Aspose.Words-öt a kereskedelmi projektjeimben?**  
+Igen, érvényes engedéllyel kereskedelmi célú felhasználásra is használható.
 
-4. **Hogyan kezeljem a betűtípusproblémákat nyomtatás közben?**
-   - Tartalék betűtípusok vagy nyomtatóbetűtípus-helyettesítés használatával hatékonyan kezelheti a nem elérhető betűtípusokat.
+**Milyen fájlformátumokat támogat az Aspose.Words PCL nyomtatáshoz?**  
+Több dokumentumformátumot támogat, például a DOCX-et, PDF-et és egyebeket.
 
-5. **Erőforrás-igényes a raszterizálás?**
-   - Bár összetett dokumentumok esetén erőforrás-igényes lehet, az elemek összetettségének optimalizálása segít enyhíteni ezt a problémát.
+**Hogyan kezeljem a betűtípusproblémákat nyomtatás közben?**  
+Tartalék betűtípusok vagy nyomtatóbetűtípus-helyettesítés használatával hatékonyan kezelheti a nem elérhető betűtípusokat.
+
+**Erőforrás-igényes a raszterizálás?**  
+Bár összetett dokumentumok esetén erőforrás-igényes lehet, az elemek összetettségének optimalizálása segít enyhíteni ezt a problémát.
 
 ## Erőforrás
 - [Aspose.Words dokumentáció](https://reference.aspose.com/words/python-net/)

@@ -121,20 +121,20 @@ Bằng cách nắm vững các tính năng của Aspose.Words Java như `ImportF
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Words dành cho Java là gì?**
-   - Một thư viện toàn diện để tạo và thao tác các tài liệu Word theo chương trình trong các ứng dụng Java.
+**Aspose.Words dành cho Java là gì?**  
+Một thư viện toàn diện để tạo và thao tác các tài liệu Word theo chương trình trong các ứng dụng Java.
 
-2. **Tôi phải xử lý tình trạng xung đột số danh sách khi hợp nhất tài liệu như thế nào?**
-   - Sử dụng `ImportFormatOptions` với `KeepSourceNumbering` đánh dấu để giữ nguyên hoặc hợp nhất số danh sách tùy chỉnh.
+**Tôi phải xử lý tình trạng xung đột số danh sách khi hợp nhất tài liệu như thế nào?**  
+Sử dụng `ImportFormatOptions` với `KeepSourceNumbering` đánh dấu để giữ nguyên hoặc hợp nhất số danh sách tùy chỉnh.
 
-3. **Aspose.Words có thể chèn tài liệu vào những vị trí cụ thể như dấu trang không?**
-   - Có, bạn có thể sử dụng `NodeImporter` cùng với các tham chiếu dấu trang để chèn nội dung chính xác vào nơi cần thiết.
+**Aspose.Words có thể chèn tài liệu vào những vị trí cụ thể như dấu trang không?**  
+Có, bạn có thể sử dụng `NodeImporter` cùng với các tham chiếu dấu trang để chèn nội dung chính xác vào nơi cần thiết.
 
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.Words cho Java là gì?**
-   - Những thách thức phổ biến bao gồm xử lý các tệp lớn và quản lý bộ nhớ hiệu quả trong các hoạt động phức tạp.
+**Một số vấn đề thường gặp khi sử dụng Aspose.Words cho Java là gì?**  
+Những thách thức phổ biến bao gồm xử lý các tệp lớn và quản lý bộ nhớ hiệu quả trong các hoạt động phức tạp.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Words Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/words/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ thêm.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Words Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/words/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ thêm.
 
 ## Tài nguyên
 - **Tài liệu**: [Tham khảo Aspose.Words](https://reference.aspose.com/words/java/)

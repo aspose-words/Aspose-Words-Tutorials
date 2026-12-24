@@ -118,16 +118,21 @@ Khám phá thêm Aspose.Words bằng cách kiểm tra [tài liệu chính thức
 **Kêu gọi hành động**: Triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm sự khác biệt!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Words là gì?**
-   - Một thư viện mạnh mẽ để xử lý tài liệu, có khả năng xử lý nhiều định dạng khác nhau bao gồm cả PDF.
-2. **Làm thế nào để cài đặt Aspose.Words cho Python?**
-   - Sử dụng `pip install aspose-words` để thêm thư viện vào dự án của bạn.
-3. **Tôi có thể bỏ qua hình ảnh ở tất cả các trang của tệp PDF không?**
-   - Có, bằng cách cấu hình `page_count` một cách thích hợp và thiết lập `skip_pdf_images=True`.
-4. **Nếu sau này ứng dụng của tôi cần cả văn bản và hình ảnh thì sao?**
-   - Tải tài liệu mà không bỏ qua hình ảnh ban đầu hoặc tải lại khi cần.
-5. **Làm thế nào để quản lý khối lượng lớn file PDF một cách hiệu quả?**
-   - Triển khai các kỹ thuật xử lý hàng loạt và sử dụng các tính năng tối ưu hóa hiệu suất của Aspose.Words.
+
+**Aspose.Words là gì?**  
+Một thư viện mạnh mẽ để xử lý tài liệu, có khả năng xử lý nhiều định dạng khác nhau bao gồm cả PDF.
+
+**Làm thế nào để cài đặt Aspose.Words cho Python?**  
+Sử dụng `pip install aspose-words` để thêm thư viện vào dự án của bạn.
+
+**Tôi có thể bỏ qua hình ảnh ở tất cả các trang của tệp PDF không?**  
+Có, bằng cách cấu hình `page_count` một cách thích hợp và thiết lập `skip_pdf_images=True`.
+
+**Nếu sau này ứng dụng của tôi cần cả văn bản và hình ảnh thì sao?**  
+Tải tài liệu mà không bỏ qua hình ảnh ban đầu hoặc tải lại khi cần.
+
+**Làm thế nào để quản lý khối lượng lớn file PDF một cách hiệu quả?**  
+Triển khai các kỹ thuật xử lý hàng loạt và sử dụng các tính năng tối ưu hóa hiệu suất của Aspose.Words.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Words](https://reference.aspose.com/words/python-net/)

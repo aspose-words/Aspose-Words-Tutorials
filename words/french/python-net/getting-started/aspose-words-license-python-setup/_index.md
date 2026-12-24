@@ -172,20 +172,20 @@ Vous devriez maintenant être en mesure de configurer une licence Aspose.Words e
 
 ## Section FAQ
 
-1. **Quelle est la durée de validité d’un permis temporaire ?**
-   - Les licences temporaires sont généralement valables 30 jours, ce qui vous laisse suffisamment de temps pour effectuer des tests.
-   
-2. **Puis-je basculer entre les méthodes de licence de fichier et de flux ?**
-   - Oui, les deux méthodes sont interchangeables en fonction des besoins de votre application.
+**Quelle est la durée de validité d’un permis temporaire ?**  
+Les licences temporaires sont généralement valables 30 jours, ce qui vous laisse suffisamment de temps pour effectuer des tests.
 
-3. **Que se passe-t-il si la licence n'est pas définie correctement ?**
-   - Vous rencontrerez des limitations de fonctionnalités jusqu'à ce qu'une licence valide soit appliquée.
+**Puis-je basculer entre les méthodes de licence de fichier et de flux ?**  
+Oui, les deux méthodes sont interchangeables en fonction des besoins de votre application.
 
-4. **Aspose.Words est-il disponible pour d'autres langages de programmation ?**
-   - Oui, Aspose fournit des bibliothèques pour plusieurs langages, notamment .NET, Java, etc.
+**Que se passe-t-il si la licence n'est pas définie correctement ?**  
+Vous rencontrerez des limitations de fonctionnalités jusqu'à ce qu'une licence valide soit appliquée.
 
-5. **Comment acheter une licence complète ?**
-   - Visitez le [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour explorer les options et obtenir votre permis.
+**Aspose.Words est-il disponible pour d'autres langages de programmation ?**  
+Oui, Aspose fournit des bibliothèques pour plusieurs langages, notamment .NET, Java, etc.
+
+**Comment acheter une licence complète ?**  
+Visitez le [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour explorer les options et obtenir votre permis.
 
 ## Ressources
 

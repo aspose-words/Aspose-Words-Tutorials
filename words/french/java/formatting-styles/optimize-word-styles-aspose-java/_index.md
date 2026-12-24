@@ -151,16 +151,21 @@ En suivant ce tutoriel, vous avez appris à utiliser Aspose.Words pour Java pour
 **Prochaines étapes**:Expérimentez ces techniques dans vos projets et explorez toute la gamme des fonctionnalités d'Aspose.Words.
 
 ## Section FAQ
-1. **Comment gérer efficacement des documents volumineux ?**
-   - Envisagez de diviser les documents volumineux en sections plus petites pour les traiter.
-2. **Que se passe-t-il si mes styles apparaissent toujours après le nettoyage ?**
-   - Assurez-vous que toutes les instances où des styles sont appliqués sont supprimées ou correctement marquées comme inutilisées.
-3. **Ces techniques peuvent-elles être utilisées avec d’autres formats de documents ?**
-   - Aspose.Words prend en charge différents formats ; cependant, la gestion du style peut varier légèrement entre eux.
-4. **a-t-il un impact sur les performances lors de la suppression de styles et de listes ?**
-   - Bien que le processus puisse consommer des ressources pour les documents volumineux, il aboutit finalement à des tailles de fichiers plus petites.
-5. **Comment garantir la sécurité des threads lors de la manipulation de documents ?**
-   - Utilisez des mécanismes de synchronisation ou des threads séparés pour gérer l'accès simultané à `Document` objets.
+
+**Comment gérer efficacement des documents volumineux ?**  
+Envisagez de diviser les documents volumineux en sections plus petites pour les traiter.
+
+**Que se passe-t-il si mes styles apparaissent toujours après le nettoyage ?**  
+Assurez-vous que toutes les instances où des styles sont appliqués sont supprimées ou correctement marquées comme inutilisées.
+
+**Ces techniques peuvent-elles être utilisées avec d’autres formats de documents ?**  
+Aspose.Words prend en charge différents formats ; cependant, la gestion du style peut varier légèrement entre eux.
+
+**a-t-il un impact sur les performances lors de la suppression de styles et de listes ?**  
+Bien que le processus puisse consommer des ressources pour les documents volumineux, il aboutit finalement à des tailles de fichiers plus petites.
+
+**Comment garantir la sécurité des threads lors de la manipulation de documents ?**  
+Utilisez des mécanismes de synchronisation ou des threads séparés pour gérer l'accès simultané à `Document` objets.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Words](https://reference.aspose.com/words/java/)

@@ -151,16 +151,21 @@ Genom att följa den här handledningen har du lärt dig hur du använder Aspose
 **Nästa steg**Experimentera med dessa tekniker i dina projekt och utforska hela Aspose.Words-funktioner.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora dokument effektivt?**
-   - Överväg att dela upp stora dokument i mindre avsnitt för bearbetning.
-2. **Vad händer om mina frisyrer fortfarande syns efter rengöringen?**
-   - Se till att alla instanser där stilar tillämpas tas bort eller markeras korrekt som oanvända.
-3. **Kan dessa tekniker användas med andra dokumentformat?**
-   - Aspose.Words stöder olika format, men stilhanteringen kan variera något mellan dem.
-4. **Påverkar det prestandan när man tar bort stilar och listor?**
-   - Även om processen kan förbruka resurser för stora dokument, resulterar den i slutändan i mindre filstorlekar.
-5. **Hur säkerställer jag trådsäkerhet vid dokumenthantering?**
-   - Använd synkroniseringsmekanismer eller separata trådar för att hantera samtidig åtkomst till `Document` föremål.
+
+**Hur hanterar jag stora dokument effektivt?**  
+Överväg att dela upp stora dokument i mindre avsnitt för bearbetning.
+
+**Vad händer om mina frisyrer fortfarande syns efter rengöringen?**  
+Se till att alla instanser där stilar tillämpas tas bort eller markeras korrekt som oanvända.
+
+**Kan dessa tekniker användas med andra dokumentformat?**  
+Aspose.Words stöder olika format, men stilhanteringen kan variera något mellan dem.
+
+**Påverkar det prestandan när man tar bort stilar och listor?**  
+Även om processen kan förbruka resurser för stora dokument, resulterar den i slutändan i mindre filstorlekar.
+
+**Hur säkerställer jag trådsäkerhet vid dokumenthantering?**  
+Använd synkroniseringsmekanismer eller separata trådar för att hantera samtidig åtkomst till `Document` föremål.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Words Java-referens](https://reference.aspose.com/words/java/)

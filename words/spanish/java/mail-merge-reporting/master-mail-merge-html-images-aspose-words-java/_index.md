@@ -203,20 +203,20 @@ Ya ha explorado cómo aprovechar Aspose.Words para Java para realizar operacione
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Words para Java?**
-   - Es una biblioteca que proporciona amplias capacidades de procesamiento de documentos en Java, incluidas operaciones de combinación de correspondencia.
-   
-2. **¿Cómo puedo insertar HTML en un campo de combinación de correspondencia?**
-   - Utilice el `IFieldMergingCallback` Interfaz para gestionar la inserción de HTML personalizado durante el proceso de combinación de correspondencia.
+**¿Qué es Aspose.Words para Java?**  
+Es una biblioteca que proporciona amplias capacidades de procesamiento de documentos en Java, incluidas operaciones de combinación de correspondencia.
 
-3. **¿Puedo utilizar Aspose.Words gratis?**
-   - Sí, puedes comenzar con una licencia de prueba gratuita para fines de evaluación.
+**¿Cómo puedo insertar HTML en un campo de combinación de correspondencia?**  
+Utilice el `IFieldMergingCallback` Interfaz para gestionar la inserción de HTML personalizado durante el proceso de combinación de correspondencia.
 
-4. **¿Cómo inserto una imagen desde una URL en mi documento?**
-   - Utilice el `execute` método de la `MailMerge` clase, que proporciona los bytes de imagen obtenidos de un flujo correspondiente a la URL.
+**¿Puedo utilizar Aspose.Words gratis?**  
+Sí, puedes comenzar con una licencia de prueba gratuita para fines de evaluación.
 
-5. **¿Cuáles son algunas consideraciones de rendimiento al utilizar Aspose.Words?**
-   - Administre el tamaño de los documentos y la carga de datos de manera eficaz y gestione los flujos de manera eficiente para lograr un rendimiento óptimo.
+**¿Cómo inserto una imagen desde una URL en mi documento?**  
+Utilice el `execute` método de la `MailMerge` clase, que proporciona los bytes de imagen obtenidos de un flujo correspondiente a la URL.
+
+**¿Cuáles son algunas consideraciones de rendimiento al utilizar Aspose.Words?**  
+Administre el tamaño de los documentos y la carga de datos de manera eficaz y gestione los flujos de manera eficiente para lograr un rendimiento óptimo.
 
 ## Recursos
 

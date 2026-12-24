@@ -164,16 +164,21 @@ Experimentieren Sie mit zusätzlichen Aspose.Words-Funktionen und erkunden Sie I
 **Handlungsaufforderung:** Versuchen Sie, die in diesem Handbuch besprochenen Lösungen in Ihren Projekten zu implementieren und sehen Sie, wie sie Ihre Aufgaben zur Dokumentenverarbeitung rationalisieren!
 
 ## FAQ-Bereich
-1. **Wie gehe ich effizient mit großen Dokumenten um?**
-   - Verwenden Sie speichereffiziente Techniken, beispielsweise die unabhängige Verarbeitung von Abschnitten.
-2. **Was passiert, wenn meine Quellennummerierung nicht mit der erwarteten Ausgabe übereinstimmt?**
-   - Überprüfen Sie die Importformateinstellungen noch einmal und stellen Sie sicher, dass die Listen in den Quelldokumenten richtig formatiert sind.
-3. **Kann ich mehrere Lesezeichen gleichzeitig einfügen?**
-   - Ja, durchlaufen Sie eine Liste mit Lesezeichennamen, um verschiedene Inhaltsteile einzufügen.
-4. **Ist die Nutzung von Aspose.Words für kommerzielle Projekte kostenlos?**
-   - Eine Testlizenz ist verfügbar, für die uneingeschränkte kommerzielle Nutzung ist jedoch ein Kauf erforderlich.
-5. **Wie behebe ich Importfehler in Listen?**
-   - Überprüfen Sie, ob alle importierten Knoten ihre Eltern-Kind-Beziehungen ordnungsgemäß beibehalten.
+
+**Wie gehe ich effizient mit großen Dokumenten um?**  
+Verwenden Sie speichereffiziente Techniken, beispielsweise die unabhängige Verarbeitung von Abschnitten.
+
+**Was passiert, wenn meine Quellennummerierung nicht mit der erwarteten Ausgabe übereinstimmt?**  
+Überprüfen Sie die Importformateinstellungen noch einmal und stellen Sie sicher, dass die Listen in den Quelldokumenten richtig formatiert sind.
+
+**Kann ich mehrere Lesezeichen gleichzeitig einfügen?**  
+Ja, durchlaufen Sie eine Liste mit Lesezeichennamen, um verschiedene Inhaltsteile einzufügen.
+
+**Ist die Nutzung von Aspose.Words für kommerzielle Projekte kostenlos?**  
+Eine Testlizenz ist verfügbar, für die uneingeschränkte kommerzielle Nutzung ist jedoch ein Kauf erforderlich.
+
+**Wie behebe ich Importfehler in Listen?**  
+Überprüfen Sie, ob alle importierten Knoten ihre Eltern-Kind-Beziehungen ordnungsgemäß beibehalten.
 
 ## Ressourcen
 - [Aspose.Words-Dokumentation](https://reference.aspose.com/words/python-net/)

@@ -134,9 +134,12 @@ Aspose.Words'ü Python'da kullanarak yer imlerinin eklenmesi, kaldırılması ve
 - Otomatik belge iş akışları için Aspose.Words'ü daha büyük uygulamalara entegre etmeyi keşfedin.
 **Harekete Geçme Çağrısı:** Bir sonraki projenizde bu teknikleri uygulayarak faydalarını ilk elden deneyimleyin!
 ## SSS Bölümü
-1. **Python için Aspose.Words'ü nasıl kurarım?**
-   - Kullanarak kurulum `pip install aspose-words`.
-2. **Yer imleri diğer belge formatlarıyla birlikte kullanılabilir mi?**
-   - Evet, Aspose.Words DOCX ve PDF dahil olmak üzere birden fazla formatı destekler.
-3. **Tablo sütun yer imlerinin sınırlamaları nelerdir?**
-   - Bunlar yalnızca satırları ve sütunları açıkça tanımlanmış tablolarda kullanılabilir.
+
+**Python için Aspose.Words'ü nasıl kurarım?**  
+Kullanarak kurulum `pip install aspose-words`.
+
+**Yer imleri diğer belge formatlarıyla birlikte kullanılabilir mi?**  
+Evet, Aspose.Words DOCX ve PDF dahil olmak üzere birden fazla formatı destekler.
+
+**Tablo sütun yer imlerinin sınırlamaları nelerdir?**  
+Bunlar yalnızca satırları ve sütunları açıkça tanımlanmış tablolarda kullanılabilir.

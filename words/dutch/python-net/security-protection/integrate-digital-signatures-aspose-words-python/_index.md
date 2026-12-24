@@ -158,21 +158,21 @@ Als u de mogelijkheden van Aspose.Words verder wilt verkennen, kunt u de uitgebr
 
 ## FAQ-sectie
 
-1. **Hoe los ik certificaatfouten op?**
-   - Zorg ervoor dat uw certificaatpad correct en toegankelijk is.
-   - Controleer of het opgegeven wachtwoord overeenkomt met het wachtwoord dat u voor het digitale certificaat gebruikt.
+**Hoe los ik certificaatfouten op?**  
+Zorg ervoor dat uw certificaatpad correct en toegankelijk is.
+- Controleer of het opgegeven wachtwoord overeenkomt met het wachtwoord dat u voor het digitale certificaat gebruikt.
 
-2. **Kan Aspose.Words meerdere handtekeningen in een document verwerken?**
-   - Ja, u kunt meerdere handtekeningregels invoegen met verschillende `person_id` waarden om onderscheid te maken tussen ondertekenaars.
+**Kan Aspose.Words meerdere handtekeningen in een document verwerken?**  
+Ja, u kunt meerdere handtekeningregels invoegen met verschillende `person_id` waarden om onderscheid te maken tussen ondertekenaars.
 
-3. **Wat zijn de beperkingen van de gratis proefversie?**
-   - De gratis proefversie kan beperkingen opleggen aan de documentgrootte of de ondertekeningsfrequentie.
+**Wat zijn de beperkingen van de gratis proefversie?**  
+De gratis proefversie kan beperkingen opleggen aan de documentgrootte of de ondertekeningsfrequentie.
 
-4. **Hoe pas ik het uiterlijk van een digitale handtekeningregel aan?**
-   - Gebruik extra eigenschappen binnen `SignatureLineOptions` om lettertypen, kleuren en andere visuele elementen aan te passen.
+**Hoe pas ik het uiterlijk van een digitale handtekeningregel aan?**  
+Gebruik extra eigenschappen binnen `SignatureLineOptions` om lettertypen, kleuren en andere visuele elementen aan te passen.
 
-5. **Is het mogelijk om een digitale handtekening in te trekken?**
-   - Digitale handtekeningen zijn zo ontworpen dat ze niet te vervalsen zijn. Om ze te kunnen intrekken, moet er doorgaans een nieuwe versie van het document worden gemaakt met bijgewerkte inhoud.
+**Is het mogelijk om een digitale handtekening in te trekken?**  
+Digitale handtekeningen zijn zo ontworpen dat ze niet te vervalsen zijn. Om ze te kunnen intrekken, moet er doorgaans een nieuwe versie van het document worden gemaakt met bijgewerkte inhoud.
 
 ## Bronnen
 

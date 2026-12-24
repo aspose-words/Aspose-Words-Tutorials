@@ -139,19 +139,19 @@ Az útmutató követésével megtanultad, hogyan kell iterálni és módosítani
 
 ## GYIK szekció
 
-1. **Mi az alapértelmezett vonalstílus a szegélyekhez?**
+**Mi az alapértelmezett vonalstílus a szegélyekhez?**  
 Az alapértelmezett vonalstílus a következő: `LineStyle.NONE`.
 
-2. **Hogyan tudom megváltoztatni egy dokumentum összes szegélyének színét?**
+**Hogyan tudom megváltoztatni egy dokumentum összes szegélyének színét?**  
 Iteráljon az egyes bekezdések szegélyein, és használja `border.setColor()` a kívánt szín beállításához.
 
-3. **Lehetséges-e csak bizonyos szegélyeket (pl. bal vagy jobb) eltávolítani a bekezdésekből?**
+**Lehetséges-e csak bizonyos szegélyeket (pl. bal vagy jobb) eltávolítani a bekezdésekből?**  
 Igen, az egyes határok elérése olyan módszerekkel, mint például `getLeftBorder()` a változtatások alkalmazása előtt.
 
-4. **Mi van, ha a dokumentum a szegély módosítása után nem mentődik el megfelelően?**
+**Mi van, ha a dokumentum a szegély módosítása után nem mentődik el megfelelően?**  
 Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és hogy rendelkezik írási jogosultságokkal hozzá.
 
-5. **Használhatom az Aspose.Words-öt kereskedelmi célokra licenc nélkül?**
+**Használhatom az Aspose.Words-öt kereskedelmi célokra licenc nélkül?**  
 Kereskedelmi célú felhasználáshoz teljes licenc beszerzése szükséges a próbaverzió korlátozásainak elkerülése érdekében.
 
 ## Erőforrás

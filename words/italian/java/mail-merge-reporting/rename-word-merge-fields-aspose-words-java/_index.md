@@ -189,20 +189,20 @@ Rinominare i campi unione nei documenti Word utilizzando Aspose.Words per Java �
 
 ## Sezione FAQ
 
-1. **Quali versioni di Java sono compatibili con Aspose.Words?**
-   - Si consiglia JDK 8 o versione successiva.
-   
-2. **Posso rinominare i campi in un documento Word esistente?**
-   - Sì, utilizza i passaggi indicati per caricare e modificare qualsiasi documento esistente.
+**Quali versioni di Java sono compatibili con Aspose.Words?**  
+Si consiglia JDK 8 o versione successiva.
 
-3. **Come posso gestire in modo efficiente documenti di grandi dimensioni?**
-   - Ottimizza le prestazioni riducendo al minimo l'attraversamento dei nodi e utilizzando opzioni che consentono di utilizzare molta memoria.
+**Posso rinominare i campi in un documento Word esistente?**  
+Sì, utilizza i passaggi indicati per caricare e modificare qualsiasi documento esistente.
 
-4. **Dove posso trovare altre risorse su Aspose.Words?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/words/java/) per guide ed esempi completi.
+**Come posso gestire in modo efficiente documenti di grandi dimensioni?**  
+Ottimizza le prestazioni riducendo al minimo l'attraversamento dei nodi e utilizzando opzioni che consentono di utilizzare molta memoria.
 
-5. **Cosa succede se riscontro degli errori durante l'implementazione?**
-   - Controlla i forum ufficiali su [Supporto Aspose](https://forum.aspose.com/c/words/10) oppure consultare i suggerimenti per la risoluzione dei problemi forniti in questa guida.
+**Dove posso trovare altre risorse su Aspose.Words?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/words/java/) per guide ed esempi completi.
+
+**Cosa succede se riscontro degli errori durante l'implementazione?**  
+Controlla i forum ufficiali su [Supporto Aspose](https://forum.aspose.com/c/words/10) oppure consultare i suggerimenti per la risoluzione dei problemi forniti in questa guida.
 
 ## Risorse
 

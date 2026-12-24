@@ -134,9 +134,12 @@ Dominar la inserción, eliminación y gestión de marcadores con Aspose.Words en
 - Explore la integración de Aspose.Words en aplicaciones más grandes para flujos de trabajo de documentos automatizados.
 **Llamada a la acción:** ¡Implementa estas técnicas en tu próximo proyecto para experimentar los beneficios de primera mano!
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Words para Python?**
-   - Instalar usando `pip install aspose-words`.
-2. **¿Se pueden utilizar los marcadores con otros formatos de documentos?**
-   - Sí, Aspose.Words admite múltiples formatos, incluidos DOCX y PDF.
-3. **¿Cuáles son las limitaciones de los marcadores de columnas de tabla?**
-   - Sólo se pueden utilizar dentro de tablas que tengan filas y columnas claramente definidas.
+
+**¿Cómo instalo Aspose.Words para Python?**  
+Instalar usando `pip install aspose-words`.
+
+**¿Se pueden utilizar los marcadores con otros formatos de documentos?**  
+Sí, Aspose.Words admite múltiples formatos, incluidos DOCX y PDF.
+
+**¿Cuáles son las limitaciones de los marcadores de columnas de tabla?**  
+Sólo se pueden utilizar dentro de tablas que tengan filas y columnas claramente definidas.

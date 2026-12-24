@@ -157,16 +157,21 @@ Khi làm việc với các tài liệu lớn hoặc xử lý hàng loạt:
 Tùy chỉnh màu sắc và phông chữ chủ đề trong Aspose.Words Java cho phép các nhà phát triển tạo các tài liệu nhất quán về mặt hình ảnh và phù hợp với thương hiệu một cách dễ dàng. Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác các chủ đề theo chương trình, nâng cao cả tính thẩm mỹ và chức năng. Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ sung của Aspose.Words như chuyển đổi tài liệu hoặc quy trình làm việc tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Words cho Java?**
-   - Sử dụng quản lý phụ thuộc Maven hoặc Gradle như được hiển thị ở trên.
-2. **Tôi có thể sử dụng tính năng này trong ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép sau thời gian dùng thử.
-3. **Phông chữ phức tạp là gì?**
-   - Phông chữ được sử dụng cho các ngôn ngữ yêu cầu hiển thị văn bản phức tạp hơn chữ viết Latin.
-4. **Có thể tùy chỉnh phông chữ cho các kiểu chữ khác nhau không?**
-   - Mặc dù hướng dẫn này tập trung vào chữ viết Latin, Aspose.Words vẫn hỗ trợ các chữ viết khác thông qua các thuộc tính ComplexScript và EastAsian.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/words/10) để được hỗ trợ từ các chuyên gia cộng đồng.
+
+**Làm thế nào để cài đặt Aspose.Words cho Java?**  
+Sử dụng quản lý phụ thuộc Maven hoặc Gradle như được hiển thị ở trên.
+
+**Tôi có thể sử dụng tính năng này trong ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép sau thời gian dùng thử.
+
+**Phông chữ phức tạp là gì?**  
+Phông chữ được sử dụng cho các ngôn ngữ yêu cầu hiển thị văn bản phức tạp hơn chữ viết Latin.
+
+**Có thể tùy chỉnh phông chữ cho các kiểu chữ khác nhau không?**  
+Mặc dù hướng dẫn này tập trung vào chữ viết Latin, Aspose.Words vẫn hỗ trợ các chữ viết khác thông qua các thuộc tính ComplexScript và EastAsian.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/words/10) để được hỗ trợ từ các chuyên gia cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu:** Hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/words/java/)

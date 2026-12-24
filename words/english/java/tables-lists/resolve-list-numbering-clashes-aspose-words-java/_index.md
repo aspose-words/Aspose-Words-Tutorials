@@ -126,20 +126,20 @@ By mastering Aspose.Words Java's features like `ImportFormatOptions` and `NodeIm
 
 ## FAQ Section
 
-1. **What is Aspose.Words for Java?**
-   - A comprehensive library for creating and manipulating Word documents programmatically in Java applications.
+**What is Aspose.Words for Java?**  
+A comprehensive library for creating and manipulating Word documents programmatically in Java applications.
 
-2. **How do I handle list numbering clashes when merging documents?**
-   - Use `ImportFormatOptions` with the `KeepSourceNumbering` flag to either preserve or merge custom list numbers.
+**How do I handle list numbering clashes when merging documents?**  
+Use `ImportFormatOptions` with the `KeepSourceNumbering` flag to either preserve or merge custom list numbers.
 
-3. **Can Aspose.Words insert a document at specific locations like bookmarks?**
-   - Yes, you can use `NodeImporter` along with bookmark references to insert content precisely where needed.
+**Can Aspose.Words insert a document at specific locations like bookmarks?**  
+Yes, you can use `NodeImporter` along with bookmark references to insert content precisely where needed.
 
-4. **What are some common issues when using Aspose.Words for Java?**
-   - Common challenges include handling large files and managing memory efficiently during complex operations.
+**What are some common issues when using Aspose.Words for Java?**  
+Common challenges include handling large files and managing memory efficiently during complex operations.
 
-5. **Where can I find more resources on Aspose.Words Java?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/words/java/) and explore community forums for additional support.
+**Where can I find more resources on Aspose.Words Java?**  
+Visit the [Aspose documentation](https://reference.aspose.com/words/java/) and explore community forums for additional support.
 
 ## Resources
 - **Documentation**: [Aspose.Words Reference](https://reference.aspose.com/words/java/)

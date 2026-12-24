@@ -156,16 +156,21 @@ Python için Aspose.Words'ü kullanarak XLSX belgelerini nasıl ele aldığını
 Veri işlemede yeni olasılıkların kilidini açmak için bu özellikleri daha büyük uygulamalara veya sistemlere entegre ederek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Python için Aspose.Words nedir?**
-   - XLSX dosya düzenleme desteği de içeren, belge işleme için güçlü bir kütüphane.
-2. **Aspose kullanarak bir Excel dosyasını nasıl sıkıştırabilirim?**
-   - Ayarla `compression_level` ile `MAXIMUM` senin içinde `XlsxSaveOptions`.
-3. **Belgemin her bölümünü ayrı bir çalışma sayfası olarak kaydedebilir miyim?**
-   - Evet, ayarlayarak `section_mode` ile `MULTIPLE_WORKSHEETS` içinde `XlsxSaveOptions`.
-4. **Tarih-saat biçiminin otomatik algılanmasını nasıl etkinleştiririm?**
-   - Kullanın `date_time_parsing_mode = AUTO` Kaydetme seçeneklerinizde.
-5. **Aspose.Words for Python hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/words/python-net/) ve onların [indirme sayfası](https://releases.aspose.com/words/python/).
+
+**Python için Aspose.Words nedir?**  
+XLSX dosya düzenleme desteği de içeren, belge işleme için güçlü bir kütüphane.
+
+**Aspose kullanarak bir Excel dosyasını nasıl sıkıştırabilirim?**  
+Ayarla `compression_level` ile `MAXIMUM` senin içinde `XlsxSaveOptions`.
+
+**Belgemin her bölümünü ayrı bir çalışma sayfası olarak kaydedebilir miyim?**  
+Evet, ayarlayarak `section_mode` ile `MULTIPLE_WORKSHEETS` içinde `XlsxSaveOptions`.
+
+**Tarih-saat biçiminin otomatik algılanmasını nasıl etkinleştiririm?**  
+Kullanın `date_time_parsing_mode = AUTO` Kaydetme seçeneklerinizde.
+
+**Aspose.Words for Python hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/words/python-net/) ve onların [indirme sayfası](https://releases.aspose.com/words/python/).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Words Belgeleri](https://reference.aspose.com/words/python-net/)

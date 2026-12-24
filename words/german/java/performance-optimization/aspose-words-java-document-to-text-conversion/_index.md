@@ -135,20 +135,20 @@ Entdecken Sie weitere Funktionen von Aspose.Words oder versuchen Sie, diese Lös
 
 ## FAQ-Bereich
 
-1. **Wie lassen sich große Dokumente mit Aspose.Words am besten verarbeiten?**
-   - Berücksichtigen Sie speichereffiziente Vorgehensweisen und verwenden Sie Multithreading für die Stapelverarbeitung.
+**Wie lassen sich große Dokumente mit Aspose.Words am besten verarbeiten?**  
+Berücksichtigen Sie speichereffiziente Vorgehensweisen und verwenden Sie Multithreading für die Stapelverarbeitung.
 
-2. **Kann ich Text aus passwortgeschützten Dokumenten extrahieren?**
-   - Ja, Sie können Dokumente mit Passwörtern laden mit `LoadOptions`.
+**Kann ich Text aus passwortgeschützten Dokumenten extrahieren?**  
+Ja, Sie können Dokumente mit Passwörtern laden mit `LoadOptions`.
 
-3. **Wie ersetze ich andere Formatierungselemente außer Tabulatoren?**
-   - Erweitern Sie das Besuchermuster, um bei Bedarf zusätzliche Knotentypen zu verarbeiten.
+**Wie ersetze ich andere Formatierungselemente außer Tabulatoren?**  
+Erweitern Sie das Besuchermuster, um bei Bedarf zusätzliche Knotentypen zu verarbeiten.
 
-4. **Welche alternativen Bibliotheken gibt es für die Dokumentverarbeitung in Java?**
-   - Bibliotheken wie Apache POI und iText bieten ähnliche Funktionen, unterstützen aber möglicherweise nicht alle Features von Aspose.Words.
+**Welche alternativen Bibliotheken gibt es für die Dokumentverarbeitung in Java?**  
+Bibliotheken wie Apache POI und iText bieten ähnliche Funktionen, unterstützen aber möglicherweise nicht alle Features von Aspose.Words.
 
-5. **Wie kann ich Feedback oder Vorschläge für Aspose.Words beitragen?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/words/10) um Ihre Erkenntnisse zu teilen und mit anderen Benutzern in Kontakt zu treten.
+**Wie kann ich Feedback oder Vorschläge für Aspose.Words beitragen?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/words/10) um Ihre Erkenntnisse zu teilen und mit anderen Benutzern in Kontakt zu treten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/words/java/)

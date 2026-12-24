@@ -156,16 +156,21 @@ doc.save(file_name=YOUR_OUTPUT_DIRECTORY + 'DateTimeParsingModeOutput.xlsx', sav
 استكشف بشكل أكبر من خلال دمج هذه الميزات في تطبيقات أو أنظمة أكبر لفتح إمكانيات جديدة في معالجة البيانات.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Words لـ Python؟**
-   - مكتبة قوية لمعالجة المستندات تتضمن دعمًا لمعالجة ملفات XLSX.
-2. **كيف أقوم بضغط ملف Excel باستخدام Aspose؟**
-   - اضبط `compression_level` ل `MAXIMUM` فيك `XlsxSaveOptions`.
-3. **هل يمكن حفظ كل قسم من مستندي في ورقة عمل منفصلة؟**
-   - نعم، عن طريق ضبط `section_mode` ل `MULTIPLE_WORKSHEETS` في `XlsxSaveOptions`.
-4. **كيف أقوم بتمكين الكشف التلقائي عن تنسيق التاريخ والوقت؟**
-   - استخدم `date_time_parsing_mode = AUTO` في خيارات الحفظ الخاصة بك.
-5. **أين يمكنني العثور على المزيد من الموارد حول Aspose.Words for Python؟**
-   - يزور [الوثائق الرسمية لـ Aspose](https://reference.aspose.com/words/python-net/) و هم [صفحة التحميل](https://releases.aspose.com/words/python/).
+
+**ما هو Aspose.Words لـ Python؟**  
+مكتبة قوية لمعالجة المستندات تتضمن دعمًا لمعالجة ملفات XLSX.
+
+**كيف أقوم بضغط ملف Excel باستخدام Aspose؟**  
+اضبط `compression_level` ل `MAXIMUM` فيك `XlsxSaveOptions`.
+
+**هل يمكن حفظ كل قسم من مستندي في ورقة عمل منفصلة؟**  
+نعم، عن طريق ضبط `section_mode` ل `MULTIPLE_WORKSHEETS` في `XlsxSaveOptions`.
+
+**كيف أقوم بتمكين الكشف التلقائي عن تنسيق التاريخ والوقت؟**  
+استخدم `date_time_parsing_mode = AUTO` في خيارات الحفظ الخاصة بك.
+
+**أين يمكنني العثور على المزيد من الموارد حول Aspose.Words for Python؟**  
+يزور [الوثائق الرسمية لـ Aspose](https://reference.aspose.com/words/python-net/) و هم [صفحة التحميل](https://releases.aspose.com/words/python/).
 
 ## موارد
 - **التوثيق**: [توثيق كلمات Aspose](https://reference.aspose.com/words/python-net/)

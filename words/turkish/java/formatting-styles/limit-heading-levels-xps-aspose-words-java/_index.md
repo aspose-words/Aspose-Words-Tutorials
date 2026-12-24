@@ -177,16 +177,20 @@ Artık Aspose.Words for Java kullanarak Word belgelerini XPS dosyaları olarak d
 
 ## SSS Bölümü
 
-1. **PDF dönüştürmelerinde başlık düzeylerini de sınırlayabilir miyim?**
-   - Evet, benzer işlevsellik şu şekilde kullanılabilir: `PdfSaveOptions`.
-2. **Belgemin üçten fazla başlık düzeyi varsa ne olur?**
-   - İhtiyacınız olan herhangi bir seviye sayısını ayarlayabilirsiniz. `setHeadingsOutlineLevels` yöntem.
-3. **Belge dönüştürme sırasında istisnaları nasıl ele alırım?**
-   - İstisnaları yönetmek ve uygulamanızın hataları düzgün bir şekilde ele almasını sağlamak için try-catch bloklarını kullanın.
-4. **Başlık seviyelerinin sınırlandırılmasının performans üzerinde bir etkisi var mı?**
-   - Genellikle sadece belirtilen başlıklara odaklanılarak işlem süresi kısaltılır.
-5. **Birden fazla belgeyi toplu olarak işlerken bu özelliği kullanabilir miyim?**
-   - Evet, belge koleksiyonunuz üzerinde yineleme yapın ve aynı mantığı her dosyaya uygulayın.
+**PDF dönüştürmelerinde başlık düzeylerini de sınırlayabilir miyim?**  
+Evet, benzer işlevsellik şu şekilde kullanılabilir: `PdfSaveOptions`.
+
+**Belgemin üçten fazla başlık düzeyi varsa ne olur?**  
+İhtiyacınız olan herhangi bir seviye sayısını ayarlayabilirsiniz. `setHeadingsOutlineLevels` yöntem.
+
+**Belge dönüştürme sırasında istisnaları nasıl ele alırım?**  
+İstisnaları yönetmek ve uygulamanızın hataları düzgün bir şekilde ele almasını sağlamak için try-catch bloklarını kullanın.
+
+**Başlık seviyelerinin sınırlandırılmasının performans üzerinde bir etkisi var mı?**  
+Genellikle sadece belirtilen başlıklara odaklanılarak işlem süresi kısaltılır.
+
+**Birden fazla belgeyi toplu olarak işlerken bu özelliği kullanabilir miyim?**  
+Evet, belge koleksiyonunuz üzerinde yineleme yapın ve aynı mantığı her dosyaya uygulayın.
 
 ## Kaynaklar
 

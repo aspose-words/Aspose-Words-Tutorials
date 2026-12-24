@@ -120,16 +120,20 @@ Bereksperimenlah dengan konfigurasi yang berbeda dan jelajahi fitur-fitur tambah
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Words?**
-   - Pustaka untuk mengelola dokumen Word secara terprogram dalam berbagai bahasa, termasuk Python.
-2. **Bagaimana deteksi UTF-8 meningkatkan pemuatan teks?**
-   - Memastikan representasi karakter multibahasa dan khusus yang akurat dengan mengenali skema pengkodean dengan panjang variabel.
-3. **Bisakah saya menggunakan Aspose.Words secara gratis?**
-   - Ya, versi uji coba tersedia. Anda dapat mengajukan lisensi sementara untuk mencoba semua kemampuan.
-4. **Format file apa yang didukung Aspose.Words?**
-   - Selain RTF, ia mendukung DOCX, PDF, HTML, dan banyak lagi.
-5. **Bagaimana cara memecahkan masalah pengkodean pada dokumen saya?**
-   - Verifikasi `recognize_utf8_text` pengaturan dan pemeriksaan karakter khusus yang dapat memengaruhi pengenalan pengkodean.
+**Apa itu Aspose.Words?**  
+Pustaka untuk mengelola dokumen Word secara terprogram dalam berbagai bahasa, termasuk Python.
+
+**Bagaimana deteksi UTF-8 meningkatkan pemuatan teks?**  
+Memastikan representasi karakter multibahasa dan khusus yang akurat dengan mengenali skema pengkodean dengan panjang variabel.
+
+**Bisakah saya menggunakan Aspose.Words secara gratis?**  
+Ya, versi uji coba tersedia. Anda dapat mengajukan lisensi sementara untuk mencoba semua kemampuan.
+
+**Format file apa yang didukung Aspose.Words?**  
+Selain RTF, ia mendukung DOCX, PDF, HTML, dan banyak lagi.
+
+**Bagaimana cara memecahkan masalah pengkodean pada dokumen saya?**  
+Verifikasi `recognize_utf8_text` pengaturan dan pemeriksaan karakter khusus yang dapat memengaruhi pengenalan pengkodean.
 
 ## Sumber daya
 - [Dokumentasi Python Aspose.Words](https://reference.aspose.com/words/python-net/)

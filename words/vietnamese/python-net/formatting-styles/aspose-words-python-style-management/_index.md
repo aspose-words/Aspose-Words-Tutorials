@@ -171,16 +171,21 @@ Bằng cách thành thạo việc loại bỏ các kiểu không sử dụng và
 Khám phá thêm các tính năng của Aspose.Words để nâng cao khả năng xử lý tài liệu của bạn. Thử nghiệm với các tùy chọn dọn dẹp và cấu hình khác nhau để phù hợp với nhu cầu cụ thể của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Words?**
-   - Có được giấy phép tạm thời hoặc đầy đủ thông qua [trang mua hàng](https://purchase.aspose.com/buy).
-2. **Tôi có thể sử dụng những tính năng này trong môi trường đám mây không?**
-   - Có, Aspose.Words tương thích với nhiều nền tảng đám mây khác nhau.
-3. **Một số lỗi thường gặp khi xóa kiểu là gì?**
-   - Đảm bảo tất cả các tùy chọn dọn dẹp được thiết lập chính xác và kiểm tra các phụ thuộc về kiểu trước khi xóa.
-4. **Việc xóa các kiểu không sử dụng ảnh hưởng thế nào đến kích thước tài liệu?**
-   - Nó có thể giảm đáng kể kích thước tệp bằng cách loại bỏ dữ liệu không cần thiết.
-5. **Aspose.Words có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí, nhưng để sử dụng đầy đủ tính năng thì cần phải có giấy phép.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Words?**  
+Có được giấy phép tạm thời hoặc đầy đủ thông qua [trang mua hàng](https://purchase.aspose.com/buy).
+
+**Tôi có thể sử dụng những tính năng này trong môi trường đám mây không?**  
+Có, Aspose.Words tương thích với nhiều nền tảng đám mây khác nhau.
+
+**Một số lỗi thường gặp khi xóa kiểu là gì?**  
+Đảm bảo tất cả các tùy chọn dọn dẹp được thiết lập chính xác và kiểm tra các phụ thuộc về kiểu trước khi xóa.
+
+**Việc xóa các kiểu không sử dụng ảnh hưởng thế nào đến kích thước tài liệu?**  
+Nó có thể giảm đáng kể kích thước tệp bằng cách loại bỏ dữ liệu không cần thiết.
+
+**Aspose.Words có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng để sử dụng đầy đủ tính năng thì cần phải có giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Words](https://reference.aspose.com/words/python-net/)

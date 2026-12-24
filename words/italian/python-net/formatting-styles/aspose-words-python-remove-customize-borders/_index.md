@@ -161,16 +161,20 @@ Questo tutorial ha spiegato come rimuovere e personalizzare in modo efficiente i
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Words per Python?**
-   - Una potente libreria per la gestione di documenti Word nelle applicazioni Python.
-2. **Come faccio a installare Aspose.Words per Python?**
-   - Utilizzo `pip install aspose-words` per aggiungerlo al tuo ambiente.
-3. **Posso personalizzare i bordi solo nei documenti esistenti?**
-   - Sì, puoi anche creare da zero nuovi documenti con bordi personalizzati.
-4. **Cosa devo fare se i bordi non vengono visualizzati dopo la personalizzazione?**
-   - Ricontrolla le impostazioni di stile e colore; assicurati che siano applicate correttamente all'interno del ciclo.
-5. **L'utilizzo di Aspose.Words per Python ha un costo?**
-   - È possibile iniziare con una prova gratuita, ma per un utilizzo prolungato è necessaria una licenza.
+**Che cos'è Aspose.Words per Python?**  
+Una potente libreria per la gestione di documenti Word nelle applicazioni Python.
+
+**Come faccio a installare Aspose.Words per Python?**  
+Utilizzo `pip install aspose-words` per aggiungerlo al tuo ambiente.
+
+**Posso personalizzare i bordi solo nei documenti esistenti?**  
+Sì, puoi anche creare da zero nuovi documenti con bordi personalizzati.
+
+**Cosa devo fare se i bordi non vengono visualizzati dopo la personalizzazione?**  
+Ricontrolla le impostazioni di stile e colore; assicurati che siano applicate correttamente all'interno del ciclo.
+
+**L'utilizzo di Aspose.Words per Python ha un costo?**  
+È possibile iniziare con una prova gratuita, ma per un utilizzo prolungato è necessaria una licenza.
 
 ## Risorse
 - **Documentazione**: [Aspose.Words per Python](https://reference.aspose.com/words/python-net/)

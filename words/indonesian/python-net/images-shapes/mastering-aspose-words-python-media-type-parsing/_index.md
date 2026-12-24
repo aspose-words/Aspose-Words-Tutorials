@@ -110,16 +110,21 @@ Mengintegrasikan Aspose.Words untuk Python ke dalam aplikasi Anda menyediakan ke
 - Jelajahi integrasi dengan layanan web untuk otomatisasi yang lebih baik.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani tipe MIME yang tidak didukung?**
-   - Gunakan penanganan pengecualian untuk mengelola kasus di mana tipe MIME tidak dapat diubah.
-2. **Bisakah Aspose.Words memproses dokumen yang dienkripsi?**
-   - Ya, ia dapat mendeteksi dan bekerja dengan berkas terenkripsi menggunakan fitur enkripsi bawaan.
-3. **Apakah ada dukungan untuk pemrosesan batch gambar dalam dokumen Word?**
-   - Mengekstrak dan menyimpan gambar sangatlah mudah; mengulang bentuk dokumen untuk menangani batch secara efisien.
-4. **Apa saja masalah umum saat mengurai tipe MIME?**
-   - Pastikan Anda menangani pengecualian untuk jenis konten yang tidak didukung atau tidak dikenal dengan baik.
-5. **Bagaimana cara meningkatkan kinerja dengan kumpulan data yang besar?**
-   - Memanfaatkan pemrosesan asinkron dan mengoptimalkan penggunaan sumber daya dengan memproses dokumen dalam beberapa bagian.
+
+**Bagaimana cara menangani tipe MIME yang tidak didukung?**  
+Gunakan penanganan pengecualian untuk mengelola kasus di mana tipe MIME tidak dapat diubah.
+
+**Bisakah Aspose.Words memproses dokumen yang dienkripsi?**  
+Ya, ia dapat mendeteksi dan bekerja dengan berkas terenkripsi menggunakan fitur enkripsi bawaan.
+
+**Apakah ada dukungan untuk pemrosesan batch gambar dalam dokumen Word?**  
+Mengekstrak dan menyimpan gambar sangatlah mudah; mengulang bentuk dokumen untuk menangani batch secara efisien.
+
+**Apa saja masalah umum saat mengurai tipe MIME?**  
+Pastikan Anda menangani pengecualian untuk jenis konten yang tidak didukung atau tidak dikenal dengan baik.
+
+**Bagaimana cara meningkatkan kinerja dengan kumpulan data yang besar?**  
+Memanfaatkan pemrosesan asinkron dan mengoptimalkan penggunaan sumber daya dengan memproses dokumen dalam beberapa bagian.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Words](https://reference.aspose.com/words/python-net/)

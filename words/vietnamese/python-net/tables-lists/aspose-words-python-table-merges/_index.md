@@ -191,20 +191,20 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy khám phá sâu h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Gộp ô theo chiều dọc trong Aspose.Words là gì?**
-   - Gộp ô theo chiều dọc sẽ kết hợp nhiều hàng trong một cột, tạo thành một ô lớn hơn nằm giữa các hàng đó.
+**Gộp ô theo chiều dọc trong Aspose.Words là gì?**  
+Gộp ô theo chiều dọc sẽ kết hợp nhiều hàng trong một cột, tạo thành một ô lớn hơn nằm giữa các hàng đó.
 
-2. **Làm thế nào để thiết lập phần đệm cho các ô trong bảng trong Python bằng Aspose.Words?**
-   - Sử dụng `builder.cell_format.set_paddings(left, top, right, bottom)` để chỉ định khoảng đệm theo điểm.
+**Làm thế nào để thiết lập phần đệm cho các ô trong bảng trong Python bằng Aspose.Words?**  
+Sử dụng `builder.cell_format.set_paddings(left, top, right, bottom)` để chỉ định khoảng đệm theo điểm.
 
-3. **Tôi có thể hợp nhất cả chiều ngang và chiều dọc cùng lúc không?**
-   - Có, bằng cách thiết lập các thuộc tính định dạng ô thích hợp cho các lần hợp nhất theo chiều ngang và chiều dọc theo trình tự.
+**Tôi có thể hợp nhất cả chiều ngang và chiều dọc cùng lúc không?**  
+Có, bằng cách thiết lập các thuộc tính định dạng ô thích hợp cho các lần hợp nhất theo chiều ngang và chiều dọc theo trình tự.
 
-4. **Một số vấn đề thường gặp khi hợp nhất bảng là gì?**
-   - Đảm bảo kết thúc hàng và ô đúng cách (`end_row()`, `end_table()`) để tránh hành vi bất ngờ.
+**Một số vấn đề thường gặp khi hợp nhất bảng là gì?**  
+Đảm bảo kết thúc hàng và ô đúng cách (`end_row()`, `end_table()`) để tránh hành vi bất ngờ.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tài liệu lớn?**
-   - Tạo hồ sơ cho ứng dụng của bạn, sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và giảm thiểu các hoạt động không cần thiết.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tài liệu lớn?**  
+Tạo hồ sơ cho ứng dụng của bạn, sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và giảm thiểu các hoạt động không cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Words](https://reference.aspose.com/words/python-net/)

@@ -249,7 +249,8 @@ Ha aprendido a aprovechar Aspose.Words para Java para realizar fusiones de corre
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una fuente de datos de combinación de correspondencia personalizada?**
-   - Es una implementación de `IMailMergeDataSource` permitiéndole utilizar objetos Java personalizados para combinar correspondencia en Aspose.Words.
-2. **¿Cómo manejo las estructuras de datos anidadas en las combinaciones de correspondencia?**
-   - Utilice el `getChildDataSource` método en sus clases de fuente de datos para administrar relaciones jerárquicas de manera efectiva.
+**¿Qué es una fuente de datos de combinación de correspondencia personalizada?**  
+Es una implementación de `IMailMergeDataSource` permitiéndole utilizar objetos Java personalizados para combinar correspondencia en Aspose.Words.
+
+**¿Cómo manejo las estructuras de datos anidadas en las combinaciones de correspondencia?**  
+Utilice el `getChildDataSource` método en sus clases de fuente de datos para administrar relaciones jerárquicas de manera efectiva.

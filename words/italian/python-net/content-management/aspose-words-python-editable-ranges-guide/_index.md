@@ -143,16 +143,20 @@ Esplora le funzionalità più avanzate di Aspose.Words o integra questa funziona
 
 ## Sezione FAQ
 
-1. **Che cosa è un intervallo modificabile?**
-   - Un intervallo modificabile consente di modificare sezioni specifiche all'interno di un documento protetto.
-2. **Posso creare più intervalli annidati?**
-   - Sì, Aspose.Words supporta l'annidamento di intervalli per scenari di modifica complessi.
-3. **Come gestisco le eccezioni negli intervalli modificabili?**
-   - Utilizzare i meccanismi di gestione delle eccezioni di Python per gestire strutture errate.
-4. **Quali sono le opzioni di licenza per Aspose.Words?**
-   - Le opzioni includono prove gratuite, licenze temporanee e licenze complete da acquistare.
-5. **L'utilizzo di intervalli modificabili influisce sulle prestazioni?**
-   - Le prestazioni sono generalmente efficienti, ma è sempre consigliabile monitorare l'utilizzo delle risorse nei documenti di grandi dimensioni.
+**Che cosa è un intervallo modificabile?**  
+Un intervallo modificabile consente di modificare sezioni specifiche all'interno di un documento protetto.
+
+**Posso creare più intervalli annidati?**  
+Sì, Aspose.Words supporta l'annidamento di intervalli per scenari di modifica complessi.
+
+**Come gestisco le eccezioni negli intervalli modificabili?**  
+Utilizzare i meccanismi di gestione delle eccezioni di Python per gestire strutture errate.
+
+**Quali sono le opzioni di licenza per Aspose.Words?**  
+Le opzioni includono prove gratuite, licenze temporanee e licenze complete da acquistare.
+
+**L'utilizzo di intervalli modificabili influisce sulle prestazioni?**  
+Le prestazioni sono generalmente efficienti, ma è sempre consigliabile monitorare l'utilizzo delle risorse nei documenti di grandi dimensioni.
 
 ## Risorse
 

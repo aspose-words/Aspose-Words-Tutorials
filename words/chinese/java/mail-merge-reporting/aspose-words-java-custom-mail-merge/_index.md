@@ -249,7 +249,8 @@ class EmployeeMailMergeDataSource implements IMailMergeDataSource {
 
 ## 常见问题解答部分
 
-1. **什么是自定义邮件合并数据源？**
-   - 这是 `IMailMergeDataSource` 允许您在 Aspose.Words 中使用自定义 Java 对象进行邮件合并。
-2. **如何处理邮件合并中的嵌套数据结构？**
-   - 使用 `getChildDataSource` 方法来有效地管理层次关系。
+**什么是自定义邮件合并数据源？**  
+这是 `IMailMergeDataSource` 允许您在 Aspose.Words 中使用自定义 Java 对象进行邮件合并。
+
+**如何处理邮件合并中的嵌套数据结构？**  
+使用 `getChildDataSource` 方法来有效地管理层次关系。

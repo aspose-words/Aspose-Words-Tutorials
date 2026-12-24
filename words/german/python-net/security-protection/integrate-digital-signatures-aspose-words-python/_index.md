@@ -158,21 +158,21 @@ Um die Möglichkeiten von Aspose.Words noch weiter zu erkunden, sollten Sie tief
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Zertifikatsfehler?**
-   - Stellen Sie sicher, dass Ihr Zertifikatspfad korrekt und zugänglich ist.
-   - Überprüfen Sie, ob das angegebene Kennwort mit dem für das digitale Zertifikat verwendeten Kennwort übereinstimmt.
+**Wie behebe ich Zertifikatsfehler?**  
+Stellen Sie sicher, dass Ihr Zertifikatspfad korrekt und zugänglich ist.
+- Überprüfen Sie, ob das angegebene Kennwort mit dem für das digitale Zertifikat verwendeten Kennwort übereinstimmt.
 
-2. **Kann Aspose.Words mehrere Signaturen in einem Dokument verarbeiten?**
-   - Ja, Sie können mehrere Signaturzeilen mit unterschiedlichen `person_id` Werte, um zwischen Unterzeichnern zu unterscheiden.
+**Kann Aspose.Words mehrere Signaturen in einem Dokument verarbeiten?**  
+Ja, Sie können mehrere Signaturzeilen mit unterschiedlichen `person_id` Werte, um zwischen Unterzeichnern zu unterscheiden.
 
-3. **Welche Einschränkungen gibt es bei der kostenlosen Testversion?**
-   - Die kostenlose Testversion kann Einschränkungen hinsichtlich der Dokumentgröße oder Signaturhäufigkeit mit sich bringen.
+**Welche Einschränkungen gibt es bei der kostenlosen Testversion?**  
+Die kostenlose Testversion kann Einschränkungen hinsichtlich der Dokumentgröße oder Signaturhäufigkeit mit sich bringen.
 
-4. **Wie passe ich das Erscheinungsbild einer digitalen Signaturzeile an?**
-   - Verwenden Sie zusätzliche Eigenschaften innerhalb `SignatureLineOptions` um Schriftarten, Farben und andere visuelle Elemente anzupassen.
+**Wie passe ich das Erscheinungsbild einer digitalen Signaturzeile an?**  
+Verwenden Sie zusätzliche Eigenschaften innerhalb `SignatureLineOptions` um Schriftarten, Farben und andere visuelle Elemente anzupassen.
 
-5. **Ist es möglich, eine digitale Signatur zu widerrufen?**
-   - Digitale Signaturen sind manipulationssicher. Um sie zu widerrufen, muss normalerweise eine neue Dokumentversion mit aktualisiertem Inhalt erstellt werden.
+**Ist es möglich, eine digitale Signatur zu widerrufen?**  
+Digitale Signaturen sind manipulationssicher. Um sie zu widerrufen, muss normalerweise eine neue Dokumentversion mit aktualisiertem Inhalt erstellt werden.
 
 ## Ressourcen
 

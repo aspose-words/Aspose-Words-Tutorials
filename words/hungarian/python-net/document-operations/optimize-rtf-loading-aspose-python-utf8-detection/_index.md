@@ -120,16 +120,20 @@ Kísérletezzen különböző konfigurációkkal, és fedezze fel az Aspose.Word
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words?**
-   - Egy könyvtár, amely Word-dokumentumok programozott kezeléséhez különböző nyelveken, beleértve a Pythont is.
-2. **Hogyan javítja az UTF-8 felismerés a szöveg betöltését?**
-   - A változó hosszúságú kódolási sémák felismerésével biztosítja a többnyelvű és speciális karakterek pontos ábrázolását.
-3. **Ingyenesen használhatom az Aspose.Words-öt?**
-   - Igen, elérhető próbaverzió. Ideiglenes licencet igényelhet a teljes funkcionalitás kipróbálásához.
-4. **Milyen fájlformátumokat támogat az Aspose.Words?**
-   - Az RTF mellett támogatja a DOCX, PDF, HTML és egyebeket.
-5. **Hogyan oldhatom meg a dokumentumaim kódolási hibáit?**
-   - Ellenőrizze a `recognize_utf8_text` beállítást, és ellenőrizze a kódolásfelismerést befolyásoló speciális karaktereket.
+**Mi az Aspose.Words?**  
+Egy könyvtár, amely Word-dokumentumok programozott kezeléséhez különböző nyelveken, beleértve a Pythont is.
+
+**Hogyan javítja az UTF-8 felismerés a szöveg betöltését?**  
+A változó hosszúságú kódolási sémák felismerésével biztosítja a többnyelvű és speciális karakterek pontos ábrázolását.
+
+**Ingyenesen használhatom az Aspose.Words-öt?**  
+Igen, elérhető próbaverzió. Ideiglenes licencet igényelhet a teljes funkcionalitás kipróbálásához.
+
+**Milyen fájlformátumokat támogat az Aspose.Words?**  
+Az RTF mellett támogatja a DOCX, PDF, HTML és egyebeket.
+
+**Hogyan oldhatom meg a dokumentumaim kódolási hibáit?**  
+Ellenőrizze a `recognize_utf8_text` beállítást, és ellenőrizze a kódolásfelismerést befolyásoló speciális karaktereket.
 
 ## Erőforrás
 - [Aspose.Words Python dokumentáció](https://reference.aspose.com/words/python-net/)

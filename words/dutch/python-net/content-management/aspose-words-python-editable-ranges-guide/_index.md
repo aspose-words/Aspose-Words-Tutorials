@@ -143,16 +143,20 @@ Ontdek de meer geavanceerde functies van Aspose.Words of integreer deze function
 
 ## FAQ-sectie
 
-1. **Wat is een bewerkbaar bereik?**
-   - Met een bewerkbaar bereik kunt u specifieke secties in een beveiligd document bewerken.
-2. **Kan ik meerdere geneste bereiken maken?**
-   - Ja, Aspose.Words ondersteunt het nesten van bereiken voor complexe bewerkingsscenario's.
-3. **Hoe ga ik om met uitzonderingen in bewerkbare bereiken?**
-   - Gebruik de uitzonderingsafhandelingsmechanismen van Python om onjuiste structuren te beheren.
-4. **Wat zijn de licentieopties voor Aspose.Words?**
-   - Opties zijn onder andere gratis proefversies, tijdelijke licenties en volledige aankooplicenties.
-5. **Heeft het gebruik van bewerkbare bereiken gevolgen voor de prestaties?**
-   - De prestaties zijn over het algemeen efficiënt, maar houd bij grote documenten altijd het resourcegebruik in de gaten.
+**Wat is een bewerkbaar bereik?**  
+Met een bewerkbaar bereik kunt u specifieke secties in een beveiligd document bewerken.
+
+**Kan ik meerdere geneste bereiken maken?**  
+Ja, Aspose.Words ondersteunt het nesten van bereiken voor complexe bewerkingsscenario's.
+
+**Hoe ga ik om met uitzonderingen in bewerkbare bereiken?**  
+Gebruik de uitzonderingsafhandelingsmechanismen van Python om onjuiste structuren te beheren.
+
+**Wat zijn de licentieopties voor Aspose.Words?**  
+Opties zijn onder andere gratis proefversies, tijdelijke licenties en volledige aankooplicenties.
+
+**Heeft het gebruik van bewerkbare bereiken gevolgen voor de prestaties?**  
+De prestaties zijn over het algemeen efficiënt, maar houd bij grote documenten altijd het resourcegebruik in de gaten.
 
 ## Bronnen
 

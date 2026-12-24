@@ -138,16 +138,21 @@ Chúng tôi đã khám phá cách chuyển đổi các tệp Word (DOCX) sang XA
 **Các bước tiếp theo:** Thử nghiệm bằng cách chuyển đổi các loại tài liệu khác nhau và xem cách xử lý tài nguyên có thể được tùy chỉnh như thế nào để phù hợp với nhu cầu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **XAML là gì?**
-   - XAML (Ngôn ngữ đánh dấu ứng dụng mở rộng) là ngôn ngữ khai báo dựa trên XML được sử dụng để khởi tạo các giá trị và đối tượng có cấu trúc trong các ứng dụng .NET.
-2. **Aspose.Words có thể xử lý các tài liệu lớn một cách hiệu quả không?**
-   - Có, Aspose.Words được thiết kế để quản lý các tài liệu có kích thước lớn với hiệu suất được tối ưu hóa.
-3. **Làm thế nào để giải quyết lỗi đường dẫn trong quá trình chuyển đổi?**
-   - Đảm bảo rằng tất cả đường dẫn được chỉ định đều chính xác và có thể truy cập được trên hệ thống của bạn.
-4. **Có giới hạn số lượng tài nguyên được quản lý bởi lệnh gọi lại không?**
-   - Lệnh gọi lại có thể xử lý nhiều tài nguyên, nhưng đảm bảo đủ dung lượng đĩa để lưu trữ tài nguyên.
-5. **Một số vấn đề thường gặp khi lưu tài liệu dưới dạng XAML là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và quyền không đủ; hãy luôn xác minh những điều này trước khi chạy tập lệnh.
+
+**XAML là gì?**  
+XAML (Ngôn ngữ đánh dấu ứng dụng mở rộng) là ngôn ngữ khai báo dựa trên XML được sử dụng để khởi tạo các giá trị và đối tượng có cấu trúc trong các ứng dụng .NET.
+
+**Aspose.Words có thể xử lý các tài liệu lớn một cách hiệu quả không?**  
+Có, Aspose.Words được thiết kế để quản lý các tài liệu có kích thước lớn với hiệu suất được tối ưu hóa.
+
+**Làm thế nào để giải quyết lỗi đường dẫn trong quá trình chuyển đổi?**  
+Đảm bảo rằng tất cả đường dẫn được chỉ định đều chính xác và có thể truy cập được trên hệ thống của bạn.
+
+**Có giới hạn số lượng tài nguyên được quản lý bởi lệnh gọi lại không?**  
+Lệnh gọi lại có thể xử lý nhiều tài nguyên, nhưng đảm bảo đủ dung lượng đĩa để lưu trữ tài nguyên.
+
+**Một số vấn đề thường gặp khi lưu tài liệu dưới dạng XAML là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và quyền không đủ; hãy luôn xác minh những điều này trước khi chạy tập lệnh.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/words/python-net/)

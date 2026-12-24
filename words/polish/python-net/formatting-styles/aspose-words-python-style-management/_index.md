@@ -171,16 +171,21 @@ Opanowując usuwanie nieużywanych i zduplikowanych stylów za pomocą Aspose.Wo
 Poznaj więcej funkcji Aspose.Words, aby ulepszyć możliwości przetwarzania dokumentów. Eksperymentuj z różnymi opcjami czyszczenia i konfiguracjami, aby dopasować je do swoich konkretnych potrzeb.
 
 ## Sekcja FAQ
-1. **Jak uzyskać licencję na Aspose.Words?**
-   - Uzyskaj tymczasową lub pełną licencję za pośrednictwem [strona zakupu](https://purchase.aspose.com/buy).
-2. **Czy mogę korzystać z tych funkcji w środowisku chmurowym?**
-   - Tak, Aspose.Words jest kompatybilny z różnymi platformami chmurowymi.
-3. **Jakie są najczęstsze błędy popełniane przy usuwaniu stylów?**
-   - Przed usunięciem upewnij się, że wszystkie opcje czyszczenia są poprawnie ustawione i sprawdź zależności stylów.
-4. **Jak usunięcie nieużywanych stylów wpływa na rozmiar dokumentu?**
-   - Może znacząco zmniejszyć rozmiar pliku poprzez eliminację zbędnych danych.
-5. **Czy korzystanie z Aspose.Words jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak pełny dostęp do funkcji wymaga licencji.
+
+**Jak uzyskać licencję na Aspose.Words?**  
+Uzyskaj tymczasową lub pełną licencję za pośrednictwem [strona zakupu](https://purchase.aspose.com/buy).
+
+**Czy mogę korzystać z tych funkcji w środowisku chmurowym?**  
+Tak, Aspose.Words jest kompatybilny z różnymi platformami chmurowymi.
+
+**Jakie są najczęstsze błędy popełniane przy usuwaniu stylów?**  
+Przed usunięciem upewnij się, że wszystkie opcje czyszczenia są poprawnie ustawione i sprawdź zależności stylów.
+
+**Jak usunięcie nieużywanych stylów wpływa na rozmiar dokumentu?**  
+Może znacząco zmniejszyć rozmiar pliku poprzez eliminację zbędnych danych.
+
+**Czy korzystanie z Aspose.Words jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak pełny dostęp do funkcji wymaga licencji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Words](https://reference.aspose.com/words/python-net/)

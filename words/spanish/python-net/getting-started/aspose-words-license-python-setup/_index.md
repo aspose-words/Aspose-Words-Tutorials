@@ -172,20 +172,20 @@ estas alturas, ya deberías estar preparado para configurar una licencia de Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuánto tiempo es válida una licencia temporal?**
-   - Las licencias temporales suelen ser válidas durante 30 días, lo que le deja tiempo suficiente para realizar pruebas.
-   
-2. **¿Puedo cambiar entre los métodos de licencia de archivos y de transmisión?**
-   - Sí, ambos métodos son intercambiables según las necesidades de su aplicación.
+**¿Cuánto tiempo es válida una licencia temporal?**  
+Las licencias temporales suelen ser válidas durante 30 días, lo que le deja tiempo suficiente para realizar pruebas.
 
-3. **¿Qué pasa si la licencia no está configurada correctamente?**
-   - Encontrará limitaciones en la funcionalidad hasta que se aplique una licencia válida.
+**¿Puedo cambiar entre los métodos de licencia de archivos y de transmisión?**  
+Sí, ambos métodos son intercambiables según las necesidades de su aplicación.
 
-4. **¿Aspose.Words está disponible para otros lenguajes de programación?**
-   - Sí, Aspose proporciona bibliotecas para varios lenguajes, incluidos .NET, Java y más.
+**¿Qué pasa si la licencia no está configurada correctamente?**  
+Encontrará limitaciones en la funcionalidad hasta que se aplique una licencia válida.
 
-5. **¿Cómo compro una licencia completa?**
-   - Visita el [Página de compra de Aspose](https://purchase.aspose.com/buy) para explorar opciones y obtener su licencia.
+**¿Aspose.Words está disponible para otros lenguajes de programación?**  
+Sí, Aspose proporciona bibliotecas para varios lenguajes, incluidos .NET, Java y más.
+
+**¿Cómo compro una licencia completa?**  
+Visita el [Página de compra de Aspose](https://purchase.aspose.com/buy) para explorar opciones y obtener su licencia.
 
 ## Recursos
 

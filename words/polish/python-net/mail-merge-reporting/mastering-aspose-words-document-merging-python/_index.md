@@ -164,16 +164,21 @@ Eksperymentuj z dodatkowymi funkcjonalnościami Aspose.Words i sprawdzaj możliw
 **Wezwanie do działania:** Spróbuj wdrożyć rozwiązania omówione w tym przewodniku w swoich projektach i zobacz, jak usprawnią one zadania związane z obsługą dokumentów!
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Stosuj techniki oszczędzające pamięć, takie jak niezależne przetwarzanie sekcji.
-2. **Co się stanie, jeśli numeracja źródeł nie będzie odpowiadać oczekiwanemu wynikowi?**
-   - Sprawdź dokładnie ustawienia formatu importu i upewnij się, że listy są poprawnie sformatowane w dokumentach źródłowych.
-3. **Czy mogę wstawić wiele zakładek jednocześnie?**
-   - Tak, przejrzyj listę nazw zakładek, aby wstawiać różne fragmenty treści.
-4. **Czy Aspose.Words można używać bezpłatnie w projektach komercyjnych?**
-   - Dostępna jest licencja próbna, ale do użytku komercyjnego bez ograniczeń wymagany jest jej zakup.
-5. **Jak rozwiązywać problemy z importowaniem list?**
-   - Sprawdź, czy wszystkie importowane węzły prawidłowo zachowują relacje nadrzędny-podrzędny.
+
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Stosuj techniki oszczędzające pamięć, takie jak niezależne przetwarzanie sekcji.
+
+**Co się stanie, jeśli numeracja źródeł nie będzie odpowiadać oczekiwanemu wynikowi?**  
+Sprawdź dokładnie ustawienia formatu importu i upewnij się, że listy są poprawnie sformatowane w dokumentach źródłowych.
+
+**Czy mogę wstawić wiele zakładek jednocześnie?**  
+Tak, przejrzyj listę nazw zakładek, aby wstawiać różne fragmenty treści.
+
+**Czy Aspose.Words można używać bezpłatnie w projektach komercyjnych?**  
+Dostępna jest licencja próbna, ale do użytku komercyjnego bez ograniczeń wymagany jest jej zakup.
+
+**Jak rozwiązywać problemy z importowaniem list?**  
+Sprawdź, czy wszystkie importowane węzły prawidłowo zachowują relacje nadrzędny-podrzędny.
 
 ## Zasoby
 - [Dokumentacja Aspose.Words](https://reference.aspose.com/words/python-net/)

@@ -165,20 +165,20 @@ Készen állsz a megoldások bevezetésére? Merülj el a miénkben [dokumentác
 
 ## GYIK szekció
 
-1. **Mi az az irányítólevél a Word dokumentumokban?**
-   - Az útvonaljegyzék nyomon követi a dokumentum jóváhagyási folyamatát azáltal, hogy rögzíti, ki ellenőrizte vagy módosította azt.
+**Mi az az irányítólevél a Word dokumentumokban?**  
+Az útvonaljegyzék nyomon követi a dokumentum jóváhagyási folyamatát azáltal, hogy rögzíti, ki ellenőrizte vagy módosította azt.
 
-2. **Hogyan biztosíthatom, hogy az ideiglenes mappa elérési útja érvényes legyen Pythonban?**
-   - Használat `os.makedirs()` -vel `exist_ok=True` könyvtárak létrehozása, ha nem léteznek, ügyelve arra, hogy a megadott elérési út mindig érvényes legyen.
+**Hogyan biztosíthatom, hogy az ideiglenes mappa elérési útja érvényes legyen Pythonban?**  
+Használat `os.makedirs()` -vel `exist_ok=True` könyvtárak létrehozása, ha nem léteznek, ügyelve arra, hogy a megadott elérési út mindig érvényes legyen.
 
-3. **Eltávolíthatom a jelszóvédelmet egy Word dokumentumból az Aspose.Words segítségével?**
-   - Igen, a dokumentum jelenlegi jelszavával történő betöltésével, majd új jelszó beállítása nélkül történő mentéssel.
+**Eltávolíthatom a jelszóvédelmet egy Word dokumentumból az Aspose.Words segítségével?**  
+Igen, a dokumentum jelenlegi jelszavával történő betöltésével, majd új jelszó beállítása nélkül történő mentéssel.
 
-4. **Milyen előnyei vannak a metafájlok tömörítésének a dokumentumokban?**
-   - A metafájlok tömörítése csökkenti a fájlméretet, ami előnyös lehet a hálózatokon keresztüli gyorsabb átvitel és a tárhelyigény csökkentése szempontjából.
+**Milyen előnyei vannak a metafájlok tömörítésének a dokumentumokban?**  
+A metafájlok tömörítése csökkenti a fájlméretet, ami előnyös lehet a hálózatokon keresztüli gyorsabb átvitel és a tárhelyigény csökkentése szempontjából.
 
-5. **Hogyan kezelhetem hatékonyan az Aspose.Words licenceit?**
-   - Rendszeresen ellenőrizze licence állapotát az Aspose portálon, és szükség szerint újítsa meg vagy frissítse a funkciókhoz való zavartalan hozzáférés fenntartása érdekében.
+**Hogyan kezelhetem hatékonyan az Aspose.Words licenceit?**  
+Rendszeresen ellenőrizze licence állapotát az Aspose portálon, és szükség szerint újítsa meg vagy frissítse a funkciókhoz való zavartalan hozzáférés fenntartása érdekében.
 
 ## Erőforrás
 

@@ -120,16 +120,20 @@ Expérimentez différentes configurations et explorez les fonctionnalités suppl
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Words ?**
-   - Une bibliothèque pour gérer les documents Word par programmation dans différents langages, dont Python.
-2. **Comment la détection UTF-8 améliore-t-elle le chargement du texte ?**
-   - Il garantit une représentation précise des caractères multilingues et spéciaux en reconnaissant les schémas de codage à longueur variable.
-3. **Puis-je utiliser Aspose.Words gratuitement ?**
-   - Oui, une version d'essai est disponible. Vous pouvez demander une licence temporaire pour explorer toutes les fonctionnalités.
-4. **Quels formats de fichiers Aspose.Words prend-il en charge ?**
-   - Outre RTF, il prend en charge DOCX, PDF, HTML et bien plus encore.
-5. **Comment résoudre les problèmes d’encodage dans mes documents ?**
-   - Vérifiez le `recognize_utf8_text` paramétrage et vérification des caractères spéciaux susceptibles d'avoir un impact sur la reconnaissance de l'encodage.
+**Qu'est-ce qu'Aspose.Words ?**  
+Une bibliothèque pour gérer les documents Word par programmation dans différents langages, dont Python.
+
+**Comment la détection UTF-8 améliore-t-elle le chargement du texte ?**  
+Il garantit une représentation précise des caractères multilingues et spéciaux en reconnaissant les schémas de codage à longueur variable.
+
+**Puis-je utiliser Aspose.Words gratuitement ?**  
+Oui, une version d'essai est disponible. Vous pouvez demander une licence temporaire pour explorer toutes les fonctionnalités.
+
+**Quels formats de fichiers Aspose.Words prend-il en charge ?**  
+Outre RTF, il prend en charge DOCX, PDF, HTML et bien plus encore.
+
+**Comment résoudre les problèmes d’encodage dans mes documents ?**  
+Vérifiez le `recognize_utf8_text` paramétrage et vérification des caractères spéciaux susceptibles d'avoir un impact sur la reconnaissance de l'encodage.
 
 ## Ressources
 - [Documentation Python d'Aspose.Words](https://reference.aspose.com/words/python-net/)

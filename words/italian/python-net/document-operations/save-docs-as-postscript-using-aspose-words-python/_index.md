@@ -138,20 +138,20 @@ I prossimi passi potrebbero riguardare l'esplorazione di altre funzionalità del
 
 ## Sezione FAQ (H2)
 
-1. **Che cos'è il formato PostScript?** 
-   Linguaggio di descrizione della pagina utilizzato nell'editoria elettronica e desktop publishing.
+**Che cos'è il formato PostScript?**  
+Linguaggio di descrizione della pagina utilizzato nell'editoria elettronica e desktop publishing.
 
-2. **Come faccio a installare Aspose.Words per Python?**
-   Utilizzo `pip install aspose-words` per configurarlo sul tuo sistema.
+**Come faccio a installare Aspose.Words per Python?**  
+Utilizzo `pip install aspose-words` per configurarlo sul tuo sistema.
 
-3. **Posso usarlo per l'elaborazione in batch?**
-   Sì, modifica lo script per gestire più file in una directory.
+**Posso usarlo per l'elaborazione in batch?**  
+Sì, modifica lo script per gestire più file in una directory.
 
-4. **Cosa sono le impostazioni di piegatura del libro?**
-   Impostazioni che preparano i documenti per la stampa su fogli di grandi dimensioni piegati in opuscoli.
+**Cosa sono le impostazioni di piegatura del libro?**  
+Impostazioni che preparano i documenti per la stampa su fogli di grandi dimensioni piegati in opuscoli.
 
-5. **Aspose.Words è gratuito?**
-   È disponibile una versione di prova; per l'uso commerciale è necessario acquistare una licenza.
+**Aspose.Words è gratuito?**  
+È disponibile una versione di prova; per l'uso commerciale è necessario acquistare una licenza.
 
 ## Risorse
 

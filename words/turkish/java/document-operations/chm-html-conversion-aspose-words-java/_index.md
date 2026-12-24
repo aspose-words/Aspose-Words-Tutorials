@@ -140,20 +140,21 @@ Artık Aspose.Words for Java kullanarak **CHM'yi HTML'ye dönüştürmek** ve t�
 Dönüştürmeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve dokümantasyon hattınızı sadeleştirin!
 
 ## SSS Bölümü
-1. **CHM ve HTML dosya formatları arasındaki fark nedir?**  
-   - CHM (Compiled HTML Help) dosyaları yardım dokümantasyonu için ikili kapsayıcılardır, HTML dosyaları ise tarayıcılar tarafından render edilen düz‑metin web sayfalarıdır.  
 
-2. **Dönüştürme sonrası kırık bağlantılarla nasıl başa çıkılır?**  
-   - `ChmLoadOptions.setOriginalFileName`'in orijinal CHM dosya adıyla eşleştiğinden emin olun; bu, bağlantı referanslarını sağlam tutar.  
+**CHM ve HTML dosya formatları arasındaki fark nedir?**  
+CHM (Compiled HTML Help) dosyaları yardım dokümantasyonu için ikili kapsayıcılardır, HTML dosyaları ise tarayıcılar tarafından render edilen düz‑metin web sayfalarıdır.  
 
-3. **Aspose.Words CHM ve HTML dışındaki dosya formatlarını da dönüştürebilir mi?**  
-   - Evet, DOCX, PDF ve daha fazlası dahil birçok formatı destekler. Tam liste için [Aspose.Words dokümantasyonuna](https://reference.aspose.com/words/java/) bakın.  
+**Dönüştürme sonrası kırık bağlantılarla nasıl başa çıkılır?**  
+`ChmLoadOptions.setOriginalFileName`'in orijinal CHM dosya adıyla eşleştiğinden emin olun; bu, bağlantı referanslarını sağlam tutar.  
 
-4. **Aspose.Words işleyebileceği belge boyutu konusunda bir sınırlama var mı?**  
-   - Kütüphane dayanıklıdır, ancak aşırı büyük dosyalar ek bellek veya sunucu‑tarafı işleme gerektirebilir.  
+**Aspose.Words CHM ve HTML dışındaki dosya formatlarını da dönüştürebilir mi?**  
+Evet, DOCX, PDF ve daha fazlası dahil birçok formatı destekler. Tam liste için [Aspose.Words dokümantasyonuna](https://reference.aspose.com/words/java/) bakın.  
 
-5. **Aspose.Words için lisans nasıl satın alınır?**  
-   - Lisans seçenekleri ve fiyatlandırma için [Aspose satın alma sayfasını](https://purchase.aspose.com/buy) ziyaret edin.
+**Aspose.Words işleyebileceği belge boyutu konusunda bir sınırlama var mı?**  
+Kütüphane dayanıklıdır, ancak aşırı büyük dosyalar ek bellek veya sunucu‑tarafı işleme gerektirebilir.  
+
+**Aspose.Words için lisans nasıl satın alınır?**  
+Lisans seçenekleri ve fiyatlandırma için [Aspose satın alma sayfasını](https://purchase.aspose.com/buy) ziyaret edin.
 
 ## Kaynaklar
 - **Dokümantasyon**: Daha fazlası için [Aspose.Words Java Referansı](https://reference.aspose.com/words/java/) adresini inceleyin

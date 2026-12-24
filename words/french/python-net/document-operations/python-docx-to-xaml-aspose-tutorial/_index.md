@@ -138,16 +138,21 @@ Nous avons exploré la conversion de fichiers Word (DOCX) en XAML à format fixe
 **Prochaines étapes :** Expérimentez en convertissant différents types de documents et voyez comment la gestion des ressources peut être personnalisée en fonction de vos besoins.
 
 ## Section FAQ
-1. **Qu'est-ce que XAML ?**
-   - XAML (Extensible Application Markup Language) est un langage déclaratif basé sur XML utilisé pour initialiser des valeurs et des objets structurés dans les applications .NET.
-2. **Aspose.Words peut-il gérer efficacement des documents volumineux ?**
-   - Oui, Aspose.Words est conçu pour gérer des documents de grande taille avec des performances optimisées.
-3. **Comment résoudre les erreurs de chemin lors de la conversion ?**
-   - Assurez-vous que tous les chemins spécifiés sont corrects et accessibles sur votre système.
-4. **Existe-t-il une limite au nombre de ressources gérées par le rappel ?**
-   - Le rappel peut gérer plusieurs ressources, mais garantit un espace disque suffisant pour le stockage des ressources.
-5. **Quels sont les problèmes courants lors de l’enregistrement de documents au format XAML ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des autorisations insuffisantes ; vérifiez-les toujours avant d'exécuter votre script.
+
+**Qu'est-ce que XAML ?**  
+XAML (Extensible Application Markup Language) est un langage déclaratif basé sur XML utilisé pour initialiser des valeurs et des objets structurés dans les applications .NET.
+
+**Aspose.Words peut-il gérer efficacement des documents volumineux ?**  
+Oui, Aspose.Words est conçu pour gérer des documents de grande taille avec des performances optimisées.
+
+**Comment résoudre les erreurs de chemin lors de la conversion ?**  
+Assurez-vous que tous les chemins spécifiés sont corrects et accessibles sur votre système.
+
+**Existe-t-il une limite au nombre de ressources gérées par le rappel ?**  
+Le rappel peut gérer plusieurs ressources, mais garantit un espace disque suffisant pour le stockage des ressources.
+
+**Quels sont les problèmes courants lors de l’enregistrement de documents au format XAML ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des autorisations insuffisantes ; vérifiez-les toujours avant d'exécuter votre script.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/words/python-net/)

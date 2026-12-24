@@ -172,20 +172,20 @@ Vid det här laget borde du vara utrustad för att konfigurera en Aspose.Words-l
 
 ## FAQ-sektion
 
-1. **Hur länge är ett tillfälligt körkort giltigt?**
-   - Tillfälliga körkort är vanligtvis giltiga i 30 dagar, vilket ger dig gott om tid för testning.
-   
-2. **Kan jag växla mellan fil- och strömlicensieringsmetoder?**
-   - Ja, båda metoderna är utbytbara beroende på din applikations behov.
+**Hur länge är ett tillfälligt körkort giltigt?**  
+Tillfälliga körkort är vanligtvis giltiga i 30 dagar, vilket ger dig gott om tid för testning.
 
-3. **Vad händer om licensen inte är korrekt inställd?**
-   - Du kommer att stöta på begränsningar i funktionaliteten tills en giltig licens har tillämpats.
+**Kan jag växla mellan fil- och strömlicensieringsmetoder?**  
+Ja, båda metoderna är utbytbara beroende på din applikations behov.
 
-4. **Är Aspose.Words tillgängligt för andra programmeringsspråk?**
-   - Ja, Aspose tillhandahåller bibliotek för flera språk, inklusive .NET, Java och mer.
+**Vad händer om licensen inte är korrekt inställd?**  
+Du kommer att stöta på begränsningar i funktionaliteten tills en giltig licens har tillämpats.
 
-5. **Hur köper jag en fullständig licens?**
-   - Besök [Aspose köpsida](https://purchase.aspose.com/buy) för att utforska alternativ och erhålla din licens.
+**Är Aspose.Words tillgängligt för andra programmeringsspråk?**  
+Ja, Aspose tillhandahåller bibliotek för flera språk, inklusive .NET, Java och mer.
+
+**Hur köper jag en fullständig licens?**  
+Besök [Aspose köpsida](https://purchase.aspose.com/buy) för att utforska alternativ och erhålla din licens.
 
 ## Resurser
 

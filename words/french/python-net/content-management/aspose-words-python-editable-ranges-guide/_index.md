@@ -143,16 +143,20 @@ Explorez des fonctionnalités plus avancées d'Aspose.Words ou intégrez cette f
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une plage modifiable ?**
-   - Une plage modifiable permet de modifier des sections spécifiques d'un document protégé.
-2. **Puis-je créer plusieurs plages imbriquées ?**
-   - Oui, Aspose.Words prend en charge l'imbrication de plages pour des scénarios d'édition complexes.
-3. **Comment gérer les exceptions dans les plages modifiables ?**
-   - Utilisez les mécanismes de gestion des exceptions de Python pour gérer les structures incorrectes.
-4. **Quelles sont les options de licence pour Aspose.Words ?**
-   - Les options incluent des essais gratuits, des licences temporaires et des licences d'achat complètes.
-5. **Y a-t-il des impacts sur les performances lors de l’utilisation de plages modifiables ?**
-   - Les performances sont généralement efficaces, mais surveillez toujours l'utilisation des ressources dans les documents volumineux.
+**Qu'est-ce qu'une plage modifiable ?**  
+Une plage modifiable permet de modifier des sections spécifiques d'un document protégé.
+
+**Puis-je créer plusieurs plages imbriquées ?**  
+Oui, Aspose.Words prend en charge l'imbrication de plages pour des scénarios d'édition complexes.
+
+**Comment gérer les exceptions dans les plages modifiables ?**  
+Utilisez les mécanismes de gestion des exceptions de Python pour gérer les structures incorrectes.
+
+**Quelles sont les options de licence pour Aspose.Words ?**  
+Les options incluent des essais gratuits, des licences temporaires et des licences d'achat complètes.
+
+**Y a-t-il des impacts sur les performances lors de l’utilisation de plages modifiables ?**  
+Les performances sont généralement efficaces, mais surveillez toujours l'utilisation des ressources dans les documents volumineux.
 
 ## Ressources
 

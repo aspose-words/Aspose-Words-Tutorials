@@ -135,11 +135,21 @@ Podczas pracy z dużymi dokumentami programu Word:
 Masz teraz narzędzia do efektywnego manipulowania tabelami Worda za pomocą Aspose.Words for Python. Te techniki usprawniają zadania edycji dokumentów, od usuwania niepotrzebnych danych i dodawania nowych kolumn po wyodrębnianie tekstu. Rozważ zbadanie innych funkcji manipulowania tabelami lub zintegrowanie tej funkcjonalności z większymi aplikacjami, które automatyzują generowanie i przetwarzanie raportów.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Words dla języka Python?** Potężna biblioteka umożliwiająca automatyzację tworzenia i edycji dokumentów Word, w tym zarządzania tabelami.
-2. **Jak wydajnie obsługiwać duże dokumenty za pomocą Aspose.Words?** Przeczytaj z [Dokumentacja Aspose](https://reference.aspose.com/words/python-net/) na temat technik optymalizacji wydajności.
-3. **Czy mogę modyfikować tabele w wielu sekcjach dokumentu Word?** Tak, powtórz każdą tabelę, używając `doc.tables` i zastosuj podobną logikę, jak pokazano powyżej.
-4. **Co zrobić, jeśli podczas usuwania kolumn wystąpią błędy?** Sprawdź, czy indeksowanie zaczyna się od zera przy odwoływaniu się do kolumn i upewnij się, że określony indeks istnieje w tabeli.
-5. **Jak rozpocząć korzystanie z Aspose.Words, jeśli mój dokument jest chroniony hasłem?** Używać `doc.password` aby odblokować dokument przed wprowadzeniem zmian.
+
+**Czym jest Aspose.Words dla języka Python?**  
+Potężna biblioteka umożliwiająca automatyzację tworzenia i edycji dokumentów Word, w tym zarządzania tabelami.
+
+**Jak wydajnie obsługiwać duże dokumenty za pomocą Aspose.Words?**  
+Przeczytaj z [Dokumentacja Aspose](https://reference.aspose.com/words/python-net/) na temat technik optymalizacji wydajności.
+
+**Czy mogę modyfikować tabele w wielu sekcjach dokumentu Word?**  
+Tak, powtórz każdą tabelę, używając `doc.tables` i zastosuj podobną logikę, jak pokazano powyżej.
+
+**Co zrobić, jeśli podczas usuwania kolumn wystąpią błędy?**  
+Sprawdź, czy indeksowanie zaczyna się od zera przy odwoływaniu się do kolumn i upewnij się, że określony indeks istnieje w tabeli.
+
+**Jak rozpocząć korzystanie z Aspose.Words, jeśli mój dokument jest chroniony hasłem?**  
+Używać `doc.password` aby odblokować dokument przed wprowadzeniem zmian.
 
 ## Zasoby
 Dalsze informacje znajdziesz w następujących zasobach:

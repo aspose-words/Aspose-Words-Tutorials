@@ -203,20 +203,20 @@ Sie haben nun erfahren, wie Sie Aspose.Words für Java für erweiterte Serienbri
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Words für Java?**
-   - Es handelt sich um eine Bibliothek, die umfangreiche Funktionen zur Dokumentverarbeitung in Java bereitstellt, darunter auch Serienbriefvorgänge.
-   
-2. **Wie kann ich HTML in ein Serienbrieffeld einfügen?**
-   - Verwenden Sie die `IFieldMergingCallback` Schnittstelle zur Handhabung des benutzerdefinierten HTML-Einfügens während des Serienbriefprozesses.
+**Was ist Aspose.Words für Java?**  
+Es handelt sich um eine Bibliothek, die umfangreiche Funktionen zur Dokumentverarbeitung in Java bereitstellt, darunter auch Serienbriefvorgänge.
 
-3. **Kann ich Aspose.Words kostenlos nutzen?**
-   - Ja, Sie können zu Evaluierungszwecken mit einer kostenlosen Testlizenz beginnen.
+**Wie kann ich HTML in ein Serienbrieffeld einfügen?**  
+Verwenden Sie die `IFieldMergingCallback` Schnittstelle zur Handhabung des benutzerdefinierten HTML-Einfügens während des Serienbriefprozesses.
 
-4. **Wie füge ich ein Bild von einer URL in mein Dokument ein?**
-   - Verwenden Sie die `execute` Methode der `MailMerge` Klasse, die die Bildbytes bereitstellt, die aus einem Stream abgerufen wurden, der der URL entspricht.
+**Kann ich Aspose.Words kostenlos nutzen?**  
+Ja, Sie können zu Evaluierungszwecken mit einer kostenlosen Testlizenz beginnen.
 
-5. **Welche Leistungsaspekte gibt es bei der Verwendung von Aspose.Words?**
-   - Verwalten Sie Dokumentgröße und Datenladen effektiv und verarbeiten Sie Streams effizient für optimale Leistung.
+**Wie füge ich ein Bild von einer URL in mein Dokument ein?**  
+Verwenden Sie die `execute` Methode der `MailMerge` Klasse, die die Bildbytes bereitstellt, die aus einem Stream abgerufen wurden, der der URL entspricht.
+
+**Welche Leistungsaspekte gibt es bei der Verwendung von Aspose.Words?**  
+Verwalten Sie Dokumentgröße und Datenladen effektiv und verarbeiten Sie Streams effizient für optimale Leistung.
 
 ## Ressourcen
 

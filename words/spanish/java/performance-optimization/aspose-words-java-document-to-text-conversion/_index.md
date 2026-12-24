@@ -135,20 +135,20 @@ Explore más funciones que ofrece Aspose.Words o intente integrar esta solución
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de manejar documentos grandes con Aspose.Words?**
-   - Considere prácticas que hagan un uso eficiente de la memoria y utilice subprocesos múltiples para el procesamiento por lotes.
+**¿Cuál es la mejor manera de manejar documentos grandes con Aspose.Words?**  
+Considere prácticas que hagan un uso eficiente de la memoria y utilice subprocesos múltiples para el procesamiento por lotes.
 
-2. **¿Puedo extraer texto de documentos protegidos con contraseña?**
-   - Sí, puedes cargar documentos con contraseñas usando `LoadOptions`.
+**¿Puedo extraer texto de documentos protegidos con contraseña?**  
+Sí, puedes cargar documentos con contraseñas usando `LoadOptions`.
 
-3. **¿Cómo puedo reemplazar otros elementos de formato además de las tabulaciones?**
-   - Amplíe el patrón de visitante para manejar tipos de nodos adicionales según sea necesario.
+**¿Cómo puedo reemplazar otros elementos de formato además de las tabulaciones?**  
+Amplíe el patrón de visitante para manejar tipos de nodos adicionales según sea necesario.
 
-4. **¿Cuáles son algunas bibliotecas alternativas para el procesamiento de documentos en Java?**
-   - Bibliotecas como Apache POI e iText ofrecen funcionalidades similares pero es posible que no admitan todas las características de Aspose.Words.
+**¿Cuáles son algunas bibliotecas alternativas para el procesamiento de documentos en Java?**  
+Bibliotecas como Apache POI e iText ofrecen funcionalidades similares pero es posible que no admitan todas las características de Aspose.Words.
 
-5. **¿Cómo puedo aportar comentarios o sugerencias para Aspose.Words?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/words/10) para compartir sus conocimientos y conectarse con otros usuarios.
+**¿Cómo puedo aportar comentarios o sugerencias para Aspose.Words?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/words/10) para compartir sus conocimientos y conectarse con otros usuarios.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/words/java/)

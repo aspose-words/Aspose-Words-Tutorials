@@ -110,16 +110,21 @@ Az Aspose.Words for Python integrálása az alkalmazásba robusztus dokumentumfe
 - Fedezze fel a webszolgáltatásokkal való integrációt a fokozott automatizálás érdekében.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a nem támogatott MIME típusokat?**
-   - Kivételkezeléssel kezelheti azokat az eseteket, amikor egy MIME-típus nem konvertálható.
-2. **Az Aspose.Words feldolgozhatja a titkosított dokumentumokat?**
-   - Igen, a beépített titkosítási funkciók segítségével képes felismerni és kezelni a titkosított fájlokat.
-3. **Támogatott a képek kötegelt feldolgozása a Word dokumentumokban?**
-   - A képek kinyerése és mentése egyszerű; a kötegek hatékony kezelése érdekében ismételheti a dokumentum alakzatait.
-4. **Milyen gyakori problémák merülhetnek fel a MIME-típusok elemzésekor?**
-   - Gondoskodjon a nem támogatott vagy felismeretlen tartalomtípusok kivételeinek szabályos kezeléséről.
-5. **Hogyan javíthatom a teljesítményt nagy adathalmazok esetén?**
-   - Használja ki az aszinkron feldolgozást és optimalizálja az erőforrás-felhasználást a dokumentumok részleges feldolgozásával.
+
+**Hogyan kezelhetem a nem támogatott MIME típusokat?**  
+Kivételkezeléssel kezelheti azokat az eseteket, amikor egy MIME-típus nem konvertálható.
+
+**Az Aspose.Words feldolgozhatja a titkosított dokumentumokat?**  
+Igen, a beépített titkosítási funkciók segítségével képes felismerni és kezelni a titkosított fájlokat.
+
+**Támogatott a képek kötegelt feldolgozása a Word dokumentumokban?**  
+A képek kinyerése és mentése egyszerű; a kötegek hatékony kezelése érdekében ismételheti a dokumentum alakzatait.
+
+**Milyen gyakori problémák merülhetnek fel a MIME-típusok elemzésekor?**  
+Gondoskodjon a nem támogatott vagy felismeretlen tartalomtípusok kivételeinek szabályos kezeléséről.
+
+**Hogyan javíthatom a teljesítményt nagy adathalmazok esetén?**  
+Használja ki az aszinkron feldolgozást és optimalizálja az erőforrás-felhasználást a dokumentumok részleges feldolgozásával.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Words Python dokumentáció](https://reference.aspose.com/words/python-net/)

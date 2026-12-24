@@ -139,19 +139,19 @@ Seguindo este guia, você aprendeu a iterar e modificar bordas de documentos usa
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o estilo de linha padrão para bordas?**
+**Qual é o estilo de linha padrão para bordas?**  
 O estilo de linha padrão é `LineStyle.NONE`.
 
-2. **Como posso alterar a cor de todas as bordas de um documento?**
+**Como posso alterar a cor de todas as bordas de um documento?**  
 Itere sobre as bordas de cada parágrafo e use `border.setColor()` para definir a cor desejada.
 
-3. **É possível remover apenas bordas específicas (por exemplo, esquerda ou direita) dos parágrafos?**
+**É possível remover apenas bordas específicas (por exemplo, esquerda ou direita) dos parágrafos?**  
 Sim, acesse fronteiras individuais usando métodos como `getLeftBorder()` antes de aplicar as alterações.
 
-4. **E se o documento não for salvo corretamente após as modificações nas bordas?**
+**E se o documento não for salvo corretamente após as modificações nas bordas?**  
 Verifique se o caminho do diretório de saída está correto e se você tem permissões de gravação para ele.
 
-5. **Posso usar o Aspose.Words sem licença para fins comerciais?**
+**Posso usar o Aspose.Words sem licença para fins comerciais?**  
 Para uso comercial, é necessário adquirir uma licença completa para evitar limitações de teste.
 
 ## Recursos

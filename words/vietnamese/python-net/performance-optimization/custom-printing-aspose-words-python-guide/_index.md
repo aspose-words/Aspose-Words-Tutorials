@@ -126,16 +126,20 @@ Triển khai giải pháp in ấn tùy chỉnh vào dự án tiếp theo của b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các kích cỡ giấy khác nhau như thế nào?**
-   Sử dụng `printer_settings.paper_size` để xác định kích thước cụ thể như A4 hoặc Letter.
-2. **Tôi chỉ có thể in một số trang nhất định của tài liệu được không?**
-   Vâng, thiết lập `PrintRange.SOME_PAGES` và chỉ định số trang với `from_page` Và `to_page`.
-3. **Nếu máy in của tôi không hỗ trợ hướng đã chọn thì sao?**
-   Kiểm tra khả năng của máy in và điều chỉnh cài đặt cho phù hợp.
-4. **Có cách nào để xem trước khi in không?**
-   Có, hãy sử dụng tính năng xem trước khi in của Aspose.Words để xem lại bố cục tài liệu.
-5. **Làm thế nào để khắc phục những lỗi thường gặp?**
-   Xác minh tất cả cấu hình và đảm bảo khả năng tương thích với trình điều khiển máy in đã cài đặt.
+**Tôi phải xử lý các kích cỡ giấy khác nhau như thế nào?**  
+Sử dụng `printer_settings.paper_size` để xác định kích thước cụ thể như A4 hoặc Letter.
+
+**Tôi chỉ có thể in một số trang nhất định của tài liệu được không?**  
+Vâng, thiết lập `PrintRange.SOME_PAGES` và chỉ định số trang với `from_page` Và `to_page`.
+
+**Nếu máy in của tôi không hỗ trợ hướng đã chọn thì sao?**  
+Kiểm tra khả năng của máy in và điều chỉnh cài đặt cho phù hợp.
+
+**Có cách nào để xem trước khi in không?**  
+Có, hãy sử dụng tính năng xem trước khi in của Aspose.Words để xem lại bố cục tài liệu.
+
+**Làm thế nào để khắc phục những lỗi thường gặp?**  
+Xác minh tất cả cấu hình và đảm bảo khả năng tương thích với trình điều khiển máy in đã cài đặt.
 
 ## Tài nguyên
 - [Tài liệu Python Aspose.Words](https://reference.aspose.com/words/python-net/)

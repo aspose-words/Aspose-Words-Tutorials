@@ -134,9 +134,12 @@ Menguasai penyisipan, penghapusan, dan pengelolaan bookmark menggunakan Aspose.W
 - Jelajahi integrasi Aspose.Words ke dalam aplikasi yang lebih besar untuk alur kerja dokumen otomatis.
 **Ajakan Bertindak:** Terapkan teknik ini dalam proyek Anda berikutnya untuk merasakan manfaatnya secara langsung!
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Words untuk Python?**
-   - Instal menggunakan `pip install aspose-words`.
-2. **Bisakah penanda buku digunakan dengan format dokumen lain?**
-   - Ya, Aspose.Words mendukung berbagai format termasuk DOCX dan PDF.
-3. **Apa saja batasan penanda kolom tabel?**
-   - Mereka hanya dapat digunakan dalam tabel yang memiliki baris dan kolom yang ditetapkan dengan jelas.
+
+**Bagaimana cara menginstal Aspose.Words untuk Python?**  
+Instal menggunakan `pip install aspose-words`.
+
+**Bisakah penanda buku digunakan dengan format dokumen lain?**  
+Ya, Aspose.Words mendukung berbagai format termasuk DOCX dan PDF.
+
+**Apa saja batasan penanda kolom tabel?**  
+Mereka hanya dapat digunakan dalam tabel yang memiliki baris dan kolom yang ditetapkan dengan jelas.

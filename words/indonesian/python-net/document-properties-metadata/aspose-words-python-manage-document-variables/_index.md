@@ -140,16 +140,20 @@ Mengapa tidak mencoba menerapkan solusi ini hari ini dan melihat perbedaan dalam
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Words?**
-   - Pustaka untuk membuat, memodifikasi, dan mengonversi dokumen tanpa memerlukan Microsoft Word.
-2. **Bagaimana cara memulai dengan variabel dokumen?**
-   - Instal Aspose.Words melalui pip, buat objek Dokumen, dan gunakan `variables` koleksi untuk mengelola data Anda.
-3. **Bisakah saya menghapus variabel tertentu dari sebuah dokumen?**
-   - Ya, dengan menggunakan nama atau indeksnya dalam koleksi variabel.
-4. **Apa saja kegunaan praktis untuk variabel dokumen?**
-   - Templat yang dapat disesuaikan, pembuatan laporan otomatis, dan penyisipan konten dinamis.
-5. **Bagaimana cara mengoptimalkan kinerja saat menangani dokumen besar?**
-   - Gunakan praktik manajemen sumber daya yang efisien dan pemrosesan batch jika berlaku.
+**Apa itu Aspose.Words?**  
+Pustaka untuk membuat, memodifikasi, dan mengonversi dokumen tanpa memerlukan Microsoft Word.
+
+**Bagaimana cara memulai dengan variabel dokumen?**  
+Instal Aspose.Words melalui pip, buat objek Dokumen, dan gunakan `variables` koleksi untuk mengelola data Anda.
+
+**Bisakah saya menghapus variabel tertentu dari sebuah dokumen?**  
+Ya, dengan menggunakan nama atau indeksnya dalam koleksi variabel.
+
+**Apa saja kegunaan praktis untuk variabel dokumen?**  
+Templat yang dapat disesuaikan, pembuatan laporan otomatis, dan penyisipan konten dinamis.
+
+**Bagaimana cara mengoptimalkan kinerja saat menangani dokumen besar?**  
+Gunakan praktik manajemen sumber daya yang efisien dan pemrosesan batch jika berlaku.
 
 ## Sumber daya
 

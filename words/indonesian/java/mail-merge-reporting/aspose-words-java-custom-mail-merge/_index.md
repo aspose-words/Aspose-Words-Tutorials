@@ -249,7 +249,8 @@ Siap membuat dokumen canggih? Mulailah dengan mengintegrasikan Aspose.Words ke d
 
 ## Bagian FAQ
 
-1. **Apa sumber data gabungan surat kustom?**
-   - Ini adalah implementasi dari `IMailMergeDataSource` memungkinkan Anda menggunakan objek Java kustom untuk gabungan surat di Aspose.Words.
-2. **Bagaimana cara menangani struktur data bersarang dalam gabungan surat?**
-   - Gunakan `getChildDataSource` metode di kelas sumber data Anda untuk mengelola hubungan hierarkis secara efektif.
+**Apa sumber data gabungan surat kustom?**  
+Ini adalah implementasi dari `IMailMergeDataSource` memungkinkan Anda menggunakan objek Java kustom untuk gabungan surat di Aspose.Words.
+
+**Bagaimana cara menangani struktur data bersarang dalam gabungan surat?**  
+Gunakan `getChildDataSource` metode di kelas sumber data Anda untuk mengelola hubungan hierarkis secara efektif.

@@ -131,16 +131,20 @@ Implement the custom printing solution in your next project and witness a transf
 
 ## FAQ Section
 
-1. **How do I handle different paper sizes?**
-   Use `printer_settings.paper_size` to define specific sizes like A4 or Letter.
-2. **Can I print only certain pages of a document?**
-   Yes, set the `PrintRange.SOME_PAGES` and specify page numbers with `from_page` and `to_page`.
-3. **What if my printer doesn't support the chosen orientation?**
-   Check your printer's capabilities and adjust settings accordingly.
-4. **Is there a way to preview before printing?**
-   Yes, use Aspose.Words' print preview features to review document layout.
-5. **How do I troubleshoot common errors?**
-   Verify all configurations and ensure compatibility with the installed printer drivers.
+**How do I handle different paper sizes?**  
+Use `printer_settings.paper_size` to define specific sizes like A4 or Letter.
+
+**Can I print only certain pages of a document?**  
+Yes, set the `PrintRange.SOME_PAGES` and specify page numbers with `from_page` and `to_page`.
+
+**What if my printer doesn't support the chosen orientation?**  
+Check your printer's capabilities and adjust settings accordingly.
+
+**Is there a way to preview before printing?**  
+Yes, use Aspose.Words' print preview features to review document layout.
+
+**How do I troubleshoot common errors?**  
+Verify all configurations and ensure compatibility with the installed printer drivers.
 
 ## Resources
 - [Aspose.Words Python Documentation](https://reference.aspose.com/words/python-net/)

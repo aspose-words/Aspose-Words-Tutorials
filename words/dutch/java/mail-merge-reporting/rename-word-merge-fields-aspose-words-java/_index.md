@@ -189,20 +189,20 @@ Het hernoemen van samenvoegvelden in Word-documenten met Aspose.Words voor Java 
 
 ## FAQ-sectie
 
-1. **Welke versies van Java zijn compatibel met Aspose.Words?**
-   - JDK 8 of hoger wordt aanbevolen.
-   
-2. **Kan ik velden in een bestaand Word-document hernoemen?**
-   - Ja, u kunt de onderstaande stappen gebruiken om een bestaand document te laden en te wijzigen.
+**Welke versies van Java zijn compatibel met Aspose.Words?**  
+JDK 8 of hoger wordt aanbevolen.
 
-3. **Hoe verwerk ik grote documenten efficiënt?**
-   - Optimaliseer de prestaties door het aantal knooppunten te minimaliseren en geheugenefficiënte opties te gebruiken.
+**Kan ik velden in een bestaand Word-document hernoemen?**  
+Ja, u kunt de onderstaande stappen gebruiken om een bestaand document te laden en te wijzigen.
 
-4. **Waar kan ik meer informatie over Aspose.Words vinden?**
-   - Bezoek [Aspose's documentatie](https://reference.aspose.com/words/java/) voor uitgebreide handleidingen en voorbeelden.
+**Hoe verwerk ik grote documenten efficiënt?**  
+Optimaliseer de prestaties door het aantal knooppunten te minimaliseren en geheugenefficiënte opties te gebruiken.
 
-5. **Wat als ik fouten tegenkom tijdens de implementatie?**
-   - Bekijk de officiële forums op [Aspose-ondersteuning](https://forum.aspose.com/c/words/10) of raadpleeg de tips voor probleemoplossing in deze handleiding.
+**Waar kan ik meer informatie over Aspose.Words vinden?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/words/java/) voor uitgebreide handleidingen en voorbeelden.
+
+**Wat als ik fouten tegenkom tijdens de implementatie?**  
+Bekijk de officiële forums op [Aspose-ondersteuning](https://forum.aspose.com/c/words/10) of raadpleeg de tips voor probleemoplossing in deze handleiding.
 
 ## Bronnen
 

@@ -161,16 +161,20 @@ doc.save('YOUR_OUTPUT_DIRECTORY/BorderCollection.get_borders_enumerator.docx')
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Words for Python？**
-   - 一個用於在 Python 應用程式中管理 Word 文件的強大的庫。
-2. **如何安裝 Aspose.Words for Python？**
-   - 使用 `pip install aspose-words` 將其添加到您的環境中。
-3. **我只能自訂現有文件的邊框嗎？**
-   - 是的，您也可以從頭開始建立具有自訂邊框的新文件。
-4. **自訂後沒有出現邊框怎麼辦？**
-   - 仔細檢查您的樣式和顏色設定；確保它們在循環內正確應用。
-5. **使用 Aspose.Words for Python 是否需要付費？**
-   - 您可以從免費試用開始，但超出該期限的長期使用則需要許可證。
+**什麼是 Aspose.Words for Python？**  
+一個用於在 Python 應用程式中管理 Word 文件的強大的庫。
+
+**如何安裝 Aspose.Words for Python？**  
+使用 `pip install aspose-words` 將其添加到您的環境中。
+
+**我只能自訂現有文件的邊框嗎？**  
+是的，您也可以從頭開始建立具有自訂邊框的新文件。
+
+**自訂後沒有出現邊框怎麼辦？**  
+仔細檢查您的樣式和顏色設定；確保它們在循環內正確應用。
+
+**使用 Aspose.Words for Python 是否需要付費？**  
+您可以從免費試用開始，但超出該期限的長期使用則需要許可證。
 
 ## 資源
 - **文件**： [Aspose.Words for Python](https://reference.aspose.com/words/python-net/)

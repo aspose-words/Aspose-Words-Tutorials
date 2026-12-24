@@ -143,16 +143,20 @@ Fedezze fel az Aspose.Words fejlettebb funkcióit, vagy integrálja ezt a funkci
 
 ## GYIK szekció
 
-1. **Mi az a szerkeszthető tartomány?**
-   - A szerkeszthető tartomány lehetővé teszi a védett dokumentumon belüli meghatározott szakaszok szerkesztését.
-2. **Létrehozhatok több egymásba ágyazott tartományt?**
-   - Igen, az Aspose.Words támogatja a tartományok beágyazását összetett szerkesztési forgatókönyvekhez.
-3. **Hogyan kezeljem a kivételeket a szerkeszthető tartományokban?**
-   - Használja a Python kivételkezelési mechanizmusait a helytelen struktúrák kezelésére.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Words-höz?**
-   - A lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek és a teljes vásárlási licencek.
-5. **Vannak-e teljesítménybeli változások a szerkeszthető tartományok használatakor?**
-   - A teljesítmény általában hatékony, de nagy dokumentumok esetén mindig figyelje az erőforrás-felhasználást.
+**Mi az a szerkeszthető tartomány?**  
+A szerkeszthető tartomány lehetővé teszi a védett dokumentumon belüli meghatározott szakaszok szerkesztését.
+
+**Létrehozhatok több egymásba ágyazott tartományt?**  
+Igen, az Aspose.Words támogatja a tartományok beágyazását összetett szerkesztési forgatókönyvekhez.
+
+**Hogyan kezeljem a kivételeket a szerkeszthető tartományokban?**  
+Használja a Python kivételkezelési mechanizmusait a helytelen struktúrák kezelésére.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Words-höz?**  
+A lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek és a teljes vásárlási licencek.
+
+**Vannak-e teljesítménybeli változások a szerkeszthető tartományok használatakor?**  
+A teljesítmény általában hatékony, de nagy dokumentumok esetén mindig figyelje az erőforrás-felhasználást.
 
 ## Erőforrás
 

@@ -174,16 +174,20 @@ További kutatáshoz érdemes lehet mélyebben beleásni az Aspose.Words egyéb 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words Pythonhoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi a Word dokumentumok különféle formátumú kezelését Python használatával.
-2. **Hogyan szerezhetek licencet az Aspose.Words-höz?**
-   - Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) vásárlásához vagy ideiglenes engedély beszerzéséhez [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-3. **Ez a folyamat képes kezelni az összes típusú digitális aláírást?**
-   - Kezeli a DOCX fájlokban található szabványos digitális aláírásokat; bizonyos formátumok további lépéseket igényelhetnek.
-4. **Mi van, ha hibákat tapasztalok az aláírás betöltése során?**
-   - Győződjön meg arról, hogy a dokumentum elérési útja helyes, és hogy a fájl érvényes digitális aláírásokat tartalmaz.
-5. **Hol találok további forrásokat az Aspose.Words for Python témában?**
-   - Fizetés [Aspose dokumentáció](https://reference.aspose.com/words/python-net/) vagy látogassa meg a fórumaikat támogatásért.
+**Mi az Aspose.Words Pythonhoz?**  
+Egy olyan könyvtár, amely lehetővé teszi a Word dokumentumok különféle formátumú kezelését Python használatával.
+
+**Hogyan szerezhetek licencet az Aspose.Words-höz?**  
+Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) vásárlásához vagy ideiglenes engedély beszerzéséhez [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
+
+**Ez a folyamat képes kezelni az összes típusú digitális aláírást?**  
+Kezeli a DOCX fájlokban található szabványos digitális aláírásokat; bizonyos formátumok további lépéseket igényelhetnek.
+
+**Mi van, ha hibákat tapasztalok az aláírás betöltése során?**  
+Győződjön meg arról, hogy a dokumentum elérési útja helyes, és hogy a fájl érvényes digitális aláírásokat tartalmaz.
+
+**Hol találok további forrásokat az Aspose.Words for Python témában?**  
+Fizetés [Aspose dokumentáció](https://reference.aspose.com/words/python-net/) vagy látogassa meg a fórumaikat támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: https://reference.aspose.com/words/python-net/

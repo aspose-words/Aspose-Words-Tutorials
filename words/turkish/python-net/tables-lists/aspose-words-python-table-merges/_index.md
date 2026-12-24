@@ -191,20 +191,20 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Kapsamlı kaynaklar
 
 ## SSS Bölümü
 
-1. **Aspose.Words'de dikey hücre birleştirme nedir?**
-   - Dikey hücre birleştirme, bir sütundaki birden fazla satırı birleştirerek, bu satırlar arasında tek bir büyük hücre oluşturur.
+**Aspose.Words'de dikey hücre birleştirme nedir?**  
+Dikey hücre birleştirme, bir sütundaki birden fazla satırı birleştirerek, bu satırlar arasında tek bir büyük hücre oluşturur.
 
-2. **Aspose.Words kullanarak Python'da tablo hücreleri için dolguyu nasıl ayarlarım?**
-   - Kullanmak `builder.cell_format.set_paddings(left, top, right, bottom)` dolguları noktalar halinde belirtmek için.
+**Aspose.Words kullanarak Python'da tablo hücreleri için dolguyu nasıl ayarlarım?**  
+Kullanmak `builder.cell_format.set_paddings(left, top, right, bottom)` dolguları noktalar halinde belirtmek için.
 
-3. **Aynı anda hem yatay hem dikey olarak birleştirme yapabilir miyim?**
-   - Evet, yatay ve dikey birleştirmeler için uygun hücre biçimi özelliklerini sırayla ayarlayarak.
+**Aynı anda hem yatay hem dikey olarak birleştirme yapabilir miyim?**  
+Evet, yatay ve dikey birleştirmeler için uygun hücre biçimi özelliklerini sırayla ayarlayarak.
 
-4. **Tablo birleştirmede karşılaşılan yaygın sorunlar nelerdir?**
-   - Uygun satır ve hücre sonlandırmalarını sağlayın (`end_row()`, `end_table()`) beklenmeyen davranışlardan kaçınmak için.
+**Tablo birleştirmede karşılaşılan yaygın sorunlar nelerdir?**  
+Uygun satır ve hücre sonlandırmalarını sağlayın (`end_row()`, `end_table()`) beklenmeyen davranışlardan kaçınmak için.
 
-5. **Büyük belgeleri işlerken performansı nasıl optimize edebilirim?**
-   - Uygulamanızı profilleyin, verimli veri işleme tekniklerini kullanın ve gereksiz işlemleri en aza indirin.
+**Büyük belgeleri işlerken performansı nasıl optimize edebilirim?**  
+Uygulamanızı profilleyin, verimli veri işleme tekniklerini kullanın ve gereksiz işlemleri en aza indirin.
 
 ## Kaynaklar
 - [Aspose.Words Belgeleri](https://reference.aspose.com/words/python-net/)

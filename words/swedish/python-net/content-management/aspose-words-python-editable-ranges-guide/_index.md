@@ -143,16 +143,20 @@ Utforska mer avancerade funktioner i Aspose.Words eller integrera den här funkt
 
 ## FAQ-sektion
 
-1. **Vad är ett redigerbart intervall?**
-   - Ett redigerbart område gör det möjligt att redigera specifika avsnitt i ett skyddat dokument.
-2. **Kan jag skapa flera kapslade områden?**
-   - Ja, Aspose.Words stöder kapsling av intervall för komplexa redigeringsscenarier.
-3. **Hur hanterar jag undantag i redigerbara områden?**
-   - Använd Pythons undantagshanteringsmekanismer för att hantera felaktiga strukturer.
-4. **Vilka licensalternativ finns det för Aspose.Words?**
-   - Alternativen inkluderar gratis provperioder, tillfälliga licenser och fullständiga köplicenser.
-5. **Finns det några prestandapåverkan när man använder redigerbara intervall?**
-   - Prestandan är generellt sett effektiv, men övervaka alltid resursanvändningen i stora dokument.
+**Vad är ett redigerbart intervall?**  
+Ett redigerbart område gör det möjligt att redigera specifika avsnitt i ett skyddat dokument.
+
+**Kan jag skapa flera kapslade områden?**  
+Ja, Aspose.Words stöder kapsling av intervall för komplexa redigeringsscenarier.
+
+**Hur hanterar jag undantag i redigerbara områden?**  
+Använd Pythons undantagshanteringsmekanismer för att hantera felaktiga strukturer.
+
+**Vilka licensalternativ finns det för Aspose.Words?**  
+Alternativen inkluderar gratis provperioder, tillfälliga licenser och fullständiga köplicenser.
+
+**Finns det några prestandapåverkan när man använder redigerbara intervall?**  
+Prestandan är generellt sett effektiv, men övervaka alltid resursanvändningen i stora dokument.
 
 ## Resurser
 

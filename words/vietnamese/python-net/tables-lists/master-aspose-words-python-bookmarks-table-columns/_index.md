@@ -134,9 +134,12 @@ Việc thành thạo việc chèn, xóa và quản lý dấu trang bằng Aspose
 - Khám phá việc tích hợp Aspose.Words vào các ứng dụng lớn hơn để tự động hóa quy trình làm việc tài liệu.
 **Kêu gọi hành động:** Hãy áp dụng những kỹ thuật này vào dự án tiếp theo của bạn để tận mắt chứng kiến những lợi ích!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Words cho Python?**
-   - Cài đặt bằng cách sử dụng `pip install aspose-words`.
-2. **Có thể sử dụng dấu trang với các định dạng tài liệu khác không?**
-   - Có, Aspose.Words hỗ trợ nhiều định dạng bao gồm DOCX và PDF.
-3. **Những hạn chế của dấu trang cột bảng là gì?**
-   - Chúng chỉ có thể được sử dụng trong các bảng có các hàng và cột được xác định rõ ràng.
+
+**Làm thế nào để cài đặt Aspose.Words cho Python?**  
+Cài đặt bằng cách sử dụng `pip install aspose-words`.
+
+**Có thể sử dụng dấu trang với các định dạng tài liệu khác không?**  
+Có, Aspose.Words hỗ trợ nhiều định dạng bao gồm DOCX và PDF.
+
+**Những hạn chế của dấu trang cột bảng là gì?**  
+Chúng chỉ có thể được sử dụng trong các bảng có các hàng và cột được xác định rõ ràng.

@@ -128,16 +128,20 @@ Készen állsz a CHM-linkek optimalizálására? Merülj el a hatékony .chm fá
 
 ## GYIK szekció
 
-1. **Mi az a .chm fájl, és miért fontosak a linkek?**
-   - A .chm (Formált HTML súgó) fájl egy olyan csomag, amely HTML oldalakat, képeket és egyéb, a szoftverdokumentációban használt eszközöket tartalmaz.
-2. **Használhatom az Aspose.Words for Python fájlt más dokumentumformátumokkal?**
-   - Igen, az Aspose.Words számos formátumot támogat, beleértve a DOCX-et, PDF-et és egyebeket.
-3. **Hogyan kezelhetem a licenc lejáratát az Aspose.Words segítségével?**
-   - Szükség szerint újítsa meg vagy vásároljon új licencet az Aspose hivatalos weboldalán.
-4. **Mit tegyek, ha hibákat tapasztalok a CHM fájl feldolgozása során?**
-   - Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy a függőségek megfelelően vannak telepítve, és a hibaelhárítási tippekért tekintse meg a dokumentációt.
-5. **Lehetséges automatizálni ezt a folyamatot több .chm fájl esetében?**
-   - Természetesen! Írhatsz egy szkriptet, amely végigmegy több .chm fájlon, és programozottan alkalmazza ezeket a beállításokat.
+**Mi az a .chm fájl, és miért fontosak a linkek?**  
+A .chm (Formált HTML súgó) fájl egy olyan csomag, amely HTML oldalakat, képeket és egyéb, a szoftverdokumentációban használt eszközöket tartalmaz.
+
+**Használhatom az Aspose.Words for Python fájlt más dokumentumformátumokkal?**  
+Igen, az Aspose.Words számos formátumot támogat, beleértve a DOCX-et, PDF-et és egyebeket.
+
+**Hogyan kezelhetem a licenc lejáratát az Aspose.Words segítségével?**  
+Szükség szerint újítsa meg vagy vásároljon új licencet az Aspose hivatalos weboldalán.
+
+**Mit tegyek, ha hibákat tapasztalok a CHM fájl feldolgozása során?**  
+Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy a függőségek megfelelően vannak telepítve, és a hibaelhárítási tippekért tekintse meg a dokumentációt.
+
+**Lehetséges automatizálni ezt a folyamatot több .chm fájl esetében?**  
+Természetesen! Írhatsz egy szkriptet, amely végigmegy több .chm fájlon, és programozottan alkalmazza ezeket a beállításokat.
 
 ## Erőforrás
 További segítségért és tájékozódásért:

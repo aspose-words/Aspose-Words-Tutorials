@@ -189,20 +189,20 @@ Az Aspose.Words for Java segítségével a Word dokumentumokban található egye
 
 ## GYIK szekció
 
-1. **Mely Java verziók kompatibilisek az Aspose.Words-szel?**
-   - JDK 8 vagy újabb verzió ajánlott.
-   
-2. **Átnevezhetem a mezőket egy meglévő Word-dokumentumban?**
-   - Igen, a megadott lépéseket követve tölthet be és módosíthat bármely meglévő dokumentumot.
+**Mely Java verziók kompatibilisek az Aspose.Words-szel?**  
+JDK 8 vagy újabb verzió ajánlott.
 
-3. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Optimalizálja a teljesítményt a csomópontok bejárásának minimalizálásával és a memóriahatékony lehetőségek használatával.
+**Átnevezhetem a mezőket egy meglévő Word-dokumentumban?**  
+Igen, a megadott lépéseket követve tölthet be és módosíthat bármely meglévő dokumentumot.
 
-4. **Hol találok további forrásokat az Aspose.Words-ön?**
-   - Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/words/java/) átfogó útmutatókért és példákért.
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Optimalizálja a teljesítményt a csomópontok bejárásának minimalizálásával és a memóriahatékony lehetőségek használatával.
 
-5. **Mi van, ha hibákba ütközöm a megvalósítás során?**
-   - Nézd meg a hivatalos fórumokat itt: [Aspose támogatás](https://forum.aspose.com/c/words/10) vagy tekintse meg az ebben az útmutatóban található hibaelhárítási tippeket.
+**Hol találok további forrásokat az Aspose.Words-ön?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/words/java/) átfogó útmutatókért és példákért.
+
+**Mi van, ha hibákba ütközöm a megvalósítás során?**  
+Nézd meg a hivatalos fórumokat itt: [Aspose támogatás](https://forum.aspose.com/c/words/10) vagy tekintse meg az ebben az útmutatóban található hibaelhárítási tippeket.
 
 ## Erőforrás
 

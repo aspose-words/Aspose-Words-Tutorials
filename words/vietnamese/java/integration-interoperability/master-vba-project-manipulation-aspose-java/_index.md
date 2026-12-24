@@ -203,17 +203,17 @@ Bạn đã học cách khai thác Aspose.Words Java API để tạo, sao chép, 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Words là gì?**
-   - Aspose.Words for Java là một thư viện mạnh mẽ để tạo, xử lý và chuyển đổi các tài liệu Word theo cách lập trình.
+**Aspose.Words là gì?**  
+Aspose.Words for Java là một thư viện mạnh mẽ để tạo, xử lý và chuyển đổi các tài liệu Word theo cách lập trình.
 
-2. **Làm thế nào để xử lý các dự án VBA lớn một cách hiệu quả?**
-   - Sử dụng sao chép có chọn lọc và quản lý tham chiếu để tối ưu hóa hiệu suất.
+**Làm thế nào để xử lý các dự án VBA lớn một cách hiệu quả?**  
+Sử dụng sao chép có chọn lọc và quản lý tham chiếu để tối ưu hóa hiệu suất.
 
-3. **Tôi có thể sử dụng Aspose.Words mà không cần giấy phép không?**
-   - Có, nhưng có một số hạn chế về chức năng. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để có quyền truy cập hoàn toàn.
+**Tôi có thể sử dụng Aspose.Words mà không cần giấy phép không?**  
+Có, nhưng có một số hạn chế về chức năng. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để có quyền truy cập hoàn toàn.
 
-4. **Nếu dự án VBA được bảo vệ bằng mật khẩu thì sao?**
-   - Sử dụng `isProtected()` phương pháp kiểm tra trạng thái bảo vệ trước khi thử sửa đổi.
+**Nếu dự án VBA được bảo vệ bằng mật khẩu thì sao?**  
+Sử dụng `isProtected()` phương pháp kiểm tra trạng thái bảo vệ trước khi thử sửa đổi.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Words cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://docs.aspose.com/words/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ thêm.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Words cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://docs.aspose.com/words/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ thêm.

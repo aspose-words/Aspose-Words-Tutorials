@@ -284,20 +284,20 @@ Hãy thử triển khai giải pháp ngay hôm nay và trải nghiệm trực ti
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Words dành cho Java là gì?**
-   - Một thư viện cho phép các nhà phát triển làm việc với các tài liệu Word trong các ứng dụng Java, cung cấp các tính năng như chuyển đổi, chỉnh sửa và kết xuất.
+**Aspose.Words dành cho Java là gì?**  
+Một thư viện cho phép các nhà phát triển làm việc với các tài liệu Word trong các ứng dụng Java, cung cấp các tính năng như chuyển đổi, chỉnh sửa và kết xuất.
 
-2. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.Words?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa hoạt động I/O tệp để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.Words?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa hoạt động I/O tệp để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-3. **Tôi có thể tùy chỉnh tên tệp cho các thành phần khác của tài liệu ngoài trang và hình ảnh không?**
-   - Có, bạn có thể sử dụng lệnh gọi lại để tùy chỉnh tên tệp cho nhiều phần khác nhau của tài liệu, bao gồm các phần và cột.
+**Tôi có thể tùy chỉnh tên tệp cho các thành phần khác của tài liệu ngoài trang và hình ảnh không?**  
+Có, bạn có thể sử dụng lệnh gọi lại để tùy chỉnh tên tệp cho nhiều phần khác nhau của tài liệu, bao gồm các phần và cột.
 
-4. **Những vấn đề thường gặp khi thiết lập Aspose.Words trong dự án Maven là gì?**
-   - Đảm bảo rằng của bạn `pom.xml` bao gồm phiên bản phụ thuộc chính xác và cài đặt kho lưu trữ của bạn cho phép truy cập vào các thư viện của Aspose.
+**Những vấn đề thường gặp khi thiết lập Aspose.Words trong dự án Maven là gì?**  
+Đảm bảo rằng của bạn `pom.xml` bao gồm phiên bản phụ thuộc chính xác và cài đặt kho lưu trữ của bạn cho phép truy cập vào các thư viện của Aspose.
 
-5. **Làm thế nào để quản lý các tệp CSS trong quá trình chuyển đổi HTML bằng Aspose.Words?**
-   - Thực hiện `ICssSavingCallback` Giao diện để tùy chỉnh cách đặt tên và lưu trữ các tệp CSS trong quá trình chuyển đổi tài liệu.
+**Làm thế nào để quản lý các tệp CSS trong quá trình chuyển đổi HTML bằng Aspose.Words?**  
+Thực hiện `ICssSavingCallback` Giao diện để tùy chỉnh cách đặt tên và lưu trữ các tệp CSS trong quá trình chuyển đổi tài liệu.
 
 ## Tài nguyên
 

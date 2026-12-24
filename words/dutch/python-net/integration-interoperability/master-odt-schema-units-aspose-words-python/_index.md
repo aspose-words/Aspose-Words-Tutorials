@@ -142,20 +142,20 @@ Door ODT-schema-instellingen en meeteenheidconfiguraties met Aspose.Words in Pyt
 
 ## FAQ-sectie
 
-1. **Wat is ODT-schema 1.1?**
-   - Het is een versie van de OpenDocument-specificatie die compatibiliteit met bepaalde toepassingen en standaarden garandeert.
-   
-2. **Hoe schakel ik tussen metrische en imperiale eenheden in Aspose.Words?**
-   - Gebruik `OdtSaveOptions.measure_unit` om de gewenste eenheid in te stellen.
+**Wat is ODT-schema 1.1?**  
+Het is een versie van de OpenDocument-specificatie die compatibiliteit met bepaalde toepassingen en standaarden garandeert.
 
-3. **Kan ik documenten versleutelen zonder dat de integriteit van de gegevens verloren gaat?**
-   - Ja, door de wachtwoordeigenschap te gebruiken, wordt encryptie toegepast zonder dat de inhoud wordt gewijzigd.
+**Hoe schakel ik tussen metrische en imperiale eenheden in Aspose.Words?**  
+Gebruik `OdtSaveOptions.measure_unit` om de gewenste eenheid in te stellen.
 
-4. **Wat zijn veelvoorkomende problemen bij het opslaan van ODT-bestanden met Aspose.Words?**
-   - Zorg dat de schema-instellingen correct zijn en dat de maateenheden voldoen aan de documentvereisten.
+**Kan ik documenten versleutelen zonder dat de integriteit van de gegevens verloren gaat?**  
+Ja, door de wachtwoordeigenschap te gebruiken, wordt encryptie toegepast zonder dat de inhoud wordt gewijzigd.
 
-5. **Hoe vraag ik een tijdelijke vergunning aan?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
+**Wat zijn veelvoorkomende problemen bij het opslaan van ODT-bestanden met Aspose.Words?**  
+Zorg dat de schema-instellingen correct zijn en dat de maateenheden voldoen aan de documentvereisten.
+
+**Hoe vraag ik een tijdelijke vergunning aan?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
 
 ## Bronnen
 

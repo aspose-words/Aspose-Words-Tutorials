@@ -110,16 +110,21 @@ La integración de Aspose.Words para Python en su aplicación proporciona sólid
 - Explore la integración con servicios web para una mejor automatización.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los tipos MIME no admitidos?**
-   - Utilice el manejo de excepciones para administrar los casos en los que no se puede convertir un tipo MIME.
-2. **¿Puede Aspose.Words procesar documentos cifrados?**
-   - Sí, puede detectar y trabajar con archivos cifrados utilizando funciones de cifrado integradas.
-3. **¿Existe soporte para el procesamiento por lotes de imágenes en documentos de Word?**
-   - Extraer y guardar imágenes es sencillo; recorra las formas del documento para gestionar lotes de manera eficiente.
-4. **¿Cuáles son algunos problemas comunes al analizar tipos MIME?**
-   - Asegúrese de gestionar con elegancia las excepciones para tipos de contenido no admitidos o no reconocidos.
-5. **¿Cómo puedo mejorar el rendimiento con grandes conjuntos de datos?**
-   - Utilice el procesamiento asincrónico y optimice el uso de recursos procesando documentos en partes.
+
+**¿Cómo manejo los tipos MIME no admitidos?**  
+Utilice el manejo de excepciones para administrar los casos en los que no se puede convertir un tipo MIME.
+
+**¿Puede Aspose.Words procesar documentos cifrados?**  
+Sí, puede detectar y trabajar con archivos cifrados utilizando funciones de cifrado integradas.
+
+**¿Existe soporte para el procesamiento por lotes de imágenes en documentos de Word?**  
+Extraer y guardar imágenes es sencillo; recorra las formas del documento para gestionar lotes de manera eficiente.
+
+**¿Cuáles son algunos problemas comunes al analizar tipos MIME?**  
+Asegúrese de gestionar con elegancia las excepciones para tipos de contenido no admitidos o no reconocidos.
+
+**¿Cómo puedo mejorar el rendimiento con grandes conjuntos de datos?**  
+Utilice el procesamiento asincrónico y optimice el uso de recursos procesando documentos en partes.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Words](https://reference.aspose.com/words/python-net/)

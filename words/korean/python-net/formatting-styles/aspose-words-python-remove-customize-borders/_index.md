@@ -161,16 +161,20 @@ doc.save('YOUR_OUTPUT_DIRECTORY/BorderCollection.get_borders_enumerator.docx')
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Words란 무엇인가요?**
-   - Python 애플리케이션에서 Word 문서를 관리하기 위한 강력한 라이브러리입니다.
-2. **Python에 Aspose.Words를 어떻게 설치하나요?**
-   - 사용 `pip install aspose-words` 환경에 추가하세요.
-3. **기존 문서에만 테두리를 사용자 정의할 수 있나요?**
-   - 네, 그리고 처음부터 사용자 정의 테두리를 적용한 새 문서를 만들 수도 있습니다.
-4. **사용자 정의 후 테두리가 나타나지 않으면 어떻게 해야 합니까?**
-   - 스타일과 색상 설정을 다시 한번 확인하세요. 루프 내에서 올바르게 적용되었는지 확인하세요.
-5. **Python에서 Aspose.Words를 사용하는 데 비용이 발생합니까?**
-   - 무료 체험판으로 시작할 수 있지만, 그 기간 이상 사용하려면 라이선스가 필요합니다.
+**Python용 Aspose.Words란 무엇인가요?**  
+Python 애플리케이션에서 Word 문서를 관리하기 위한 강력한 라이브러리입니다.
+
+**Python에 Aspose.Words를 어떻게 설치하나요?**  
+사용 `pip install aspose-words` 환경에 추가하세요.
+
+**기존 문서에만 테두리를 사용자 정의할 수 있나요?**  
+네, 그리고 처음부터 사용자 정의 테두리를 적용한 새 문서를 만들 수도 있습니다.
+
+**사용자 정의 후 테두리가 나타나지 않으면 어떻게 해야 합니까?**  
+스타일과 색상 설정을 다시 한번 확인하세요. 루프 내에서 올바르게 적용되었는지 확인하세요.
+
+**Python에서 Aspose.Words를 사용하는 데 비용이 발생합니까?**  
+무료 체험판으로 시작할 수 있지만, 그 기간 이상 사용하려면 라이선스가 필요합니다.
 
 ## 자원
 - **선적 서류 비치**: [파이썬을 위한 Aspose.Words](https://reference.aspose.com/words/python-net/)

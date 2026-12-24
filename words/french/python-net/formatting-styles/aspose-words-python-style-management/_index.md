@@ -171,16 +171,21 @@ En maîtrisant la suppression des styles inutilisés et dupliqués avec Aspose.W
 Explorez les fonctionnalités d'Aspose.Words pour améliorer vos capacités de traitement de documents. Testez différentes options de nettoyage et configurations pour répondre à vos besoins spécifiques.
 
 ## Section FAQ
-1. **Comment obtenir une licence pour Aspose.Words ?**
-   - Acquérir une licence temporaire ou complète via le [page d'achat](https://purchase.aspose.com/buy).
-2. **Puis-je utiliser ces fonctionnalités dans un environnement cloud ?**
-   - Oui, Aspose.Words est compatible avec diverses plateformes cloud.
-3. **Quelles sont les erreurs courantes lors de la suppression de styles ?**
-   - Assurez-vous que toutes les options de nettoyage sont correctement définies et vérifiez les dépendances de style avant la suppression.
-4. **Comment la suppression des styles inutilisés affecte-t-elle la taille du document ?**
-   - Il peut réduire considérablement la taille du fichier en éliminant les données inutiles.
-5. **L'utilisation d'Aspose.Words est-elle gratuite ?**
-   - Un essai gratuit est disponible, mais toutes les fonctionnalités nécessitent une licence.
+
+**Comment obtenir une licence pour Aspose.Words ?**  
+Acquérir une licence temporaire ou complète via le [page d'achat](https://purchase.aspose.com/buy).
+
+**Puis-je utiliser ces fonctionnalités dans un environnement cloud ?**  
+Oui, Aspose.Words est compatible avec diverses plateformes cloud.
+
+**Quelles sont les erreurs courantes lors de la suppression de styles ?**  
+Assurez-vous que toutes les options de nettoyage sont correctement définies et vérifiez les dépendances de style avant la suppression.
+
+**Comment la suppression des styles inutilisés affecte-t-elle la taille du document ?**  
+Il peut réduire considérablement la taille du fichier en éliminant les données inutiles.
+
+**L'utilisation d'Aspose.Words est-elle gratuite ?**  
+Un essai gratuit est disponible, mais toutes les fonctionnalités nécessitent une licence.
 
 ## Ressources
 - [Documentation Aspose.Words](https://reference.aspose.com/words/python-net/)

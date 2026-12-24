@@ -161,16 +161,20 @@ Dieses Tutorial erläuterte, wie Sie Absatzrahmen mit Aspose.Words für Python e
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Words für Python?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von Word-Dokumenten in Python-Anwendungen.
-2. **Wie installiere ich Aspose.Words für Python?**
-   - Verwenden `pip install aspose-words` um es zu Ihrer Umgebung hinzuzufügen.
-3. **Kann ich nur die Ränder vorhandener Dokumente anpassen?**
-   - Ja, und Sie können auch von Grund auf neue Dokumente mit benutzerdefinierten Rändern erstellen.
-4. **Was soll ich tun, wenn nach der Anpassung keine Ränder angezeigt werden?**
-   - Überprüfen Sie Ihre Stil- und Farbeinstellungen noch einmal und stellen Sie sicher, dass sie innerhalb der Schleife richtig angewendet werden.
-5. **Fallen für die Verwendung von Aspose.Words für Python Kosten an?**
-   - Sie können mit einer kostenlosen Testversion beginnen, für eine längere Nutzung über diesen Zeitraum hinaus ist jedoch eine Lizenz erforderlich.
+**Was ist Aspose.Words für Python?**  
+Eine leistungsstarke Bibliothek zum Verwalten von Word-Dokumenten in Python-Anwendungen.
+
+**Wie installiere ich Aspose.Words für Python?**  
+Verwenden `pip install aspose-words` um es zu Ihrer Umgebung hinzuzufügen.
+
+**Kann ich nur die Ränder vorhandener Dokumente anpassen?**  
+Ja, und Sie können auch von Grund auf neue Dokumente mit benutzerdefinierten Rändern erstellen.
+
+**Was soll ich tun, wenn nach der Anpassung keine Ränder angezeigt werden?**  
+Überprüfen Sie Ihre Stil- und Farbeinstellungen noch einmal und stellen Sie sicher, dass sie innerhalb der Schleife richtig angewendet werden.
+
+**Fallen für die Verwendung von Aspose.Words für Python Kosten an?**  
+Sie können mit einer kostenlosen Testversion beginnen, für eine längere Nutzung über diesen Zeitraum hinaus ist jedoch eine Lizenz erforderlich.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Words für Python](https://reference.aspose.com/words/python-net/)

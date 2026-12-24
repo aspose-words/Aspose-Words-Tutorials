@@ -171,16 +171,21 @@ Door het verwijderen van ongebruikte en dubbele stijlen onder de knie te krijgen
 Ontdek de verdere functies van Aspose.Words om uw documentverwerkingsmogelijkheden te verbeteren. Experimenteer met verschillende opschoonopties en configuraties die aansluiten op uw specifieke behoeften.
 
 ## FAQ-sectie
-1. **Hoe verkrijg ik een licentie voor Aspose.Words?**
-   - Verkrijg een tijdelijke of volledige licentie via de [aankooppagina](https://purchase.aspose.com/buy).
-2. **Kan ik deze functies in een cloudomgeving gebruiken?**
-   - Ja, Aspose.Words is compatibel met verschillende cloudplatforms.
-3. **Wat zijn enkele veelvoorkomende fouten bij het verwijderen van stijlen?**
-   - Zorg ervoor dat alle opruimopties correct zijn ingesteld en controleer op stijlafhankelijkheden voordat u ze verwijdert.
-4. **Welke invloed heeft het verwijderen van ongebruikte stijlen op de documentgrootte?**
-   - Het kan de bestandsgrootte aanzienlijk verkleinen door onnodige gegevens te verwijderen.
-5. **Is Aspose.Words gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor alle functies is een licentie vereist.
+
+**Hoe verkrijg ik een licentie voor Aspose.Words?**  
+Verkrijg een tijdelijke of volledige licentie via de [aankooppagina](https://purchase.aspose.com/buy).
+
+**Kan ik deze functies in een cloudomgeving gebruiken?**  
+Ja, Aspose.Words is compatibel met verschillende cloudplatforms.
+
+**Wat zijn enkele veelvoorkomende fouten bij het verwijderen van stijlen?**  
+Zorg ervoor dat alle opruimopties correct zijn ingesteld en controleer op stijlafhankelijkheden voordat u ze verwijdert.
+
+**Welke invloed heeft het verwijderen van ongebruikte stijlen op de documentgrootte?**  
+Het kan de bestandsgrootte aanzienlijk verkleinen door onnodige gegevens te verwijderen.
+
+**Is Aspose.Words gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor alle functies is een licentie vereist.
 
 ## Bronnen
 - [Aspose.Words-documentatie](https://reference.aspose.com/words/python-net/)

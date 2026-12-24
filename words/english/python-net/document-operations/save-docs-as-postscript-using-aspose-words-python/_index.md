@@ -143,20 +143,20 @@ Next steps could involve exploring other features of the Aspose.Words library or
 
 ## FAQ Section (H2)
 
-1. **What is PostScript format?** 
-   A page description language used in electronic and desktop publishing.
+**What is PostScript format?**  
+A page description language used in electronic and desktop publishing.
 
-2. **How do I install Aspose.Words for Python?**
-   Use `pip install aspose-words` to set it up on your system.
+**How do I install Aspose.Words for Python?**  
+Use `pip install aspose-words` to set it up on your system.
 
-3. **Can I use this for batch processing?**
-   Yes, modify the script to handle multiple files in a directory.
+**Can I use this for batch processing?**  
+Yes, modify the script to handle multiple files in a directory.
 
-4. **What are book fold settings?**
-   Settings that prepare documents for printing on large sheets folded into booklets.
+**What are book fold settings?**  
+Settings that prepare documents for printing on large sheets folded into booklets.
 
-5. **Is Aspose.Words free to use?**
-   A trial version is available; commercial use requires purchasing a license.
+**Is Aspose.Words free to use?**  
+A trial version is available; commercial use requires purchasing a license.
 
 ## Resources
 

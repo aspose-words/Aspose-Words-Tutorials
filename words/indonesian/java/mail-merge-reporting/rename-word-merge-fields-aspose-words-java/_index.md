@@ -189,20 +189,20 @@ Mengganti nama kolom gabungan dalam dokumen Word menggunakan Aspose.Words untuk 
 
 ## Bagian FAQ
 
-1. **Versi Java apa yang kompatibel dengan Aspose.Words?**
-   - JDK 8 atau lebih tinggi direkomendasikan.
-   
-2. **Bisakah saya mengganti nama bidang dalam dokumen Word yang sudah ada?**
-   - Ya, gunakan langkah-langkah yang disediakan untuk memuat dan memodifikasi dokumen yang ada.
+**Versi Java apa yang kompatibel dengan Aspose.Words?**  
+JDK 8 atau lebih tinggi direkomendasikan.
 
-3. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Optimalkan kinerja dengan meminimalkan lintasan node dan menggunakan opsi yang hemat memori.
+**Bisakah saya mengganti nama bidang dalam dokumen Word yang sudah ada?**  
+Ya, gunakan langkah-langkah yang disediakan untuk memuat dan memodifikasi dokumen yang ada.
 
-4. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/words/java/) untuk panduan dan contoh yang lengkap.
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Optimalkan kinerja dengan meminimalkan lintasan node dan menggunakan opsi yang hemat memori.
 
-5. **Bagaimana jika saya menemukan kesalahan selama implementasi?**
-   - Periksa forum resmi di [Dukungan Aspose](https://forum.aspose.com/c/words/10) atau lihat tips pemecahan masalah yang disediakan dalam panduan ini.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/words/java/) untuk panduan dan contoh yang lengkap.
+
+**Bagaimana jika saya menemukan kesalahan selama implementasi?**  
+Periksa forum resmi di [Dukungan Aspose](https://forum.aspose.com/c/words/10) atau lihat tips pemecahan masalah yang disediakan dalam panduan ini.
 
 ## Sumber daya
 

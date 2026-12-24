@@ -249,7 +249,8 @@ Pronti a creare documenti sofisticati? Iniziate integrando Aspose.Words nei vost
 
 ## Sezione FAQ
 
-1. **Che cos'è una sorgente dati per la stampa unione personalizzata?**
-   - È un'implementazione di `IMailMergeDataSource` consentendo di utilizzare oggetti Java personalizzati per le unioni di posta in Aspose.Words.
-2. **Come si gestiscono le strutture dati annidate nelle unioni di posta?**
-   - Utilizzare il `getChildDataSource` nelle classi delle origini dati per gestire efficacemente le relazioni gerarchiche.
+**Che cos'è una sorgente dati per la stampa unione personalizzata?**  
+È un'implementazione di `IMailMergeDataSource` consentendo di utilizzare oggetti Java personalizzati per le unioni di posta in Aspose.Words.
+
+**Come si gestiscono le strutture dati annidate nelle unioni di posta?**  
+Utilizzare il `getChildDataSource` nelle classi delle origini dati per gestire efficacemente le relazioni gerarchiche.

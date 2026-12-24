@@ -155,20 +155,20 @@ Gotowy na ulepszenie swoich plików PDF? Zacznij wdrażać te techniki już dzi�
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Words dla języka Python?**
-   - Używać `pip install aspose-words` aby dodać go do swojego projektu.
+**Jak zainstalować Aspose.Words dla języka Python?**  
+Używać `pip install aspose-words` aby dodać go do swojego projektu.
 
-2. **Czy mogę używać zakładek w innych formatach dokumentów za pomocą Aspose.Words?**
-   - Tak, Aspose.Words obsługuje różne formaty, takie jak DOCX i RTF, w których można także zarządzać zakładkami.
+**Czy mogę używać zakładek w innych formatach dokumentów za pomocą Aspose.Words?**  
+Tak, Aspose.Words obsługuje różne formaty, takie jak DOCX i RTF, w których można także zarządzać zakładkami.
 
-3. **Czym są poziomy konspektu w zakładkach?**
-   - Poziomy konspektu definiują hierarchiczną strukturę zakładek wyświetlanych w czytnikach PDF.
+**Czym są poziomy konspektu w zakładkach?**  
+Poziomy konspektu definiują hierarchiczną strukturę zakładek wyświetlanych w czytnikach PDF.
 
-4. **Jak usunąć wszystkie obrysy zakładek jednocześnie?**
-   - Używać `outline_levels.clear()` aby przywrócić ustawienia domyślne wszystkich zakładek.
+**Jak usunąć wszystkie obrysy zakładek jednocześnie?**  
+Używać `outline_levels.clear()` aby przywrócić ustawienia domyślne wszystkich zakładek.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/words/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Words?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/words/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 

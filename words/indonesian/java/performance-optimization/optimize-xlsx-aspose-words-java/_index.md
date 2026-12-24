@@ -158,16 +158,21 @@ Untuk mengoptimalkan kinerja:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara mengompres dan membagi dokumen Word menggunakan **Aspose.Words untuk Java**, menjadikan berkas Excel Anda lebih efisien dan terorganisasi. Jelajahi lebih jauh dengan mengintegrasikan fitur-fitur ini ke dalam sistem yang lebih besar atau bereksperimen dengan kapabilitas Aspose lainnya. Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Words untuk Java digunakan?**
-   - Ini adalah pustaka untuk mengelola dokumen Word secara terprogram, termasuk konversi ke format XLSX.
-2. **Bagaimana cara menangani file besar dengan Aspose.Words?**
-   - Optimalkan kinerja dengan menyesuaikan pengaturan sumber daya dan menjadwalkan tugas selama periode penggunaan rendah.
-3. **Bisakah saya menggunakan Aspose.Words tanpa pembelian?**
-   - Ya, melalui lisensi uji coba untuk tujuan evaluasi.
-4. **Apa manfaat membagi dokumen menjadi beberapa lembar kerja?**
-   - Ini meningkatkan keterbacaan dan pengorganisasian, terutama untuk dokumen yang besar atau rumit.
-5. **Bagaimana cara kerja deteksi otomatis tanggal/waktu dalam konversi XLSX?**
-   - Aspose.Words secara otomatis mengenali dan memformat tanggal/waktu selama konversi berdasarkan analisis konten.
+
+**Untuk apa Aspose.Words untuk Java digunakan?**  
+Ini adalah pustaka untuk mengelola dokumen Word secara terprogram, termasuk konversi ke format XLSX.
+
+**Bagaimana cara menangani file besar dengan Aspose.Words?**  
+Optimalkan kinerja dengan menyesuaikan pengaturan sumber daya dan menjadwalkan tugas selama periode penggunaan rendah.
+
+**Bisakah saya menggunakan Aspose.Words tanpa pembelian?**  
+Ya, melalui lisensi uji coba untuk tujuan evaluasi.
+
+**Apa manfaat membagi dokumen menjadi beberapa lembar kerja?**  
+Ini meningkatkan keterbacaan dan pengorganisasian, terutama untuk dokumen yang besar atau rumit.
+
+**Bagaimana cara kerja deteksi otomatis tanggal/waktu dalam konversi XLSX?**  
+Aspose.Words secara otomatis mengenali dan memformat tanggal/waktu selama konversi berdasarkan analisis konten.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Java Aspose Words](https://reference.aspose.com/words/java/)

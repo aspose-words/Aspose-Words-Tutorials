@@ -177,16 +177,20 @@ Anda sekarang telah mempelajari cara mengontrol level heading saat mengekspor do
 
 ## Bagian FAQ
 
-1. **Bisakah saya membatasi level heading untuk konversi PDF juga?**
-   - Ya, fungsi serupa tersedia menggunakan `PdfSaveOptions`.
-2. **Bagaimana jika dokumen saya memiliki lebih dari tiga tingkat judul?**
-   - Anda dapat mengatur sejumlah level yang Anda butuhkan dengan `setHeadingsOutlineLevels` metode.
-3. **Bagaimana cara menangani pengecualian selama konversi dokumen?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dan memastikan aplikasi Anda menangani kesalahan dengan baik.
-4. **Apakah ada dampak terhadap kinerja saat membatasi level heading?**
-   - Secara umum, ini mengurangi waktu pemrosesan dengan berfokus hanya pada judul yang ditentukan.
-5. **Dapatkah saya menerapkan fitur ini untuk memproses beberapa dokumen secara batch?**
-   - Ya, ulangi koleksi dokumen Anda dan terapkan logika yang sama ke setiap berkas.
+**Bisakah saya membatasi level heading untuk konversi PDF juga?**  
+Ya, fungsi serupa tersedia menggunakan `PdfSaveOptions`.
+
+**Bagaimana jika dokumen saya memiliki lebih dari tiga tingkat judul?**  
+Anda dapat mengatur sejumlah level yang Anda butuhkan dengan `setHeadingsOutlineLevels` metode.
+
+**Bagaimana cara menangani pengecualian selama konversi dokumen?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan memastikan aplikasi Anda menangani kesalahan dengan baik.
+
+**Apakah ada dampak terhadap kinerja saat membatasi level heading?**  
+Secara umum, ini mengurangi waktu pemrosesan dengan berfokus hanya pada judul yang ditentukan.
+
+**Dapatkah saya menerapkan fitur ini untuk memproses beberapa dokumen secara batch?**  
+Ya, ulangi koleksi dokumen Anda dan terapkan logika yang sama ke setiap berkas.
 
 ## Sumber daya
 

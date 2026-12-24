@@ -230,20 +230,20 @@ Aspose.Words för Python erbjuder kraftfulla verktyg för avancerad PDF-manipula
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Överväg att optimera minnesinställningarna och använda batchbearbetning.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Överväg att optimera minnesinställningarna och använda batchbearbetning.
 
-2. **Kan Aspose.Words konvertera PDF-filer med bilder?**
-   - Ja, den stöder konvertering samtidigt som bilderna behålls.
+**Kan Aspose.Words konvertera PDF-filer med bilder?**  
+Ja, den stöder konvertering samtidigt som bilderna behålls.
 
-3. **Vilka är begränsningarna med den kostnadsfria testversionen?**
-   - Den kostnadsfria provperioden kan ha vattenstämplar för utvärdering eller begränsningar för dokumentstorlek.
+**Vilka är begränsningarna med den kostnadsfria testversionen?**  
+Den kostnadsfria provperioden kan ha vattenstämplar för utvärdering eller begränsningar för dokumentstorlek.
 
-4. **Finns det en gräns för hur många sidor jag kan bearbeta samtidigt?**
-   - Prestandan beror på systemresurser; stora dokument kan kräva mer minne.
+**Finns det en gräns för hur många sidor jag kan bearbeta samtidigt?**  
+Prestandan beror på systemresurser; stora dokument kan kräva mer minne.
 
-5. **Hur felsöker jag konverteringsfel?**
-   - Kontrollera felmeddelanden och se till att PDF-filerna inte är skadade eller inte stöds.
+**Hur felsöker jag konverteringsfel?**  
+Kontrollera felmeddelanden och se till att PDF-filerna inte är skadade eller inte stöds.
 
 ## Nyckelordsrekommendationer
 - "Avancerad PDF-manipulation"

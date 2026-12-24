@@ -171,16 +171,21 @@ Padroneggiando la rimozione di stili inutilizzati e duplicati con Aspose.Words p
 Esplora ulteriori funzionalità di Aspose.Words per migliorare le tue capacità di elaborazione dei documenti. Sperimenta diverse opzioni di pulizia e configurazioni per soddisfare le tue esigenze specifiche.
 
 ## Sezione FAQ
-1. **Come posso ottenere una licenza per Aspose.Words?**
-   - Acquisire una licenza temporanea o completa tramite il [pagina di acquisto](https://purchase.aspose.com/buy).
-2. **Posso utilizzare queste funzionalità in un ambiente cloud?**
-   - Sì, Aspose.Words è compatibile con diverse piattaforme cloud.
-3. **Quali sono alcuni errori comuni durante la rimozione degli stili?**
-   - Assicurarsi che tutte le opzioni di pulizia siano impostate correttamente e controllare le dipendenze di stile prima della rimozione.
-4. **In che modo la rimozione degli stili non utilizzati influisce sulle dimensioni del documento?**
-   - Può ridurre significativamente le dimensioni del file eliminando i dati non necessari.
-5. **Aspose.Words è gratuito?**
-   - È disponibile una prova gratuita, ma per usufruire di tutte le funzionalità è necessaria una licenza.
+
+**Come posso ottenere una licenza per Aspose.Words?**  
+Acquisire una licenza temporanea o completa tramite il [pagina di acquisto](https://purchase.aspose.com/buy).
+
+**Posso utilizzare queste funzionalità in un ambiente cloud?**  
+Sì, Aspose.Words è compatibile con diverse piattaforme cloud.
+
+**Quali sono alcuni errori comuni durante la rimozione degli stili?**  
+Assicurarsi che tutte le opzioni di pulizia siano impostate correttamente e controllare le dipendenze di stile prima della rimozione.
+
+**In che modo la rimozione degli stili non utilizzati influisce sulle dimensioni del documento?**  
+Può ridurre significativamente le dimensioni del file eliminando i dati non necessari.
+
+**Aspose.Words è gratuito?**  
+È disponibile una prova gratuita, ma per usufruire di tutte le funzionalità è necessaria una licenza.
 
 ## Risorse
 - [Documentazione di Aspose.Words](https://reference.aspose.com/words/python-net/)

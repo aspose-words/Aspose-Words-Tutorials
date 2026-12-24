@@ -134,9 +134,12 @@ Opanowanie wstawiania, usuwania i zarządzania zakładkami za pomocą Aspose.Wor
 - Poznaj możliwości integracji Aspose.Words z większymi aplikacjami w celu zautomatyzowania obiegu dokumentów.
 **Wezwanie do działania:** Wdróż te techniki w swoim kolejnym projekcie, aby osobiście doświadczyć korzyści!
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Words dla języka Python?**
-   - Zainstaluj za pomocą `pip install aspose-words`.
-2. **Czy zakładek można używać w innych formatach dokumentów?**
-   - Tak, Aspose.Words obsługuje wiele formatów, w tym DOCX i PDF.
-3. **Jakie są ograniczenia zakładek kolumn tabeli?**
-   - Można ich używać wyłącznie w tabelach, które mają wyraźnie zdefiniowane wiersze i kolumny.
+
+**Jak zainstalować Aspose.Words dla języka Python?**  
+Zainstaluj za pomocą `pip install aspose-words`.
+
+**Czy zakładek można używać w innych formatach dokumentów?**  
+Tak, Aspose.Words obsługuje wiele formatów, w tym DOCX i PDF.
+
+**Jakie są ograniczenia zakładek kolumn tabeli?**  
+Można ich używać wyłącznie w tabelach, które mają wyraźnie zdefiniowane wiersze i kolumny.

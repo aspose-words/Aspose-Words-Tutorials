@@ -138,20 +138,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Định dạng PostScript là gì?** 
-   Ngôn ngữ mô tả trang được sử dụng trong xuất bản điện tử và xuất bản trên máy tính để bàn.
+**Định dạng PostScript là gì?**  
+Ngôn ngữ mô tả trang được sử dụng trong xuất bản điện tử và xuất bản trên máy tính để bàn.
 
-2. **Làm thế nào để cài đặt Aspose.Words cho Python?**
-   Sử dụng `pip install aspose-words` để thiết lập trên hệ thống của bạn.
+**Làm thế nào để cài đặt Aspose.Words cho Python?**  
+Sử dụng `pip install aspose-words` để thiết lập trên hệ thống của bạn.
 
-3. **Tôi có thể sử dụng nó để xử lý hàng loạt không?**
-   Có, hãy sửa đổi tập lệnh để xử lý nhiều tệp trong một thư mục.
+**Tôi có thể sử dụng nó để xử lý hàng loạt không?**  
+Có, hãy sửa đổi tập lệnh để xử lý nhiều tệp trong một thư mục.
 
-4. **Thiết lập gập sách là gì?**
-   Cài đặt chuẩn bị tài liệu để in trên các tờ giấy lớn được gấp thành tập sách.
+**Thiết lập gập sách là gì?**  
+Cài đặt chuẩn bị tài liệu để in trên các tờ giấy lớn được gấp thành tập sách.
 
-5. **Aspose.Words có miễn phí sử dụng không?**
-   Có phiên bản dùng thử, nếu sử dụng cho mục đích thương mại cần phải mua giấy phép.
+**Aspose.Words có miễn phí sử dụng không?**  
+Có phiên bản dùng thử, nếu sử dụng cho mục đích thương mại cần phải mua giấy phép.
 
 ## Tài nguyên
 

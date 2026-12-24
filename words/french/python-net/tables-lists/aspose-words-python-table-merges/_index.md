@@ -191,20 +191,20 @@ Prêt à développer vos compétences ? Explorez nos ressources et notre docume
 
 ## Section FAQ
 
-1. **Qu'est-ce que la fusion de cellules verticales dans Aspose.Words ?**
-   - La fusion de cellules verticales combine plusieurs lignes dans une colonne, créant une cellule plus grande sur ces lignes.
+**Qu'est-ce que la fusion de cellules verticales dans Aspose.Words ?**  
+La fusion de cellules verticales combine plusieurs lignes dans une colonne, créant une cellule plus grande sur ces lignes.
 
-2. **Comment définir le remplissage des cellules d'un tableau en Python à l'aide d'Aspose.Words ?**
-   - Utiliser `builder.cell_format.set_paddings(left, top, right, bottom)` pour spécifier les remplissages en points.
+**Comment définir le remplissage des cellules d'un tableau en Python à l'aide d'Aspose.Words ?**  
+Utiliser `builder.cell_format.set_paddings(left, top, right, bottom)` pour spécifier les remplissages en points.
 
-3. **Puis-je fusionner horizontalement et verticalement en même temps ?**
-   - Oui, en définissant les propriétés de format de cellule appropriées pour les fusions horizontales et verticales en séquence.
+**Puis-je fusionner horizontalement et verticalement en même temps ?**  
+Oui, en définissant les propriétés de format de cellule appropriées pour les fusions horizontales et verticales en séquence.
 
-4. **Quels sont les problèmes courants liés à la fusion de tables ?**
-   - Assurez-vous que la terminaison des lignes et des cellules est correcte (`end_row()`, `end_table()`) pour éviter tout comportement inattendu.
+**Quels sont les problèmes courants liés à la fusion de tables ?**  
+Assurez-vous que la terminaison des lignes et des cellules est correcte (`end_row()`, `end_table()`) pour éviter tout comportement inattendu.
 
-5. **Comment optimiser les performances lors du traitement de documents volumineux ?**
-   - Profilez votre application, utilisez des techniques efficaces de gestion des données et minimisez les opérations inutiles.
+**Comment optimiser les performances lors du traitement de documents volumineux ?**  
+Profilez votre application, utilisez des techniques efficaces de gestion des données et minimisez les opérations inutiles.
 
 ## Ressources
 - [Documentation Aspose.Words](https://reference.aspose.com/words/python-net/)

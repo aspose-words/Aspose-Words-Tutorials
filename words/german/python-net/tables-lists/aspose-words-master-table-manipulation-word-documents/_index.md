@@ -135,11 +135,21 @@ Beim Arbeiten mit großen Word-Dokumenten:
 Sie verfügen nun über die Werkzeuge zur effizienten Bearbeitung von Word-Tabellen mit Aspose.Words für Python. Diese Techniken vereinfachen Ihre Dokumentbearbeitung, vom Entfernen unnötiger Daten und Hinzufügen neuer Spalten bis hin zum Extrahieren von Text. Erwägen Sie weitere Funktionen zur Tabellenbearbeitung oder integrieren Sie diese Funktionalität in größere Anwendungen, die die Berichterstellung und -verarbeitung automatisieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Words für Python?** Eine leistungsstarke Bibliothek zur Automatisierung der Erstellung und Bearbeitung von Word-Dokumenten, einschließlich Tabellenverwaltung.
-2. **Wie verarbeite ich große Dokumente effizient mit Aspose.Words?** Lesen Sie aus dem [Aspose-Dokumentation](https://reference.aspose.com/words/python-net/) zu Techniken zur Leistungsoptimierung.
-3. **Kann ich Tabellen in mehreren Abschnitten eines Word-Dokuments ändern?** Ja, iterieren Sie über jede Tabelle mit `doc.tables` und wenden Sie eine ähnliche Logik an, wie oben gezeigt.
-4. **Was passiert, wenn beim Entfernen von Spalten Fehler auftreten?** Überprüfen Sie beim Verweisen auf Spalten, ob eine nullbasierte Indizierung vorliegt, und stellen Sie sicher, dass der angegebene Index in Ihrer Tabelle vorhanden ist.
-5. **Wie beginne ich mit Aspose.Words, wenn mein Dokument passwortgeschützt ist?** Verwenden `doc.password` um Ihr Dokument zu entsperren, bevor Sie Änderungen vornehmen.
+
+**Was ist Aspose.Words für Python?**  
+Eine leistungsstarke Bibliothek zur Automatisierung der Erstellung und Bearbeitung von Word-Dokumenten, einschließlich Tabellenverwaltung.
+
+**Wie verarbeite ich große Dokumente effizient mit Aspose.Words?**  
+Lesen Sie aus dem [Aspose-Dokumentation](https://reference.aspose.com/words/python-net/) zu Techniken zur Leistungsoptimierung.
+
+**Kann ich Tabellen in mehreren Abschnitten eines Word-Dokuments ändern?**  
+Ja, iterieren Sie über jede Tabelle mit `doc.tables` und wenden Sie eine ähnliche Logik an, wie oben gezeigt.
+
+**Was passiert, wenn beim Entfernen von Spalten Fehler auftreten?**  
+Überprüfen Sie beim Verweisen auf Spalten, ob eine nullbasierte Indizierung vorliegt, und stellen Sie sicher, dass der angegebene Index in Ihrer Tabelle vorhanden ist.
+
+**Wie beginne ich mit Aspose.Words, wenn mein Dokument passwortgeschützt ist?**  
+Verwenden `doc.password` um Ihr Dokument zu entsperren, bevor Sie Änderungen vornehmen.
 
 ## Ressourcen
 Weitere Informationen finden Sie in diesen Ressourcen:

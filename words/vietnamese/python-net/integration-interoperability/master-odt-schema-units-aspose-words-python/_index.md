@@ -142,20 +142,20 @@ Bằng cách nắm vững các thiết lập lược đồ ODT và cấu hình �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sơ đồ ODT 1.1 là gì?**
-   - Đây là phiên bản của đặc tả OpenDocument đảm bảo khả năng tương thích với một số ứng dụng và tiêu chuẩn nhất định.
-   
-2. **Làm thế nào để chuyển đổi giữa đơn vị mét và đơn vị Anh trong Aspose.Words?**
-   - Sử dụng `OdtSaveOptions.measure_unit` để thiết lập đơn vị mong muốn của bạn.
+**Sơ đồ ODT 1.1 là gì?**  
+Đây là phiên bản của đặc tả OpenDocument đảm bảo khả năng tương thích với một số ứng dụng và tiêu chuẩn nhất định.
 
-3. **Tôi có thể mã hóa tài liệu mà không làm mất tính toàn vẹn của dữ liệu không?**
-   - Có, việc sử dụng thuộc tính mật khẩu đảm bảo mã hóa mà không làm thay đổi nội dung.
+**Làm thế nào để chuyển đổi giữa đơn vị mét và đơn vị Anh trong Aspose.Words?**  
+Sử dụng `OdtSaveOptions.measure_unit` để thiết lập đơn vị mong muốn của bạn.
 
-4. **Những vấn đề thường gặp khi lưu tệp ODT bằng Aspose.Words là gì?**
-   - Đảm bảo cài đặt lược đồ chính xác và đơn vị đo lường phù hợp với yêu cầu của tài liệu.
+**Tôi có thể mã hóa tài liệu mà không làm mất tính toàn vẹn của dữ liệu không?**  
+Có, việc sử dụng thuộc tính mật khẩu đảm bảo mã hóa mà không làm thay đổi nội dung.
 
-5. **Tôi phải làm thế nào để xin giấy phép tạm thời?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để áp dụng.
+**Những vấn đề thường gặp khi lưu tệp ODT bằng Aspose.Words là gì?**  
+Đảm bảo cài đặt lược đồ chính xác và đơn vị đo lường phù hợp với yêu cầu của tài liệu.
+
+**Tôi phải làm thế nào để xin giấy phép tạm thời?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để áp dụng.
 
 ## Tài nguyên
 

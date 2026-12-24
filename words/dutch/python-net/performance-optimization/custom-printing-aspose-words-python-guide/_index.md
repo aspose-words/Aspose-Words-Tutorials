@@ -126,16 +126,20 @@ Implementeer de op maat gemaakte printoplossing in uw volgende project en zie ho
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met verschillende papierformaten?**
-   Gebruik `printer_settings.paper_size` om specifieke formaten te definiëren, zoals A4 of Letter.
-2. **Kan ik alleen bepaalde pagina's van een document afdrukken?**
-   Ja, stel de `PrintRange.SOME_PAGES` en geef paginanummers op met `from_page` En `to_page`.
-3. **Wat als mijn printer de gekozen afdrukstand niet ondersteunt?**
-   Controleer de mogelijkheden van uw printer en pas de instellingen indien nodig aan.
-4. **Is er een manier om een voorbeeld te bekijken voordat ik het afdruk?**
-   Ja, u kunt de afdrukvoorbeeldfunctie van Aspose.Words gebruiken om de lay-out van uw document te controleren.
-5. **Hoe los ik veelvoorkomende fouten op?**
-   Controleer alle configuraties en zorg ervoor dat ze compatibel zijn met de geïnstalleerde printerstuurprogramma's.
+**Hoe ga ik om met verschillende papierformaten?**  
+Gebruik `printer_settings.paper_size` om specifieke formaten te definiëren, zoals A4 of Letter.
+
+**Kan ik alleen bepaalde pagina's van een document afdrukken?**  
+Ja, stel de `PrintRange.SOME_PAGES` en geef paginanummers op met `from_page` En `to_page`.
+
+**Wat als mijn printer de gekozen afdrukstand niet ondersteunt?**  
+Controleer de mogelijkheden van uw printer en pas de instellingen indien nodig aan.
+
+**Is er een manier om een voorbeeld te bekijken voordat ik het afdruk?**  
+Ja, u kunt de afdrukvoorbeeldfunctie van Aspose.Words gebruiken om de lay-out van uw document te controleren.
+
+**Hoe los ik veelvoorkomende fouten op?**  
+Controleer alle configuraties en zorg ervoor dat ze compatibel zijn met de geïnstalleerde printerstuurprogramma's.
 
 ## Bronnen
 - [Aspose.Words Python-documentatie](https://reference.aspose.com/words/python-net/)

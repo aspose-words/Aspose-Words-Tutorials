@@ -155,20 +155,20 @@ Prêt à améliorer vos PDF ? Commencez à mettre en œuvre ces techniques dès
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Words pour Python ?**
-   - Utiliser `pip install aspose-words` pour l'ajouter à votre projet.
+**Comment installer Aspose.Words pour Python ?**  
+Utiliser `pip install aspose-words` pour l'ajouter à votre projet.
 
-2. **Puis-je utiliser des signets dans d’autres formats de documents avec Aspose.Words ?**
-   - Oui, Aspose.Words prend en charge divers formats tels que DOCX et RTF, où les signets peuvent également être gérés.
+**Puis-je utiliser des signets dans d’autres formats de documents avec Aspose.Words ?**  
+Oui, Aspose.Words prend en charge divers formats tels que DOCX et RTF, où les signets peuvent également être gérés.
 
-3. **Que sont les niveaux de contour dans les signets ?**
-   - Les niveaux de contour définissent la structure hiérarchique des signets lorsqu'ils sont affichés dans les lecteurs PDF.
+**Que sont les niveaux de contour dans les signets ?**  
+Les niveaux de contour définissent la structure hiérarchique des signets lorsqu'ils sont affichés dans les lecteurs PDF.
 
-4. **Comment supprimer tous les contours des signets à la fois ?**
-   - Utiliser `outline_levels.clear()` pour réinitialiser tous les signets aux paramètres par défaut.
+**Comment supprimer tous les contours des signets à la fois ?**  
+Utiliser `outline_levels.clear()` pour réinitialiser tous les signets aux paramètres par défaut.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Words ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/words/python-net/) pour des guides et des exemples complets.
+**Où puis-je trouver plus de ressources sur Aspose.Words ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/words/python-net/) pour des guides et des exemples complets.
 
 ## Ressources
 

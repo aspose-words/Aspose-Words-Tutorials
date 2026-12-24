@@ -138,16 +138,21 @@ Exploramos a conversão de arquivos do Word (DOCX) para XAML de formato fixo usa
 **Próximos passos:** Experimente converter diferentes tipos de documentos e veja como o tratamento de recursos pode ser personalizado para atender às suas necessidades.
 
 ## Seção de perguntas frequentes
-1. **O que é XAML?**
-   - XAML (Extensible Application Markup Language) é uma linguagem declarativa baseada em XML usada para inicializar valores estruturados e objetos em aplicativos .NET.
-2. **Aspose.Words pode lidar com documentos grandes de forma eficiente?**
-   - Sim, o Aspose.Words foi projetado para gerenciar documentos grandes com desempenho otimizado.
-3. **Como resolvo erros de caminho durante a conversão?**
-   - Certifique-se de que todos os caminhos especificados estejam corretos e acessíveis no seu sistema.
-4. **Existe um limite para o número de recursos gerenciados pelo retorno de chamada?**
-   - O retorno de chamada pode manipular vários recursos, mas garante espaço em disco suficiente para armazenamento de recursos.
-5. **Quais são alguns problemas comuns ao salvar documentos como XAML?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e permissões insuficientes; sempre verifique isso antes de executar seu script.
+
+**O que é XAML?**  
+XAML (Extensible Application Markup Language) é uma linguagem declarativa baseada em XML usada para inicializar valores estruturados e objetos em aplicativos .NET.
+
+**Aspose.Words pode lidar com documentos grandes de forma eficiente?**  
+Sim, o Aspose.Words foi projetado para gerenciar documentos grandes com desempenho otimizado.
+
+**Como resolvo erros de caminho durante a conversão?**  
+Certifique-se de que todos os caminhos especificados estejam corretos e acessíveis no seu sistema.
+
+**Existe um limite para o número de recursos gerenciados pelo retorno de chamada?**  
+O retorno de chamada pode manipular vários recursos, mas garante espaço em disco suficiente para armazenamento de recursos.
+
+**Quais são alguns problemas comuns ao salvar documentos como XAML?**  
+Problemas comuns incluem caminhos de arquivo incorretos e permissões insuficientes; sempre verifique isso antes de executar seu script.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/words/python-net/)

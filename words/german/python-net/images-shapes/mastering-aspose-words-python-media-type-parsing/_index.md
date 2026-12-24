@@ -110,16 +110,21 @@ Die Integration von Aspose.Words für Python in Ihre Anwendung bietet Ihnen robu
 - Erkunden Sie die Integration mit Webdiensten für eine verbesserte Automatisierung.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit nicht unterstützten MIME-Typen um?**
-   - Verwenden Sie die Ausnahmebehandlung, um Fälle zu verwalten, in denen ein MIME-Typ nicht konvertiert werden kann.
-2. **Kann Aspose.Words verschlüsselte Dokumente verarbeiten?**
-   - Ja, es kann verschlüsselte Dateien mithilfe integrierter Verschlüsselungsfunktionen erkennen und verarbeiten.
-3. **Gibt es Unterstützung für die Stapelverarbeitung von Bildern in Word-Dokumenten?**
-   - Das Extrahieren und Speichern von Bildern ist unkompliziert; durchlaufen Sie Dokumentformen, um Stapel effizient zu verarbeiten.
-4. **Welche Probleme treten häufig beim Parsen von MIME-Typen auf?**
-   - Stellen Sie sicher, dass Sie Ausnahmen für nicht unterstützte oder nicht erkannte Inhaltstypen ordnungsgemäß behandeln.
-5. **Wie verbessere ich die Leistung bei großen Datensätzen?**
-   - Nutzen Sie die asynchrone Verarbeitung und optimieren Sie die Ressourcennutzung, indem Sie Dokumente in Teilen verarbeiten.
+
+**Wie gehe ich mit nicht unterstützten MIME-Typen um?**  
+Verwenden Sie die Ausnahmebehandlung, um Fälle zu verwalten, in denen ein MIME-Typ nicht konvertiert werden kann.
+
+**Kann Aspose.Words verschlüsselte Dokumente verarbeiten?**  
+Ja, es kann verschlüsselte Dateien mithilfe integrierter Verschlüsselungsfunktionen erkennen und verarbeiten.
+
+**Gibt es Unterstützung für die Stapelverarbeitung von Bildern in Word-Dokumenten?**  
+Das Extrahieren und Speichern von Bildern ist unkompliziert; durchlaufen Sie Dokumentformen, um Stapel effizient zu verarbeiten.
+
+**Welche Probleme treten häufig beim Parsen von MIME-Typen auf?**  
+Stellen Sie sicher, dass Sie Ausnahmen für nicht unterstützte oder nicht erkannte Inhaltstypen ordnungsgemäß behandeln.
+
+**Wie verbessere ich die Leistung bei großen Datensätzen?**  
+Nutzen Sie die asynchrone Verarbeitung und optimieren Sie die Ressourcennutzung, indem Sie Dokumente in Teilen verarbeiten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Words Python-Dokumentation](https://reference.aspose.com/words/python-net/)

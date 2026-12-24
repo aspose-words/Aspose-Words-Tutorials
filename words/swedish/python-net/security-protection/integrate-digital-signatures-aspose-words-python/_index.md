@@ -158,21 +158,21 @@ För att utforska Aspose.Words funktioner ytterligare, överväg att fördjupa d
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag certifikatfel?**
-   - Se till att din certifikatsökväg är korrekt och tillgänglig.
-   - Kontrollera att det angivna lösenordet matchar det som används för det digitala certifikatet.
+**Hur felsöker jag certifikatfel?**  
+Se till att din certifikatsökväg är korrekt och tillgänglig.
+- Kontrollera att det angivna lösenordet matchar det som används för det digitala certifikatet.
 
-2. **Kan Aspose.Words hantera flera signaturer i ett dokument?**
-   - Ja, du kan infoga flera signaturrader med olika `person_id` värden för att skilja mellan undertecknare.
+**Kan Aspose.Words hantera flera signaturer i ett dokument?**  
+Ja, du kan infoga flera signaturrader med olika `person_id` värden för att skilja mellan undertecknare.
 
-3. **Vilka är begränsningarna med den kostnadsfria testversionen?**
-   - Den kostnadsfria testversionen kan innebära begränsningar för dokumentstorlek eller signeringsfrekvens.
+**Vilka är begränsningarna med den kostnadsfria testversionen?**  
+Den kostnadsfria testversionen kan innebära begränsningar för dokumentstorlek eller signeringsfrekvens.
 
-4. **Hur anpassar jag utseendet på en digital signaturrad?**
-   - Använd ytterligare egenskaper inom `SignatureLineOptions` för att justera teckensnitt, färger och andra visuella element.
+**Hur anpassar jag utseendet på en digital signaturrad?**  
+Använd ytterligare egenskaper inom `SignatureLineOptions` för att justera teckensnitt, färger och andra visuella element.
 
-5. **Är det möjligt att återkalla en digital signatur?**
-   - Digitala signaturer är utformade för att vara manipuleringssäkra; att återkalla dem innebär vanligtvis att skapa en ny dokumentversion med uppdaterat innehåll.
+**Är det möjligt att återkalla en digital signatur?**  
+Digitala signaturer är utformade för att vara manipuleringssäkra; att återkalla dem innebär vanligtvis att skapa en ny dokumentversion med uppdaterat innehåll.
 
 ## Resurser
 

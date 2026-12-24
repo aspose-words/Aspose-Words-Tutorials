@@ -161,16 +161,20 @@ Ce tutoriel explique comment supprimer et personnaliser efficacement les bordure
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Words pour Python ?**
-   - Une bibliothèque puissante pour gérer les documents Word dans les applications Python.
-2. **Comment installer Aspose.Words pour Python ?**
-   - Utiliser `pip install aspose-words` pour l'ajouter à votre environnement.
-3. **Puis-je personnaliser les bordures uniquement sur les documents existants ?**
-   - Oui, et vous pouvez également créer de nouveaux documents avec des bordures personnalisées à partir de zéro.
-4. **Que dois-je faire si les bordures n'apparaissent pas après la personnalisation ?**
-   - Vérifiez vos paramètres de style et de couleur ; assurez-vous qu'ils sont appliqués correctement dans la boucle.
-5. **Y a-t-il un coût associé à l’utilisation d’Aspose.Words pour Python ?**
-   - Vous pouvez commencer avec un essai gratuit, mais une licence est requise pour une utilisation prolongée au-delà de cette période.
+**Qu'est-ce qu'Aspose.Words pour Python ?**  
+Une bibliothèque puissante pour gérer les documents Word dans les applications Python.
+
+**Comment installer Aspose.Words pour Python ?**  
+Utiliser `pip install aspose-words` pour l'ajouter à votre environnement.
+
+**Puis-je personnaliser les bordures uniquement sur les documents existants ?**  
+Oui, et vous pouvez également créer de nouveaux documents avec des bordures personnalisées à partir de zéro.
+
+**Que dois-je faire si les bordures n'apparaissent pas après la personnalisation ?**  
+Vérifiez vos paramètres de style et de couleur ; assurez-vous qu'ils sont appliqués correctement dans la boucle.
+
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Words pour Python ?**  
+Vous pouvez commencer avec un essai gratuit, mais une licence est requise pour une utilisation prolongée au-delà de cette période.
 
 ## Ressources
 - **Documentation**: [Aspose.Words pour Python](https://reference.aspose.com/words/python-net/)

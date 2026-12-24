@@ -140,16 +140,20 @@ Dlaczego nie spróbować wdrożyć tych rozwiązań już dziś i nie zobaczyć r
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Words?**
-   - Biblioteka umożliwiająca tworzenie, modyfikowanie i konwertowanie dokumentów bez konieczności korzystania z programu Microsoft Word.
-2. **Jak rozpocząć pracę ze zmiennymi dokumentu?**
-   - Zainstaluj Aspose.Words za pomocą pip, utwórz obiekt Document i użyj `variables` kolekcja umożliwiająca zarządzanie Twoimi danymi.
-3. **Czy mogę usunąć określone zmienne z dokumentu?**
-   - Tak, używając ich nazwy lub indeksu w kolekcji zmiennych.
-4. **Jakie są praktyczne zastosowania zmiennych dokumentu?**
-   - Możliwość dostosowania szablonów, automatyczne generowanie raportów i dynamiczne wstawianie treści.
-5. **Jak zoptymalizować wydajność podczas obsługi dużych dokumentów?**
-   - Stosuj efektywne praktyki zarządzania zasobami i przetwarzanie wsadowe, gdzie to możliwe.
+**Czym jest Aspose.Words?**  
+Biblioteka umożliwiająca tworzenie, modyfikowanie i konwertowanie dokumentów bez konieczności korzystania z programu Microsoft Word.
+
+**Jak rozpocząć pracę ze zmiennymi dokumentu?**  
+Zainstaluj Aspose.Words za pomocą pip, utwórz obiekt Document i użyj `variables` kolekcja umożliwiająca zarządzanie Twoimi danymi.
+
+**Czy mogę usunąć określone zmienne z dokumentu?**  
+Tak, używając ich nazwy lub indeksu w kolekcji zmiennych.
+
+**Jakie są praktyczne zastosowania zmiennych dokumentu?**  
+Możliwość dostosowania szablonów, automatyczne generowanie raportów i dynamiczne wstawianie treści.
+
+**Jak zoptymalizować wydajność podczas obsługi dużych dokumentów?**  
+Stosuj efektywne praktyki zarządzania zasobami i przetwarzanie wsadowe, gdzie to możliwe.
 
 ## Zasoby
 

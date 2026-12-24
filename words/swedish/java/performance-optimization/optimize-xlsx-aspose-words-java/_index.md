@@ -158,16 +158,21 @@ För att optimera prestanda:
 Genom att följa den här guiden har du lärt dig hur du komprimerar och delar Word-dokument med hjälp av **Aspose.Words för Java**, vilket gör dina Excel-filer mer effektiva och organiserade. Utforska vidare genom att integrera dessa funktioner i större system eller experimentera med andra Aspose-funktioner. Implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Words för Java till?**
-   - Det är ett bibliotek för att hantera Word-dokument programmatiskt, inklusive konvertering till XLSX-format.
-2. **Hur hanterar jag stora filer med Aspose.Words?**
-   - Optimera prestandan genom att justera resursinställningar och schemalägga uppgifter under perioder med låg användning.
-3. **Kan jag använda Aspose.Words utan att köpa något?**
-   - Ja, genom testlicenser för utvärderingsändamål.
-4. **Vilka är fördelarna med att dela upp dokument i flera kalkylblad?**
-   - Det förbättrar läsbarheten och organisationen, särskilt för stora eller komplexa dokument.
-5. **Hur fungerar automatisk identifiering av datum/tid i XLSX-konvertering?**
-   - Aspose.Words känner automatiskt igen och formaterar datum/tider under konvertering baserat på innehållsanalys.
+
+**Vad används Aspose.Words för Java till?**  
+Det är ett bibliotek för att hantera Word-dokument programmatiskt, inklusive konvertering till XLSX-format.
+
+**Hur hanterar jag stora filer med Aspose.Words?**  
+Optimera prestandan genom att justera resursinställningar och schemalägga uppgifter under perioder med låg användning.
+
+**Kan jag använda Aspose.Words utan att köpa något?**  
+Ja, genom testlicenser för utvärderingsändamål.
+
+**Vilka är fördelarna med att dela upp dokument i flera kalkylblad?**  
+Det förbättrar läsbarheten och organisationen, särskilt för stora eller komplexa dokument.
+
+**Hur fungerar automatisk identifiering av datum/tid i XLSX-konvertering?**  
+Aspose.Words känner automatiskt igen och formaterar datum/tider under konvertering baserat på innehållsanalys.
 
 ## Resurser
 - **Dokumentation:** [Aspose Words Java-dokumentation](https://reference.aspose.com/words/java/)

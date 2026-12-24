@@ -191,20 +191,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Duik dieper in onze uitgebreide 
 
 ## FAQ-sectie
 
-1. **Wat is verticale celsamenvoeging in Aspose.Words?**
-   - Bij het verticaal samenvoegen van cellen worden meerdere rijen binnen een kolom gecombineerd, waardoor één grotere cel ontstaat, verdeeld over die rijen.
+**Wat is verticale celsamenvoeging in Aspose.Words?**  
+Bij het verticaal samenvoegen van cellen worden meerdere rijen binnen een kolom gecombineerd, waardoor één grotere cel ontstaat, verdeeld over die rijen.
 
-2. **Hoe stel ik opvulling in voor tabelcellen in Python met behulp van Aspose.Words?**
-   - Gebruik `builder.cell_format.set_paddings(left, top, right, bottom)` om opvullingen in punten te specificeren.
+**Hoe stel ik opvulling in voor tabelcellen in Python met behulp van Aspose.Words?**  
+Gebruik `builder.cell_format.set_paddings(left, top, right, bottom)` om opvullingen in punten te specificeren.
 
-3. **Kan ik zowel horizontaal als verticaal tegelijk samenvoegen?**
-   - Ja, door de juiste celopmaakeigenschappen in te stellen voor horizontale en verticale samenvoegingen in volgorde.
+**Kan ik zowel horizontaal als verticaal tegelijk samenvoegen?**  
+Ja, door de juiste celopmaakeigenschappen in te stellen voor horizontale en verticale samenvoegingen in volgorde.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het samenvoegen van tabellen?**
-   - Zorg voor een correcte beëindiging van rijen en cellen (`end_row()`, `end_table()`) om onverwacht gedrag te voorkomen.
+**Wat zijn enkele veelvoorkomende problemen bij het samenvoegen van tabellen?**  
+Zorg voor een correcte beëindiging van rijen en cellen (`end_row()`, `end_table()`) om onverwacht gedrag te voorkomen.
 
-5. **Hoe optimaliseer ik de prestaties bij het verwerken van grote documenten?**
-   - Profileer uw applicatie, gebruik efficiënte technieken voor gegevensverwerking en beperk onnodige bewerkingen.
+**Hoe optimaliseer ik de prestaties bij het verwerken van grote documenten?**  
+Profileer uw applicatie, gebruik efficiënte technieken voor gegevensverwerking en beperk onnodige bewerkingen.
 
 ## Bronnen
 - [Aspose.Words-documentatie](https://reference.aspose.com/words/python-net/)

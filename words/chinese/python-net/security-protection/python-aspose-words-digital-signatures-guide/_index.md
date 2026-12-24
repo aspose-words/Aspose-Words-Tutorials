@@ -174,16 +174,20 @@ print(f"Subject Name: {subject_name}")
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Words for Python？**
-   - 一个允许使用 Python 操作各种格式的 Word 文档的库。
-2. **如何获得 Aspose.Words 的许可证？**
-   - 访问 [Aspose 购买](https://purchase.aspose.com/buy) 购买或获得临时许可证 [临时执照](https://purchase。aspose.com/temporary-license/).
-3. **这个过程可以处理所有类型的数字签名吗？**
-   - 它处理 DOCX 文件中的标准数字签名；特定格式可能需要额外的步骤。
-4. **如果我在加载签名时遇到错误怎么办？**
-   - 确保文档路径正确并且文件包含有效的数字签名。
-5. **在哪里可以找到有关 Aspose.Words for Python 的更多资源？**
-   - 查看 [Aspose 文档](https://reference.aspose.com/words/python-net/) 或访问他们的论坛寻求支持。
+**什么是 Aspose.Words for Python？**  
+一个允许使用 Python 操作各种格式的 Word 文档的库。
+
+**如何获得 Aspose.Words 的许可证？**  
+访问 [Aspose 购买](https://purchase.aspose.com/buy) 购买或获得临时许可证 [临时执照](https://purchase。aspose.com/temporary-license/).
+
+**这个过程可以处理所有类型的数字签名吗？**  
+它处理 DOCX 文件中的标准数字签名；特定格式可能需要额外的步骤。
+
+**如果我在加载签名时遇到错误怎么办？**  
+确保文档路径正确并且文件包含有效的数字签名。
+
+**在哪里可以找到有关 Aspose.Words for Python 的更多资源？**  
+查看 [Aspose 文档](https://reference.aspose.com/words/python-net/) 或访问他们的论坛寻求支持。
 
 ## 资源
 - **文档**：https://reference.aspose.com/words/python-net/

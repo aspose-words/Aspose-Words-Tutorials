@@ -254,7 +254,8 @@ Ready to create sophisticated documents? Start by integrating Aspose.Words into 
 
 ## FAQ Section
 
-1. **What is a custom mail merge data source?**
-   - It's an implementation of `IMailMergeDataSource` allowing you to use custom Java objects for mail merges in Aspose.Words.
-2. **How do I handle nested data structures in mail merges?**
-   - Use the `getChildDataSource` method in your data source classes to manage hierarchical relationships effectively.
+**What is a custom mail merge data source?**  
+It's an implementation of `IMailMergeDataSource` allowing you to use custom Java objects for mail merges in Aspose.Words.
+
+**How do I handle nested data structures in mail merges?**  
+Use the `getChildDataSource` method in your data source classes to manage hierarchical relationships effectively.

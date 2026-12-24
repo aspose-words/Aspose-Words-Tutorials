@@ -189,20 +189,20 @@ Das Umbenennen von Seriendruckfeldern in Word-Dokumenten mit Aspose.Words für J
 
 ## FAQ-Bereich
 
-1. **Welche Java-Versionen sind mit Aspose.Words kompatibel?**
-   - JDK 8 oder höher wird empfohlen.
-   
-2. **Kann ich Felder in einem vorhandenen Word-Dokument umbenennen?**
-   - Ja, verwenden Sie die angegebenen Schritte, um ein vorhandenes Dokument zu laden und zu ändern.
+**Welche Java-Versionen sind mit Aspose.Words kompatibel?**  
+JDK 8 oder höher wird empfohlen.
 
-3. **Wie gehe ich effizient mit großen Dokumenten um?**
-   - Optimieren Sie die Leistung, indem Sie die Knotendurchquerung minimieren und speichereffiziente Optionen verwenden.
+**Kann ich Felder in einem vorhandenen Word-Dokument umbenennen?**  
+Ja, verwenden Sie die angegebenen Schritte, um ein vorhandenes Dokument zu laden und zu ändern.
 
-4. **Wo finde ich weitere Ressourcen zu Aspose.Words?**
-   - Besuchen [Asposes Dokumentation](https://reference.aspose.com/words/java/) für umfassende Anleitungen und Beispiele.
+**Wie gehe ich effizient mit großen Dokumenten um?**  
+Optimieren Sie die Leistung, indem Sie die Knotendurchquerung minimieren und speichereffiziente Optionen verwenden.
 
-5. **Was passiert, wenn bei der Implementierung Fehler auftreten?**
-   - Besuchen Sie die offiziellen Foren unter [Aspose-Unterstützung](https://forum.aspose.com/c/words/10) oder lesen Sie die Tipps zur Fehlerbehebung in diesem Handbuch.
+**Wo finde ich weitere Ressourcen zu Aspose.Words?**  
+Besuchen [Asposes Dokumentation](https://reference.aspose.com/words/java/) für umfassende Anleitungen und Beispiele.
+
+**Was passiert, wenn bei der Implementierung Fehler auftreten?**  
+Besuchen Sie die offiziellen Foren unter [Aspose-Unterstützung](https://forum.aspose.com/c/words/10) oder lesen Sie die Tipps zur Fehlerbehebung in diesem Handbuch.
 
 ## Ressourcen
 

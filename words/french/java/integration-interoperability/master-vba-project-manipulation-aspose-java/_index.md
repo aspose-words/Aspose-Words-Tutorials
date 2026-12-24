@@ -203,17 +203,17 @@ Vous avez appris à exploiter l'API Java Aspose.Words pour créer, cloner, gére
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Words ?**
-   - Aspose.Words pour Java est une bibliothèque puissante permettant de créer, de manipuler et de convertir des documents Word par programmation.
+**Qu'est-ce qu'Aspose.Words ?**  
+Aspose.Words pour Java est une bibliothèque puissante permettant de créer, de manipuler et de convertir des documents Word par programmation.
 
-2. **Comment gérer efficacement de grands projets VBA ?**
-   - Utilisez le clonage sélectif et la gestion des références pour optimiser les performances.
+**Comment gérer efficacement de grands projets VBA ?**  
+Utilisez le clonage sélectif et la gestion des références pour optimiser les performances.
 
-3. **Puis-je utiliser Aspose.Words sans licence ?**
-   - Oui, mais certaines fonctionnalités sont limitées. Pour un accès complet, envisagez d'obtenir une licence temporaire ou complète.
+**Puis-je utiliser Aspose.Words sans licence ?**  
+Oui, mais certaines fonctionnalités sont limitées. Pour un accès complet, envisagez d'obtenir une licence temporaire ou complète.
 
-4. **Que faire si le projet VBA est protégé par mot de passe ?**
-   - Utilisez le `isProtected()` méthode pour vérifier l'état de protection avant de tenter des modifications.
+**Que faire si le projet VBA est protégé par mot de passe ?**  
+Utilisez le `isProtected()` méthode pour vérifier l'état de protection avant de tenter des modifications.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Words pour Java ?**
-   - Visitez le [Documentation Aspose](https://docs.aspose.com/words/java/) et explorez les forums communautaires pour obtenir un soutien supplémentaire.
+**Où puis-je trouver plus de ressources sur Aspose.Words pour Java ?**  
+Visitez le [Documentation Aspose](https://docs.aspose.com/words/java/) et explorez les forums communautaires pour obtenir un soutien supplémentaire.

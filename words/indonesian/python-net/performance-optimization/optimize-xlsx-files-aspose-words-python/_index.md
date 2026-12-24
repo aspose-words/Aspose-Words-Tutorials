@@ -156,16 +156,21 @@ Dengan memanfaatkan Aspose.Words untuk Python, Anda dapat meningkatkan cara Anda
 Jelajahi lebih jauh dengan mengintegrasikan fitur-fitur ini ke dalam aplikasi atau sistem yang lebih besar untuk membuka kemungkinan baru dalam pemrosesan data.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Words untuk Python?**
-   - Pustaka yang canggih untuk pemrosesan dokumen yang mencakup dukungan untuk manipulasi berkas XLSX.
-2. **Bagaimana cara mengkompres berkas Excel menggunakan Aspose?**
-   - Mengatur `compression_level` ke `MAXIMUM` di dalam kamu `XlsxSaveOptions`.
-3. **Bisakah setiap bagian dokumen saya disimpan sebagai lembar kerja terpisah?**
-   - Ya, dengan mengatur `section_mode` ke `MULTIPLE_WORKSHEETS` di dalam `XlsxSaveOptions`.
-4. **Bagaimana cara mengaktifkan deteksi otomatis format tanggal-waktu?**
-   - Gunakan `date_time_parsing_mode = AUTO` dalam pilihan penyimpanan Anda.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk Python?**
-   - Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/words/python-net/) dan mereka [halaman unduhan](https://releases.aspose.com/words/python/).
+
+**Apa itu Aspose.Words untuk Python?**  
+Pustaka yang canggih untuk pemrosesan dokumen yang mencakup dukungan untuk manipulasi berkas XLSX.
+
+**Bagaimana cara mengkompres berkas Excel menggunakan Aspose?**  
+Mengatur `compression_level` ke `MAXIMUM` di dalam kamu `XlsxSaveOptions`.
+
+**Bisakah setiap bagian dokumen saya disimpan sebagai lembar kerja terpisah?**  
+Ya, dengan mengatur `section_mode` ke `MULTIPLE_WORKSHEETS` di dalam `XlsxSaveOptions`.
+
+**Bagaimana cara mengaktifkan deteksi otomatis format tanggal-waktu?**  
+Gunakan `date_time_parsing_mode = AUTO` dalam pilihan penyimpanan Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words untuk Python?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/words/python-net/) dan mereka [halaman unduhan](https://releases.aspose.com/words/python/).
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Words](https://reference.aspose.com/words/python-net/)

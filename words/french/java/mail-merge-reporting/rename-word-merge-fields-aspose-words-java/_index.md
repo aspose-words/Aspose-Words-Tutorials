@@ -189,20 +189,20 @@ Renommer les champs de fusion dans les documents Word avec Aspose.Words pour Jav
 
 ## Section FAQ
 
-1. **Quelles versions de Java sont compatibles avec Aspose.Words ?**
-   - JDK 8 ou supérieur est recommandé.
-   
-2. **Puis-je renommer des champs dans un document Word existant ?**
-   - Oui, utilisez les étapes fournies pour charger et modifier n’importe quel document existant.
+**Quelles versions de Java sont compatibles avec Aspose.Words ?**  
+JDK 8 ou supérieur est recommandé.
 
-3. **Comment gérer efficacement des documents volumineux ?**
-   - Optimisez les performances en minimisant la traversée des nœuds et en utilisant des options économes en mémoire.
+**Puis-je renommer des champs dans un document Word existant ?**  
+Oui, utilisez les étapes fournies pour charger et modifier n’importe quel document existant.
 
-4. **Où puis-je trouver plus de ressources sur Aspose.Words ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/words/java/) pour des guides et des exemples complets.
+**Comment gérer efficacement des documents volumineux ?**  
+Optimisez les performances en minimisant la traversée des nœuds et en utilisant des options économes en mémoire.
 
-5. **Que faire si je rencontre des erreurs lors de la mise en œuvre ?**
-   - Consultez les forums officiels sur [Assistance Aspose](https://forum.aspose.com/c/words/10) ou consultez les conseils de dépannage fournis dans ce guide.
+**Où puis-je trouver plus de ressources sur Aspose.Words ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/words/java/) pour des guides et des exemples complets.
+
+**Que faire si je rencontre des erreurs lors de la mise en œuvre ?**  
+Consultez les forums officiels sur [Assistance Aspose](https://forum.aspose.com/c/words/10) ou consultez les conseils de dépannage fournis dans ce guide.
 
 ## Ressources
 

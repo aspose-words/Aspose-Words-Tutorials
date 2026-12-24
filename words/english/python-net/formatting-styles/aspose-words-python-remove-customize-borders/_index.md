@@ -166,16 +166,20 @@ This tutorial covered how to efficiently remove and customize paragraph borders 
 
 ## FAQ Section
 
-1. **What is Aspose.Words for Python?**
-   - A powerful library for managing Word documents in Python applications.
-2. **How do I install Aspose.Words for Python?**
-   - Use `pip install aspose-words` to add it to your environment.
-3. **Can I customize borders on existing documents only?**
-   - Yes, and you can also create new documents with customized borders from scratch.
-4. **What should I do if borders don’t appear after customization?**
-   - Double-check your style and color settings; ensure they are applied correctly within the loop.
-5. **Is there a cost associated with using Aspose.Words for Python?**
-   - You can start with a free trial, but a license is required for extended use beyond that period.
+**What is Aspose.Words for Python?**  
+A powerful library for managing Word documents in Python applications.
+
+**How do I install Aspose.Words for Python?**  
+Use `pip install aspose-words` to add it to your environment.
+
+**Can I customize borders on existing documents only?**  
+Yes, and you can also create new documents with customized borders from scratch.
+
+**What should I do if borders don’t appear after customization?**  
+Double-check your style and color settings; ensure they are applied correctly within the loop.
+
+**Is there a cost associated with using Aspose.Words for Python?**  
+You can start with a free trial, but a license is required for extended use beyond that period.
 
 ## Resources
 - **Documentation**: [Aspose.Words for Python](https://reference.aspose.com/words/python-net/)

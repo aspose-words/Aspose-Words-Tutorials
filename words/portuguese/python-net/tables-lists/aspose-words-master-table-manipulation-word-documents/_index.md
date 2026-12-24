@@ -135,11 +135,21 @@ Ao trabalhar com documentos grandes do Word:
 Agora você tem as ferramentas para manipular tabelas do Word com eficiência usando o Aspose.Words para Python. Essas técnicas simplificam suas tarefas de edição de documentos, desde a remoção de dados desnecessários e a adição de novas colunas até a extração de texto. Considere explorar outros recursos de manipulação de tabelas ou integrar essa funcionalidade a aplicativos maiores que automatizam a geração e o processamento de relatórios.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Words para Python?** Uma biblioteca poderosa para automatizar a criação e manipulação de documentos do Word, incluindo gerenciamento de tabelas.
-2. **Como posso lidar com documentos grandes de forma eficiente com o Aspose.Words?** Leia a partir do [Documentação Aspose](https://reference.aspose.com/words/python-net/) sobre técnicas de otimização de desempenho.
-3. **Posso modificar tabelas em várias seções de um documento do Word?** Sim, itere sobre cada tabela usando `doc.tables` e aplique uma lógica semelhante à mostrada acima.
-4. **E se eu encontrar erros ao remover colunas?** Verifique a indexação de base zero ao referenciar colunas e certifique-se de que o índice especificado exista na sua tabela.
-5. **Como posso começar a usar o Aspose.Words se meu documento estiver protegido por senha?** Usar `doc.password` para desbloquear seu documento antes de fazer alterações.
+
+**O que é Aspose.Words para Python?**  
+Uma biblioteca poderosa para automatizar a criação e manipulação de documentos do Word, incluindo gerenciamento de tabelas.
+
+**Como posso lidar com documentos grandes de forma eficiente com o Aspose.Words?**  
+Leia a partir do [Documentação Aspose](https://reference.aspose.com/words/python-net/) sobre técnicas de otimização de desempenho.
+
+**Posso modificar tabelas em várias seções de um documento do Word?**  
+Sim, itere sobre cada tabela usando `doc.tables` e aplique uma lógica semelhante à mostrada acima.
+
+**E se eu encontrar erros ao remover colunas?**  
+Verifique a indexação de base zero ao referenciar colunas e certifique-se de que o índice especificado exista na sua tabela.
+
+**Como posso começar a usar o Aspose.Words se meu documento estiver protegido por senha?**  
+Usar `doc.password` para desbloquear seu documento antes de fazer alterações.
 
 ## Recursos
 Para mais informações, consulte estes recursos:

@@ -156,16 +156,21 @@ Aspose.Words के साथ कार्य करते समय प्र�
 डेटा प्रोसेसिंग में नई संभावनाओं को खोलने के लिए इन सुविधाओं को बड़े अनुप्रयोगों या प्रणालियों में एकीकृत करके आगे की खोज करें।
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
-1. **पायथन के लिए Aspose.Words क्या है?**
-   - दस्तावेज़ प्रसंस्करण के लिए एक शक्तिशाली लाइब्रेरी जिसमें XLSX फ़ाइल हेरफेर के लिए समर्थन शामिल है।
-2. **मैं Aspose का उपयोग करके Excel फ़ाइल को कैसे संपीड़ित करूँ?**
-   - सेट करें `compression_level` को `MAXIMUM` आपके `XlsxSaveOptions`.
-3. **क्या मेरे दस्तावेज़ के प्रत्येक अनुभाग को एक अलग वर्कशीट के रूप में सहेजा जा सकता है?**
-   - हाँ, सेट करके `section_mode` को `MULTIPLE_WORKSHEETS` में `XlsxSaveOptions`.
-4. **मैं दिनांक-समय प्रारूप स्वतः पहचान कैसे सक्षम करूं?**
-   - उपयोग `date_time_parsing_mode = AUTO` अपने सहेजें विकल्पों में.
-5. **मैं Python के लिए Aspose.Words पर अधिक संसाधन कहां पा सकता हूं?**
-   - मिलने जाना [Aspose का आधिकारिक दस्तावेज़ीकरण](https://reference.aspose.com/words/python-net/) और उनके [डाउनलोड पृष्ठ](https://releases.aspose.com/words/python/).
+
+**पायथन के लिए Aspose.Words क्या है?**  
+दस्तावेज़ प्रसंस्करण के लिए एक शक्तिशाली लाइब्रेरी जिसमें XLSX फ़ाइल हेरफेर के लिए समर्थन शामिल है।
+
+**मैं Aspose का उपयोग करके Excel फ़ाइल को कैसे संपीड़ित करूँ?**  
+सेट करें `compression_level` को `MAXIMUM` आपके `XlsxSaveOptions`.
+
+**क्या मेरे दस्तावेज़ के प्रत्येक अनुभाग को एक अलग वर्कशीट के रूप में सहेजा जा सकता है?**  
+हाँ, सेट करके `section_mode` को `MULTIPLE_WORKSHEETS` में `XlsxSaveOptions`.
+
+**मैं दिनांक-समय प्रारूप स्वतः पहचान कैसे सक्षम करूं?**  
+उपयोग `date_time_parsing_mode = AUTO` अपने सहेजें विकल्पों में.
+
+**मैं Python के लिए Aspose.Words पर अधिक संसाधन कहां पा सकता हूं?**  
+मिलने जाना [Aspose का आधिकारिक दस्तावेज़ीकरण](https://reference.aspose.com/words/python-net/) और उनके [डाउनलोड पृष्ठ](https://releases.aspose.com/words/python/).
 
 ## संसाधन
 - **प्रलेखन**: [Aspose Words दस्तावेज़ीकरण](https://reference.aspose.com/words/python-net/)

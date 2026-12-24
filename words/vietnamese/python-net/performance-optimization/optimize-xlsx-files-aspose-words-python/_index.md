@@ -156,16 +156,21 @@ Bằng cách tận dụng Aspose.Words for Python, bạn có thể cải thiện
 Khám phá sâu hơn bằng cách tích hợp các tính năng này vào các ứng dụng hoặc hệ thống lớn hơn để mở ra những khả năng mới trong xử lý dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Words dành cho Python là gì?**
-   - Một thư viện mạnh mẽ để xử lý tài liệu bao gồm hỗ trợ thao tác với tệp XLSX.
-2. **Làm thế nào để nén tệp Excel bằng Aspose?**
-   - Đặt `compression_level` ĐẾN `MAXIMUM` trong bạn `XlsxSaveOptions`.
-3. **Tôi có thể lưu từng phần trong tài liệu thành một bảng tính riêng biệt không?**
-   - Có, bằng cách thiết lập `section_mode` ĐẾN `MULTIPLE_WORKSHEETS` TRONG `XlsxSaveOptions`.
-4. **Làm thế nào để tôi bật tính năng tự động phát hiện định dạng ngày-giờ?**
-   - Sử dụng `date_time_parsing_mode = AUTO` trong tùy chọn lưu của bạn.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Words cho Python ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/words/python-net/) và của họ [trang tải xuống](https://releases.aspose.com/words/python/).
+
+**Aspose.Words dành cho Python là gì?**  
+Một thư viện mạnh mẽ để xử lý tài liệu bao gồm hỗ trợ thao tác với tệp XLSX.
+
+**Làm thế nào để nén tệp Excel bằng Aspose?**  
+Đặt `compression_level` ĐẾN `MAXIMUM` trong bạn `XlsxSaveOptions`.
+
+**Tôi có thể lưu từng phần trong tài liệu thành một bảng tính riêng biệt không?**  
+Có, bằng cách thiết lập `section_mode` ĐẾN `MULTIPLE_WORKSHEETS` TRONG `XlsxSaveOptions`.
+
+**Làm thế nào để tôi bật tính năng tự động phát hiện định dạng ngày-giờ?**  
+Sử dụng `date_time_parsing_mode = AUTO` trong tùy chọn lưu của bạn.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Words cho Python ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/words/python-net/) và của họ [trang tải xuống](https://releases.aspose.com/words/python/).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Words](https://reference.aspose.com/words/python-net/)

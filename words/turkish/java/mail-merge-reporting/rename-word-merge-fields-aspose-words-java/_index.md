@@ -189,20 +189,20 @@ Aspose.Words for Java kullanarak Word belgelerindeki birleştirme alanlarını y
 
 ## SSS Bölümü
 
-1. **Aspose.Words ile hangi Java sürümleri uyumludur?**
-   - JDK 8 veya üzeri önerilir.
-   
-2. **Mevcut bir Word belgesindeki alanların adını değiştirebilir miyim?**
-   - Evet, mevcut herhangi bir belgeyi yüklemek ve değiştirmek için verilen adımları kullanın.
+**Aspose.Words ile hangi Java sürümleri uyumludur?**  
+JDK 8 veya üzeri önerilir.
 
-3. **Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - Düğüm geçişini en aza indirerek ve bellek açısından verimli seçenekler kullanarak performansı optimize edin.
+**Mevcut bir Word belgesindeki alanların adını değiştirebilir miyim?**  
+Evet, mevcut herhangi bir belgeyi yüklemek ve değiştirmek için verilen adımları kullanın.
 
-4. **Aspose.Words hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/words/java/) Kapsamlı kılavuzlar ve örnekler için.
+**Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Düğüm geçişini en aza indirerek ve bellek açısından verimli seçenekler kullanarak performansı optimize edin.
 
-5. **Uygulama sırasında hatalarla karşılaşırsam ne olur?**
-   - Resmi forumları şu adresten kontrol edin: [Aspose Desteği](https://forum.aspose.com/c/words/10) veya bu kılavuzda verilen sorun giderme ipuçlarına bakın.
+**Aspose.Words hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/words/java/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Uygulama sırasında hatalarla karşılaşırsam ne olur?**  
+Resmi forumları şu adresten kontrol edin: [Aspose Desteği](https://forum.aspose.com/c/words/10) veya bu kılavuzda verilen sorun giderme ipuçlarına bakın.
 
 ## Kaynaklar
 

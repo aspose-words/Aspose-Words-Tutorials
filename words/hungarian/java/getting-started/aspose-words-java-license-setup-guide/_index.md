@@ -136,20 +136,21 @@ Ezen módszerek elsajátításával egyszerűsítheti az Aspose.Words licencek b
 Készen áll a továbbiakra? Fedezzen fel további alkalmazásokat az Aspose.Words más rendszerekkel való integrálásával és a teljesítmény optimalizálásával nagyméretű dokumentumfeldolgozáshoz.
 
 ## GYIK szekció
-1. **Mi van, ha licenckivétel hibát tapasztalok?**
-   - Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve a hozzáférhető könyvtárakban, vagy pontosan van továbbítva streameken keresztül.
-   
-2. **Használhatok több licencet egy projekten belül?**
-   - Igen, de kezelje őket körültekintően, hogy elkerülje az ütközéseket és biztosítsa az Aspose licencfeltételeinek való megfelelést.
 
-3. **Hogyan kezeljem az ideiglenes engedély lejártát?**
-   - A teljes funkcionalitás megőrzése érdekében újítsa meg licencét az Aspose weboldalán, mielőtt lejár.
+**Mi van, ha licenckivétel hibát tapasztalok?**  
+Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve a hozzáférhető könyvtárakban, vagy pontosan van továbbítva streameken keresztül.
 
-4. **Van mód programozottan ellenőrizni, hogy egy licenc érvényes-e?**
-   - Kivételkezelés használata a következő területeken: `setLicense` módszerek a problémák észlelésére és kezelésére.
+**Használhatok több licencet egy projekten belül?**  
+Igen, de kezelje őket körültekintően, hogy elkerülje az ütközéseket és biztosítsa az Aspose licencfeltételeinek való megfelelést.
 
-5. **Integrálhatom az Aspose.Words-öt felhőszolgáltatásokkal?**
-   - Feltétlenül! Használja ki az API rugalmasságát, hogy különféle felhőplatformokhoz csatlakozhasson a dokumentumkezelés érdekében.
+**Hogyan kezeljem az ideiglenes engedély lejártát?**  
+A teljes funkcionalitás megőrzése érdekében újítsa meg licencét az Aspose weboldalán, mielőtt lejár.
+
+**Van mód programozottan ellenőrizni, hogy egy licenc érvényes-e?**  
+Kivételkezelés használata a következő területeken: `setLicense` módszerek a problémák észlelésére és kezelésére.
+
+**Integrálhatom az Aspose.Words-öt felhőszolgáltatásokkal?**  
+Feltétlenül! Használja ki az API rugalmasságát, hogy különféle felhőplatformokhoz csatlakozhasson a dokumentumkezelés érdekében.
 
 ## Erőforrás
 - [Aspose.Words dokumentáció](https://reference.aspose.com/words/java/)

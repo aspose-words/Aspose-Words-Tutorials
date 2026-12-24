@@ -171,16 +171,21 @@ Durch das Entfernen ungenutzter und doppelter Stile mit Aspose.Words für Python
 Entdecken Sie weitere Funktionen von Aspose.Words, um Ihre Dokumentverarbeitung zu verbessern. Experimentieren Sie mit verschiedenen Bereinigungsoptionen und Konfigurationen, um Ihren spezifischen Anforderungen gerecht zu werden.
 
 ## FAQ-Bereich
-1. **Wie erhalte ich eine Lizenz für Aspose.Words?**
-   - Erwerben Sie eine temporäre oder Volllizenz über die [Kaufseite](https://purchase.aspose.com/buy).
-2. **Kann ich diese Funktionen in einer Cloud-Umgebung verwenden?**
-   - Ja, Aspose.Words ist mit verschiedenen Cloud-Plattformen kompatibel.
-3. **Welche Fehler treten häufig beim Entfernen von Stilen auf?**
-   - Stellen Sie sicher, dass alle Bereinigungsoptionen richtig eingestellt sind, und überprüfen Sie vor dem Entfernen die Stilabhängigkeiten.
-4. **Wie wirkt sich das Entfernen nicht verwendeter Stile auf die Dokumentgröße aus?**
-   - Durch die Entfernung unnötiger Daten kann die Dateigröße erheblich reduziert werden.
-5. **Ist die Nutzung von Aspose.Words kostenlos?**
-   - Es ist eine kostenlose Testversion verfügbar, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich.
+
+**Wie erhalte ich eine Lizenz für Aspose.Words?**  
+Erwerben Sie eine temporäre oder Volllizenz über die [Kaufseite](https://purchase.aspose.com/buy).
+
+**Kann ich diese Funktionen in einer Cloud-Umgebung verwenden?**  
+Ja, Aspose.Words ist mit verschiedenen Cloud-Plattformen kompatibel.
+
+**Welche Fehler treten häufig beim Entfernen von Stilen auf?**  
+Stellen Sie sicher, dass alle Bereinigungsoptionen richtig eingestellt sind, und überprüfen Sie vor dem Entfernen die Stilabhängigkeiten.
+
+**Wie wirkt sich das Entfernen nicht verwendeter Stile auf die Dokumentgröße aus?**  
+Durch die Entfernung unnötiger Daten kann die Dateigröße erheblich reduziert werden.
+
+**Ist die Nutzung von Aspose.Words kostenlos?**  
+Es ist eine kostenlose Testversion verfügbar, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.Words-Dokumentation](https://reference.aspose.com/words/python-net/)

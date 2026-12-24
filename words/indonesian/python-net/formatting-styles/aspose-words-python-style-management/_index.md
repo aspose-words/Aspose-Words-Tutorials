@@ -171,16 +171,21 @@ Dengan menguasai penghapusan gaya yang tidak digunakan dan duplikat menggunakan 
 Jelajahi fitur-fitur Aspose.Words lebih lanjut untuk meningkatkan kemampuan pemrosesan dokumen Anda. Bereksperimenlah dengan berbagai opsi dan konfigurasi pembersihan yang sesuai dengan kebutuhan spesifik Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi untuk Aspose.Words?**
-   - Dapatkan lisensi sementara atau penuh melalui [halaman pembelian](https://purchase.aspose.com/buy).
-2. **Dapatkah saya menggunakan fitur-fitur ini di lingkungan cloud?**
-   - Ya, Aspose.Words kompatibel dengan berbagai platform cloud.
-3. **Apa saja kesalahan umum saat menghapus gaya?**
-   - Pastikan semua opsi pembersihan diatur dengan benar dan periksa ketergantungan gaya sebelum penghapusan.
-4. **Bagaimana menghapus gaya yang tidak digunakan memengaruhi ukuran dokumen?**
-   - Ini dapat mengurangi ukuran file secara signifikan dengan menghilangkan data yang tidak diperlukan.
-5. **Apakah Aspose.Words gratis untuk digunakan?**
-   - Tersedia uji coba gratis, tetapi fitur lengkap memerlukan lisensi.
+
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Words?**  
+Dapatkan lisensi sementara atau penuh melalui [halaman pembelian](https://purchase.aspose.com/buy).
+
+**Dapatkah saya menggunakan fitur-fitur ini di lingkungan cloud?**  
+Ya, Aspose.Words kompatibel dengan berbagai platform cloud.
+
+**Apa saja kesalahan umum saat menghapus gaya?**  
+Pastikan semua opsi pembersihan diatur dengan benar dan periksa ketergantungan gaya sebelum penghapusan.
+
+**Bagaimana menghapus gaya yang tidak digunakan memengaruhi ukuran dokumen?**  
+Ini dapat mengurangi ukuran file secara signifikan dengan menghilangkan data yang tidak diperlukan.
+
+**Apakah Aspose.Words gratis untuk digunakan?**  
+Tersedia uji coba gratis, tetapi fitur lengkap memerlukan lisensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Words](https://reference.aspose.com/words/python-net/)

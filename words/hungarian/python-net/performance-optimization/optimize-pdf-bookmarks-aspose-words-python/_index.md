@@ -155,20 +155,20 @@ Készen állsz PDF-jeid fejlesztésére? Kezdd el alkalmazni ezeket a technikák
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**
-   - Használat `pip install aspose-words` hogy hozzáadd a projektedhez.
+**Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**  
+Használat `pip install aspose-words` hogy hozzáadd a projektedhez.
 
-2. **Használhatok könyvjelzőket más dokumentumformátumokban az Aspose.Words segítségével?**
-   - Igen, az Aspose.Words különféle formátumokat támogat, például a DOCX-et és az RTF-et, ahol a könyvjelzők is kezelhetők.
+**Használhatok könyvjelzőket más dokumentumformátumokban az Aspose.Words segítségével?**  
+Igen, az Aspose.Words különféle formátumokat támogat, például a DOCX-et és az RTF-et, ahol a könyvjelzők is kezelhetők.
 
-3. **Mik a vázlatszintek a könyvjelzőkben?**
-   - A vázlatszintek határozzák meg a könyvjelzők hierarchikus szerkezetét, amikor azok a PDF-olvasókban megjelennek.
+**Mik a vázlatszintek a könyvjelzőkben?**  
+A vázlatszintek határozzák meg a könyvjelzők hierarchikus szerkezetét, amikor azok a PDF-olvasókban megjelennek.
 
-4. **Hogyan távolíthatom el egyszerre az összes könyvjelző körvonalát?**
-   - Használat `outline_levels.clear()` az összes könyvjelző alapértelmezett beállításainak visszaállításához.
+**Hogyan távolíthatom el egyszerre az összes könyvjelző körvonalát?**  
+Használat `outline_levels.clear()` az összes könyvjelző alapértelmezett beállításainak visszaállításához.
 
-5. **Hol találok további forrásokat az Aspose.Words-ön?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/words/python-net/) átfogó útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Words-ön?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/words/python-net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

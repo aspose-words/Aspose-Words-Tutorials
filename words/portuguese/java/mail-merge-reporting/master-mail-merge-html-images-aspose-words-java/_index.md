@@ -203,20 +203,20 @@ Agora você já explorou como utilizar o Aspose.Words para Java para realizar op
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Words para Java?**
-   - É uma biblioteca que fornece amplos recursos de processamento de documentos em Java, incluindo operações de mala direta.
-   
-2. **Como posso inserir HTML em um campo de mala direta?**
-   - Use o `IFieldMergingCallback` interface para lidar com a inserção de HTML personalizado durante o processo de mala direta.
+**O que é Aspose.Words para Java?**  
+É uma biblioteca que fornece amplos recursos de processamento de documentos em Java, incluindo operações de mala direta.
 
-3. **Posso usar o Aspose.Words gratuitamente?**
-   - Sim, você pode começar com uma licença de teste gratuita para fins de avaliação.
+**Como posso inserir HTML em um campo de mala direta?**  
+Use o `IFieldMergingCallback` interface para lidar com a inserção de HTML personalizado durante o processo de mala direta.
 
-4. **Como faço para inserir uma imagem de uma URL no meu documento?**
-   - Use o `execute` método do `MailMerge` classe, fornecendo os bytes da imagem obtidos de um fluxo correspondente à URL.
+**Posso usar o Aspose.Words gratuitamente?**  
+Sim, você pode começar com uma licença de teste gratuita para fins de avaliação.
 
-5. **Quais são algumas considerações de desempenho ao usar o Aspose.Words?**
-   - Gerencie o tamanho dos documentos e o carregamento de dados com eficiência e gerencie fluxos com eficiência para obter o desempenho ideal.
+**Como faço para inserir uma imagem de uma URL no meu documento?**  
+Use o `execute` método do `MailMerge` classe, fornecendo os bytes da imagem obtidos de um fluxo correspondente à URL.
+
+**Quais são algumas considerações de desempenho ao usar o Aspose.Words?**  
+Gerencie o tamanho dos documentos e o carregamento de dados com eficiência e gerencie fluxos com eficiência para obter o desempenho ideal.
 
 ## Recursos
 

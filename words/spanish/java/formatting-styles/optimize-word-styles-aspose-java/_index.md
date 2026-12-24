@@ -151,16 +151,21 @@ Siguiendo este tutorial, aprendió a usar Aspose.Words para Java para eliminar e
 **Próximos pasos**Experimente con estas técnicas en sus proyectos y explore la gama completa de capacidades de Aspose.Words.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar documentos grandes de manera eficiente?**
-   - Considere dividir documentos grandes en secciones más pequeñas para su procesamiento.
-2. **¿Qué pasa si mis estilos todavía aparecen después de la limpieza?**
-   - Asegúrese de que todas las instancias donde se aplican estilos se eliminen o se marquen correctamente como no utilizadas.
-3. **¿Se pueden utilizar estas técnicas con otros formatos de documentos?**
-   - Aspose.Words admite varios formatos; sin embargo, la gestión del estilo puede variar levemente entre ellos.
-4. **¿Existe un impacto en el rendimiento al eliminar estilos y listas?**
-   - Si bien el proceso puede consumir recursos para documentos grandes, en última instancia da como resultado tamaños de archivo más pequeños.
-5. **¿Cómo puedo garantizar la seguridad del hilo durante la manipulación de documentos?**
-   - Utilice mecanismos de sincronización o subprocesos separados para gestionar el acceso simultáneo a `Document` objetos.
+
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Considere dividir documentos grandes en secciones más pequeñas para su procesamiento.
+
+**¿Qué pasa si mis estilos todavía aparecen después de la limpieza?**  
+Asegúrese de que todas las instancias donde se aplican estilos se eliminen o se marquen correctamente como no utilizadas.
+
+**¿Se pueden utilizar estas técnicas con otros formatos de documentos?**  
+Aspose.Words admite varios formatos; sin embargo, la gestión del estilo puede variar levemente entre ellos.
+
+**¿Existe un impacto en el rendimiento al eliminar estilos y listas?**  
+Si bien el proceso puede consumir recursos para documentos grandes, en última instancia da como resultado tamaños de archivo más pequeños.
+
+**¿Cómo puedo garantizar la seguridad del hilo durante la manipulación de documentos?**  
+Utilice mecanismos de sincronización o subprocesos separados para gestionar el acceso simultáneo a `Document` objetos.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Words](https://reference.aspose.com/words/java/)

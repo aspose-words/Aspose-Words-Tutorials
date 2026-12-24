@@ -156,16 +156,21 @@ En utilisant Aspose.Words pour Python, vous pouvez considérablement améliorer 
 Explorez davantage en intégrant ces fonctionnalités dans des applications ou des systèmes plus vastes pour débloquer de nouvelles possibilités dans le traitement des données.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Words pour Python ?**
-   - Une bibliothèque puissante pour le traitement de documents qui inclut la prise en charge de la manipulation de fichiers XLSX.
-2. **Comment compresser un fichier Excel avec Aspose ?**
-   - Réglez le `compression_level` à `MAXIMUM` dans votre `XlsxSaveOptions`.
-3. **Chaque section de mon document peut-elle être enregistrée en tant que feuille de calcul distincte ?**
-   - Oui, en définissant le `section_mode` à `MULTIPLE_WORKSHEETS` dans `XlsxSaveOptions`.
-4. **Comment activer la détection automatique du format date-heure ?**
-   - Utilisez le `date_time_parsing_mode = AUTO` dans vos options de sauvegarde.
-5. **Où puis-je trouver plus de ressources sur Aspose.Words pour Python ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/words/python-net/) et leur [page de téléchargement](https://releases.aspose.com/words/python/).
+
+**Qu'est-ce qu'Aspose.Words pour Python ?**  
+Une bibliothèque puissante pour le traitement de documents qui inclut la prise en charge de la manipulation de fichiers XLSX.
+
+**Comment compresser un fichier Excel avec Aspose ?**  
+Réglez le `compression_level` à `MAXIMUM` dans votre `XlsxSaveOptions`.
+
+**Chaque section de mon document peut-elle être enregistrée en tant que feuille de calcul distincte ?**  
+Oui, en définissant le `section_mode` à `MULTIPLE_WORKSHEETS` dans `XlsxSaveOptions`.
+
+**Comment activer la détection automatique du format date-heure ?**  
+Utilisez le `date_time_parsing_mode = AUTO` dans vos options de sauvegarde.
+
+**Où puis-je trouver plus de ressources sur Aspose.Words pour Python ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/words/python-net/) et leur [page de téléchargement](https://releases.aspose.com/words/python/).
 
 ## Ressources
 - **Documentation**: [Documentation sur Aspose Words](https://reference.aspose.com/words/python-net/)

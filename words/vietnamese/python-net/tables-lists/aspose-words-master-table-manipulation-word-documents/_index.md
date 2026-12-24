@@ -135,11 +135,21 @@ Khi làm việc với các tài liệu Word lớn:
 Bây giờ bạn có các công cụ để thao tác hiệu quả các bảng Word bằng Aspose.Words for Python. Các kỹ thuật này hợp lý hóa các tác vụ chỉnh sửa tài liệu của bạn, từ việc xóa dữ liệu không cần thiết và thêm cột mới đến trích xuất văn bản. Hãy cân nhắc khám phá các tính năng thao tác bảng khác hoặc tích hợp chức năng này vào các ứng dụng lớn hơn tự động tạo và xử lý báo cáo.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Words dành cho Python là gì?** Một thư viện mạnh mẽ để tự động hóa việc tạo và xử lý tài liệu Word, bao gồm cả quản lý bảng.
-2. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.Words?** Đọc từ [Tài liệu Aspose](https://reference.aspose.com/words/python-net/) về các kỹ thuật tối ưu hóa hiệu suất.
-3. **Tôi có thể sửa đổi bảng ở nhiều phần của tài liệu Word không?** Có, lặp lại trên mỗi bảng bằng cách sử dụng `doc.tables` và áp dụng logic tương tự như minh họa ở trên.
-4. **Tôi phải làm sao nếu gặp lỗi khi xóa cột?** Kiểm tra chỉ mục bắt đầu từ số 0 khi tham chiếu các cột và đảm bảo chỉ mục đã chỉ định tồn tại trong bảng của bạn.
-5. **Làm thế nào để bắt đầu sử dụng Aspose.Words nếu tài liệu của tôi được bảo vệ bằng mật khẩu?** Sử dụng `doc.password` để mở khóa tài liệu của bạn trước khi thực hiện thay đổi.
+
+**Aspose.Words dành cho Python là gì?**  
+Một thư viện mạnh mẽ để tự động hóa việc tạo và xử lý tài liệu Word, bao gồm cả quản lý bảng.
+
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.Words?**  
+Đọc từ [Tài liệu Aspose](https://reference.aspose.com/words/python-net/) về các kỹ thuật tối ưu hóa hiệu suất.
+
+**Tôi có thể sửa đổi bảng ở nhiều phần của tài liệu Word không?**  
+Có, lặp lại trên mỗi bảng bằng cách sử dụng `doc.tables` và áp dụng logic tương tự như minh họa ở trên.
+
+**Tôi phải làm sao nếu gặp lỗi khi xóa cột?**  
+Kiểm tra chỉ mục bắt đầu từ số 0 khi tham chiếu các cột và đảm bảo chỉ mục đã chỉ định tồn tại trong bảng của bạn.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Words nếu tài liệu của tôi được bảo vệ bằng mật khẩu?**  
+Sử dụng `doc.password` để mở khóa tài liệu của bạn trước khi thực hiện thay đổi.
 
 ## Tài nguyên
 Để tìm hiểu thêm, hãy tham khảo các tài nguyên sau:

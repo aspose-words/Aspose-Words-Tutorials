@@ -121,20 +121,20 @@ Az Aspose.Words Java funkcióinak elsajátításával, mint például `ImportFor
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words Java-hoz?**
-   - Átfogó könyvtár Word dokumentumok programozott létrehozásához és kezeléséhez Java alkalmazásokban.
+**Mi az Aspose.Words Java-hoz?**  
+Átfogó könyvtár Word dokumentumok programozott létrehozásához és kezeléséhez Java alkalmazásokban.
 
-2. **Hogyan kezeljem a listaszámozás ütközéseit dokumentumok egyesítésekor?**
-   - Használat `ImportFormatOptions` a `KeepSourceNumbering` jelzőt az egyéni listaszámok megőrzéséhez vagy egyesítéséhez.
+**Hogyan kezeljem a listaszámozás ütközéseit dokumentumok egyesítésekor?**  
+Használat `ImportFormatOptions` a `KeepSourceNumbering` jelzőt az egyéni listaszámok megőrzéséhez vagy egyesítéséhez.
 
-3. **Beszúrhat az Aspose.Words dokumentumokat meghatározott helyekre, például könyvjelzőkbe?**
-   - Igen, használhatod `NodeImporter` könyvjelzőhivatkozásokkal együtt, hogy a tartalmat pontosan oda illessze be, ahová szükséges.
+**Beszúrhat az Aspose.Words dokumentumokat meghatározott helyekre, például könyvjelzőkbe?**  
+Igen, használhatod `NodeImporter` könyvjelzőhivatkozásokkal együtt, hogy a tartalmat pontosan oda illessze be, ahová szükséges.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Words Java-ban történő használatakor?**
-   - Gyakori kihívások közé tartozik a nagy fájlok kezelése és a memória hatékony kezelése összetett műveletek során.
+**Milyen gyakori problémák merülnek fel az Aspose.Words Java-ban történő használatakor?**  
+Gyakori kihívások közé tartozik a nagy fájlok kezelése és a memória hatékony kezelése összetett műveletek során.
 
-5. **Hol találok további forrásokat az Aspose.Words Java-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/words/java/) és további támogatásért keressen közösségi fórumokat.
+**Hol találok további forrásokat az Aspose.Words Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/words/java/) és további támogatásért keressen közösségi fórumokat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Words referencia](https://reference.aspose.com/words/java/)

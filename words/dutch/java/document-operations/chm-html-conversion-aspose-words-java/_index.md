@@ -140,20 +140,21 @@ U beschikt nu over een volledige, productie‑klare methode om **CHM naar HTML t
 Klaar om te converteren? Implementeer deze oplossing in uw volgende project en stroomlijn uw documentatie‑pipeline!
 
 ## FAQ‑sectie
-1. **Wat is het verschil tussen CHM‑ en HTML‑bestandsformaten?**  
-   - CHM (Compiled HTML Help) bestanden zijn binaire containers voor help‑documentatie, terwijl HTML‑bestanden platte‑tekst webpagina’s zijn die door browsers worden weergegeven.  
 
-2. **Hoe ga ik om met gebroken koppelingen na conversie?**  
-   - Zorg ervoor dat `ChmLoadOptions.setOriginalFileName` overeenkomt met de oorspronkelijke CHM‑bestandsnaam; dit houdt koppelingen intact.  
+**Wat is het verschil tussen CHM‑ en HTML‑bestandsformaten?**  
+CHM (Compiled HTML Help) bestanden zijn binaire containers voor help‑documentatie, terwijl HTML‑bestanden platte‑tekst webpagina’s zijn die door browsers worden weergegeven.  
 
-3. **Kan Aspose.Words andere bestandsformaten dan CHM en HTML converteren?**  
-   - Ja, het ondersteunt vele formaten waaronder DOCX, PDF en meer. Bekijk de [Aspose.Words‑documentatie](https://reference.aspose.com/words/java/) voor de volledige lijst.  
+**Hoe ga ik om met gebroken koppelingen na conversie?**  
+Zorg ervoor dat `ChmLoadOptions.setOriginalFileName` overeenkomt met de oorspronkelijke CHM‑bestandsnaam; dit houdt koppelingen intact.  
 
-4. **Is er een limiet aan de grootte van documenten die Aspose.Words kan verwerken?**  
-   - De bibliotheek is robuust, maar extreem grote bestanden kunnen extra geheugen of server‑side verwerking vereisen.  
+**Kan Aspose.Words andere bestandsformaten dan CHM en HTML converteren?**  
+Ja, het ondersteunt vele formaten waaronder DOCX, PDF en meer. Bekijk de [Aspose.Words‑documentatie](https://reference.aspose.com/words/java/) voor de volledige lijst.  
 
-5. **Hoe koop ik een licentie voor Aspose.Words?**  
-   - Bezoek de [aankooppagina van Aspose](https://purchase.aspose.com/buy) voor licentie‑opties en prijzen.
+**Is er een limiet aan de grootte van documenten die Aspose.Words kan verwerken?**  
+De bibliotheek is robuust, maar extreem grote bestanden kunnen extra geheugen of server‑side verwerking vereisen.  
+
+**Hoe koop ik een licentie voor Aspose.Words?**  
+Bezoek de [aankooppagina van Aspose](https://purchase.aspose.com/buy) voor licentie‑opties en prijzen.
 
 ## Bronnen
 - **Documentatie**: Verdiep u verder in de [Aspose.Words Java‑referentie](https://reference.aspose.com/words/java/)  

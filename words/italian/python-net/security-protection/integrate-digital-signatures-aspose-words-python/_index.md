@@ -158,21 +158,21 @@ Per esplorare ulteriormente le capacità di Aspose.Words, ti consigliamo di legg
 
 ## Sezione FAQ
 
-1. **Come posso risolvere gli errori dei certificati?**
-   - Assicurati che il percorso del certificato sia corretto e accessibile.
-   - Verificare che la password fornita corrisponda a quella utilizzata per il certificato digitale.
+**Come posso risolvere gli errori dei certificati?**  
+Assicurati che il percorso del certificato sia corretto e accessibile.
+- Verificare che la password fornita corrisponda a quella utilizzata per il certificato digitale.
 
-2. **Aspose.Words può gestire più firme in un documento?**
-   - Sì, puoi inserire più righe di firma utilizzando diverse `person_id` valori per distinguere i firmatari.
+**Aspose.Words può gestire più firme in un documento?**  
+Sì, puoi inserire più righe di firma utilizzando diverse `person_id` valori per distinguere i firmatari.
 
-3. **Quali sono le limitazioni della versione di prova gratuita?**
-   - La versione di prova gratuita potrebbe imporre restrizioni sulle dimensioni dei documenti o sulla frequenza delle firme.
+**Quali sono le limitazioni della versione di prova gratuita?**  
+La versione di prova gratuita potrebbe imporre restrizioni sulle dimensioni dei documenti o sulla frequenza delle firme.
 
-4. **Come posso personalizzare l'aspetto della riga della firma digitale?**
-   - Utilizzare proprietà aggiuntive all'interno `SignatureLineOptions` per modificare caratteri, colori e altri elementi visivi.
+**Come posso personalizzare l'aspetto della riga della firma digitale?**  
+Utilizzare proprietà aggiuntive all'interno `SignatureLineOptions` per modificare caratteri, colori e altri elementi visivi.
 
-5. **È possibile revocare una firma digitale?**
-   - Le firme digitali sono concepite per essere a prova di manomissione; revocarle comporta in genere la creazione di una nuova versione del documento con contenuto aggiornato.
+**È possibile revocare una firma digitale?**  
+Le firme digitali sono concepite per essere a prova di manomissione; revocarle comporta in genere la creazione di una nuova versione del documento con contenuto aggiornato.
 
 ## Risorse
 

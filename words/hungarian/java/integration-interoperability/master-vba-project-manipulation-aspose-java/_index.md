@@ -203,17 +203,17 @@ Megtanultad, hogyan használhatod az Aspose.Words Java API-t VBA-projektek létr
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words?**
-   - Az Aspose.Words for Java egy hatékony függvénykönyvtár Word dokumentumok programozott létrehozásához, kezeléséhez és konvertálásához.
+**Mi az Aspose.Words?**  
+Az Aspose.Words for Java egy hatékony függvénykönyvtár Word dokumentumok programozott létrehozásához, kezeléséhez és konvertálásához.
 
-2. **Hogyan kezelhetem hatékonyan a nagy VBA-projekteket?**
-   - Használjon szelektív klónozást és referenciakezelést a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetem hatékonyan a nagy VBA-projekteket?**  
+Használjon szelektív klónozást és referenciakezelést a teljesítmény optimalizálása érdekében.
 
-3. **Használhatom az Aspose.Words-öt licenc nélkül?**
-   - Igen, de bizonyos funkcionalitási korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a teljes hozzáférés érdekében.
+**Használhatom az Aspose.Words-öt licenc nélkül?**  
+Igen, de bizonyos funkcionalitási korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a teljes hozzáférés érdekében.
 
-4. **Mi van, ha a VBA-projekt jelszóval védett?**
-   - Használd a `isProtected()` módszer a védelmi állapot ellenőrzésére a módosítások megkísérlése előtt.
+**Mi van, ha a VBA-projekt jelszóval védett?**  
+Használd a `isProtected()` módszer a védelmi állapot ellenőrzésére a módosítások megkísérlése előtt.
 
-5. **Hol találok további forrásokat az Aspose.Words for Java-hoz?**
-   - Látogassa meg a [Aspose dokumentáció](https://docs.aspose.com/words/java/) és további támogatásért keressen közösségi fórumokat.
+**Hol találok további forrásokat az Aspose.Words for Java-hoz?**  
+Látogassa meg a [Aspose dokumentáció](https://docs.aspose.com/words/java/) és további támogatásért keressen közösségi fórumokat.

@@ -189,20 +189,20 @@ Att byta namn på kopplingsfält i Word-dokument med Aspose.Words för Java är 
 
 ## FAQ-sektion
 
-1. **Vilka versioner av Java är kompatibla med Aspose.Words?**
-   - JDK 8 eller högre rekommenderas.
-   
-2. **Kan jag byta namn på fält i ett befintligt Word-dokument?**
-   - Ja, använd de angivna stegen för att ladda och ändra befintliga dokument.
+**Vilka versioner av Java är kompatibla med Aspose.Words?**  
+JDK 8 eller högre rekommenderas.
 
-3. **Hur hanterar jag stora dokument effektivt?**
-   - Optimera prestandan genom att minimera nodtrafik och använda minneseffektiva alternativ.
+**Kan jag byta namn på fält i ett befintligt Word-dokument?**  
+Ja, använd de angivna stegen för att ladda och ändra befintliga dokument.
 
-4. **Var kan jag hitta fler resurser om Aspose.Words?**
-   - Besök [Asposes dokumentation](https://reference.aspose.com/words/java/) för omfattande guider och exempel.
+**Hur hanterar jag stora dokument effektivt?**  
+Optimera prestandan genom att minimera nodtrafik och använda minneseffektiva alternativ.
 
-5. **Vad händer om jag stöter på fel under implementeringen?**
-   - Kolla in de officiella forumen på [Aspose-stöd](https://forum.aspose.com/c/words/10) eller läs felsökningstipsen i den här guiden.
+**Var kan jag hitta fler resurser om Aspose.Words?**  
+Besök [Asposes dokumentation](https://reference.aspose.com/words/java/) för omfattande guider och exempel.
+
+**Vad händer om jag stöter på fel under implementeringen?**  
+Kolla in de officiella forumen på [Aspose-stöd](https://forum.aspose.com/c/words/10) eller läs felsökningstipsen i den här guiden.
 
 ## Resurser
 

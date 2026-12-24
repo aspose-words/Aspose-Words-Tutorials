@@ -138,20 +138,21 @@ CHM を HTML に変換することは、さまざまな実務プロジェクト�
 変換の準備はできましたか？次のプロジェクトでこのソリューションを実装し、ドキュメントパイプラインを効率化しましょう！
 
 ## FAQ セクション
-1. **CHM と HTML のファイル形式の違いは何ですか？**  
-   - CHM（Compiled HTML Help）ファイルはヘルプドキュメント用のバイナリコンテナであり、HTML ファイルはブラウザで表示されるプレーンテキストのウェブページです。  
 
-2. **変換後にリンクが壊れた場合はどう対処しますか？**  
-   - `ChmLoadOptions.setOriginalFileName` が元の CHM ファイル名と一致していることを確認すれば、リンク参照は保持されます。  
+**CHM と HTML のファイル形式の違いは何ですか？**  
+CHM（Compiled HTML Help）ファイルはヘルプドキュメント用のバイナリコンテナであり、HTML ファイルはブラウザで表示されるプレーンテキストのウェブページです。  
 
-3. **Aspose.Words は CHM と HTML 以外の形式も変換できますか？**  
-   - はい、DOCX、PDF など多数の形式をサポートしています。対応一覧は [Aspose.Words のドキュメント](https://reference.aspose.com/words/java/)をご確認ください。  
+**変換後にリンクが壊れた場合はどう対処しますか？**  
+`ChmLoadOptions.setOriginalFileName` が元の CHM ファイル名と一致していることを確認すれば、リンク参照は保持されます。  
 
-4. **Aspose.Words が扱えるドキュメントサイズに制限はありますか？**  
-   - ライブラリは堅牢ですが、極めて大きなファイルは追加のメモリやサーバーサイド処理が必要になる場合があります。  
+**Aspose.Words は CHM と HTML 以外の形式も変換できますか？**  
+はい、DOCX、PDF など多数の形式をサポートしています。対応一覧は [Aspose.Words のドキュメント](https://reference.aspose.com/words/java/)をご確認ください。  
 
-5. **Aspose.Words のライセンスはどのように購入すればよいですか？**  
-   - ライセンスオプションと価格は [Aspose の購入ページ](https://purchase.aspose.com/buy)をご覧ください。
+**Aspose.Words が扱えるドキュメントサイズに制限はありますか？**  
+ライブラリは堅牢ですが、極めて大きなファイルは追加のメモリやサーバーサイド処理が必要になる場合があります。  
+
+**Aspose.Words のライセンスはどのように購入すればよいですか？**  
+ライセンスオプションと価格は [Aspose の購入ページ](https://purchase.aspose.com/buy)をご覧ください。
 
 ## リソース
 - **ドキュメント**: 詳細は [Aspose.Words Java リファレンス](https://reference.aspose.com/words/java/)をご参照ください  

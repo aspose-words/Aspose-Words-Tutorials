@@ -191,20 +191,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Zanurz się głębiej, eksplorując
 
 ## Sekcja FAQ
 
-1. **Na czym polega pionowe scalanie komórek w Aspose.Words?**
-   - Scalanie komórek w pionie polega na łączeniu wielu wierszy w kolumnie i tworzeniu jednej większej komórki obejmującej te wiersze.
+**Na czym polega pionowe scalanie komórek w Aspose.Words?**  
+Scalanie komórek w pionie polega na łączeniu wielu wierszy w kolumnie i tworzeniu jednej większej komórki obejmującej te wiersze.
 
-2. **Jak ustawić wypełnienie komórek tabeli w Pythonie używając Aspose.Words?**
-   - Używać `builder.cell_format.set_paddings(left, top, right, bottom)` aby określić wypełnienia w punktach.
+**Jak ustawić wypełnienie komórek tabeli w Pythonie używając Aspose.Words?**  
+Używać `builder.cell_format.set_paddings(left, top, right, bottom)` aby określić wypełnienia w punktach.
 
-3. **Czy mogę połączyć dane poziomo i pionowo jednocześnie?**
-   - Tak, należy ustawić odpowiednie właściwości formatu komórek dla scalania poziomego i pionowego w odpowiedniej kolejności.
+**Czy mogę połączyć dane poziomo i pionowo jednocześnie?**  
+Tak, należy ustawić odpowiednie właściwości formatu komórek dla scalania poziomego i pionowego w odpowiedniej kolejności.
 
-4. **Jakie są najczęstsze problemy występujące przy scalaniu tabel?**
-   - Upewnij się, że wiersze i komórki są prawidłowo zakończone (`end_row()`, `end_table()`) aby uniknąć nieoczekiwanego zachowania.
+**Jakie są najczęstsze problemy występujące przy scalaniu tabel?**  
+Upewnij się, że wiersze i komórki są prawidłowo zakończone (`end_row()`, `end_table()`) aby uniknąć nieoczekiwanego zachowania.
 
-5. **Jak zoptymalizować wydajność przetwarzania dużych dokumentów?**
-   - Stwórz profil swojej aplikacji, wykorzystaj efektywne techniki przetwarzania danych i zminimalizuj zbędne operacje.
+**Jak zoptymalizować wydajność przetwarzania dużych dokumentów?**  
+Stwórz profil swojej aplikacji, wykorzystaj efektywne techniki przetwarzania danych i zminimalizuj zbędne operacje.
 
 ## Zasoby
 - [Dokumentacja Aspose.Words](https://reference.aspose.com/words/python-net/)

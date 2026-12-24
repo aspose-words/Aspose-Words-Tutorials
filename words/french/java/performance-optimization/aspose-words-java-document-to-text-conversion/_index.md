@@ -135,20 +135,20 @@ Découvrez davantage de fonctionnalités offertes par Aspose.Words ou essayez d'
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de gérer des documents volumineux avec Aspose.Words ?**
-   - Envisagez des pratiques économes en mémoire et utilisez le multithreading pour le traitement par lots.
+**Quelle est la meilleure façon de gérer des documents volumineux avec Aspose.Words ?**  
+Envisagez des pratiques économes en mémoire et utilisez le multithreading pour le traitement par lots.
 
-2. **Puis-je extraire du texte à partir de documents protégés par mot de passe ?**
-   - Oui, vous pouvez charger des documents avec des mots de passe en utilisant `LoadOptions`.
+**Puis-je extraire du texte à partir de documents protégés par mot de passe ?**  
+Oui, vous pouvez charger des documents avec des mots de passe en utilisant `LoadOptions`.
 
-3. **Comment remplacer d’autres éléments de formatage en plus des onglets ?**
-   - Étendez le modèle de visiteur pour gérer des types de nœuds supplémentaires selon les besoins.
+**Comment remplacer d’autres éléments de formatage en plus des onglets ?**  
+Étendez le modèle de visiteur pour gérer des types de nœuds supplémentaires selon les besoins.
 
-4. **Quelles sont les bibliothèques alternatives pour le traitement de documents en Java ?**
-   - Des bibliothèques comme Apache POI et iText offrent des fonctionnalités similaires mais peuvent ne pas prendre en charge toutes les fonctionnalités d'Aspose.Words.
+**Quelles sont les bibliothèques alternatives pour le traitement de documents en Java ?**  
+Des bibliothèques comme Apache POI et iText offrent des fonctionnalités similaires mais peuvent ne pas prendre en charge toutes les fonctionnalités d'Aspose.Words.
 
-5. **Comment puis-je apporter des commentaires ou des suggestions pour Aspose.Words ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/words/10) pour partager vos idées et vous connecter avec d'autres utilisateurs.
+**Comment puis-je apporter des commentaires ou des suggestions pour Aspose.Words ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/words/10) pour partager vos idées et vous connecter avec d'autres utilisateurs.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/words/java/)

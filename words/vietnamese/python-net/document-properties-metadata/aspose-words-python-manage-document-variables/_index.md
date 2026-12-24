@@ -140,16 +140,20 @@ Tại sao không thử triển khai các giải pháp này ngay hôm nay và xem
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Words là gì?**
-   - Một thư viện để tạo, chỉnh sửa và chuyển đổi tài liệu mà không cần dùng đến Microsoft Word.
-2. **Tôi phải bắt đầu sử dụng biến tài liệu như thế nào?**
-   - Cài đặt Aspose.Words thông qua pip, tạo một đối tượng Document và sử dụng `variables` bộ sưu tập để quản lý dữ liệu của bạn.
-3. **Tôi có thể xóa các biến cụ thể khỏi tài liệu không?**
-   - Có, bằng cách sử dụng tên hoặc chỉ mục của chúng trong bộ sưu tập biến.
-4. **Ứng dụng thực tế của biến tài liệu là gì?**
-   - Mẫu có thể tùy chỉnh, tạo báo cáo tự động và chèn nội dung động.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tài liệu lớn?**
-   - Sử dụng các biện pháp quản lý tài nguyên hiệu quả và xử lý hàng loạt khi có thể.
+**Aspose.Words là gì?**  
+Một thư viện để tạo, chỉnh sửa và chuyển đổi tài liệu mà không cần dùng đến Microsoft Word.
+
+**Tôi phải bắt đầu sử dụng biến tài liệu như thế nào?**  
+Cài đặt Aspose.Words thông qua pip, tạo một đối tượng Document và sử dụng `variables` bộ sưu tập để quản lý dữ liệu của bạn.
+
+**Tôi có thể xóa các biến cụ thể khỏi tài liệu không?**  
+Có, bằng cách sử dụng tên hoặc chỉ mục của chúng trong bộ sưu tập biến.
+
+**Ứng dụng thực tế của biến tài liệu là gì?**  
+Mẫu có thể tùy chỉnh, tạo báo cáo tự động và chèn nội dung động.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tài liệu lớn?**  
+Sử dụng các biện pháp quản lý tài nguyên hiệu quả và xử lý hàng loạt khi có thể.
 
 ## Tài nguyên
 

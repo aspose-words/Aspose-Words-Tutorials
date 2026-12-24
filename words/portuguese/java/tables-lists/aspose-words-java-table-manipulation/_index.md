@@ -182,20 +182,21 @@ Neste guia completo, você aprendeu a dominar a manipulação de tabelas em docu
 Para aprimorar suas habilidades, explore mais recursos do Aspose.Words e integre essas técnicas em projetos maiores. Pronto para colocar seus novos conhecimentos em prática? Experimente implementar essas soluções em seu próximo projeto Java!
 
 ## Seção de perguntas frequentes (H2)
-1. **Como lidar com documentos grandes do Word com muitas tabelas?**
-   - Otimize agrupando operações, reduzindo a frequência de salvamento de documentos.
 
-2. **O Aspose.Words pode manipular outros elementos, como imagens ou cabeçalhos?**
-   - Sim, ele oferece funcionalidade abrangente para manipular vários componentes de documentos.
+**Como lidar com documentos grandes do Word com muitas tabelas?**  
+Otimize agrupando operações, reduzindo a frequência de salvamento de documentos.
 
-3. **E se eu precisar inserir várias colunas de uma vez?**
-   - Execute um loop pelos índices de coluna desejados e aplique `insertColumnBefore` iterativamente.
+**O Aspose.Words pode manipular outros elementos, como imagens ou cabeçalhos?**  
+Sim, ele oferece funcionalidade abrangente para manipular vários componentes de documentos.
 
-4. **Há suporte para diferentes formatos de arquivo?**
-   - O Aspose.Words suporta vários formatos, incluindo DOCX, PDF, HTML e muito mais.
+**E se eu precisar inserir várias colunas de uma vez?**  
+Execute um loop pelos índices de coluna desejados e aplique `insertColumnBefore` iterativamente.
 
-5. **Como resolvo problemas com a formatação de células da tabela após a manipulação?**
-   - Certifique-se de que cada célula esteja formatada corretamente após a manipulação reaplicando quaisquer estilos necessários.
+**Há suporte para diferentes formatos de arquivo?**  
+O Aspose.Words suporta vários formatos, incluindo DOCX, PDF, HTML e muito mais.
+
+**Como resolvo problemas com a formatação de células da tabela após a manipulação?**  
+Certifique-se de que cada célula esteja formatada corretamente após a manipulação reaplicando quaisquer estilos necessários.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/words/java/)

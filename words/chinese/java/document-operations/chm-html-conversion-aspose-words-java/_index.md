@@ -139,20 +139,20 @@ doc.save("YOUR_OUTPUT_DIRECTORY/ExChmLoadOptions.OriginalFileName.html");
 
 ## 常见问题
 
-1. **CHM 与 HTML 文件格式有什么区别？**  
-   - CHM（Compiled HTML Help）文件是用于帮助文档的二进制容器，而 HTML 文件是浏览器渲染的纯文本网页。  
+**CHM 与 HTML 文件格式有什么区别？**  
+CHM（Compiled HTML Help）文件是用于帮助文档的二进制容器，而 HTML 文件是浏览器渲染的纯文本网页。  
 
-2. **转换后链接断裂该怎么办？**  
-   - 确保 `ChmLoadOptions.setOriginalFileName` 与原始 CHM 文件名匹配；这可保持链接引用完整。  
+**转换后链接断裂该怎么办？**  
+确保 `ChmLoadOptions.setOriginalFileName` 与原始 CHM 文件名匹配；这可保持链接引用完整。  
 
-3. **Aspose.Words 能转换除 CHM 和 HTML 之外的其他格式吗？**  
-   - 可以，它支持包括 DOCX、PDF 等在内的多种格式。请查看 [Aspose.Words 文档](https://reference.aspose.com/words/java/) 获取完整列表。  
+**Aspose.Words 能转换除 CHM 和 HTML 之外的其他格式吗？**  
+可以，它支持包括 DOCX、PDF 等在内的多种格式。请查看 [Aspose.Words 文档](https://reference.aspose.com/words/java/) 获取完整列表。  
 
-4. **Aspose.Words 能处理的文档大小有上限吗？**  
-   - 该库相当稳健，但极大文件可能需要额外的内存或服务器端处理。  
+**Aspose.Words 能处理的文档大小有上限吗？**  
+该库相当稳健，但极大文件可能需要额外的内存或服务器端处理。  
 
-5. **如何购买 Aspose.Words 的许可证？**  
-   - 请访问 [Aspose 的购买页面](https://purchase.aspose.com/buy) 查看许可选项和定价。  
+**如何购买 Aspose.Words 的许可证？**  
+请访问 [Aspose 的购买页面](https://purchase.aspose.com/buy) 查看许可选项和定价。  
 
 ## 资源
 - **文档**：在 [Aspose.Words Java 参考](https://reference.aspose.com/words/java/) 中进一步探索  

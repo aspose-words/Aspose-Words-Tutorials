@@ -155,20 +155,21 @@ En maîtrisant ces fonctionnalités avec Aspose.Words pour Python, vous pouvez c
 Explorez davantage en intégrant ces fonctionnalités dans vos systèmes de gestion de documents et en expérimentant des paramètres supplémentaires adaptés à vos besoins spécifiques.
 
 ## Section FAQ
-1. **Comment obtenir une licence pour Aspose.Words ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) d’acquérir différents types de licences, y compris temporaires.
 
-2. **Puis-je utiliser Aspose.Words dans mes projets commerciaux ?**
-   - Oui, vous pouvez l’utiliser à des fins commerciales avec une licence valide.
+**Comment obtenir une licence pour Aspose.Words ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) d’acquérir différents types de licences, y compris temporaires.
 
-3. **Quels formats de fichiers Aspose.Words prend-il en charge pour l'impression PCL ?**
-   - Il prend en charge plusieurs formats de documents tels que DOCX, PDF, etc.
+**Puis-je utiliser Aspose.Words dans mes projets commerciaux ?**  
+Oui, vous pouvez l’utiliser à des fins commerciales avec une licence valide.
 
-4. **Comment gérer les problèmes de police lors de l’impression ?**
-   - Utilisez des polices de secours ou une substitution de police d'imprimante pour gérer efficacement les polices indisponibles.
+**Quels formats de fichiers Aspose.Words prend-il en charge pour l'impression PCL ?**  
+Il prend en charge plusieurs formats de documents tels que DOCX, PDF, etc.
 
-5. **La rastérisation est-elle gourmande en ressources ?**
-   - Bien que cela puisse nécessiter beaucoup de ressources pour les documents complexes, l'optimisation de la complexité des éléments permet d'atténuer ce problème.
+**Comment gérer les problèmes de police lors de l’impression ?**  
+Utilisez des polices de secours ou une substitution de police d'imprimante pour gérer efficacement les polices indisponibles.
+
+**La rastérisation est-elle gourmande en ressources ?**  
+Bien que cela puisse nécessiter beaucoup de ressources pour les documents complexes, l'optimisation de la complexité des éléments permet d'atténuer ce problème.
 
 ## Ressources
 - [Documentation Aspose.Words](https://reference.aspose.com/words/python-net/)

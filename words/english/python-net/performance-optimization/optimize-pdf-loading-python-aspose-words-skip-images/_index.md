@@ -123,16 +123,21 @@ Explore more of Aspose.Words by checking the [official documentation](https://re
 **Call to Action**: Implement this solution in your next project and experience the difference!
 
 ## FAQ Section
-1. **What is Aspose.Words?**
-   - A robust library for document processing, capable of handling various formats including PDFs.
-2. **How do I install Aspose.Words for Python?**
-   - Use `pip install aspose-words` to add the library to your project.
-3. **Can I skip images in all pages of a PDF?**
-   - Yes, by configuring `page_count` appropriately and setting `skip_pdf_images=True`.
-4. **What if my application needs both text and images later?**
-   - Load documents without skipping images initially or reload them as needed.
-5. **How do I manage large volumes of PDFs efficiently?**
-   - Implement batch processing techniques and utilize Aspose.Words' performance optimization features.
+
+**What is Aspose.Words?**  
+A robust library for document processing, capable of handling various formats including PDFs.
+
+**How do I install Aspose.Words for Python?**  
+Use `pip install aspose-words` to add the library to your project.
+
+**Can I skip images in all pages of a PDF?**  
+Yes, by configuring `page_count` appropriately and setting `skip_pdf_images=True`.
+
+**What if my application needs both text and images later?**  
+Load documents without skipping images initially or reload them as needed.
+
+**How do I manage large volumes of PDFs efficiently?**  
+Implement batch processing techniques and utilize Aspose.Words' performance optimization features.
 
 ## Resources
 - [Aspose.Words Documentation](https://reference.aspose.com/words/python-net/)

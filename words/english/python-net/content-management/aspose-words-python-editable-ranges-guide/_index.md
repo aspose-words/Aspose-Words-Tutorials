@@ -148,16 +148,20 @@ Explore more advanced features of Aspose.Words or integrate this functionality i
 
 ## FAQ Section
 
-1. **What is an editable range?**
-   - An editable range allows specific sections within a protected document to be edited.
-2. **Can I create multiple nested ranges?**
-   - Yes, Aspose.Words supports nesting of ranges for complex editing scenarios.
-3. **How do I handle exceptions in editable ranges?**
-   - Use Python's exception handling mechanisms to manage incorrect structures.
-4. **What are the licensing options for Aspose.Words?**
-   - Options include free trials, temporary licenses, and full purchase licenses.
-5. **Are there performance impacts when using editable ranges?**
-   - Performance is generally efficient, but always monitor resource usage in large documents.
+**What is an editable range?**  
+An editable range allows specific sections within a protected document to be edited.
+
+**Can I create multiple nested ranges?**  
+Yes, Aspose.Words supports nesting of ranges for complex editing scenarios.
+
+**How do I handle exceptions in editable ranges?**  
+Use Python's exception handling mechanisms to manage incorrect structures.
+
+**What are the licensing options for Aspose.Words?**  
+Options include free trials, temporary licenses, and full purchase licenses.
+
+**Are there performance impacts when using editable ranges?**  
+Performance is generally efficient, but always monitor resource usage in large documents.
 
 ## Resources
 

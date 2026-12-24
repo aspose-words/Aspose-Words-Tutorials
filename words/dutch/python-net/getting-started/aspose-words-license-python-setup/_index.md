@@ -172,20 +172,20 @@ Je zou nu in staat moeten zijn om een Aspose.Words-licentie in te stellen met zo
 
 ## FAQ-sectie
 
-1. **Hoe lang is een tijdelijk rijbewijs geldig?**
-   - Tijdelijke rijbewijzen zijn doorgaans 30 dagen geldig, waardoor u ruim de tijd heeft om te testen.
-   
-2. **Kan ik wisselen tussen bestands- en streamlicentiemethoden?**
-   - Ja, beide methoden zijn uitwisselbaar, afhankelijk van de behoeften van uw toepassing.
+**Hoe lang is een tijdelijk rijbewijs geldig?**  
+Tijdelijke rijbewijzen zijn doorgaans 30 dagen geldig, waardoor u ruim de tijd heeft om te testen.
 
-3. **Wat gebeurt er als de licentie niet correct is ingesteld?**
-   - Er zullen beperkingen in de functionaliteit optreden totdat een geldige licentie is aangevraagd.
+**Kan ik wisselen tussen bestands- en streamlicentiemethoden?**  
+Ja, beide methoden zijn uitwisselbaar, afhankelijk van de behoeften van uw toepassing.
 
-4. **Is Aspose.Words beschikbaar voor andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor meerdere talen, waaronder .NET, Java en meer.
+**Wat gebeurt er als de licentie niet correct is ingesteld?**  
+Er zullen beperkingen in de functionaliteit optreden totdat een geldige licentie is aangevraagd.
 
-5. **Hoe koop ik een volledige licentie?**
-   - Bezoek de [Aspose Aankooppagina](https://purchase.aspose.com/buy) om de mogelijkheden te verkennen en uw licentie te behalen.
+**Is Aspose.Words beschikbaar voor andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor meerdere talen, waaronder .NET, Java en meer.
+
+**Hoe koop ik een volledige licentie?**  
+Bezoek de [Aspose Aankooppagina](https://purchase.aspose.com/buy) om de mogelijkheden te verkennen en uw licentie te behalen.
 
 ## Bronnen
 

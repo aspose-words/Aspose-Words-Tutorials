@@ -230,20 +230,20 @@ Aspose.Words untuk Python menawarkan berbagai alat canggih untuk manipulasi PDF 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Pertimbangkan untuk mengoptimalkan pengaturan memori dan menggunakan pemrosesan batch.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Pertimbangkan untuk mengoptimalkan pengaturan memori dan menggunakan pemrosesan batch.
 
-2. **Bisakah Aspose.Words mengonversi PDF dengan gambar?**
-   - Ya, ini mendukung konversi sambil mempertahankan gambar.
+**Bisakah Aspose.Words mengonversi PDF dengan gambar?**  
+Ya, ini mendukung konversi sambil mempertahankan gambar.
 
-3. **Apa batasan versi uji coba gratis?**
-   - Uji coba gratis mungkin memiliki tanda air evaluasi atau batasan ukuran dokumen.
+**Apa batasan versi uji coba gratis?**  
+Uji coba gratis mungkin memiliki tanda air evaluasi atau batasan ukuran dokumen.
 
-4. **Apakah ada batasan jumlah halaman yang dapat saya proses sekaligus?**
-   - Kinerja bergantung pada sumber daya sistem; dokumen besar mungkin memerlukan lebih banyak memori.
+**Apakah ada batasan jumlah halaman yang dapat saya proses sekaligus?**  
+Kinerja bergantung pada sumber daya sistem; dokumen besar mungkin memerlukan lebih banyak memori.
 
-5. **Bagaimana cara memecahkan masalah kesalahan konversi?**
-   - Periksa pesan kesalahan dan pastikan PDF tidak rusak atau tidak didukung.
+**Bagaimana cara memecahkan masalah kesalahan konversi?**  
+Periksa pesan kesalahan dan pastikan PDF tidak rusak atau tidak didukung.
 
 ## Rekomendasi Kata Kunci
 - "Manipulasi PDF Tingkat Lanjut"

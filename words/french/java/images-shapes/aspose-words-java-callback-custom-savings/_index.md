@@ -284,20 +284,20 @@ Essayez de mettre en œuvre la solution dès aujourd’hui et découvrez les ava
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Words pour Java ?**
-   - Une bibliothèque qui permet aux développeurs de travailler avec des documents Word dans des applications Java, offrant des fonctionnalités telles que la conversion, l'édition et le rendu.
+**Qu'est-ce qu'Aspose.Words pour Java ?**  
+Une bibliothèque qui permet aux développeurs de travailler avec des documents Word dans des applications Java, offrant des fonctionnalités telles que la conversion, l'édition et le rendu.
 
-2. **Comment gérer efficacement des documents volumineux avec Aspose.Words ?**
-   - Utilisez le traitement par lots et optimisez les opérations d’E/S de fichiers pour gérer efficacement l’utilisation de la mémoire.
+**Comment gérer efficacement des documents volumineux avec Aspose.Words ?**  
+Utilisez le traitement par lots et optimisez les opérations d’E/S de fichiers pour gérer efficacement l’utilisation de la mémoire.
 
-3. **Puis-je personnaliser les noms de fichiers pour d’autres éléments de document en plus des pages et des images ?**
-   - Oui, vous pouvez utiliser des rappels pour personnaliser les noms de fichiers pour différentes parties du document, y compris les sections et les colonnes.
+**Puis-je personnaliser les noms de fichiers pour d’autres éléments de document en plus des pages et des images ?**  
+Oui, vous pouvez utiliser des rappels pour personnaliser les noms de fichiers pour différentes parties du document, y compris les sections et les colonnes.
 
-4. **Quels sont les problèmes courants lors de la configuration d'Aspose.Words dans un projet Maven ?**
-   - Assurez-vous que votre `pom.xml` inclut la version de dépendance correcte et que les paramètres de votre référentiel permettent l'accès aux bibliothèques d'Aspose.
+**Quels sont les problèmes courants lors de la configuration d'Aspose.Words dans un projet Maven ?**  
+Assurez-vous que votre `pom.xml` inclut la version de dépendance correcte et que les paramètres de votre référentiel permettent l'accès aux bibliothèques d'Aspose.
 
-5. **Comment gérer les fichiers CSS lors de la conversion HTML avec Aspose.Words ?**
-   - Mettre en œuvre le `ICssSavingCallback` interface permettant de personnaliser la manière dont les fichiers CSS sont nommés et stockés lors de la conversion du document.
+**Comment gérer les fichiers CSS lors de la conversion HTML avec Aspose.Words ?**  
+Mettre en œuvre le `ICssSavingCallback` interface permettant de personnaliser la manière dont les fichiers CSS sont nommés et stockés lors de la conversion du document.
 
 ## Ressources
 

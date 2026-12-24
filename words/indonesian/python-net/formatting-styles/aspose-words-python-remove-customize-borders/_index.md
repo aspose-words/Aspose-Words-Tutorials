@@ -161,16 +161,20 @@ Tutorial ini membahas cara menghapus dan menyesuaikan batas paragraf secara efis
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Words untuk Python?**
-   - Pustaka yang canggih untuk mengelola dokumen Word dalam aplikasi Python.
-2. **Bagaimana cara menginstal Aspose.Words untuk Python?**
-   - Menggunakan `pip install aspose-words` untuk menambahkannya ke lingkungan Anda.
-3. **Bisakah saya menyesuaikan batas pada dokumen yang sudah ada saja?**
-   - Ya, dan Anda juga dapat membuat dokumen baru dengan batas yang disesuaikan dari awal.
-4. **Apa yang harus saya lakukan jika batas tidak muncul setelah penyesuaian?**
-   - Periksa kembali pengaturan gaya dan warna Anda; pastikan semuanya diterapkan dengan benar dalam loop.
-5. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Words untuk Python?**
-   - Anda dapat memulai dengan uji coba gratis, tetapi lisensi diperlukan untuk penggunaan jangka panjang di luar periode tersebut.
+**Apa itu Aspose.Words untuk Python?**  
+Pustaka yang canggih untuk mengelola dokumen Word dalam aplikasi Python.
+
+**Bagaimana cara menginstal Aspose.Words untuk Python?**  
+Menggunakan `pip install aspose-words` untuk menambahkannya ke lingkungan Anda.
+
+**Bisakah saya menyesuaikan batas pada dokumen yang sudah ada saja?**  
+Ya, dan Anda juga dapat membuat dokumen baru dengan batas yang disesuaikan dari awal.
+
+**Apa yang harus saya lakukan jika batas tidak muncul setelah penyesuaian?**  
+Periksa kembali pengaturan gaya dan warna Anda; pastikan semuanya diterapkan dengan benar dalam loop.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Words untuk Python?**  
+Anda dapat memulai dengan uji coba gratis, tetapi lisensi diperlukan untuk penggunaan jangka panjang di luar periode tersebut.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Words untuk Python](https://reference.aspose.com/words/python-net/)

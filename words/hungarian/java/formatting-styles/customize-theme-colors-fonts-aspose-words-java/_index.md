@@ -157,16 +157,21 @@ Nagyméretű dokumentumokkal vagy kötegelt feldolgozással végzett munka eset�
 Az Aspose.Words Java témaszíneinek és betűtípusainak testreszabása lehetővé teszi a fejlesztők számára, hogy vizuálisan konzisztens és márkához igazodó dokumentumokat készítsenek könnyedén. Az útmutató követésével megtanultad, hogyan manipulálhatod a témákat programozottan, javítva mind az esztétikát, mind a funkcionalitást. A következő lépések magukban foglalhatják az Aspose.Words további funkcióinak felfedezését, például a dokumentumkonvertálást vagy az automatizálási munkafolyamatokat.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Words-öt Java-hoz?**
-   - Használja a Maven vagy a Gradle függőségkezelést a fent látható módon.
-2. **Használhatom ezt a funkciót kereskedelmi alkalmazásban?**
-   - Igen, de a próbaidőszak után licencet kell vásárolnia.
-3. **Mik azok az összetett szkriptű betűtípusok?**
-   - Olyan nyelvekhez használt betűtípusok, amelyek bonyolultabb szövegmegjelenítést igényelnek, mint a latin írásrendszerek.
-4. **Lehetséges a betűtípusok testreszabása különböző szkriptekhez?**
-   - Bár ez az útmutató a latin írásrendszerre összpontosít, az Aspose.Words más írásrendszereket is támogat a ComplexScript és az EastAsian tulajdonságokon keresztül.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/words/10) közösségi szakértők segítségét kérni.
+
+**Hogyan telepíthetem az Aspose.Words-öt Java-hoz?**  
+Használja a Maven vagy a Gradle függőségkezelést a fent látható módon.
+
+**Használhatom ezt a funkciót kereskedelmi alkalmazásban?**  
+Igen, de a próbaidőszak után licencet kell vásárolnia.
+
+**Mik azok az összetett szkriptű betűtípusok?**  
+Olyan nyelvekhez használt betűtípusok, amelyek bonyolultabb szövegmegjelenítést igényelnek, mint a latin írásrendszerek.
+
+**Lehetséges a betűtípusok testreszabása különböző szkriptekhez?**  
+Bár ez az útmutató a latin írásrendszerre összpontosít, az Aspose.Words más írásrendszereket is támogat a ComplexScript és az EastAsian tulajdonságokon keresztül.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/words/10) közösségi szakértők segítségét kérni.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatók és API-referenciák a következő címen: [Aspose dokumentáció](https://reference.aspose.com/words/java/)

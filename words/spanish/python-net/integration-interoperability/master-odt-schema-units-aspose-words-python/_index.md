@@ -142,20 +142,20 @@ Al dominar la configuración del esquema ODT y las unidades de medida con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el esquema ODT 1.1?**
-   - Es una versión de la especificación OpenDocument que garantiza la compatibilidad con ciertas aplicaciones y estándares.
-   
-2. **¿Cómo puedo cambiar entre unidades métricas e imperiales en Aspose.Words?**
-   - Usar `OdtSaveOptions.measure_unit` para configurar la unidad deseada.
+**¿Qué es el esquema ODT 1.1?**  
+Es una versión de la especificación OpenDocument que garantiza la compatibilidad con ciertas aplicaciones y estándares.
 
-3. **¿Puedo cifrar documentos sin perder la integridad de los datos?**
-   - Sí, el uso de la propiedad de contraseña garantiza el cifrado sin alterar el contenido.
+**¿Cómo puedo cambiar entre unidades métricas e imperiales en Aspose.Words?**  
+Usar `OdtSaveOptions.measure_unit` para configurar la unidad deseada.
 
-4. **¿Cuáles son los problemas comunes al guardar archivos ODT con Aspose.Words?**
-   - Asegúrese de que la configuración del esquema sea correcta y que las unidades de medida coincidan con los requisitos del documento.
+**¿Puedo cifrar documentos sin perder la integridad de los datos?**  
+Sí, el uso de la propiedad de contraseña garantiza el cifrado sin alterar el contenido.
 
-5. **¿Cómo solicito una licencia temporal?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) Para aplicar.
+**¿Cuáles son los problemas comunes al guardar archivos ODT con Aspose.Words?**  
+Asegúrese de que la configuración del esquema sea correcta y que las unidades de medida coincidan con los requisitos del documento.
+
+**¿Cómo solicito una licencia temporal?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) Para aplicar.
 
 ## Recursos
 

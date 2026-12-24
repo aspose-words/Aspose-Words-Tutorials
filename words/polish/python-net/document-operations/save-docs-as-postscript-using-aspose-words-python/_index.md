@@ -138,20 +138,20 @@ Kolejne kroki mogą obejmować eksplorację innych funkcji biblioteki Aspose.Wor
 
 ## Sekcja FAQ (H2)
 
-1. **Czym jest format PostScript?** 
-   Język opisu strony używany w publikacjach elektronicznych i komputerowych.
+**Czym jest format PostScript?**  
+Język opisu strony używany w publikacjach elektronicznych i komputerowych.
 
-2. **Jak zainstalować Aspose.Words dla języka Python?**
-   Używać `pip install aspose-words` aby zainstalować go w swoim systemie.
+**Jak zainstalować Aspose.Words dla języka Python?**  
+Używać `pip install aspose-words` aby zainstalować go w swoim systemie.
 
-3. **Czy mogę użyć tego do przetwarzania wsadowego?**
-   Tak, zmodyfikuj skrypt, aby obsługiwał wiele plików w jednym katalogu.
+**Czy mogę użyć tego do przetwarzania wsadowego?**  
+Tak, zmodyfikuj skrypt, aby obsługiwał wiele plików w jednym katalogu.
 
-4. **Czym są ustawienia składania książek?**
-   Ustawienia przygotowujące dokumenty do drukowania na dużych arkuszach złożonych w broszury.
+**Czym są ustawienia składania książek?**  
+Ustawienia przygotowujące dokumenty do drukowania na dużych arkuszach złożonych w broszury.
 
-5. **Czy korzystanie z Aspose.Words jest bezpłatne?**
-   Dostępna jest wersja próbna; do użytku komercyjnego wymagany jest zakup licencji.
+**Czy korzystanie z Aspose.Words jest bezpłatne?**  
+Dostępna jest wersja próbna; do użytku komercyjnego wymagany jest zakup licencji.
 
 ## Zasoby
 

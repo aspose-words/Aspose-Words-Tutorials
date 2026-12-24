@@ -182,20 +182,21 @@ Ebben az átfogó útmutatóban megtanultad, hogyan sajátíthatod el a tábláz
 A készségeid fejlesztéséhez fedezd fel az Aspose.Words további funkcióit, és integráld ezeket a technikákat nagyobb projektekbe. Készen állsz arra, hogy az újonnan megszerzett tudásodat kamatoztasd? Próbáld ki ezeket a megoldásokat a következő Java projektedben!
 
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagyméretű, sok táblázatot tartalmazó Word dokumentumokat?**
-   - Optimalizálás kötegelt műveletekkel, csökkentve a dokumentumok mentésének gyakoriságát.
 
-2. **Az Aspose.Words tud más elemeket, például képeket vagy fejléceket manipulálni?**
-   - Igen, átfogó funkciókat kínál a különféle dokumentumösszetevők kezeléséhez.
+**Hogyan kezelhetek nagyméretű, sok táblázatot tartalmazó Word dokumentumokat?**  
+Optimalizálás kötegelt műveletekkel, csökkentve a dokumentumok mentésének gyakoriságát.
 
-3. **Mi van, ha egyszerre több oszlopot kell beszúrnom?**
-   - Hajtson végre egy ciklust a kívánt oszlopindexeken keresztül, és alkalmazza `insertColumnBefore` iteratívan.
+**Az Aspose.Words tud más elemeket, például képeket vagy fejléceket manipulálni?**  
+Igen, átfogó funkciókat kínál a különféle dokumentumösszetevők kezeléséhez.
 
-4. **Van támogatás a különböző fájlformátumokhoz?**
-   - Az Aspose.Words több formátumot is támogat, beleértve a DOCX-et, PDF-et, HTML-t és egyebeket.
+**Mi van, ha egyszerre több oszlopot kell beszúrnom?**  
+Hajtson végre egy ciklust a kívánt oszlopindexeken keresztül, és alkalmazza `insertColumnBefore` iteratívan.
 
-5. **Hogyan oldhatom meg a táblázatcellák formázásával kapcsolatos problémákat a manipuláció után?**
-   - A szükséges stílusok újbóli alkalmazásával biztosítsa, hogy minden cella megfelelően legyen formázva a manipuláció után.
+**Van támogatás a különböző fájlformátumokhoz?**  
+Az Aspose.Words több formátumot is támogat, beleértve a DOCX-et, PDF-et, HTML-t és egyebeket.
+
+**Hogyan oldhatom meg a táblázatcellák formázásával kapcsolatos problémákat a manipuláció után?**  
+A szükséges stílusok újbóli alkalmazásával biztosítsa, hogy minden cella megfelelően legyen formázva a manipuláció után.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/words/java/)

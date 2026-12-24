@@ -155,20 +155,21 @@ Al dominar estas funciones con Aspose.Words para Python, podrá optimizar signif
 Explore más integrando estas capacidades en sus sistemas de gestión de documentos y experimentando con configuraciones adicionales para satisfacer sus necesidades específicas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo obtengo una licencia para Aspose.Words?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) adquirir distintos tipos de licencias, incluidas las temporales.
 
-2. **¿Puedo utilizar Aspose.Words en mis proyectos comerciales?**
-   - Sí, puedes utilizarlo comercialmente con una licencia válida.
+**¿Cómo obtengo una licencia para Aspose.Words?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) adquirir distintos tipos de licencias, incluidas las temporales.
 
-3. **¿Qué formatos de archivos admite Aspose.Words para la impresión PCL?**
-   - Admite múltiples formatos de documentos como DOCX, PDF y más.
+**¿Puedo utilizar Aspose.Words en mis proyectos comerciales?**  
+Sí, puedes utilizarlo comercialmente con una licencia válida.
 
-4. **¿Cómo manejo los problemas de fuentes durante la impresión?**
-   - Utilice fuentes de respaldo o sustitución de fuentes de impresora para administrar fuentes no disponibles de manera efectiva.
+**¿Qué formatos de archivos admite Aspose.Words para la impresión PCL?**  
+Admite múltiples formatos de documentos como DOCX, PDF y más.
 
-5. **¿La rasterización consume muchos recursos?**
-   - Si bien puede requerir muchos recursos para documentos complejos, optimizar la complejidad de los elementos ayuda a mitigar este problema.
+**¿Cómo manejo los problemas de fuentes durante la impresión?**  
+Utilice fuentes de respaldo o sustitución de fuentes de impresora para administrar fuentes no disponibles de manera efectiva.
+
+**¿La rasterización consume muchos recursos?**  
+Si bien puede requerir muchos recursos para documentos complejos, optimizar la complejidad de los elementos ayuda a mitigar este problema.
 
 ## Recursos
 - [Documentación de Aspose.Words](https://reference.aspose.com/words/python-net/)

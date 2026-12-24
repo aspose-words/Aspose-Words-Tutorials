@@ -249,7 +249,8 @@ Sind Sie bereit, anspruchsvolle Dokumente zu erstellen? Integrieren Sie Aspose.W
 
 ## FAQ-Bereich
 
-1. **Was ist eine benutzerdefinierte Serienbrief-Datenquelle?**
-   - Es handelt sich um eine Implementierung von `IMailMergeDataSource` Ermöglicht Ihnen die Verwendung benutzerdefinierter Java-Objekte für Serienbriefe in Aspose.Words.
-2. **Wie gehe ich mit verschachtelten Datenstrukturen in Serienbriefen um?**
-   - Verwenden Sie die `getChildDataSource` Methode in Ihren Datenquellenklassen, um hierarchische Beziehungen effektiv zu verwalten.
+**Was ist eine benutzerdefinierte Serienbrief-Datenquelle?**  
+Es handelt sich um eine Implementierung von `IMailMergeDataSource` Ermöglicht Ihnen die Verwendung benutzerdefinierter Java-Objekte für Serienbriefe in Aspose.Words.
+
+**Wie gehe ich mit verschachtelten Datenstrukturen in Serienbriefen um?**  
+Verwenden Sie die `getChildDataSource` Methode in Ihren Datenquellenklassen, um hierarchische Beziehungen effektiv zu verwalten.

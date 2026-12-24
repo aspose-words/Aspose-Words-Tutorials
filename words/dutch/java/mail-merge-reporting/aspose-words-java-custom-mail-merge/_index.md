@@ -249,7 +249,8 @@ Klaar om geavanceerde documenten te maken? Begin vandaag nog met de integratie v
 
 ## FAQ-sectie
 
-1. **Wat is een aangepaste gegevensbron voor samenvoegbewerkingen?**
-   - Het is een implementatie van `IMailMergeDataSource` waarmee u aangepaste Java-objecten kunt gebruiken voor samenvoegingen in Aspose.Words.
-2. **Hoe ga ik om met geneste datastructuren bij samenvoegingen?**
-   - Gebruik de `getChildDataSource` methode in uw gegevensbronklassen om hiërarchische relaties effectief te beheren.
+**Wat is een aangepaste gegevensbron voor samenvoegbewerkingen?**  
+Het is een implementatie van `IMailMergeDataSource` waarmee u aangepaste Java-objecten kunt gebruiken voor samenvoegingen in Aspose.Words.
+
+**Hoe ga ik om met geneste datastructuren bij samenvoegingen?**  
+Gebruik de `getChildDataSource` methode in uw gegevensbronklassen om hiërarchische relaties effectief te beheren.

@@ -164,16 +164,21 @@ Experimenteer met extra Aspose.Words-functionaliteiten en verken integratiemogel
 **Oproep tot actie:** Probeer de oplossingen die in deze handleiding worden besproken, in uw projecten te implementeren en zie hoe ze uw documentverwerkingstaken stroomlijnen!
 
 ## FAQ-sectie
-1. **Hoe verwerk ik grote documenten efficiënt?**
-   - Gebruik geheugenefficiënte technieken, zoals het onafhankelijk verwerken van secties.
-2. **Wat als mijn bronnummering niet overeenkomt met de verwachte uitvoer?**
-   - Controleer de importopmaakinstellingen nogmaals en zorg dat de lijsten in de brondocumenten correct zijn opgemaakt.
-3. **Kan ik meerdere bladwijzers tegelijk invoegen?**
-   - Ja, u kunt over een lijst met bladwijzernamen itereren om verschillende stukken inhoud in te voegen.
-4. **Is Aspose.Words gratis te gebruiken voor commerciële projecten?**
-   - Er is een proeflicentie beschikbaar, maar voor commercieel gebruik zonder beperkingen is een aankoop vereist.
-5. **Hoe los ik importfouten in lijsten op?**
-   - Controleer of alle geïmporteerde knooppunten hun ouder-kindrelaties correct onderhouden.
+
+**Hoe verwerk ik grote documenten efficiënt?**  
+Gebruik geheugenefficiënte technieken, zoals het onafhankelijk verwerken van secties.
+
+**Wat als mijn bronnummering niet overeenkomt met de verwachte uitvoer?**  
+Controleer de importopmaakinstellingen nogmaals en zorg dat de lijsten in de brondocumenten correct zijn opgemaakt.
+
+**Kan ik meerdere bladwijzers tegelijk invoegen?**  
+Ja, u kunt over een lijst met bladwijzernamen itereren om verschillende stukken inhoud in te voegen.
+
+**Is Aspose.Words gratis te gebruiken voor commerciële projecten?**  
+Er is een proeflicentie beschikbaar, maar voor commercieel gebruik zonder beperkingen is een aankoop vereist.
+
+**Hoe los ik importfouten in lijsten op?**  
+Controleer of alle geïmporteerde knooppunten hun ouder-kindrelaties correct onderhouden.
 
 ## Bronnen
 - [Aspose.Words-documentatie](https://reference.aspose.com/words/python-net/)

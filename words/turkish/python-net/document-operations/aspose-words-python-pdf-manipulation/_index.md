@@ -230,20 +230,20 @@ Python için Aspose.Words, gelişmiş PDF düzenleme için güçlü araçlar sun
 
 ## SSS Bölümü
 
-1. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Bellek ayarlarını optimize etmeyi ve toplu işlem kullanmayı düşünün.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Bellek ayarlarını optimize etmeyi ve toplu işlem kullanmayı düşünün.
 
-2. **Aspose.Words resim içeren PDF'leri dönüştürebilir mi?**
-   - Evet, görüntüleri koruyarak dönüştürmeyi destekliyor.
+**Aspose.Words resim içeren PDF'leri dönüştürebilir mi?**  
+Evet, görüntüleri koruyarak dönüştürmeyi destekliyor.
 
-3. **Ücretsiz deneme sürümünün sınırlamaları nelerdir?**
-   - Ücretsiz denemede değerlendirme filigranları veya belge boyutu kısıtlamaları olabilir.
+**Ücretsiz deneme sürümünün sınırlamaları nelerdir?**  
+Ücretsiz denemede değerlendirme filigranları veya belge boyutu kısıtlamaları olabilir.
 
-4. **Aynı anda işleyebileceğim sayfa sayısında bir sınırlama var mı?**
-   - Performans sistem kaynaklarına bağlıdır; büyük belgeler daha fazla bellek gerektirebilir.
+**Aynı anda işleyebileceğim sayfa sayısında bir sınırlama var mı?**  
+Performans sistem kaynaklarına bağlıdır; büyük belgeler daha fazla bellek gerektirebilir.
 
-5. **Dönüştürme hatalarını nasıl giderebilirim?**
-   - Hata mesajlarını kontrol edin ve PDF'lerin bozuk veya desteklenmeyen olmadığından emin olun.
+**Dönüştürme hatalarını nasıl giderebilirim?**  
+Hata mesajlarını kontrol edin ve PDF'lerin bozuk veya desteklenmeyen olmadığından emin olun.
 
 ## Anahtar Kelime Önerileri
 - "Gelişmiş PDF İşleme"

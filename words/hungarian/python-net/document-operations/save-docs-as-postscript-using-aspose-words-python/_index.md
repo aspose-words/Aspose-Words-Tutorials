@@ -138,20 +138,20 @@ A következő lépések magukban foglalhatják az Aspose.Words könyvtár egyéb
 
 ## GYIK szekció (H2)
 
-1. **Mi a PostScript formátum?** 
-   Elektronikus és asztali kiadványszerkesztésben használt oldalleíró nyelv.
+**Mi a PostScript formátum?**  
+Elektronikus és asztali kiadványszerkesztésben használt oldalleíró nyelv.
 
-2. **Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**
-   Használat `pip install aspose-words` hogy beállítsa a rendszerén.
+**Hogyan telepíthetem az Aspose.Words Pythonhoz készült verzióját?**  
+Használat `pip install aspose-words` hogy beállítsa a rendszerén.
 
-3. **Használhatom ezt kötegelt feldolgozásra?**
-   Igen, módosítsa a szkriptet, hogy több fájlt kezeljen egy könyvtárban.
+**Használhatom ezt kötegelt feldolgozásra?**  
+Igen, módosítsa a szkriptet, hogy több fájlt kezeljen egy könyvtárban.
 
-4. **Mik azok a könyvhajtogatási beállítások?**
-   Beállítások, amelyek előkészítik a dokumentumokat füzetbe hajtogatott nagyméretű lapok nyomtatására.
+**Mik azok a könyvhajtogatási beállítások?**  
+Beállítások, amelyek előkészítik a dokumentumokat füzetbe hajtogatott nagyméretű lapok nyomtatására.
 
-5. **Ingyenesen használható az Aspose.Words?**
-   Próbaverzió érhető el; kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
+**Ingyenesen használható az Aspose.Words?**  
+Próbaverzió érhető el; kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
 
 ## Erőforrás
 

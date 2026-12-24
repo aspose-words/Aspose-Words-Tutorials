@@ -174,16 +174,20 @@ Pour une exploration plus approfondie, envisagez d'approfondir d'autres fonction
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Words pour Python ?**
-   - Une bibliothèque qui permet la manipulation de documents Word dans divers formats à l'aide de Python.
-2. **Comment obtenir une licence pour Aspose.Words ?**
-   - Visite [Achat Aspose](https://purchase.aspose.com/buy) pour acheter ou obtenir une licence temporaire auprès de [Licence temporaire](https://purchase.aspose.com/temporary-license/).
-3. **Ce processus peut-il gérer tous les types de signatures numériques ?**
-   - Il gère les signatures numériques standard dans les fichiers DOCX ; des formats spécifiques peuvent nécessiter des étapes supplémentaires.
-4. **Que faire si je rencontre des erreurs lors du chargement de la signature ?**
-   - Assurez-vous que le chemin du document est correct et que le fichier contient des signatures numériques valides.
-5. **Où puis-je trouver plus de ressources sur Aspose.Words pour Python ?**
-   - Vérifier [Documentation Aspose](https://reference.aspose.com/words/python-net/) ou visitez leurs forums pour obtenir de l'aide.
+**Qu'est-ce qu'Aspose.Words pour Python ?**  
+Une bibliothèque qui permet la manipulation de documents Word dans divers formats à l'aide de Python.
+
+**Comment obtenir une licence pour Aspose.Words ?**  
+Visite [Achat Aspose](https://purchase.aspose.com/buy) pour acheter ou obtenir une licence temporaire auprès de [Licence temporaire](https://purchase.aspose.com/temporary-license/).
+
+**Ce processus peut-il gérer tous les types de signatures numériques ?**  
+Il gère les signatures numériques standard dans les fichiers DOCX ; des formats spécifiques peuvent nécessiter des étapes supplémentaires.
+
+**Que faire si je rencontre des erreurs lors du chargement de la signature ?**  
+Assurez-vous que le chemin du document est correct et que le fichier contient des signatures numériques valides.
+
+**Où puis-je trouver plus de ressources sur Aspose.Words pour Python ?**  
+Vérifier [Documentation Aspose](https://reference.aspose.com/words/python-net/) ou visitez leurs forums pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/words/python-net/

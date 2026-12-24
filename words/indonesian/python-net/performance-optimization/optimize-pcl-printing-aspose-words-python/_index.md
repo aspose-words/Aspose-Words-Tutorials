@@ -155,20 +155,21 @@ Dengan menguasai fitur-fitur ini dengan Aspose.Words untuk Python, Anda dapat me
 Jelajahi lebih jauh dengan mengintegrasikan kemampuan ini ke dalam sistem manajemen dokumen Anda dan bereksperimen dengan pengaturan tambahan agar sesuai dengan kebutuhan spesifik Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi untuk Aspose.Words?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk memperoleh berbagai jenis lisensi, termasuk lisensi sementara.
 
-2. **Dapatkah saya menggunakan Aspose.Words dalam proyek komersial saya?**
-   - Ya, Anda dapat menggunakannya secara komersial dengan lisensi yang valid.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Words?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk memperoleh berbagai jenis lisensi, termasuk lisensi sementara.
 
-3. **Format file apa yang didukung Aspose.Words untuk pencetakan PCL?**
-   - Mendukung berbagai format dokumen seperti DOCX, PDF, dan banyak lagi.
+**Dapatkah saya menggunakan Aspose.Words dalam proyek komersial saya?**  
+Ya, Anda dapat menggunakannya secara komersial dengan lisensi yang valid.
 
-4. **Bagaimana cara menangani masalah font selama pencetakan?**
-   - Gunakan font cadangan atau substitusi font printer untuk mengelola font yang tidak tersedia secara efektif.
+**Format file apa yang didukung Aspose.Words untuk pencetakan PCL?**  
+Mendukung berbagai format dokumen seperti DOCX, PDF, dan banyak lagi.
 
-5. **Apakah rasterisasi membutuhkan banyak sumber daya?**
-   - Meskipun dapat menghabiskan banyak sumber daya untuk dokumen yang kompleks, mengoptimalkan kompleksitas elemen membantu mengurangi masalah ini.
+**Bagaimana cara menangani masalah font selama pencetakan?**  
+Gunakan font cadangan atau substitusi font printer untuk mengelola font yang tidak tersedia secara efektif.
+
+**Apakah rasterisasi membutuhkan banyak sumber daya?**  
+Meskipun dapat menghabiskan banyak sumber daya untuk dokumen yang kompleks, mengoptimalkan kompleksitas elemen membantu mengurangi masalah ini.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Words](https://reference.aspose.com/words/python-net/)

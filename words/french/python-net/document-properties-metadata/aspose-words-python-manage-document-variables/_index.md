@@ -140,16 +140,20 @@ Pourquoi ne pas essayer de mettre en œuvre ces solutions dès aujourd’hui et 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Words ?**
-   - Une bibliothèque pour créer, modifier et convertir des documents sans avoir besoin de Microsoft Word.
-2. **Comment démarrer avec les variables de document ?**
-   - Installez Aspose.Words via pip, créez un objet Document et utilisez le `variables` collection pour gérer vos données.
-3. **Puis-je supprimer des variables spécifiques d’un document ?**
-   - Oui, en utilisant soit leur nom, soit leur index dans la collection de variables.
-4. **Quelles sont les utilisations pratiques des variables de document ?**
-   - Modèles personnalisables, génération de rapports automatisée et insertion de contenu dynamique.
-5. **Comment optimiser les performances lors du traitement de documents volumineux ?**
-   - Utiliser des pratiques efficaces de gestion des ressources et de traitement par lots, le cas échéant.
+**Qu'est-ce qu'Aspose.Words ?**  
+Une bibliothèque pour créer, modifier et convertir des documents sans avoir besoin de Microsoft Word.
+
+**Comment démarrer avec les variables de document ?**  
+Installez Aspose.Words via pip, créez un objet Document et utilisez le `variables` collection pour gérer vos données.
+
+**Puis-je supprimer des variables spécifiques d’un document ?**  
+Oui, en utilisant soit leur nom, soit leur index dans la collection de variables.
+
+**Quelles sont les utilisations pratiques des variables de document ?**  
+Modèles personnalisables, génération de rapports automatisée et insertion de contenu dynamique.
+
+**Comment optimiser les performances lors du traitement de documents volumineux ?**  
+Utiliser des pratiques efficaces de gestion des ressources et de traitement par lots, le cas échéant.
 
 ## Ressources
 

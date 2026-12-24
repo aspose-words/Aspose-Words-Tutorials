@@ -139,20 +139,21 @@ Bây giờ bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho s�
 Sẵn sàng chuyển đổi? Áp dụng giải pháp này trong dự án tiếp theo của bạn và tối ưu hoá quy trình tài liệu!
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa định dạng tệp CHM và HTML là gì?**  
-   - Các tệp CHM (Compiled HTML Help) là các container nhị phân cho tài liệu trợ giúp, trong khi các tệp HTML là các trang web dạng văn bản thuần được trình duyệt hiển thị.  
 
-2. **Làm sao xử lý các liên kết bị hỏng sau khi chuyển đổi?**  
-   - Đảm bảo `ChmLoadOptions.setOriginalFileName` khớp với tên tệp CHM gốc; điều này giữ nguyên các tham chiếu liên kết.  
+**Sự khác biệt giữa định dạng tệp CHM và HTML là gì?**  
+Các tệp CHM (Compiled HTML Help) là các container nhị phân cho tài liệu trợ giúp, trong khi các tệp HTML là các trang web dạng văn bản thuần được trình duyệt hiển thị.  
 
-3. **Aspose.Words có thể chuyển đổi các định dạng tệp khác ngoài CHM và HTML không?**  
-   - Có, nó hỗ trợ nhiều định dạng bao gồm DOCX, PDF và hơn thế nữa. Kiểm tra [tài liệu Aspose.Words](https://reference.aspose.com/words/java/) để xem danh sách đầy đủ.  
+**Làm sao xử lý các liên kết bị hỏng sau khi chuyển đổi?**  
+Đảm bảo `ChmLoadOptions.setOriginalFileName` khớp với tên tệp CHM gốc; điều này giữ nguyên các tham chiếu liên kết.  
 
-4. **Có giới hạn kích thước tài liệu mà Aspose.Words có thể xử lý không?**  
-   - Thư viện này mạnh mẽ, nhưng các tệp cực lớn có thể yêu cầu thêm bộ nhớ hoặc xử lý phía máy chủ.  
+**Aspose.Words có thể chuyển đổi các định dạng tệp khác ngoài CHM và HTML không?**  
+Có, nó hỗ trợ nhiều định dạng bao gồm DOCX, PDF và hơn thế nữa. Kiểm tra [tài liệu Aspose.Words](https://reference.aspose.com/words/java/) để xem danh sách đầy đủ.  
 
-5. **Làm sao mua giấy phép cho Aspose.Words?**  
-   - Truy cập [trang mua hàng của Aspose](https://purchase.aspose.com/buy) để xem các tùy chọn và giá cả.
+**Có giới hạn kích thước tài liệu mà Aspose.Words có thể xử lý không?**  
+Thư viện này mạnh mẽ, nhưng các tệp cực lớn có thể yêu cầu thêm bộ nhớ hoặc xử lý phía máy chủ.  
+
+**Làm sao mua giấy phép cho Aspose.Words?**  
+Truy cập [trang mua hàng của Aspose](https://purchase.aspose.com/buy) để xem các tùy chọn và giá cả.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm tại [Aspose.Words Java Reference](https://reference.aspose.com/words/java/)  

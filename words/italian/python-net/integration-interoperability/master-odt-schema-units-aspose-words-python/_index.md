@@ -142,20 +142,20 @@ Padroneggiando le impostazioni dello schema ODT e le configurazioni delle unità
 
 ## Sezione FAQ
 
-1. **Che cos'è lo schema ODT 1.1?**
-   - Si tratta di una versione della specifica OpenDocument che garantisce la compatibilità con determinate applicazioni e standard.
-   
-2. **Come faccio a passare dalle unità di misura metriche a quelle imperiali in Aspose.Words?**
-   - Utilizzo `OdtSaveOptions.measure_unit` per impostare l'unità desiderata.
+**Che cos'è lo schema ODT 1.1?**  
+Si tratta di una versione della specifica OpenDocument che garantisce la compatibilità con determinate applicazioni e standard.
 
-3. **Posso crittografare i documenti senza perdere l'integrità dei dati?**
-   - Sì, l'utilizzo della proprietà password garantisce la crittografia senza alterare il contenuto.
+**Come faccio a passare dalle unità di misura metriche a quelle imperiali in Aspose.Words?**  
+Utilizzo `OdtSaveOptions.measure_unit` per impostare l'unità desiderata.
 
-4. **Quali sono i problemi più comuni quando si salvano i file ODT con Aspose.Words?**
-   - Assicurarsi che le impostazioni dello schema siano corrette e che le unità di misura corrispondano ai requisiti del documento.
+**Posso crittografare i documenti senza perdere l'integrità dei dati?**  
+Sì, l'utilizzo della proprietà password garantisce la crittografia senza alterare il contenuto.
 
-5. **Come posso richiedere una licenza temporanea?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per candidarsi.
+**Quali sono i problemi più comuni quando si salvano i file ODT con Aspose.Words?**  
+Assicurarsi che le impostazioni dello schema siano corrette e che le unità di misura corrispondano ai requisiti del documento.
+
+**Come posso richiedere una licenza temporanea?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per candidarsi.
 
 ## Risorse
 

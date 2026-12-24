@@ -158,21 +158,21 @@ Aspose.Words'ün yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini
 
 ## SSS Bölümü
 
-1. **Sertifika hatalarını nasıl giderebilirim?**
-   - Sertifika yolunuzun doğru ve erişilebilir olduğundan emin olun.
-   - Verilen parolanın dijital sertifika için kullanılan parolayla eşleştiğini doğrulayın.
+**Sertifika hatalarını nasıl giderebilirim?**  
+Sertifika yolunuzun doğru ve erişilebilir olduğundan emin olun.
+- Verilen parolanın dijital sertifika için kullanılan parolayla eşleştiğini doğrulayın.
 
-2. **Aspose.Words bir belgedeki birden fazla imzayı işleyebilir mi?**
-   - Evet, farklı imza satırları kullanarak birden fazla imza satırı ekleyebilirsiniz. `person_id` İmzalayanlar arasında ayrım yapmak için değerler.
+**Aspose.Words bir belgedeki birden fazla imzayı işleyebilir mi?**  
+Evet, farklı imza satırları kullanarak birden fazla imza satırı ekleyebilirsiniz. `person_id` İmzalayanlar arasında ayrım yapmak için değerler.
 
-3. **Ücretsiz deneme sürümünün sınırlamaları nelerdir?**
-   - Ücretsiz deneme sürümü, belge boyutu veya imzalama sıklığı konusunda kısıtlamalar getirebilir.
+**Ücretsiz deneme sürümünün sınırlamaları nelerdir?**  
+Ücretsiz deneme sürümü, belge boyutu veya imzalama sıklığı konusunda kısıtlamalar getirebilir.
 
-4. **Dijital imza satırının görünümünü nasıl özelleştirebilirim?**
-   - İçindeki ek özellikleri kullan `SignatureLineOptions` yazı tiplerini, renkleri ve diğer görsel öğeleri ayarlamak için.
+**Dijital imza satırının görünümünü nasıl özelleştirebilirim?**  
+İçindeki ek özellikleri kullan `SignatureLineOptions` yazı tiplerini, renkleri ve diğer görsel öğeleri ayarlamak için.
 
-5. **Dijital imzanın iptali mümkün müdür?**
-   - Dijital imzalar, kurcalamaya karşı dayanıklı olacak şekilde tasarlanmıştır; bunları iptal etmek genellikle güncellenmiş içerikle yeni bir belge sürümü oluşturmayı gerektirir.
+**Dijital imzanın iptali mümkün müdür?**  
+Dijital imzalar, kurcalamaya karşı dayanıklı olacak şekilde tasarlanmıştır; bunları iptal etmek genellikle güncellenmiş içerikle yeni bir belge sürümü oluşturmayı gerektirir.
 
 ## Kaynaklar
 

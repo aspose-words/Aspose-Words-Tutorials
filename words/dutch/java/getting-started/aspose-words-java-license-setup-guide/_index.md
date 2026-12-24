@@ -136,20 +136,21 @@ Door deze methoden onder de knie te krijgen, kunt u de installatie van Aspose.Wo
 Klaar voor meer? Ontdek meer toepassingen door Aspose.Words te integreren met andere systemen en de prestaties te optimaliseren voor grootschalige documentverwerking.
 
 ## FAQ-sectie
-1. **Wat moet ik doen als er een licentie-uitzonderingsfout optreedt?**
-   - Zorg ervoor dat het licentiebestand correct in toegankelijke mappen wordt geplaatst of correct via streams wordt doorgegeven.
-   
-2. **Kan ik meerdere licenties in één project gebruiken?**
-   - Ja, maar beheer ze zorgvuldig om conflicten te voorkomen en ervoor te zorgen dat ze voldoen aan de licentievoorwaarden van Aspose.
 
-3. **Hoe ga ik om met een tijdelijke vervaldatum van mijn licentie?**
-   - Verleng uw licentie via de Aspose-website voordat deze verloopt om de volledige functionaliteit te behouden.
+**Wat moet ik doen als er een licentie-uitzonderingsfout optreedt?**  
+Zorg ervoor dat het licentiebestand correct in toegankelijke mappen wordt geplaatst of correct via streams wordt doorgegeven.
 
-4. **Bestaat er een manier om programmatisch te controleren of een licentie geldig is?**
-   - Gebruik uitzonderingsafhandeling rond `setLicense` methoden om problemen te signaleren en aan te pakken.
+**Kan ik meerdere licenties in één project gebruiken?**  
+Ja, maar beheer ze zorgvuldig om conflicten te voorkomen en ervoor te zorgen dat ze voldoen aan de licentievoorwaarden van Aspose.
 
-5. **Kan ik Aspose.Words integreren met cloudservices?**
-   - Absoluut! Benut de flexibiliteit van de API om verbinding te maken met verschillende cloudplatforms voor documentbeheer.
+**Hoe ga ik om met een tijdelijke vervaldatum van mijn licentie?**  
+Verleng uw licentie via de Aspose-website voordat deze verloopt om de volledige functionaliteit te behouden.
+
+**Bestaat er een manier om programmatisch te controleren of een licentie geldig is?**  
+Gebruik uitzonderingsafhandeling rond `setLicense` methoden om problemen te signaleren en aan te pakken.
+
+**Kan ik Aspose.Words integreren met cloudservices?**  
+Absoluut! Benut de flexibiliteit van de API om verbinding te maken met verschillende cloudplatforms voor documentbeheer.
 
 ## Bronnen
 - [Aspose.Words-documentatie](https://reference.aspose.com/words/java/)

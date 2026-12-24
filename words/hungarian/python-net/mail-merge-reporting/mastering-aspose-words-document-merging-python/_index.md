@@ -164,16 +164,21 @@ Kísérletezz további Aspose.Words funkciókkal, és fedezd fel az integráció
 **Cselekvésre ösztönzés:** Próbálja meg megvalósítani az ebben az útmutatóban tárgyalt megoldásokat a projektjeiben, és figyelje meg, hogyan egyszerűsítik a dokumentumkezelési feladatait!
 
 ## GYIK szekció
-1. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Használjon memóriahatékony technikákat, például a szakaszok független feldolgozását.
-2. **Mi van, ha a forráskód számozása nem egyezik meg a várt kimenettel?**
-   - Ellenőrizze az importálási formátumbeállításokat, és győződjön meg arról, hogy a listák helyesen vannak formázva a forrásdokumentumokban.
-3. **Több könyvjelzőt is beilleszthetek egyszerre?**
-   - Igen, könyvjelzőnevek listáján végighaladva különböző tartalomelemeket kell beszúrni.
-4. **Ingyenesen használható az Aspose.Words kereskedelmi projektekhez?**
-   - Próbaverzió elérhető, de a korlátozás nélküli kereskedelmi felhasználáshoz vásárlás szükséges.
-5. **Hogyan javíthatom ki a listákban előforduló importálási hibákat?**
-   - Ellenőrizze, hogy minden importált csomópont megfelelően megtartja-e a szülő-gyermek kapcsolatokat.
+
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Használjon memóriahatékony technikákat, például a szakaszok független feldolgozását.
+
+**Mi van, ha a forráskód számozása nem egyezik meg a várt kimenettel?**  
+Ellenőrizze az importálási formátumbeállításokat, és győződjön meg arról, hogy a listák helyesen vannak formázva a forrásdokumentumokban.
+
+**Több könyvjelzőt is beilleszthetek egyszerre?**  
+Igen, könyvjelzőnevek listáján végighaladva különböző tartalomelemeket kell beszúrni.
+
+**Ingyenesen használható az Aspose.Words kereskedelmi projektekhez?**  
+Próbaverzió elérhető, de a korlátozás nélküli kereskedelmi felhasználáshoz vásárlás szükséges.
+
+**Hogyan javíthatom ki a listákban előforduló importálási hibákat?**  
+Ellenőrizze, hogy minden importált csomópont megfelelően megtartja-e a szülő-gyermek kapcsolatokat.
 
 ## Erőforrás
 - [Aspose.Words dokumentáció](https://reference.aspose.com/words/python-net/)

@@ -164,16 +164,21 @@ Experimente funcionalidades adicionais do Aspose.Words e explore possibilidades 
 **Chamada para ação:** Tente implementar as soluções discutidas neste guia em seus projetos e veja como elas simplificam suas tarefas de manuseio de documentos!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com documentos grandes de forma eficiente?**
-   - Use técnicas de eficiência de memória, como processar seções de forma independente.
-2. **E se a numeração da minha fonte não corresponder à saída esperada?**
-   - Verifique novamente as configurações do formato de importação e certifique-se de que as listas estejam formatadas corretamente nos documentos de origem.
-3. **Posso inserir vários favoritos de uma vez?**
-   - Sim, itere sobre uma lista de nomes de favoritos para inserir vários conteúdos.
-4. **O Aspose.Words é gratuito para uso em projetos comerciais?**
-   - Uma licença de teste está disponível, mas é necessária uma compra para uso comercial sem limitações.
-5. **Como soluciono erros de importação em listas?**
-   - Verifique se todos os nós importados mantêm seus relacionamentos pai-filho corretamente.
+
+**Como lidar com documentos grandes de forma eficiente?**  
+Use técnicas de eficiência de memória, como processar seções de forma independente.
+
+**E se a numeração da minha fonte não corresponder à saída esperada?**  
+Verifique novamente as configurações do formato de importação e certifique-se de que as listas estejam formatadas corretamente nos documentos de origem.
+
+**Posso inserir vários favoritos de uma vez?**  
+Sim, itere sobre uma lista de nomes de favoritos para inserir vários conteúdos.
+
+**O Aspose.Words é gratuito para uso em projetos comerciais?**  
+Uma licença de teste está disponível, mas é necessária uma compra para uso comercial sem limitações.
+
+**Como soluciono erros de importação em listas?**  
+Verifique se todos os nós importados mantêm seus relacionamentos pai-filho corretamente.
 
 ## Recursos
 - [Documentação do Aspose.Words](https://reference.aspose.com/words/python-net/)

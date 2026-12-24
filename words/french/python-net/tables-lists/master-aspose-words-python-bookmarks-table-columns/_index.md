@@ -134,9 +134,12 @@ Maîtriser l'insertion, la suppression et la gestion des signets avec Aspose.Wor
 - Découvrez l’intégration d’Aspose.Words dans des applications plus volumineuses pour des flux de travail de documents automatisés.
 **Appel à l'action :** Mettez en œuvre ces techniques dans votre prochain projet pour en découvrir les avantages par vous-même !
 ## Section FAQ
-1. **Comment installer Aspose.Words pour Python ?**
-   - Installer en utilisant `pip install aspose-words`.
-2. **Les signets peuvent-ils être utilisés avec d’autres formats de documents ?**
-   - Oui, Aspose.Words prend en charge plusieurs formats, notamment DOCX et PDF.
-3. **Quelles sont les limites des signets de colonnes de tableau ?**
-   - Ils ne peuvent être utilisés que dans des tableaux comportant des lignes et des colonnes clairement définies.
+
+**Comment installer Aspose.Words pour Python ?**  
+Installer en utilisant `pip install aspose-words`.
+
+**Les signets peuvent-ils être utilisés avec d’autres formats de documents ?**  
+Oui, Aspose.Words prend en charge plusieurs formats, notamment DOCX et PDF.
+
+**Quelles sont les limites des signets de colonnes de tableau ?**  
+Ils ne peuvent être utilisés que dans des tableaux comportant des lignes et des colonnes clairement définies.

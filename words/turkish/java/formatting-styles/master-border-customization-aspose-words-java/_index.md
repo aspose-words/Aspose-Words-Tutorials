@@ -139,19 +139,19 @@ Bu kılavuzu takip ederek, Aspose.Words for Java kullanarak belge kenarlıkları
 
 ## SSS Bölümü
 
-1. **Kenarlıklar için varsayılan çizgi stili nedir?**
+**Kenarlıklar için varsayılan çizgi stili nedir?**  
 Varsayılan satır stili: `LineStyle.NONE`.
 
-2. **Bir belgedeki tüm kenarlıkların rengini nasıl değiştirebilirim?**
+**Bir belgedeki tüm kenarlıkların rengini nasıl değiştirebilirim?**  
 Her paragrafın sınırlarını yineleyin ve kullanın `border.setColor()` İstediğiniz rengi ayarlamak için.
 
-3. **Paragraflardan sadece belirli kenarlıkları (örneğin sol veya sağ) kaldırmak mümkün müdür?**
+**Paragraflardan sadece belirli kenarlıkları (örneğin sol veya sağ) kaldırmak mümkün müdür?**  
 Evet, aşağıdaki gibi yöntemleri kullanarak bireysel sınırlara erişin: `getLeftBorder()` Değişiklikleri uygulamadan önce.
 
-4. **Kenarlık değişiklikleri sonrasında belge doğru şekilde kaydedilmezse ne olur?**
+**Kenarlık değişiklikleri sonrasında belge doğru şekilde kaydedilmezse ne olur?**  
 Çıktı dizin yolunun doğru olduğundan ve bunun için yazma izinlerine sahip olduğunuzdan emin olun.
 
-5. **Aspose.Words'ü lisans olmadan ticari amaçlarla kullanabilir miyim?**
+**Aspose.Words'ü lisans olmadan ticari amaçlarla kullanabilir miyim?**  
 Ticari kullanım için deneme sınırlamalarından kaçınmak adına tam lisans satın alınması gerekmektedir.
 
 ## Kaynaklar

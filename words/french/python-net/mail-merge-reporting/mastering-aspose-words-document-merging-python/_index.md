@@ -164,16 +164,21 @@ Expérimentez des fonctionnalités Aspose.Words supplémentaires et explorez les
 **Appel à l'action :** Essayez de mettre en œuvre les solutions décrites dans ce guide dans vos projets et voyez comment elles rationalisent vos tâches de gestion de documents !
 
 ## Section FAQ
-1. **Comment gérer efficacement des documents volumineux ?**
-   - Utilisez des techniques efficaces en termes de mémoire, telles que le traitement indépendant des sections.
-2. **Que faire si la numérotation de ma source ne correspond pas au résultat attendu ?**
-   - Vérifiez les paramètres de format d’importation et assurez-vous que les listes sont correctement formatées dans les documents sources.
-3. **Puis-je insérer plusieurs signets à la fois ?**
-   - Oui, parcourez une liste de noms de signets pour insérer divers éléments de contenu.
-4. **Aspose.Words est-il gratuit à utiliser pour des projets commerciaux ?**
-   - Une licence d'essai est disponible, mais un achat est requis pour une utilisation commerciale sans limitations.
-5. **Comment résoudre les erreurs d’importation dans les listes ?**
-   - Vérifiez que tous les nœuds importés conservent correctement leurs relations parent-enfant.
+
+**Comment gérer efficacement des documents volumineux ?**  
+Utilisez des techniques efficaces en termes de mémoire, telles que le traitement indépendant des sections.
+
+**Que faire si la numérotation de ma source ne correspond pas au résultat attendu ?**  
+Vérifiez les paramètres de format d’importation et assurez-vous que les listes sont correctement formatées dans les documents sources.
+
+**Puis-je insérer plusieurs signets à la fois ?**  
+Oui, parcourez une liste de noms de signets pour insérer divers éléments de contenu.
+
+**Aspose.Words est-il gratuit à utiliser pour des projets commerciaux ?**  
+Une licence d'essai est disponible, mais un achat est requis pour une utilisation commerciale sans limitations.
+
+**Comment résoudre les erreurs d’importation dans les listes ?**  
+Vérifiez que tous les nœuds importés conservent correctement leurs relations parent-enfant.
 
 ## Ressources
 - [Documentation Aspose.Words](https://reference.aspose.com/words/python-net/)

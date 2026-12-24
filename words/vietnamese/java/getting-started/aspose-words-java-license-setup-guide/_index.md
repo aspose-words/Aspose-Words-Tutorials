@@ -136,20 +136,21 @@ Bằng cách nắm vững các phương pháp này, bạn có thể hợp lý h�
 Sẵn sàng cho nhiều hơn nữa? Khám phá thêm các ứng dụng bằng cách tích hợp Aspose.Words với các hệ thống khác và tối ưu hóa hiệu suất để xử lý tài liệu quy mô lớn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải làm sao nếu gặp lỗi ngoại lệ giấy phép?**
-   - Đảm bảo tệp giấy phép được đặt đúng vị trí trong các thư mục có thể truy cập hoặc được truyền chính xác qua các luồng.
-   
-2. **Tôi có thể sử dụng nhiều giấy phép trong một dự án không?**
-   - Có, nhưng hãy quản lý chúng cẩn thận để tránh xung đột và đảm bảo tuân thủ các điều khoản cấp phép của Aspose.
 
-3. **Tôi phải xử lý thế nào khi giấy phép tạm thời hết hạn?**
-   - Gia hạn giấy phép của bạn thông qua trang web Aspose trước khi hết hạn để duy trì đầy đủ chức năng.
+**Tôi phải làm sao nếu gặp lỗi ngoại lệ giấy phép?**  
+Đảm bảo tệp giấy phép được đặt đúng vị trí trong các thư mục có thể truy cập hoặc được truyền chính xác qua các luồng.
 
-4. **Có cách nào để kiểm tra bằng chương trình xem giấy phép có hợp lệ không?**
-   - Sử dụng xử lý ngoại lệ xung quanh `setLicense` phương pháp phát hiện và giải quyết mọi vấn đề.
+**Tôi có thể sử dụng nhiều giấy phép trong một dự án không?**  
+Có, nhưng hãy quản lý chúng cẩn thận để tránh xung đột và đảm bảo tuân thủ các điều khoản cấp phép của Aspose.
 
-5. **Tôi có thể tích hợp Aspose.Words với các dịch vụ đám mây không?**
-   - Hoàn toàn có thể! Tận dụng tính linh hoạt của API để kết nối với nhiều nền tảng đám mây khác nhau để quản lý tài liệu.
+**Tôi phải xử lý thế nào khi giấy phép tạm thời hết hạn?**  
+Gia hạn giấy phép của bạn thông qua trang web Aspose trước khi hết hạn để duy trì đầy đủ chức năng.
+
+**Có cách nào để kiểm tra bằng chương trình xem giấy phép có hợp lệ không?**  
+Sử dụng xử lý ngoại lệ xung quanh `setLicense` phương pháp phát hiện và giải quyết mọi vấn đề.
+
+**Tôi có thể tích hợp Aspose.Words với các dịch vụ đám mây không?**  
+Hoàn toàn có thể! Tận dụng tính linh hoạt của API để kết nối với nhiều nền tảng đám mây khác nhau để quản lý tài liệu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Words](https://reference.aspose.com/words/java/)

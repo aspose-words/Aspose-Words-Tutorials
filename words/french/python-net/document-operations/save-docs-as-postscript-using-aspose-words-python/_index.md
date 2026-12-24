@@ -138,20 +138,20 @@ Les prochaines étapes pourraient impliquer l’exploration d’autres fonctionn
 
 ## Section FAQ (H2)
 
-1. **Qu'est-ce que le format PostScript ?** 
-   Un langage de description de page utilisé dans l'édition électronique et l'édition assistée par ordinateur.
+**Qu'est-ce que le format PostScript ?**  
+Un langage de description de page utilisé dans l'édition électronique et l'édition assistée par ordinateur.
 
-2. **Comment installer Aspose.Words pour Python ?**
-   Utiliser `pip install aspose-words` pour l'installer sur votre système.
+**Comment installer Aspose.Words pour Python ?**  
+Utiliser `pip install aspose-words` pour l'installer sur votre système.
 
-3. **Puis-je l'utiliser pour le traitement par lots ?**
-   Oui, modifiez le script pour gérer plusieurs fichiers dans un répertoire.
+**Puis-je l'utiliser pour le traitement par lots ?**  
+Oui, modifiez le script pour gérer plusieurs fichiers dans un répertoire.
 
-4. **Que sont les paramètres de pliage de livre ?**
-   Paramètres qui préparent les documents pour l'impression sur de grandes feuilles pliées en livrets.
+**Que sont les paramètres de pliage de livre ?**  
+Paramètres qui préparent les documents pour l'impression sur de grandes feuilles pliées en livrets.
 
-5. **L'utilisation d'Aspose.Words est-elle gratuite ?**
-   Une version d'essai est disponible ; l'utilisation commerciale nécessite l'achat d'une licence.
+**L'utilisation d'Aspose.Words est-elle gratuite ?**  
+Une version d'essai est disponible ; l'utilisation commerciale nécessite l'achat d'une licence.
 
 ## Ressources
 

@@ -174,16 +174,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và tru
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Words dành cho Python là gì?**
-   - Một thư viện cho phép xử lý các tài liệu Word ở nhiều định dạng khác nhau bằng Python.
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Words?**
-   - Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để mua hoặc nhận giấy phép tạm thời từ [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-3. **Quy trình này có thể xử lý được mọi loại chữ ký số không?**
-   - Nó xử lý chữ ký số tiêu chuẩn trong các tệp DOCX; các định dạng cụ thể có thể yêu cầu các bước bổ sung.
-4. **Tôi phải làm gì nếu gặp lỗi khi tải chữ ký?**
-   - Đảm bảo đường dẫn tài liệu là chính xác và tệp chứa chữ ký số hợp lệ.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Words cho Python ở đâu?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/words/python-net/) hoặc truy cập diễn đàn của họ để được hỗ trợ.
+**Aspose.Words dành cho Python là gì?**  
+Một thư viện cho phép xử lý các tài liệu Word ở nhiều định dạng khác nhau bằng Python.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Words?**  
+Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để mua hoặc nhận giấy phép tạm thời từ [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
+
+**Quy trình này có thể xử lý được mọi loại chữ ký số không?**  
+Nó xử lý chữ ký số tiêu chuẩn trong các tệp DOCX; các định dạng cụ thể có thể yêu cầu các bước bổ sung.
+
+**Tôi phải làm gì nếu gặp lỗi khi tải chữ ký?**  
+Đảm bảo đường dẫn tài liệu là chính xác và tệp chứa chữ ký số hợp lệ.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Words cho Python ở đâu?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/words/python-net/) hoặc truy cập diễn đàn của họ để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/words/python-net/

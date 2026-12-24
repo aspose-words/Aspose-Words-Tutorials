@@ -134,9 +134,12 @@ Padroneggiare l'inserimento, la rimozione e la gestione dei segnalibri utilizzan
 - Esplora l'integrazione di Aspose.Words in applicazioni più grandi per flussi di lavoro automatizzati di documenti.
 **Invito all'azione:** Applica queste tecniche nel tuo prossimo progetto per sperimentarne in prima persona i vantaggi!
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Words per Python?**
-   - Installa utilizzando `pip install aspose-words`.
-2. **I segnalibri possono essere utilizzati con altri formati di documenti?**
-   - Sì, Aspose.Words supporta diversi formati, tra cui DOCX e PDF.
-3. **Quali sono i limiti dei segnalibri delle colonne delle tabelle?**
-   - Possono essere utilizzati solo all'interno di tabelle con righe e colonne chiaramente definite.
+
+**Come faccio a installare Aspose.Words per Python?**  
+Installa utilizzando `pip install aspose-words`.
+
+**I segnalibri possono essere utilizzati con altri formati di documenti?**  
+Sì, Aspose.Words supporta diversi formati, tra cui DOCX e PDF.
+
+**Quali sono i limiti dei segnalibri delle colonne delle tabelle?**  
+Possono essere utilizzati solo all'interno di tabelle con righe e colonne chiaramente definite.

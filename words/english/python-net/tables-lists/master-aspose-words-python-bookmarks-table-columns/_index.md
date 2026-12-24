@@ -139,9 +139,12 @@ Mastering the insertion, removal, and management of bookmarks using Aspose.Words
 - Explore integrating Aspose.Words into larger applications for automated document workflows.
 **Call-to-Action:** Implement these techniques in your next project to experience the benefits firsthand!
 ## FAQ Section
-1. **How do I install Aspose.Words for Python?**
-   - Install using `pip install aspose-words`.
-2. **Can bookmarks be used with other document formats?**
-   - Yes, Aspose.Words supports multiple formats including DOCX and PDF.
-3. **What are the limitations of table column bookmarks?**
-   - They can only be used within tables that have clearly defined rows and columns.
+
+**How do I install Aspose.Words for Python?**  
+Install using `pip install aspose-words`.
+
+**Can bookmarks be used with other document formats?**  
+Yes, Aspose.Words supports multiple formats including DOCX and PDF.
+
+**What are the limitations of table column bookmarks?**  
+They can only be used within tables that have clearly defined rows and columns.

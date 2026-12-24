@@ -121,20 +121,20 @@ Durch die Beherrschung von Aspose.Words Java-Funktionen wie `ImportFormatOptions
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Words für Java?**
-   - Eine umfassende Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von Word-Dokumenten in Java-Anwendungen.
+**Was ist Aspose.Words für Java?**  
+Eine umfassende Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von Word-Dokumenten in Java-Anwendungen.
 
-2. **Wie gehe ich mit Konflikten bei der Listennummerierung beim Zusammenführen von Dokumenten um?**
-   - Verwenden `ImportFormatOptions` mit dem `KeepSourceNumbering` Flagge, um benutzerdefinierte Listennummern beizubehalten oder zusammenzuführen.
+**Wie gehe ich mit Konflikten bei der Listennummerierung beim Zusammenführen von Dokumenten um?**  
+Verwenden `ImportFormatOptions` mit dem `KeepSourceNumbering` Flagge, um benutzerdefinierte Listennummern beizubehalten oder zusammenzuführen.
 
-3. **Kann Aspose.Words ein Dokument an bestimmten Stellen wie Lesezeichen einfügen?**
-   - Ja, Sie können `NodeImporter` zusammen mit Lesezeichenverweisen, um Inhalte genau dort einzufügen, wo sie benötigt werden.
+**Kann Aspose.Words ein Dokument an bestimmten Stellen wie Lesezeichen einfügen?**  
+Ja, Sie können `NodeImporter` zusammen mit Lesezeichenverweisen, um Inhalte genau dort einzufügen, wo sie benötigt werden.
 
-4. **Welche häufigen Probleme treten bei der Verwendung von Aspose.Words für Java auf?**
-   - Zu den üblichen Herausforderungen gehören die Handhabung großer Dateien und die effiziente Verwaltung des Speichers bei komplexen Vorgängen.
+**Welche häufigen Probleme treten bei der Verwendung von Aspose.Words für Java auf?**  
+Zu den üblichen Herausforderungen gehören die Handhabung großer Dateien und die effiziente Verwaltung des Speichers bei komplexen Vorgängen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Words Java?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/words/java/) und erkunden Sie die Community-Foren für zusätzliche Unterstützung.
+**Wo finde ich weitere Ressourcen zu Aspose.Words Java?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/words/java/) und erkunden Sie die Community-Foren für zusätzliche Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Words-Referenz](https://reference.aspose.com/words/java/)

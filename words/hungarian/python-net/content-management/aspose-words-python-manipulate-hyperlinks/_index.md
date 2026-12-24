@@ -256,20 +256,20 @@ Most már elsajátítottad, hogyan manipulálhatod hatékonyan a Word hiperhivat
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words elsődleges felhasználása Pythonban?**
-   - Word dokumentumok programozott létrehozására, kezelésére és konvertálására szolgál.
+**Mi az Aspose.Words elsődleges felhasználása Pythonban?**  
+Word dokumentumok programozott létrehozására, kezelésére és konvertálására szolgál.
 
-2. **Módosíthatok más mezőtípusokat hasonló módszerekkel?**
-   - Igen, ezeket a technikákat a csomópont-kiválasztási kritériumok módosításával adaptálhatja a különböző mezőtípusok kezeléséhez.
+**Módosíthatok más mezőtípusokat hasonló módszerekkel?**  
+Igen, ezeket a technikákat a csomópont-kiválasztási kritériumok módosításával adaptálhatja a különböző mezőtípusok kezeléséhez.
 
-3. **Hogyan kezelhetek nagyméretű dokumentumokat az Aspose.Words segítségével?**
-   - Használjon hatékony adatkezelési gyakorlatokat, és szükség esetén fontolja meg a dokumentumok kisebb darabokban történő feldolgozását.
+**Hogyan kezelhetek nagyméretű dokumentumokat az Aspose.Words segítségével?**  
+Használjon hatékony adatkezelési gyakorlatokat, és szükség esetén fontolja meg a dokumentumok kisebb darabokban történő feldolgozását.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány hiperhivatkozást tudok egyszerre kezelni?**
-   - Nincsenek inherens korlátok, de a teljesítmény a dokumentum méretétől és a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás arra vonatkozóan, hogy hány hiperhivatkozást tudok egyszerre kezelni?**  
+Nincsenek inherens korlátok, de a teljesítmény a dokumentum méretétől és a rendszer erőforrásaitól függően változhat.
 
-5. **Mit tegyek, ha lejár a jogosítványom?**
-   - Újítsa meg licencét az Aspose-on keresztül, hogy korlátozások nélkül továbbra is hozzáférhessen az összes funkcióhoz.
+**Mit tegyek, ha lejár a jogosítványom?**  
+Újítsa meg licencét az Aspose-on keresztül, hogy korlátozások nélkül továbbra is hozzáférhessen az összes funkcióhoz.
 
 ## Erőforrás
 

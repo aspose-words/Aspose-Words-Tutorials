@@ -128,16 +128,20 @@ Prêt à optimiser vos liens CHM ? Plongez dès aujourd'hui dans l'univers de l
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier .chm et pourquoi les liens sont-ils importants ?**
-   - Un fichier .chm (aide HTML compilée) est un package contenant des pages HTML, des images et d'autres ressources utilisées dans la documentation logicielle.
-2. **Puis-je utiliser Aspose.Words pour Python avec d’autres formats de documents ?**
-   - Oui, Aspose.Words prend en charge divers formats, notamment DOCX, PDF, etc.
-3. **Comment gérer l'expiration de la licence avec Aspose.Words ?**
-   - Renouvelez ou achetez une nouvelle licence selon vos besoins sur le site officiel d'Aspose.
-4. **Que dois-je faire si je rencontre des erreurs lors du traitement du fichier CHM ?**
-   - Vérifiez les chemins d’accès aux fichiers, assurez-vous que les dépendances sont correctement installées et reportez-vous à la documentation pour obtenir des conseils de dépannage.
-5. **Est-il possible d'automatiser ce processus pour plusieurs fichiers .chm ?**
-   - Absolument ! Vous pouvez écrire un script pour parcourir plusieurs fichiers .chm et appliquer ces paramètres par programmation.
+**Qu'est-ce qu'un fichier .chm et pourquoi les liens sont-ils importants ?**  
+Un fichier .chm (aide HTML compilée) est un package contenant des pages HTML, des images et d'autres ressources utilisées dans la documentation logicielle.
+
+**Puis-je utiliser Aspose.Words pour Python avec d’autres formats de documents ?**  
+Oui, Aspose.Words prend en charge divers formats, notamment DOCX, PDF, etc.
+
+**Comment gérer l'expiration de la licence avec Aspose.Words ?**  
+Renouvelez ou achetez une nouvelle licence selon vos besoins sur le site officiel d'Aspose.
+
+**Que dois-je faire si je rencontre des erreurs lors du traitement du fichier CHM ?**  
+Vérifiez les chemins d’accès aux fichiers, assurez-vous que les dépendances sont correctement installées et reportez-vous à la documentation pour obtenir des conseils de dépannage.
+
+**Est-il possible d'automatiser ce processus pour plusieurs fichiers .chm ?**  
+Absolument ! Vous pouvez écrire un script pour parcourir plusieurs fichiers .chm et appliquer ces paramètres par programmation.
 
 ## Ressources
 Pour plus d’assistance et d’exploration :

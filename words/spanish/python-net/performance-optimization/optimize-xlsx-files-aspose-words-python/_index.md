@@ -156,16 +156,21 @@ Al usar Aspose.Words para Python, puede optimizar significativamente la gestión
 Explore más a fondo integrando estas funciones en aplicaciones o sistemas más grandes para desbloquear nuevas posibilidades en el procesamiento de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Words para Python?**
-   - Una potente biblioteca para el procesamiento de documentos que incluye soporte para la manipulación de archivos XLSX.
-2. **¿Cómo comprimo un archivo Excel usando Aspose?**
-   - Establezca el `compression_level` a `MAXIMUM` En tu `XlsxSaveOptions`.
-3. **¿Es posible guardar cada sección de mi documento como una hoja de cálculo independiente?**
-   - Sí, configurando el `section_mode` a `MULTIPLE_WORKSHEETS` en `XlsxSaveOptions`.
-4. **¿Cómo activo la detección automática del formato de fecha y hora?**
-   - Utilice el `date_time_parsing_mode = AUTO` en sus opciones de guardado.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Words para Python?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/words/python-net/) y sus [página de descarga](https://releases.aspose.com/words/python/).
+
+**¿Qué es Aspose.Words para Python?**  
+Una potente biblioteca para el procesamiento de documentos que incluye soporte para la manipulación de archivos XLSX.
+
+**¿Cómo comprimo un archivo Excel usando Aspose?**  
+Establezca el `compression_level` a `MAXIMUM` En tu `XlsxSaveOptions`.
+
+**¿Es posible guardar cada sección de mi documento como una hoja de cálculo independiente?**  
+Sí, configurando el `section_mode` a `MULTIPLE_WORKSHEETS` en `XlsxSaveOptions`.
+
+**¿Cómo activo la detección automática del formato de fecha y hora?**  
+Utilice el `date_time_parsing_mode = AUTO` en sus opciones de guardado.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Words para Python?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/words/python-net/) y sus [página de descarga](https://releases.aspose.com/words/python/).
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose Words](https://reference.aspose.com/words/python-net/)

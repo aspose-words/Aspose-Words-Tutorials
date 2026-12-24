@@ -126,16 +126,20 @@ Implementieren Sie die benutzerdefinierte Drucklösung in Ihrem nächsten Projek
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit unterschiedlichen Papierformaten um?**
-   Verwenden `printer_settings.paper_size` um bestimmte Größen wie A4 oder Letter festzulegen.
-2. **Kann ich nur bestimmte Seiten eines Dokuments drucken?**
-   Ja, stellen Sie die `PrintRange.SOME_PAGES` und geben Sie Seitenzahlen an mit `from_page` Und `to_page`.
-3. **Was ist, wenn mein Drucker die gewählte Ausrichtung nicht unterstützt?**
-   Überprüfen Sie die Funktionen Ihres Druckers und passen Sie die Einstellungen entsprechend an.
-4. **Gibt es eine Möglichkeit, vor dem Drucken eine Vorschau anzuzeigen?**
-   Ja, verwenden Sie die Druckvorschaufunktionen von Aspose.Words, um das Dokumentlayout zu überprüfen.
-5. **Wie behebe ich häufige Fehler?**
-   Überprüfen Sie alle Konfigurationen und stellen Sie die Kompatibilität mit den installierten Druckertreibern sicher.
+**Wie gehe ich mit unterschiedlichen Papierformaten um?**  
+Verwenden `printer_settings.paper_size` um bestimmte Größen wie A4 oder Letter festzulegen.
+
+**Kann ich nur bestimmte Seiten eines Dokuments drucken?**  
+Ja, stellen Sie die `PrintRange.SOME_PAGES` und geben Sie Seitenzahlen an mit `from_page` Und `to_page`.
+
+**Was ist, wenn mein Drucker die gewählte Ausrichtung nicht unterstützt?**  
+Überprüfen Sie die Funktionen Ihres Druckers und passen Sie die Einstellungen entsprechend an.
+
+**Gibt es eine Möglichkeit, vor dem Drucken eine Vorschau anzuzeigen?**  
+Ja, verwenden Sie die Druckvorschaufunktionen von Aspose.Words, um das Dokumentlayout zu überprüfen.
+
+**Wie behebe ich häufige Fehler?**  
+Überprüfen Sie alle Konfigurationen und stellen Sie die Kompatibilität mit den installierten Druckertreibern sicher.
 
 ## Ressourcen
 - [Aspose.Words Python-Dokumentation](https://reference.aspose.com/words/python-net/)

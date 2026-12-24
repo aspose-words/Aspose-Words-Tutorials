@@ -138,16 +138,21 @@ Kami telah menjajaki cara mengonversi file Word (DOCX) ke XAML format tetap meng
 **Langkah Berikutnya:** Bereksperimenlah dengan mengonversi berbagai jenis dokumen dan lihat bagaimana penanganan sumber daya dapat disesuaikan dengan kebutuhan Anda.
 
 ## Bagian FAQ
-1. **Apa itu XAML?**
-   - XAML (Extensible Application Markup Language) adalah bahasa deklaratif berbasis XML yang digunakan untuk menginisialisasi nilai dan objek terstruktur dalam aplikasi .NET.
-2. **Bisakah Aspose.Words menangani dokumen besar secara efisien?**
-   - Ya, Aspose.Words dirancang untuk mengelola ukuran dokumen besar dengan kinerja yang dioptimalkan.
-3. **Bagaimana cara mengatasi kesalahan jalur selama konversi?**
-   - Pastikan semua jalur yang ditentukan benar dan dapat diakses di sistem Anda.
-4. **Apakah ada batasan jumlah sumber daya yang dikelola oleh panggilan balik?**
-   - Panggilan balik dapat menangani beberapa sumber daya, tetapi memastikan ruang disk yang cukup untuk penyimpanan sumber daya.
-5. **Apa saja masalah umum saat menyimpan dokumen sebagai XAML?**
-   - Masalah umum meliputi jalur berkas yang salah dan izin yang tidak mencukupi; selalu verifikasi ini sebelum menjalankan skrip Anda.
+
+**Apa itu XAML?**  
+XAML (Extensible Application Markup Language) adalah bahasa deklaratif berbasis XML yang digunakan untuk menginisialisasi nilai dan objek terstruktur dalam aplikasi .NET.
+
+**Bisakah Aspose.Words menangani dokumen besar secara efisien?**  
+Ya, Aspose.Words dirancang untuk mengelola ukuran dokumen besar dengan kinerja yang dioptimalkan.
+
+**Bagaimana cara mengatasi kesalahan jalur selama konversi?**  
+Pastikan semua jalur yang ditentukan benar dan dapat diakses di sistem Anda.
+
+**Apakah ada batasan jumlah sumber daya yang dikelola oleh panggilan balik?**  
+Panggilan balik dapat menangani beberapa sumber daya, tetapi memastikan ruang disk yang cukup untuk penyimpanan sumber daya.
+
+**Apa saja masalah umum saat menyimpan dokumen sebagai XAML?**  
+Masalah umum meliputi jalur berkas yang salah dan izin yang tidak mencukupi; selalu verifikasi ini sebelum menjalankan skrip Anda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/words/python-net/)

@@ -126,16 +126,20 @@ Considere profundizar en las capacidades de Aspose.Words, como la conversión de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo diferentes tamaños de papel?**
-   Usar `printer_settings.paper_size` para definir tamaños específicos como A4 o Carta.
-2. **¿Puedo imprimir sólo ciertas páginas de un documento?**
-   Sí, configure el `PrintRange.SOME_PAGES` y especifique los números de página con `from_page` y `to_page`.
-3. **¿Qué pasa si mi impresora no admite la orientación elegida?**
-   Verifique las capacidades de su impresora y ajuste la configuración según corresponda.
-4. **¿Hay alguna forma de obtener una vista previa antes de imprimir?**
-   Sí, utilice las funciones de vista previa de impresión de Aspose.Words para revisar el diseño del documento.
-5. **¿Cómo puedo solucionar errores comunes?**
-   Verifique todas las configuraciones y asegúrese de la compatibilidad con los controladores de impresora instalados.
+**¿Cómo manejo diferentes tamaños de papel?**  
+Usar `printer_settings.paper_size` para definir tamaños específicos como A4 o Carta.
+
+**¿Puedo imprimir sólo ciertas páginas de un documento?**  
+Sí, configure el `PrintRange.SOME_PAGES` y especifique los números de página con `from_page` y `to_page`.
+
+**¿Qué pasa si mi impresora no admite la orientación elegida?**  
+Verifique las capacidades de su impresora y ajuste la configuración según corresponda.
+
+**¿Hay alguna forma de obtener una vista previa antes de imprimir?**  
+Sí, utilice las funciones de vista previa de impresión de Aspose.Words para revisar el diseño del documento.
+
+**¿Cómo puedo solucionar errores comunes?**  
+Verifique todas las configuraciones y asegúrese de la compatibilidad con los controladores de impresora instalados.
 
 ## Recursos
 - [Documentación de Python de Aspose.Words](https://reference.aspose.com/words/python-net/)

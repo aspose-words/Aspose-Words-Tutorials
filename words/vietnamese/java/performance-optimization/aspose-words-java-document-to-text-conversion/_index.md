@@ -135,20 +135,20 @@ Khám phá thêm nhiều tính năng khác do Aspose.Words cung cấp hoặc th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý các tài liệu lớn bằng Aspose.Words là gì?**
-   - Hãy cân nhắc các biện pháp tiết kiệm bộ nhớ và sử dụng đa luồng để xử lý hàng loạt.
+**Cách tốt nhất để xử lý các tài liệu lớn bằng Aspose.Words là gì?**  
+Hãy cân nhắc các biện pháp tiết kiệm bộ nhớ và sử dụng đa luồng để xử lý hàng loạt.
 
-2. **Tôi có thể trích xuất văn bản từ các tài liệu được bảo vệ bằng mật khẩu không?**
-   - Có, bạn có thể tải tài liệu bằng mật khẩu bằng cách sử dụng `LoadOptions`.
+**Tôi có thể trích xuất văn bản từ các tài liệu được bảo vệ bằng mật khẩu không?**  
+Có, bạn có thể tải tài liệu bằng mật khẩu bằng cách sử dụng `LoadOptions`.
 
-3. **Làm thế nào để thay thế các thành phần định dạng khác ngoài tab?**
-   - Mở rộng mẫu khách truy cập để xử lý các loại nút bổ sung khi cần.
+**Làm thế nào để thay thế các thành phần định dạng khác ngoài tab?**  
+Mở rộng mẫu khách truy cập để xử lý các loại nút bổ sung khi cần.
 
-4. **Một số thư viện thay thế để xử lý tài liệu trong Java là gì?**
-   - Các thư viện như Apache POI và iText cung cấp các chức năng tương tự nhưng có thể không hỗ trợ tất cả các tính năng của Aspose.Words.
+**Một số thư viện thay thế để xử lý tài liệu trong Java là gì?**  
+Các thư viện như Apache POI và iText cung cấp các chức năng tương tự nhưng có thể không hỗ trợ tất cả các tính năng của Aspose.Words.
 
-5. **Tôi có thể đóng góp phản hồi hoặc đề xuất cho Aspose.Words như thế nào?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/words/10) để chia sẻ hiểu biết của bạn và kết nối với những người dùng khác.
+**Tôi có thể đóng góp phản hồi hoặc đề xuất cho Aspose.Words như thế nào?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/words/10) để chia sẻ hiểu biết của bạn và kết nối với những người dùng khác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/words/java/)

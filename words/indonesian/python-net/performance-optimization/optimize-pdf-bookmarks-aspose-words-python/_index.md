@@ -155,20 +155,20 @@ Siap menyempurnakan PDF Anda? Mulailah menerapkan teknik ini hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Words untuk Python?**
-   - Menggunakan `pip install aspose-words` untuk menambahkannya ke proyek Anda.
+**Bagaimana cara menginstal Aspose.Words untuk Python?**  
+Menggunakan `pip install aspose-words` untuk menambahkannya ke proyek Anda.
 
-2. **Bisakah saya menggunakan bookmark dalam format dokumen lain dengan Aspose.Words?**
-   - Ya, Aspose.Words mendukung berbagai format seperti DOCX dan RTF, di mana bookmark juga dapat dikelola.
+**Bisakah saya menggunakan bookmark dalam format dokumen lain dengan Aspose.Words?**  
+Ya, Aspose.Words mendukung berbagai format seperti DOCX dan RTF, di mana bookmark juga dapat dikelola.
 
-3. **Apa saja tingkatan garis besar pada penanda buku?**
-   - Tingkatan kerangka menentukan struktur hierarki penanda buku saat ditampilkan di pembaca PDF.
+**Apa saja tingkatan garis besar pada penanda buku?**  
+Tingkatan kerangka menentukan struktur hierarki penanda buku saat ditampilkan di pembaca PDF.
 
-4. **Bagaimana cara menghapus semua garis penanda buku sekaligus?**
-   - Menggunakan `outline_levels.clear()` untuk mengatur ulang semua penanda ke pengaturan default.
+**Bagaimana cara menghapus semua garis penanda buku sekaligus?**  
+Menggunakan `outline_levels.clear()` untuk mengatur ulang semua penanda ke pengaturan default.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/words/python-net/) untuk panduan dan contoh yang lengkap.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Words?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/words/python-net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 

@@ -126,16 +126,20 @@ Implementera den anpassade utskriftslösningen i ditt nästa projekt och bevittn
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag olika pappersstorlekar?**
-   Använda `printer_settings.paper_size` för att definiera specifika storlekar som A4 eller Letter.
-2. **Kan jag bara skriva ut vissa sidor i ett dokument?**
-   Ja, ställ in `PrintRange.SOME_PAGES` och ange sidnummer med `from_page` och `to_page`.
-3. **Vad händer om min skrivare inte stöder den valda orienteringen?**
-   Kontrollera skrivarens kapacitet och justera inställningarna därefter.
-4. **Finns det något sätt att förhandsgranska innan utskrift?**
-   Ja, använd Aspose.Words förhandsgranskningsfunktioner för att granska dokumentlayouten.
-5. **Hur felsöker jag vanliga fel?**
-   Verifiera alla konfigurationer och säkerställ kompatibilitet med de installerade skrivardrivrutinerna.
+**Hur hanterar jag olika pappersstorlekar?**  
+Använda `printer_settings.paper_size` för att definiera specifika storlekar som A4 eller Letter.
+
+**Kan jag bara skriva ut vissa sidor i ett dokument?**  
+Ja, ställ in `PrintRange.SOME_PAGES` och ange sidnummer med `from_page` och `to_page`.
+
+**Vad händer om min skrivare inte stöder den valda orienteringen?**  
+Kontrollera skrivarens kapacitet och justera inställningarna därefter.
+
+**Finns det något sätt att förhandsgranska innan utskrift?**  
+Ja, använd Aspose.Words förhandsgranskningsfunktioner för att granska dokumentlayouten.
+
+**Hur felsöker jag vanliga fel?**  
+Verifiera alla konfigurationer och säkerställ kompatibilitet med de installerade skrivardrivrutinerna.
 
 ## Resurser
 - [Aspose.Words Python-dokumentation](https://reference.aspose.com/words/python-net/)

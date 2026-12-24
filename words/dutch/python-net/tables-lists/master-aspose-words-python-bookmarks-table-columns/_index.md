@@ -134,9 +134,12 @@ Het invoegen, verwijderen en beheren van bladwijzers met Aspose.Words in Python 
 - Ontdek de integratie van Aspose.Words in grotere applicaties voor geautomatiseerde documentworkflows.
 **Oproep tot actie:** Pas deze technieken toe in uw volgende project en ervaar zelf de voordelen!
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Words voor Python?**
-   - Installeren met behulp van `pip install aspose-words`.
-2. **Kunnen bladwijzers met andere documentformaten worden gebruikt?**
-   - Ja, Aspose.Words ondersteunt meerdere formaten, waaronder DOCX en PDF.
-3. **Wat zijn de beperkingen van bladwijzers in tabelkolommen?**
-   - Ze kunnen alleen worden gebruikt binnen tabellen met duidelijk gedefinieerde rijen en kolommen.
+
+**Hoe installeer ik Aspose.Words voor Python?**  
+Installeren met behulp van `pip install aspose-words`.
+
+**Kunnen bladwijzers met andere documentformaten worden gebruikt?**  
+Ja, Aspose.Words ondersteunt meerdere formaten, waaronder DOCX en PDF.
+
+**Wat zijn de beperkingen van bladwijzers in tabelkolommen?**  
+Ze kunnen alleen worden gebruikt binnen tabellen met duidelijk gedefinieerde rijen en kolommen.

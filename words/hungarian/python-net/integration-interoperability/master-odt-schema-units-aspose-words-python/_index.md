@@ -142,20 +142,20 @@ Az ODT sémabeállítások és mértékegység-konfigurációk elsajátításáv
 
 ## GYIK szekció
 
-1. **Mi az ODT séma 1.1?**
-   - Ez az OpenDocument specifikáció egy olyan verziója, amely biztosítja a kompatibilitást bizonyos alkalmazásokkal és szabványokkal.
-   
-2. **Hogyan válthatok metrikus és angolszász mértékegységek között az Aspose.Words-ben?**
-   - Használat `OdtSaveOptions.measure_unit` a kívánt mértékegység beállításához.
+**Mi az ODT séma 1.1?**  
+Ez az OpenDocument specifikáció egy olyan verziója, amely biztosítja a kompatibilitást bizonyos alkalmazásokkal és szabványokkal.
 
-3. **Titkosíthatok dokumentumokat az adatok integritásának elvesztése nélkül?**
-   - Igen, a jelszó tulajdonság használata biztosítja a titkosítást a tartalom megváltoztatása nélkül.
+**Hogyan válthatok metrikus és angolszász mértékegységek között az Aspose.Words-ben?**  
+Használat `OdtSaveOptions.measure_unit` a kívánt mértékegység beállításához.
 
-4. **Milyen gyakori problémák merülnek fel ODT fájlok Aspose.Words segítségével történő mentésekor?**
-   - Győződjön meg a séma helyes beállításairól, és arról, hogy a mértékegységek megfelelnek a dokumentum követelményeinek.
+**Titkosíthatok dokumentumokat az adatok integritásának elvesztése nélkül?**  
+Igen, a jelszó tulajdonság használata biztosítja a titkosítást a tartalom megváltoztatása nélkül.
 
-5. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) jelentkezni.
+**Milyen gyakori problémák merülnek fel ODT fájlok Aspose.Words segítségével történő mentésekor?**  
+Győződjön meg a séma helyes beállításairól, és arról, hogy a mértékegységek megfelelnek a dokumentum követelményeinek.
+
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) jelentkezni.
 
 ## Erőforrás
 

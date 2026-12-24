@@ -142,20 +142,20 @@ Genom att bemästra ODT-schemainställningar och konfigurationer av måttenheter
 
 ## FAQ-sektion
 
-1. **Vad är ODT-schema 1.1?**
-   - Det är en version av OpenDocument-specifikationen som säkerställer kompatibilitet med vissa applikationer och standarder.
-   
-2. **Hur växlar jag mellan metriska och brittiska enheter i Aspose.Words?**
-   - Använda `OdtSaveOptions.measure_unit` för att ställa in önskad enhet.
+**Vad är ODT-schema 1.1?**  
+Det är en version av OpenDocument-specifikationen som säkerställer kompatibilitet med vissa applikationer och standarder.
 
-3. **Kan jag kryptera dokument utan att förlora dataintegriteten?**
-   - Ja, användning av lösenordsegenskapen säkerställer kryptering utan att innehållet ändras.
+**Hur växlar jag mellan metriska och brittiska enheter i Aspose.Words?**  
+Använda `OdtSaveOptions.measure_unit` för att ställa in önskad enhet.
 
-4. **Vilka är vanliga problem när man sparar ODT-filer med Aspose.Words?**
-   - Säkerställ korrekta schemainställningar och att måttenheterna matchar dokumentkraven.
+**Kan jag kryptera dokument utan att förlora dataintegriteten?**  
+Ja, användning av lösenordsegenskapen säkerställer kryptering utan att innehållet ändras.
 
-5. **Hur ansöker jag om en tillfällig licens?**
-   - Besök [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/) att ansöka.
+**Vilka är vanliga problem när man sparar ODT-filer med Aspose.Words?**  
+Säkerställ korrekta schemainställningar och att måttenheterna matchar dokumentkraven.
+
+**Hur ansöker jag om en tillfällig licens?**  
+Besök [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/) att ansöka.
 
 ## Resurser
 

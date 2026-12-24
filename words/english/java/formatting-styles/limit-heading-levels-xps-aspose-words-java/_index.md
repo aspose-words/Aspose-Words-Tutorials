@@ -182,16 +182,20 @@ You've now learned how to control heading levels when exporting Word documents a
 
 ## FAQ Section
 
-1. **Can I limit heading levels for PDF conversions as well?**
-   - Yes, similar functionality is available using `PdfSaveOptions`.
-2. **What if my document has more than three heading levels?**
-   - You can set any number of levels you need with the `setHeadingsOutlineLevels` method.
-3. **How do I handle exceptions during document conversion?**
-   - Use try-catch blocks to manage exceptions and ensure your application handles errors gracefully.
-4. **Is there a performance impact when limiting heading levels?**
-   - Generally, it reduces processing time by focusing only on specified headings.
-5. **Can I apply this feature in batch processing multiple documents?**
-   - Yes, iterate over your document collection and apply the same logic to each file.
+**Can I limit heading levels for PDF conversions as well?**  
+Yes, similar functionality is available using `PdfSaveOptions`.
+
+**What if my document has more than three heading levels?**  
+You can set any number of levels you need with the `setHeadingsOutlineLevels` method.
+
+**How do I handle exceptions during document conversion?**  
+Use try-catch blocks to manage exceptions and ensure your application handles errors gracefully.
+
+**Is there a performance impact when limiting heading levels?**  
+Generally, it reduces processing time by focusing only on specified headings.
+
+**Can I apply this feature in batch processing multiple documents?**  
+Yes, iterate over your document collection and apply the same logic to each file.
 
 ## Resources
 

@@ -135,11 +135,21 @@ Büyük Word belgeleriyle çalışırken:
 Artık Python için Aspose.Words kullanarak Word tablolarını etkili bir şekilde işlemek için araçlara sahipsiniz. Bu teknikler, gereksiz verileri kaldırmaktan ve yeni sütunlar eklemekten metin çıkarmaya kadar belge düzenleme görevlerinizi kolaylaştırır. Diğer tablo işleme özelliklerini keşfetmeyi veya bu işlevselliği rapor oluşturma ve işlemeyi otomatikleştiren daha büyük uygulamalara entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Python için Aspose.Words nedir?** Tablo yönetimi de dahil olmak üzere Word belgesi oluşturma ve düzenleme işlemlerini otomatikleştirmek için güçlü bir kütüphane.
-2. **Aspose.Words ile büyük belgeleri nasıl verimli bir şekilde yönetebilirim?** Şuradan okuyun: [Aspose belgeleri](https://reference.aspose.com/words/python-net/) Performans optimizasyon teknikleri üzerine.
-3. **Word belgesinin birden fazla bölümündeki tabloları değiştirebilir miyim?** Evet, her tablo üzerinde şunu kullanarak yineleme yapın: `doc.tables` ve yukarıda gösterildiği gibi benzer bir mantık uygulayın.
-4. **Sütunları kaldırırken hatalarla karşılaşırsam ne olur?** Sütunlara başvururken sıfır tabanlı dizinlemeyi kontrol edin ve belirtilen dizinin tablonuzda mevcut olduğundan emin olun.
-5. **Belgem parola korumalıysa Aspose.Words'ü nasıl kullanmaya başlayabilirim?** Kullanmak `doc.password` Değişiklik yapmadan önce belgenizin kilidini açın.
+
+**Python için Aspose.Words nedir?**  
+Tablo yönetimi de dahil olmak üzere Word belgesi oluşturma ve düzenleme işlemlerini otomatikleştirmek için güçlü bir kütüphane.
+
+**Aspose.Words ile büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Şuradan okuyun: [Aspose belgeleri](https://reference.aspose.com/words/python-net/) Performans optimizasyon teknikleri üzerine.
+
+**Word belgesinin birden fazla bölümündeki tabloları değiştirebilir miyim?**  
+Evet, her tablo üzerinde şunu kullanarak yineleme yapın: `doc.tables` ve yukarıda gösterildiği gibi benzer bir mantık uygulayın.
+
+**Sütunları kaldırırken hatalarla karşılaşırsam ne olur?**  
+Sütunlara başvururken sıfır tabanlı dizinlemeyi kontrol edin ve belirtilen dizinin tablonuzda mevcut olduğundan emin olun.
+
+**Belgem parola korumalıysa Aspose.Words'ü nasıl kullanmaya başlayabilirim?**  
+Kullanmak `doc.password` Değişiklik yapmadan önce belgenizin kilidini açın.
 
 ## Kaynaklar
 Daha detaylı araştırma için şu kaynaklara bakın:

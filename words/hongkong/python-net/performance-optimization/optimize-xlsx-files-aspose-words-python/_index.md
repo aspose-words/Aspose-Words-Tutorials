@@ -156,16 +156,21 @@ doc.save(file_name=YOUR_OUTPUT_DIRECTORY + 'DateTimeParsingModeOutput.xlsx', sav
 透過將這些功能整合到更大的應用程式或系統中進行進一步探索，以釋放資料處理的新可能性。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Words for Python？**
-   - 一個強大的文件處理庫，包括對 XLSX 檔案操作的支援。
-2. **如何使用 Aspose 壓縮 Excel 檔案？**
-   - 設定 `compression_level` 到 `MAXIMUM` 在你的 `XlsxSaveOptions`。
-3. **我的文件的每個部分可以儲存為單獨的工作表嗎？**
-   - 是的，透過設定 `section_mode` 到 `MULTIPLE_WORKSHEETS` 在 `XlsxSaveOptions`。
-4. **如何啟用日期時間格式自動偵測？**
-   - 使用 `date_time_parsing_mode = AUTO` 在您的儲存選項中。
-5. **在哪裡可以找到更多有關 Aspose.Words for Python 的資源？**
-   - 訪問 [Aspose的官方文檔](https://reference.aspose.com/words/python-net/) 和他們的 [下載頁面](https://releases。aspose.com/words/python/).
+
+**什麼是 Aspose.Words for Python？**  
+一個強大的文件處理庫，包括對 XLSX 檔案操作的支援。
+
+**如何使用 Aspose 壓縮 Excel 檔案？**  
+設定 `compression_level` 到 `MAXIMUM` 在你的 `XlsxSaveOptions`。
+
+**我的文件的每個部分可以儲存為單獨的工作表嗎？**  
+是的，透過設定 `section_mode` 到 `MULTIPLE_WORKSHEETS` 在 `XlsxSaveOptions`。
+
+**如何啟用日期時間格式自動偵測？**  
+使用 `date_time_parsing_mode = AUTO` 在您的儲存選項中。
+
+**在哪裡可以找到更多有關 Aspose.Words for Python 的資源？**  
+訪問 [Aspose的官方文檔](https://reference.aspose.com/words/python-net/) 和他們的 [下載頁面](https://releases。aspose.com/words/python/).
 
 ## 資源
 - **文件**： [Aspose Words 文件](https://reference.aspose.com/words/python-net/)

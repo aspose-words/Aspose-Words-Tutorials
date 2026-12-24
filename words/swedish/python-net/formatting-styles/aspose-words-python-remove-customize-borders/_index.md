@@ -161,16 +161,20 @@ Den här handledningen behandlade hur man effektivt tar bort och anpassar stycke
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Words för Python?**
-   - Ett kraftfullt bibliotek för att hantera Word-dokument i Python-applikationer.
-2. **Hur installerar jag Aspose.Words för Python?**
-   - Använda `pip install aspose-words` att lägga till den i din miljö.
-3. **Kan jag anpassa ramar endast på befintliga dokument?**
-   - Ja, och du kan också skapa nya dokument med anpassade ramar från grunden.
-4. **Vad ska jag göra om ramarna inte visas efter anpassning?**
-   - Dubbelkolla dina stil- och färginställningar; se till att de tillämpas korrekt i loopen.
-5. **Kostar det något att använda Aspose.Words för Python?**
-   - Du kan börja med en gratis provperiod, men en licens krävs för längre användning utöver den perioden.
+**Vad är Aspose.Words för Python?**  
+Ett kraftfullt bibliotek för att hantera Word-dokument i Python-applikationer.
+
+**Hur installerar jag Aspose.Words för Python?**  
+Använda `pip install aspose-words` att lägga till den i din miljö.
+
+**Kan jag anpassa ramar endast på befintliga dokument?**  
+Ja, och du kan också skapa nya dokument med anpassade ramar från grunden.
+
+**Vad ska jag göra om ramarna inte visas efter anpassning?**  
+Dubbelkolla dina stil- och färginställningar; se till att de tillämpas korrekt i loopen.
+
+**Kostar det något att använda Aspose.Words för Python?**  
+Du kan börja med en gratis provperiod, men en licens krävs för längre användning utöver den perioden.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Words för Python](https://reference.aspose.com/words/python-net/)

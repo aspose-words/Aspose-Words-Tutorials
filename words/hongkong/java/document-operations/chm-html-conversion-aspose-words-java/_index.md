@@ -138,20 +138,21 @@ doc.save("YOUR_OUTPUT_DIRECTORY/ExChmLoadOptions.OriginalFileName.html");
 準備好轉換了嗎？將此方案套用到您的下一個專案，讓文件流程更順暢！
 
 ## FAQ 區段
-1. **CHM 與 HTML 檔案格式有何不同？**  
-   - CHM（Compiled HTML Help）是用於說明文件的二進位容器，而 HTML 檔案則是瀏覽器可直接渲染的純文字網頁。  
 
-2. **轉換後若出現斷裂的連結該怎麼處理？**  
-   - 確認 `ChmLoadOptions.setOriginalFileName` 與原始 CHM 檔名相符，這樣才能保持連結參照完整。  
+**CHM 與 HTML 檔案格式有何不同？**  
+CHM（Compiled HTML Help）是用於說明文件的二進位容器，而 HTML 檔案則是瀏覽器可直接渲染的純文字網頁。  
 
-3. **Aspose.Words 能否轉換除 CHM 與 HTML 之外的其他格式？**  
-   - 能，支援包括 DOCX、PDF 等多種格式。請參閱 [Aspose.Words documentation](https://reference.aspose.com/words/java/) 取得完整列表。  
+**轉換後若出現斷裂的連結該怎麼處理？**  
+確認 `ChmLoadOptions.setOriginalFileName` 與原始 CHM 檔名相符，這樣才能保持連結參照完整。  
 
-4. **Aspose.Words 處理的文件大小有上限嗎？**  
-   - 函式庫相當穩健，但極大型檔案可能需要額外的記憶體或在伺服器端執行。  
+**Aspose.Words 能否轉換除 CHM 與 HTML 之外的其他格式？**  
+能，支援包括 DOCX、PDF 等多種格式。請參閱 [Aspose.Words documentation](https://reference.aspose.com/words/java/) 取得完整列表。  
 
-5. **如何購買 Aspose.Words 的授權？**  
-   - 前往 [Aspose's purchasing page](https://purchase.aspose.com/buy) 了解授權方案與價格。
+**Aspose.Words 處理的文件大小有上限嗎？**  
+函式庫相當穩健，但極大型檔案可能需要額外的記憶體或在伺服器端執行。  
+
+**如何購買 Aspose.Words 的授權？**  
+前往 [Aspose's purchasing page](https://purchase.aspose.com/buy) 了解授權方案與價格。
 
 ## 資源
 - **文件**：前往 [Aspose.Words Java Reference](https://reference.aspose.com/words/java/) 繼續探索  

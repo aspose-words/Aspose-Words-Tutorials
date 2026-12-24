@@ -284,20 +284,20 @@ Próbálja ki a megoldás bevezetését még ma, és tapasztalja meg első kézb
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Words Java-hoz?**
-   - Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy Word-dokumentumokkal dolgozzanak Java-alkalmazásokban, olyan funkciókat kínálva, mint az átalakítás, szerkesztés és renderelés.
+**Mi az Aspose.Words Java-hoz?**  
+Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy Word-dokumentumokkal dolgozzanak Java-alkalmazásokban, olyan funkciókat kínálva, mint az átalakítás, szerkesztés és renderelés.
 
-2. **Hogyan kezelhetek nagyméretű dokumentumokat hatékonyan az Aspose.Words segítségével?**
-   - Kötegelt feldolgozást használjon és optimalizálja a fájl I/O műveleteket a memóriahasználat hatékony kezelése érdekében.
+**Hogyan kezelhetek nagyméretű dokumentumokat hatékonyan az Aspose.Words segítségével?**  
+Kötegelt feldolgozást használjon és optimalizálja a fájl I/O műveleteket a memóriahasználat hatékony kezelése érdekében.
 
-3. **Testreszabhatom a fájlneveket más dokumentumelemekhez is az oldalakon és képeken kívül?**
-   - Igen, visszahívások segítségével testreszabhatja a dokumentum különböző részeinek, például szakaszainak és oszlopainak fájlneveit.
+**Testreszabhatom a fájlneveket más dokumentumelemekhez is az oldalakon és képeken kívül?**  
+Igen, visszahívások segítségével testreszabhatja a dokumentum különböző részeinek, például szakaszainak és oszlopainak fájlneveit.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Words Maven projektben történő beállításakor?**
-   - Győződjön meg arról, hogy az Ön `pom.xml` tartalmazza a megfelelő függőségi verziót, és hogy a tárház beállításai engedélyezik az Aspose könyvtáraihoz való hozzáférést.
+**Milyen gyakori problémák merülnek fel az Aspose.Words Maven projektben történő beállításakor?**  
+Győződjön meg arról, hogy az Ön `pom.xml` tartalmazza a megfelelő függőségi verziót, és hogy a tárház beállításai engedélyezik az Aspose könyvtáraihoz való hozzáférést.
 
-5. **Hogyan kezelhetem a CSS fájlokat HTML konvertálás közben az Aspose.Words segítségével?**
-   - Végezze el a `ICssSavingCallback` felület a CSS-fájlok elnevezésének és tárolásának testreszabásához a dokumentumkonverzió során.
+**Hogyan kezelhetem a CSS fájlokat HTML konvertálás közben az Aspose.Words segítségével?**  
+Végezze el a `ICssSavingCallback` felület a CSS-fájlok elnevezésének és tárolásának testreszabásához a dokumentumkonverzió során.
 
 ## Erőforrás
 

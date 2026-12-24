@@ -110,16 +110,21 @@ Att integrera Aspose.Words för Python i din applikation ger robusta funktioner 
 - Utforska integration med webbtjänster för förbättrad automatisering.
 
 ## FAQ-sektion
-1. **Hur hanterar jag MIME-typer som inte stöds?**
-   - Använd undantagshantering för att hantera fall där en MIME-typ inte kan konverteras.
-2. **Kan Aspose.Words bearbeta krypterade dokument?**
-   - Ja, den kan upptäcka och arbeta med krypterade filer med hjälp av inbyggda krypteringsfunktioner.
-3. **Finns det stöd för batchbehandling av bilder i Word-dokument?**
-   - Att extrahera och spara bilder är enkelt; loopa igenom dokumentformer för att hantera batcher effektivt.
-4. **Vilka är några vanliga problem vid parsning av MIME-typer?**
-   - Se till att du hanterar undantag för innehållstyper som inte stöds eller inte känns igen på ett korrekt sätt.
-5. **Hur förbättrar jag prestandan med stora datamängder?**
-   - Använd asynkron bearbetning och optimera resursanvändningen genom att bearbeta dokument i delar.
+
+**Hur hanterar jag MIME-typer som inte stöds?**  
+Använd undantagshantering för att hantera fall där en MIME-typ inte kan konverteras.
+
+**Kan Aspose.Words bearbeta krypterade dokument?**  
+Ja, den kan upptäcka och arbeta med krypterade filer med hjälp av inbyggda krypteringsfunktioner.
+
+**Finns det stöd för batchbehandling av bilder i Word-dokument?**  
+Att extrahera och spara bilder är enkelt; loopa igenom dokumentformer för att hantera batcher effektivt.
+
+**Vilka är några vanliga problem vid parsning av MIME-typer?**  
+Se till att du hanterar undantag för innehållstyper som inte stöds eller inte känns igen på ett korrekt sätt.
+
+**Hur förbättrar jag prestandan med stora datamängder?**  
+Använd asynkron bearbetning och optimera resursanvändningen genom att bearbeta dokument i delar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Words Python-dokumentation](https://reference.aspose.com/words/python-net/)

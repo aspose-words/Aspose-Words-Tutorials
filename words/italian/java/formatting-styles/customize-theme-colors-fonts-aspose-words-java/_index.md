@@ -157,16 +157,21 @@ Quando si lavora con documenti di grandi dimensioni o con l'elaborazione in batc
 La personalizzazione di colori e font del tema in Aspose.Words Java consente agli sviluppatori di creare documenti visivamente coerenti e in linea con il brand senza sforzo. Seguendo questa guida, hai imparato a manipolare i temi a livello di programmazione, migliorando sia l'estetica che la funzionalità. I passaggi successivi potrebbero includere l'esplorazione di funzionalità aggiuntive di Aspose.Words, come la conversione dei documenti o i flussi di lavoro di automazione.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Words per Java?**
-   - Utilizzare la gestione delle dipendenze Maven o Gradle come mostrato sopra.
-2. **Posso utilizzare questa funzionalità in un'applicazione commerciale?**
-   - Sì, ma dopo il periodo di prova sarà necessario acquistare una licenza.
-3. **Cosa sono i font con caratteri complessi?**
-   - Caratteri utilizzati per lingue che richiedono una resa del testo più complessa rispetto ai caratteri latini.
-4. **È possibile personalizzare i font per diversi script?**
-   - Sebbene questa guida si concentri sugli alfabeti latini, Aspose.Words supporta altri alfabeti tramite le proprietà ComplexScript ed EastAsian.
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Visita il [Forum Aspose](https://forum.aspose.com/c/words/10) per ricevere assistenza dagli esperti della comunità.
+
+**Come faccio a installare Aspose.Words per Java?**  
+Utilizzare la gestione delle dipendenze Maven o Gradle come mostrato sopra.
+
+**Posso utilizzare questa funzionalità in un'applicazione commerciale?**  
+Sì, ma dopo il periodo di prova sarà necessario acquistare una licenza.
+
+**Cosa sono i font con caratteri complessi?**  
+Caratteri utilizzati per lingue che richiedono una resa del testo più complessa rispetto ai caratteri latini.
+
+**È possibile personalizzare i font per diversi script?**  
+Sebbene questa guida si concentri sugli alfabeti latini, Aspose.Words supporta altri alfabeti tramite le proprietà ComplexScript ed EastAsian.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita il [Forum Aspose](https://forum.aspose.com/c/words/10) per ricevere assistenza dagli esperti della comunità.
 
 ## Risorse
 - **Documentazione:** Guide complete e riferimenti API su [Documentazione di Aspose](https://reference.aspose.com/words/java/)

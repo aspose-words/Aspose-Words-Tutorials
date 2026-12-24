@@ -171,16 +171,21 @@ Ao dominar a remoção de estilos não utilizados e duplicados usando o Aspose.W
 Explore outros recursos do Aspose.Words para aprimorar suas capacidades de processamento de documentos. Experimente diferentes opções e configurações de limpeza para atender às suas necessidades específicas.
 
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença para o Aspose.Words?**
-   - Adquira uma licença temporária ou completa através do [página de compra](https://purchase.aspose.com/buy).
-2. **Posso usar esses recursos em um ambiente de nuvem?**
-   - Sim, o Aspose.Words é compatível com diversas plataformas de nuvem.
-3. **Quais são alguns erros comuns ao remover estilos?**
-   - Certifique-se de que todas as opções de limpeza estejam definidas corretamente e verifique as dependências de estilo antes da remoção.
-4. **Como a remoção de estilos não utilizados afeta o tamanho do documento?**
-   - Ele pode reduzir significativamente o tamanho do arquivo eliminando dados desnecessários.
-5. **Aspose.Words é gratuito?**
-   - Há uma versão de avaliação gratuita disponível, mas os recursos completos exigem uma licença.
+
+**Como obtenho uma licença para o Aspose.Words?**  
+Adquira uma licença temporária ou completa através do [página de compra](https://purchase.aspose.com/buy).
+
+**Posso usar esses recursos em um ambiente de nuvem?**  
+Sim, o Aspose.Words é compatível com diversas plataformas de nuvem.
+
+**Quais são alguns erros comuns ao remover estilos?**  
+Certifique-se de que todas as opções de limpeza estejam definidas corretamente e verifique as dependências de estilo antes da remoção.
+
+**Como a remoção de estilos não utilizados afeta o tamanho do documento?**  
+Ele pode reduzir significativamente o tamanho do arquivo eliminando dados desnecessários.
+
+**Aspose.Words é gratuito?**  
+Há uma versão de avaliação gratuita disponível, mas os recursos completos exigem uma licença.
 
 ## Recursos
 - [Documentação do Aspose.Words](https://reference.aspose.com/words/python-net/)

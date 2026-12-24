@@ -139,19 +139,19 @@ En suivant ce guide, vous avez appris à itérer et à modifier les bordures de 
 
 ## Section FAQ
 
-1. **Quel est le style de ligne par défaut pour les bordures ?**
+**Quel est le style de ligne par défaut pour les bordures ?**  
 Le style de ligne par défaut est `LineStyle.NONE`.
 
-2. **Comment puis-je changer la couleur de toutes les bordures d’un document ?**
+**Comment puis-je changer la couleur de toutes les bordures d’un document ?**  
 Parcourez les limites de chaque paragraphe et utilisez `border.setColor()` pour définir la couleur souhaitée.
 
-3. **Est-il possible de supprimer uniquement des bordures spécifiques (par exemple, gauche ou droite) des paragraphes ?**
+**Est-il possible de supprimer uniquement des bordures spécifiques (par exemple, gauche ou droite) des paragraphes ?**  
 Oui, accédez aux frontières individuelles en utilisant des méthodes telles que `getLeftBorder()` avant d'appliquer les modifications.
 
-4. **Que faire si le document ne s'enregistre pas correctement après des modifications de bordure ?**
+**Que faire si le document ne s'enregistre pas correctement après des modifications de bordure ?**  
 Assurez-vous que le chemin du répertoire de sortie est correct et que vous disposez des autorisations d'écriture pour celui-ci.
 
-5. **Puis-je utiliser Aspose.Words sans licence à des fins commerciales ?**
+**Puis-je utiliser Aspose.Words sans licence à des fins commerciales ?**  
 Pour une utilisation commerciale, l'acquisition d'une licence complète est nécessaire pour éviter les limitations d'essai.
 
 ## Ressources

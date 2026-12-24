@@ -138,16 +138,21 @@ We hebben het converteren van Word (DOCX)-bestanden naar vaste XAML-bestanden me
 **Volgende stappen:** Experimenteer door verschillende documenttypen te converteren en zie hoe u de resourceverwerking kunt aanpassen aan uw behoeften.
 
 ## FAQ-sectie
-1. **Wat is XAML?**
-   - XAML (Extensible Application Markup Language) is een declaratieve, op XML gebaseerde taal die wordt gebruikt voor het initialiseren van gestructureerde waarden en objecten in .NET-toepassingen.
-2. **Kan Aspose.Words grote documenten efficiënt verwerken?**
-   - Ja, Aspose.Words is ontworpen om grote documenten te beheren met geoptimaliseerde prestaties.
-3. **Hoe los ik padfouten op tijdens de conversie?**
-   - Zorg ervoor dat alle opgegeven paden juist en toegankelijk zijn op uw systeem.
-4. **Is er een limiet aan het aantal resources dat door de callback wordt beheerd?**
-   - De callback kan meerdere bronnen verwerken, maar zorg ervoor dat er voldoende schijfruimte is voor de opslag van de bronnen.
-5. **Wat zijn enkele veelvoorkomende problemen bij het opslaan van documenten als XAML?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden en onvoldoende machtigingen. Controleer dit altijd voordat u uw script uitvoert.
+
+**Wat is XAML?**  
+XAML (Extensible Application Markup Language) is een declaratieve, op XML gebaseerde taal die wordt gebruikt voor het initialiseren van gestructureerde waarden en objecten in .NET-toepassingen.
+
+**Kan Aspose.Words grote documenten efficiënt verwerken?**  
+Ja, Aspose.Words is ontworpen om grote documenten te beheren met geoptimaliseerde prestaties.
+
+**Hoe los ik padfouten op tijdens de conversie?**  
+Zorg ervoor dat alle opgegeven paden juist en toegankelijk zijn op uw systeem.
+
+**Is er een limiet aan het aantal resources dat door de callback wordt beheerd?**  
+De callback kan meerdere bronnen verwerken, maar zorg ervoor dat er voldoende schijfruimte is voor de opslag van de bronnen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het opslaan van documenten als XAML?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden en onvoldoende machtigingen. Controleer dit altijd voordat u uw script uitvoert.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/words/python-net/)

@@ -136,20 +136,21 @@ En maîtrisant ces méthodes, vous pouvez simplifier la configuration des licenc
 Prêt pour plus ? Explorez d'autres applications en intégrant Aspose.Words à d'autres systèmes et en optimisant les performances pour le traitement de documents à grande échelle.
 
 ## Section FAQ
-1. **Que faire si je rencontre une erreur d’exception de licence ?**
-   - Assurez-vous que le fichier de licence est correctement placé dans des répertoires accessibles ou transmis avec précision via des flux.
-   
-2. **Puis-je utiliser plusieurs licences dans un même projet ?**
-   - Oui, mais gérez-les avec soin pour éviter les conflits et garantir le respect des conditions de licence d'Aspose.
 
-3. **Comment gérer l’expiration d’une licence temporaire ?**
-   - Renouvelez votre licence via le site Web Aspose avant son expiration pour conserver toutes les fonctionnalités.
+**Que faire si je rencontre une erreur d’exception de licence ?**  
+Assurez-vous que le fichier de licence est correctement placé dans des répertoires accessibles ou transmis avec précision via des flux.
 
-4. **Existe-t-il un moyen de vérifier par programmation si une licence est valide ?**
-   - Utiliser la gestion des exceptions autour `setLicense` méthodes pour détecter et résoudre les problèmes.
+**Puis-je utiliser plusieurs licences dans un même projet ?**  
+Oui, mais gérez-les avec soin pour éviter les conflits et garantir le respect des conditions de licence d'Aspose.
 
-5. **Puis-je intégrer Aspose.Words aux services cloud ?**
-   - Absolument ! Profitez de la flexibilité de son API pour vous connecter à diverses plateformes cloud de gestion documentaire.
+**Comment gérer l’expiration d’une licence temporaire ?**  
+Renouvelez votre licence via le site Web Aspose avant son expiration pour conserver toutes les fonctionnalités.
+
+**Existe-t-il un moyen de vérifier par programmation si une licence est valide ?**  
+Utiliser la gestion des exceptions autour `setLicense` méthodes pour détecter et résoudre les problèmes.
+
+**Puis-je intégrer Aspose.Words aux services cloud ?**  
+Absolument ! Profitez de la flexibilité de son API pour vous connecter à diverses plateformes cloud de gestion documentaire.
 
 ## Ressources
 - [Documentation Aspose.Words](https://reference.aspose.com/words/java/)
