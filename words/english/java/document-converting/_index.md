@@ -111,9 +111,6 @@ Learn how to export documents to PDF using Aspose.Words for Java. This step-by-s
 ### [Convert DOCX to PDF in Java – Accessible PDF Guide](convert-docx-to-pdf-in-java-accessible-pdf-guide/)
 Create accessible PDFs from DOCX in Java using Aspose.Words, covering tagging, compliance, and best practices.
 
-### [Converting documents to different formats](converting-documents-different-formats/)
-Learn how to convert documents to different formats using Aspose.Words for Java. Step-by-step guide for efficient document conversion.
-
 ### [Converting HTML to Documents](converting-html-documents/)
 Convert HTML to Word documents effortlessly with Aspose.Words for Java. Learn how to perform this conversion in just a few steps with our comprehensive guide.
 
@@ -153,7 +150,6 @@ Learn how to convert Markdown files to DOCX using Aspose.Words for Java with a c
 ### [How to convert docx to markdown using Aspose.Words for Java](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Learn how to convert DOCX files to Markdown format with Aspose.Words for Java in a few simple steps.
 
-## Frequently Asked Questions
 ### [Convert DOCX to PDF in Java – Simple Low‑Code Guide](convert-docx-to-pdf-in-java-simple-low-code-guide/)
 A quick low‑code guide to convert DOCX files to PDF in Java using Aspose.Words, with minimal setup and code.
 ### [Save Word as Markdown – Complete Java Guide (2026)](save-word-as-markdown-complete-java-guide-2026/)

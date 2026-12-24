@@ -235,7 +235,6 @@ Learn how to load files from a directory using Aspose.Words in C#.
 [How to set options in Aspose.Words for Java – complete guide](how-to-set-options-in-aspose-words-for-java-complete-guide/)
 Comprehensive guide on configuring load and save options in Aspose.Words for Java to control document processing behavior.
 
-## Frequently asked questions
 ### [Determining Document Format](determining-document-format/)
 Learn how to detect document formats in Java with Aspose.Words. Identify DOC, DOCX, and more. Organize files efficiently.
 
@@ -287,9 +286,6 @@ Save documents as RTF format with Aspose.Words for Java.
 ### [Saving Documents as Text Files](saving-documents-as-text-files/)
 Save documents as text files with Aspose.Words for Java.
 
-### [Determining Document Format](determining-document-format/)
-Detect document formats in Java with Aspose.Words.
-
 ### [Recover corrupted docx – Complete Guide to Fix and Process Documents](recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 Repair corrupted DOCX files and process them with Aspose.Words for Java.
 
@@ -302,14 +298,8 @@ Capture font substitution warnings in Java with Aspose.Words.
 ### [Aspose.Words Font Substitution Tutorial – Handle Missing Fonts in DOCX](aspose-font-substitution-tutorial-handle-missing-fonts/)
 Handle missing fonts with Aspose.Words font substitution tutorial.
 
-### [Recover corrupted docx – Complete Guide to Fix and Process Documents](recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-Repair corrupted DOCX files and process them using Aspose.Words for Java.
-
 ### [Recover Corrupted DOCX with Aspose.Words for Java LoadOptions – Complete Guide](recover-corrupted-docx-with-aspose-words-for-java-complete-g/)
 Repair corrupted DOCX files with Aspose.Words for Java.
-
-### [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](capture-font-substitution-warnings-in-java-with-aspose-words/)
-Capture font substitution warnings in Java with Aspose.Words.
 
 **Q:** How do I programmatically **save images from word** documents?  
 **A:** Load the document with `new Document("file.docx")`, iterate over `Shape` nodes that contain images, and call `shape.getImageData().save("image.png")` for each.

@@ -212,7 +212,6 @@ Aspose.Words for Java में विभिन्न लोड और सेव
 
 ### [Aspose.Words for Java के साथ दस्तावेज़ लोड करते समय एन्कोडिंग कैसे निर्दिष्ट करें](./how-to-specify-encoding-when-loading-a-document-with-aspose/)
 
-## अक्सर पूछे जाने वाले प्रश्न
 ### [फ़ॉन्ट प्रतिस्थापन चेतावनियों को कैप्चर करें – लापता फ़ॉन्ट्स का पता लगाएँ](./capture-font-substitution-warnings-detect-missing-fonts/)
 Aspose.Words for Java में फ़ॉन्ट प्रतिस्थापन चेतावनियों को कैप्चर करके लापता फ़ॉन्ट्स की पहचान करें।
 
